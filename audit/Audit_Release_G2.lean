@@ -1,4 +1,4 @@
-/- Joint axiom audit of the Lean release of 3 December 2026, group G2 of 8: #print axioms on every name the
+/- Joint axiom audit of the Lean release of 3 December 2026, group G2 of 9: #print axioms on every name the
    source folders' own audits cover (audit/names.tsv); groups are the import sets Lean accepts together. -/
 import StakedResponsibility.M2
 import StakedResponsibility.M3b

@@ -12,8 +12,10 @@ package:
   N4                                          original_checks/check_statements_N4.py    <root>
   N6                                          original_checks/check_statements_N6.py    <statements> <module>
   Anytime                                     original_checks/check_statements_anytime.py <root>
+  AnytimeDrift                                original_checks/check_statements_anytime_drift.py <statements> <module>
   MapA, MapB, MapC                            original_checks/check_statements_map.py     (run from the root)
   Map46, Map52, P50Cap                        original_checks/check_statements_map46.py, _map52.py, _p50cap.py
+  MapCert                                     original_checks/check_statements_mapcert.py <statements> <module>
   the enforceable core (78 statements)        original_checks/extract.py check            (from a view, below)
   the pending-report hold (24)                original_checks/hold_extract.py             (from a view)
   the work cap (27)                           original_checks/workcap_extract.py check    (from a view)
@@ -24,9 +26,14 @@ package:
 The scripts of N1 to Map52 read statements/<file> and StakedResponsibility/<module> under one root, which is this
 package's root. The three scripts of the core read Statements.lean (or HoldStatements.lean) and the module from the
 directory they are run in; each is run in a temporary directory of links to this package's files under the names the
-script expects. check_statements_N6.py exits 0 whatever it finds, so its verdict is read from its last line.
+script expects. check_statements_N6.py and check_statements_anytime_drift.py exit 0 whatever they find, so their
+verdicts are read from their last lines. check_statements_anytime_drift.py is the AnytimeDrift folder's
+audit/check_statements.py, and check_statements_mapcert.py the MapCert folder's tools/check_statements_match.py,
+each renamed and otherwise unchanged. MapCert's data files (StakedResponsibility/MapCertData/) have no statements
+file: they were generated from the decision map's certificates (scripts/provenance/gen_mapcert_data.py, provenance
+only, not run here), and their theorems are the certified lines of Table 7.
 
-Last, every module is scanned, comments removed, for `sorry`, the tactic `admit`, `native_decide`, an axiom
+Last, every module (those under StakedResponsibility/MapCertData/ included) is scanned, comments removed, for `sorry`, the tactic `admit`, `native_decide`, an axiom
 declaration, `implemented_by`, `extern` and `@[csimp]`. (Limits/Prop16.lean names a set `admit`; a binder is not the
 tactic, and the build and the axiom audit would see a `sorry` in any case.)
 
@@ -107,11 +114,12 @@ def strip_comments(s):
 
 def scan():
     ok, n, lines = True, 0, []
+    files = []
     for lib in LIBS:
-        for f in sorted(os.listdir(os.path.join(ROOT, lib))):
-            if not f.endswith('.lean'):
-                continue
-            p = os.path.join(lib, f)
+        for dirpath, dirnames, filenames in os.walk(os.path.join(ROOT, lib)):
+            files += [os.path.relpath(os.path.join(dirpath, f), ROOT) for f in filenames if f.endswith('.lean')]
+    for p in sorted(files):
+        if True:
             code = strip_comments(open(os.path.join(ROOT, p), encoding='utf-8').read())
             n += 1
             hits = [w for w in ('sorry', 'native_decide') if re.search(r'(?<![\w.])' + w + r'(?![\w\'])', code)]
@@ -148,12 +156,19 @@ def main():
     add('N6: check_statements_N6.py', rc, out, ok_line='ALL_SAME')
     rc, out = run(py + [os.path.join(OC, 'check_statements_anytime.py'), ROOT], ROOT)
     add('Anytime: check_statements_anytime.py', rc, out)
+    rc, out = run(py + [os.path.join(OC, 'check_statements_anytime_drift.py'), 'statements/AnytimeDrift_Statements.lean',
+                        'StakedResponsibility/AnytimeDrift.lean'], ROOT)
+    add('AnytimeDrift: check_statements_anytime_drift.py', rc, out,
+        ok_line='statements: 3  sorry in proofs: 0  overall: PASS')
     for label, script, last in (('MapA, MapB, MapC', 'check_statements_map.py', 'ALL PASS'),
                                 ('Map46', 'check_statements_map46.py', None),
                                 ('Map52', 'check_statements_map52.py', None),
                                 ('P50Cap', 'check_statements_p50cap.py', None)):
         rc, out = run(py + [os.path.join(OC, script)], ROOT)
         add('%s: %s' % (label, script), rc, out, ok_line=last)
+    rc, out = run(py + [os.path.join(OC, 'check_statements_mapcert.py'), 'statements/MapCert_Statements.lean',
+                        'StakedResponsibility/MapCert.lean'], ROOT)
+    add('MapCert: check_statements_mapcert.py', rc, out, ok_line='98 declarations, 0 not found')
     views = []
     for label, script, args, links in (
             ('enforceable core: extract.py check', 'extract.py', ['check'],
