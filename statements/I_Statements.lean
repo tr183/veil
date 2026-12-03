@@ -186,7 +186,7 @@ theorem stake_exceeds_iff (Δ M tv : ℝ) (hΔ : 0 < Δ) (hM : 0 < M) (htv : 0 <
     M < Δ / tv ↔ tv < Δ / M := by
   sorry
 
-theorem stake_unbounded (Δ : ℝ) (hΔ : 0 < Δ) : ∀ M : ℝ, ∃ tv : ℝ, 0 < tv ∧ M < Δ / tv := by
+theorem stake_unbounded (Δ : ℝ) (hΔ : 0 < Δ) : ∀ M : ℝ, ∃ tv : ℝ, 0 < tv ∧ tv ≤ 1 ∧ M < Δ / tv := by
   sorry
 
 -- (21) ... and stays bounded when the assessment keeps pace: if TV ≥ TVmin > 0 and 0 ≤ Δ ≤ Δmax at every level

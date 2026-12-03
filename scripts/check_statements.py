@@ -1,7 +1,15 @@
 #!/usr/bin/env python3
-"""Check that every theorem of the thirteen statements files is proved, word for word, in a proof module.
+"""Check that every theorem of the thirteen statements files of milestones M1 to M8 is proved, word for word, in a
+proof module.
 
     python3 -I scripts/check_statements.py
+
+Release of 3 December 2026: this is the script of the previous release, with this paragraph added and one comment
+in FILES. Milestone I is checked here in its version of 3 December 2026: statements/I_Statements.lean (sha256
+9a5811c3...) against StakedResponsibility/I.lean (6c89de18...), the version with the fix of Proposition 32(a), in
+which I5.stake_unbounded asks tv <= 1. The superseded pair (I_Statements.lean 10a606ec..., I.lean 2d7dc0de...) is
+not in this release. The statements of the other milestones of this release are checked by
+scripts/run_statement_checks.py, which also runs this script.
 
 The milestones were checked with five scripts when they were written. They are kept, unchanged, in
 scripts/original_checks/ (check_split.py for milestone 5; check_m3_v2.py, check_m4_v2.py,
@@ -60,7 +68,7 @@ FILES = {
     'G2_Rules.lean': 'StakedResponsibility/G2.lean',
     'H_Statements.lean': 'statements/H_Statements.lean',
     'H_Rules.lean': 'StakedResponsibility/H.lean',
-    'I_Statements.lean': 'statements/I_Statements.lean',
+    'I_Statements.lean': 'statements/I_Statements.lean',  # the 3 December version (9a5811c3...), paired with I.lean 6c89de18...
     'I_Proofs.lean': 'StakedResponsibility/I.lean',
     'M8_Statements_v2.lean': 'statements/M8_Statements_v2.lean',
     'M8_Proofs.lean': 'StakedResponsibility/M8.lean',

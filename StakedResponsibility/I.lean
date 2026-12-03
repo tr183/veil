@@ -257,14 +257,14 @@ theorem stake_exceeds_iff (Δ M tv : ℝ) (hΔ : 0 < Δ) (hM : 0 < M) (htv : 0 <
   rw [lt_div_iff₀ htv, lt_div_iff₀ hM]
   constructor <;> intro h <;> linarith
 
-theorem stake_unbounded (Δ : ℝ) (hΔ : 0 < Δ) : ∀ M : ℝ, ∃ tv : ℝ, 0 < tv ∧ M < Δ / tv := by
+theorem stake_unbounded (Δ : ℝ) (hΔ : 0 < Δ) : ∀ M : ℝ, ∃ tv : ℝ, 0 < tv ∧ tv ≤ 1 ∧ M < Δ / tv := by
   intro M
   have hpos : 0 < |M| + 1 := by positivity
-  refine ⟨Δ / (|M| + 1), div_pos hΔ hpos, ?_⟩
-  have e : Δ / (Δ / (|M| + 1)) = |M| + 1 := by
-    field_simp
-  rw [e]
-  linarith [le_abs_self M]
+  have ht : 0 < min 1 (Δ / (|M| + 1)) := lt_min one_pos (div_pos hΔ hpos)
+  refine ⟨_, ht, min_le_left _ _, (lt_div_iff₀ ht).2 ?_⟩
+  have h1 := mul_le_mul_of_nonneg_left (min_le_right 1 (Δ / (|M| + 1))) (abs_nonneg M)
+  have h2 : |M| * (Δ / (|M| + 1)) < Δ := by rw [mul_div_assoc', div_lt_iff₀ hpos]; nlinarith [abs_nonneg M]
+  nlinarith [mul_le_mul_of_nonneg_right (le_abs_self M) ht.le]
 
 -- (21) ... and stays bounded when the assessment keeps pace: if TV ≥ TVmin > 0 and 0 ≤ Δ ≤ Δmax at every level
 --      of capability, the stake needed is at most Δmax/TVmin.
