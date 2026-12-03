@@ -1,0 +1,17 @@
+name = "StakedResponsibility"
+description = "Lean 4 statements and proofs cited by the papers Staked Responsibility I-III"
+license = "Apache-2.0"
+defaultTargets = ["StakedResponsibility"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+# One library. Its modules are the eighteen proof files of record, each compiled on its own:
+# no module imports another, because the two files of one milestone declare the same
+# definitions. The glob "StakedResponsibility.+" selects every submodule and not the
+# root, so no file StakedResponsibility.lean is needed or wanted.
+[[lean_lib]]
+name = "StakedResponsibility"
+globs = ["StakedResponsibility.+"]
