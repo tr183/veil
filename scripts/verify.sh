@@ -36,8 +36,19 @@ ROOT=$(pwd)
 MODULES="Veil.Gate Veil.Ledger Veil.Continuation Veil.TopSum Veil.RoleLottery Veil.Caps Veil.Generations Veil.Findings
   Veil.Authorization Veil.Restriction Veil.Incentives Veil.Judges Veil.Deposit Veil.History Veil.Round Veil.Removal
   Veil.Bottleneck Veil.Defenses Veil.Checks Veil.Values Veil.Risk Veil.Horizon Veil.Viability Veil.Mixtures
-  Veil.MixturesControls Veil.Gates Veil.GatesControls Veil.Worked Veil.WorkedControls Veil.Program Veil.ProgramControls
-  Veil.Guarantee Veil.GuaranteeControls Veil.Draws Veil.DrawsControls VeilCtl.Restart VeilAudit.Core"
+  Veil.MixturesControls Veil.Gates Veil.GatesControls Veil.Worked Veil.WorkedControls Veil.Program
+  Veil.ProgramControls Veil.Guarantee Veil.GuaranteeControls Veil.Draws Veil.DrawsControls Veil.Levers
+  Veil.LeversControls Veil.Spillover Veil.SpilloverControls Veil.ThreeLines Veil.ThreeLinesControls Veil.Evidence
+  Veil.EvidenceControls Veil.Kernel Veil.KernelControls Veil.KernelCases Veil.KernelCasesControls Veil.Counts
+  Veil.CountsControls Veil.Install Veil.InstallControls Veil.Panels Veil.PanelsControls Veil.Redraw
+  Veil.RedrawControls Veil.Levels Veil.LevelsControls Veil.Ancestry Veil.AncestryControls Veil.Records
+  Veil.RecordsControls Veil.Lifetime Veil.LifetimeControls Veil.Shares Veil.SharesControls Veil.Reports
+  Veil.ReportsControls Veil.Effects Veil.EffectsControls Veil.Sustain Veil.SustainControls Veil.Survival
+  Veil.SurvivalControls Veil.Rule Veil.RuleControls Veil.Regime Veil.RegimeControls Veil.Channels
+  Veil.ChannelsControls Veil.Limits Veil.LimitsControls Veil.Tiers Veil.TiersControls Veil.Measured
+  Veil.MeasuredControls Veil.Turnover Veil.TurnoverControls Veil.Boundary Veil.BoundaryControls Veil.Trials
+  Veil.TrialsControls Veil.Routing Veil.RoutingControls Veil.GuaranteeStopped Veil.GuaranteeStoppedControls
+  Veil.LeversReferee Veil.LeversRefereeControls VeilCtl.Restart VeilAudit.Core"
 NMOD=$(echo $MODULES | wc -w | tr -d ' ')
 V="$ROOT/.lake/verify"
 mkdir -p "$V"

@@ -107,8 +107,9 @@ theorem decaying_charge_stops (sJ εW : ℝ) (hs : 0 < sJ) (j : ℕ)
   rw [le_div_iff₀ hs]
   linarith [mul_comm sJ (((j : ℝ) + 1) * ((j : ℝ) + 2))]
 
-/-- **V4′, even charges reach the cap.** Charging each of `J ≥ 1` trials `εW/J` spends exactly `εW`, and each charge
-is at least the floor `sJ` exactly when `J·sJ ≤ εW`. -/
+/-- **V4′, even charges cover the floor up to the cap; they cover the trials only if each also covers the trial's
+chance.** Charging each of `J ≥ 1` trials `εW/J` spends exactly `εW`, and each charge is at least the floor `sJ`
+exactly when `J·sJ ≤ εW`. -/
 theorem even_charges (sJ εW : ℝ) (J : ℕ) (hJ : 0 < J) :
     (∑ _j ∈ Finset.range J, εW / J) = εW ∧ (sJ ≤ εW / J ↔ (J : ℝ) * sJ ≤ εW) := by
   have hJr : (0 : ℝ) < J := by exact_mod_cast hJ

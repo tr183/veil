@@ -3,9 +3,11 @@
 
     python3 -I scripts/check_audit.py AUDIT_LOG CONTROL_LOG
 
-Release (tags `veil` and `restart`): no axiom declaration, no dependent of sorryAx, no extern or implemented_by, no
-constant whose axioms go beyond propext, Classical.choice and Quot.sound; the only unsafe entries are the compiler's
-`_unsafe_rec` copies of recursive definitions; every theorem of statements/*_Statements.lean is audited, in its file's namespace.
+Release (tags `veil` and `restart`): no axiom declaration, no dependent of sorryAx, no constant whose axioms go beyond
+propext, Classical.choice and Quot.sound; the only extern or implemented_by entries are the compiler's `ctorIdx` of an
+inductive type declared in Veil/ (implemented by the unsafe `ctorIdx._impl`, which only compiled code uses), and the
+only unsafe entries are those `_impl`s and the compiler's `_unsafe_rec` copies of recursive definitions; every theorem
+of statements/*_Statements.lean is audited, in its file's namespace.
 Control (tag `control`): the audit flags the planted `sorry` and axiom: sorryAx_dependents=1, axiom_declarations=1,
 nonallowlisted=3. Exits 0 only if both hold.
 """
@@ -43,6 +45,12 @@ def main():
         ok &= bool(cond)
         print('%s: %s' % (what, 'PASS' if cond else 'FAIL'))
 
+    inductives = set()
+    for src in glob.glob(os.path.join(ROOT, 'Veil', '*.lean')):
+        code = re.sub(r'/-(?:(?!-/).)*-/', '', open(src, encoding='utf-8').read(), flags=re.S)
+        ns = re.search(r'^namespace (\S+)', code, re.M)
+        if ns:
+            inductives |= {ns.group(1) + '.' + n for n in re.findall(r'^inductive (\S+)', code, re.M)}
     stated = set()
     for st in glob.glob(os.path.join(ROOT, 'statements', '*_Statements.lean')):
         code = re.sub(r'/-(?:(?!-/).)*-/', '', open(st, encoding='utf-8').read(), flags=re.S)
@@ -55,11 +63,16 @@ def main():
         if t is None:
             continue
         c = t['count']
-        for k in ('axiom_declarations', 'sorryAx_dependents', 'extern_or_implemented_by', 'nonallowlisted'):
+        for k in ('axiom_declarations', 'sorryAx_dependents', 'nonallowlisted'):
             need(c.get(k) == 0, '%s: %s = 0 (found %s)' % (tag, k, c.get(k)))
+        ext = [i.split(' ', 1)[1] for i in t['items'] if i.startswith('EXTERN ')]
+        ctor = {e for e in ext if e.endswith('.ctorIdx') and e[:-len('.ctorIdx')] in inductives}
+        need(len(ext) == c.get('extern_or_implemented_by') and set(ext) == ctor,
+             '%s: extern or implemented_by entries are only ctorIdx of inductive types (%d)' % (tag, len(ext)))
         uns = [i.split(' ', 1)[1] for i in t['items'] if i.startswith('UNSAFE ')]
-        need(len(uns) == c.get('unsafe_or_partial') and all(u.endswith('._unsafe_rec') for u in uns),
-             '%s: unsafe entries are only _unsafe_rec copies (%d)' % (tag, len(uns)))
+        need(len(uns) == c.get('unsafe_or_partial')
+             and all(u.endswith('._unsafe_rec') or (u.endswith('._impl') and u[:-len('._impl')] in ctor) for u in uns),
+             '%s: unsafe entries are only _unsafe_rec copies and ctorIdx._impl (%d)' % (tag, len(uns)))
         thms = {}
         for i in t['items']:
             if i.startswith('THEOREM '):

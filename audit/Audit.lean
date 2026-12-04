@@ -37,6 +37,68 @@ import Veil.Guarantee
 import Veil.GuaranteeControls
 import Veil.Draws
 import Veil.DrawsControls
+import Veil.Levers
+import Veil.LeversControls
+import Veil.Spillover
+import Veil.SpilloverControls
+import Veil.ThreeLines
+import Veil.ThreeLinesControls
+import Veil.Evidence
+import Veil.EvidenceControls
+import Veil.Kernel
+import Veil.KernelControls
+import Veil.KernelCases
+import Veil.KernelCasesControls
+import Veil.Counts
+import Veil.CountsControls
+import Veil.Install
+import Veil.InstallControls
+import Veil.Panels
+import Veil.PanelsControls
+import Veil.Redraw
+import Veil.RedrawControls
+import Veil.Levels
+import Veil.LevelsControls
+import Veil.Ancestry
+import Veil.AncestryControls
+import Veil.Records
+import Veil.RecordsControls
+import Veil.Lifetime
+import Veil.LifetimeControls
+import Veil.Shares
+import Veil.SharesControls
+import Veil.Reports
+import Veil.ReportsControls
+import Veil.Effects
+import Veil.EffectsControls
+import Veil.Sustain
+import Veil.SustainControls
+import Veil.Survival
+import Veil.SurvivalControls
+import Veil.Rule
+import Veil.RuleControls
+import Veil.Regime
+import Veil.RegimeControls
+import Veil.Channels
+import Veil.ChannelsControls
+import Veil.Limits
+import Veil.LimitsControls
+import Veil.Tiers
+import Veil.TiersControls
+import Veil.Measured
+import Veil.MeasuredControls
+import Veil.Turnover
+import Veil.TurnoverControls
+import Veil.Boundary
+import Veil.BoundaryControls
+import Veil.Trials
+import Veil.TrialsControls
+import Veil.Routing
+import Veil.RoutingControls
+import Veil.GuaranteeStopped
+import Veil.GuaranteeStoppedControls
+import Veil.LeversReferee
+import Veil.LeversRefereeControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -45,5 +107,16 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.Round, `Veil.Removal, `Veil.Bottleneck, `Veil.Defenses, `Veil.Checks, `Veil.Values, `Veil.Risk,
   `Veil.Horizon, `Veil.Viability, `Veil.Mixtures, `Veil.MixturesControls, `Veil.Gates, `Veil.GatesControls,
   `Veil.Worked, `Veil.WorkedControls, `Veil.Program, `Veil.ProgramControls, `Veil.Guarantee, `Veil.GuaranteeControls,
-  `Veil.Draws, `Veil.DrawsControls]
+  `Veil.Draws, `Veil.DrawsControls, `Veil.Levers, `Veil.LeversControls, `Veil.Spillover, `Veil.SpilloverControls,
+  `Veil.ThreeLines, `Veil.ThreeLinesControls, `Veil.Evidence, `Veil.EvidenceControls, `Veil.Kernel,
+  `Veil.KernelControls, `Veil.KernelCases, `Veil.KernelCasesControls, `Veil.Counts, `Veil.CountsControls,
+  `Veil.Install, `Veil.InstallControls, `Veil.Panels, `Veil.PanelsControls, `Veil.Redraw, `Veil.RedrawControls,
+  `Veil.Levels, `Veil.LevelsControls, `Veil.Ancestry, `Veil.AncestryControls, `Veil.Records, `Veil.RecordsControls,
+  `Veil.Lifetime, `Veil.LifetimeControls, `Veil.Shares, `Veil.SharesControls, `Veil.Reports, `Veil.ReportsControls,
+  `Veil.Effects, `Veil.EffectsControls, `Veil.Sustain, `Veil.SustainControls, `Veil.Survival,
+  `Veil.SurvivalControls, `Veil.Rule, `Veil.RuleControls, `Veil.Regime, `Veil.RegimeControls, `Veil.Channels,
+  `Veil.ChannelsControls, `Veil.Limits, `Veil.LimitsControls, `Veil.Tiers, `Veil.TiersControls, `Veil.Measured,
+  `Veil.MeasuredControls, `Veil.Turnover, `Veil.TurnoverControls, `Veil.Boundary, `Veil.BoundaryControls,
+  `Veil.Trials, `Veil.TrialsControls, `Veil.Routing, `Veil.RoutingControls, `Veil.GuaranteeStopped,
+  `Veil.GuaranteeStoppedControls, `Veil.LeversReferee, `Veil.LeversRefereeControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
