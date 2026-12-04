@@ -207,6 +207,14 @@ of an inductive type declared in `Veil/`, which Lean 4.36 implements by an unsaf
 only; release 10 is the first to declare inductive types that are not propositions (in `Veil.Kernel`,
 `Veil.KernelCases`, `Veil.Effects` and the controls of the two kernels).
 
+Release 10.1 (no statement or proof changed): the `admit` scan exempts a constructor only when its arguments follow
+on the same line, so a lone `admit` followed by another tactic is flagged (the axiom audit already rejected it).
+Release 10.2 (docstrings only): six docstrings of `Veil.Reports` (`hold_stationary_iff`, `hold_share`,
+`worked_hold_share`) and `Veil.Effects` (`worked_order_of_service`, `worked_escape_steps`, `worked_escape_box`) no
+longer call the paper's statement under review: they say what the repaired paper assumes (a held party is not referred
+again while held where referrals arise only from new work; the classes' hazards add, as Proposition 14.4(1) assumes);
+`Veil.Counts.six_units_short` cites Proposition 13.6, not "Section 13.6".
+
 Premises the proofs do not use. They are stated as the paper states them, and Lean's linter reports each as unused
 in its proof:
 

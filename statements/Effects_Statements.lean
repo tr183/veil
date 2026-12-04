@@ -463,8 +463,8 @@ theorem escape_step_ratio (s ρ : ℝ) (k : ℕ) :
     escBound s ρ (k + 1) - escBound s ρ (k + 2) = ρ * (escBound s ρ k - escBound s ρ (k + 1)) := by
   sorry
 
-/-- **The steps, worked (Section 14, after Proposition 14.4).** ON HOLD (the conjunct for the move, `9.5·10⁻⁵`, reads
-the hazard as adding over classes, Proposition 14.4(1)): paper statement under review. In the worked round (`s = 1/100`, `ρ_A = 77/500`), the
+/-- **The steps, worked (Section 14, after Proposition 14.4).** The conjunct for the move, `9.5·10⁻⁵`, takes
+the hazard as adding over classes, as Proposition 14.4(1) assumes. In the worked round (`s = 1/100`, `ρ_A = 77/500`), the
 third authorizer saves `0.0199` per unit of exposure and the second `0.129`, a ratio of exactly `1/ρ_A = 500/77`,
 `6.49`. With half of every party's exposure, at the common cap `θ = a/(6c + U)`, in each of two classes, moving the
 second authorizer of one class to be the third of the other raises the hazard `γ·6·(θ/2)·(0.129 − 0.0199)` by
@@ -483,8 +483,8 @@ theorem worked_escape_steps (c U a : ℝ) (hc : c = 1 / 1000 * escBound (1 / 100
       |escBound (1 / 100) (77 / 500) 1 - 162 / 1000| ≤ 5 / 10000 := by
   sorry
 
-/-- **The move on a box, worked (Section 14, after Proposition 14.4).** ON HOLD (Proposition 14.4(4)): paper
-statement under review. On the box `ρ_A ∈ [0.12, 0.154]`,
+/-- **The move on a box, worked (Section 14, after Proposition 14.4).** (Proposition 14.4(4).)
+On the box `ρ_A ∈ [0.12, 0.154]`,
 `s ∈ [0, 1/100]`: the ratio of the second authorizer's saving to the third's, `1/ρ_A`, is largest at `ρ_A = 0.12`,
 where it is `8.33`; and the largest saving of the second, `(1 − s)ρ(1 − ρ)`, over the least saving of the third,
 `(1 − s)ρ²(1 − ρ)`, each over the whole box, is `10.39`. -/
@@ -520,8 +520,8 @@ theorem one_step_enforces {S : Type} (harm : S → Bool) (r : EffectRoute S)
     passes (fun o => !harm o) r.visits = !harm r.acts := by
   sorry
 
-/-- **Order of service, worked (Section 14, Proposition 14.3 and before it).** ON HOLD (the numbers are Proposition
-14.3(1)'s and (2)'s bounds; only their arithmetic is stated): paper statement under review. Review completes `Ω = 20` a round after
+/-- **Order of service, worked (Section 14, Proposition 14.3 and before it).** The numbers are Proposition
+14.3(1)'s and (2)'s bounds; only their arithmetic is stated. Review completes `Ω = 20` a round after
 `T = 1`; an urgent class of burst `10` and rate `2` is served first, the rest (burst `40`, rate `14`) after it.
 * Urgent work waits at most `T + (Ω·τ_R + 10)/Ω`: `1.5`, `2`, `2.5` and `3.5` rounds when reviews hold a seat `0`,
   `1/2`, `1` and `2` rounds; the rest wait at most `T_2 + 40/R_2 = 35/9`, within `3.9`, with `R_2 = 20 − 2` and

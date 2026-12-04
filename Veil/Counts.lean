@@ -67,7 +67,7 @@ theorem capture_needs_units (k c R z : ℕ) (h : Fin k → ℕ) (hc : ∀ i, h i
       _ = k * c := by simp [Finset.sum_const, Finset.card_univ, Fintype.card_fin, smul_eq_mul]
   omega
 
-/-- **The worked margin (Section 13.6): six units cannot reach the threshold.** With a threshold of `34` seats, at
+/-- **The worked margin (Proposition 13.6): six units cannot reach the threshold.** With a threshold of `34` seats, at
 most `5` seats a unit and `2` seats of room, six harmful units hold at most `32` with the room. -/
 theorem six_units_short (h : Fin 6 → ℕ) (hc : ∀ i, h i ≤ 5) :
     ∑ i, h i + 2 < 34 := by

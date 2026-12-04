@@ -720,8 +720,8 @@ theorem hold_free (d : ℕ) (p : ℝ) (x : Fin (d + 1) → ℝ) (hsum : ∑ i, x
   rw [hsum] at e
   linarith
 
-/-- **The share of rounds held: the chain's stationary law (Section 9.4, "The hold at referral").** ON HOLD (a hold
-per party, not per case): paper statement under review. For `d ≥ 1` and a
+/-- **The share of rounds held: the chain's stationary law (Section 9.4, "The hold at referral").** A held party opens no
+new work, so where referrals arise only from new work it is not referred again while held. For `d ≥ 1` and a
 chance `p ∈ [0, 1]`, the chain has exactly one stationary law: `1/(1 + d·p)` on the free state and `p/(1 + d·p)` on
 each state of a hold. -/
 theorem hold_stationary_iff (d : ℕ) (hd : 1 ≤ d) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1) (x : Fin (d + 1) → ℝ) :
@@ -777,8 +777,8 @@ theorem hold_stationary_iff (d : ℕ) (hd : 1 ≤ d) (p : ℝ) (hp0 : 0 ≤ p) (
           have e2 : ((⟨m + 1 + 1, hmlt⟩ : Fin (d + 1)) : ℕ) ≠ 0 := Nat.succ_ne_zero (m + 1)
           rw [ej, holdStep_col_succ d p x m hmlt, hxi ⟨m + 1, by omega⟩, hxi ⟨m + 1 + 1, hmlt⟩, if_neg e1, if_neg e2]
 
-/-- **The share of rounds held (Section 9.4, "The hold at referral").** ON HOLD (a hold per party, not per case):
-paper statement under review. Under the stationary law the party is held in
+/-- **The share of rounds held (Section 9.4, "The hold at referral").** Where referrals arise only from new work,
+so that a held party is not referred again while held: under the stationary law the party is held in
 the share `d·p/(1 + d·p)` of rounds. -/
 theorem hold_share (d : ℕ) (hd : 1 ≤ d) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1) (x : Fin (d + 1) → ℝ)
     (hsum : ∑ i, x i = 1) (hstat : ∀ j, ∑ i, x i * holdStep d p i j = x j) :
@@ -803,8 +803,8 @@ theorem hold_share (d : ℕ) (hd : 1 ≤ d) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p �
   field_simp
   ring
 
-/-- **The share held, worked (Section 9.4).** ON HOLD (a hold per party, not per case): paper statement under
-review. At `k = 2` authorizers, with the adversary's share `q̄ = 6/100`, honest
+/-- **The share held, worked (Section 9.4).** Where referrals arise only from new work, so
+that a held party is not referred again while held. At `k = 2` authorizers, with the adversary's share `q̄ = 6/100`, honest
 wrongful refusal `f = 1/100`, adversarial seats refusing every honest request (`f_A = q̄ + (1 − q̄)·f`), a request
 refused with chance `ψ = 1 − (1 − f_A)²` and trials of five rounds: with every refusal referred (`π_H = 1`) the share
 held is `0.40`; with referral that reads evidence (`π_H = 1/100`), `0.007`. -/
