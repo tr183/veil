@@ -20,6 +20,9 @@ Results are numbered V0, V1, … as in the working notes; the paper will renumbe
 | `Veil.Generations` | V3, sustainability across generations. A floor on harm per unit of work forces work to fall unless the floors are summable; geometric floors sustain constant work forever; the bound is intrinsic, not an artifact of certificates. | `work_floor_le`, `no_work_floor_forever`, `geometric_work_sustained`, `sum_le_neg_log` |
 | `Veil.Findings` | V4, a wrongful-finding ledger for every honest party, and panel sizes. | `trial_charges_sum`, `trial_charges_le`, `panel_size_iff` |
 | `Veil.Authorization` | V5, interception by several authorizers: the escape chance, the least number of authorizers, the blind-round floor no number of authorizers passes, and the cost to the honest. | `one_pass_le`, `all_pass_le`, `least_authorizers_iff`, `no_authorizers_below_floor`, `honest_refusal_le` |
+| `Veil.Restriction` | V7, when restriction is unsafe. Restriction (a lower cap, more authorizers, a larger deposit) sends a share of honest work to routes the bottleneck does not reach; the adversary's harm is the larger of what it can do inside and outside. Tightening raises the total hazard exactly when the work that leaves adds more, at the outside's hazard, than the work that stays gains; lowering a common cap only adds leavers; past the point where the adversary's inside harm falls to its outside option, restriction buys nothing against it; the marginal rate and the first-order condition at an interior optimum. | `honestHazard_sub`, `tightening_raises_iff`, `leavers_mono`, `leaving_demand_mono`, `adversary_flat`, `over_restriction_iff`, `honestHazard_hasDerivAt`, `interior_optimum` |
+| `Veil.Incentives` | V8, what counts toward the hard constraint. An incentive does not lower the worst case over a class of types that contains one ignoring it; at the common cap the work served, n·a/(G + U), is at most n·a/G whatever an incentive does to the non-deliberate hazard U; lowering U to U′ gains n·a·(U − U′)/((G + U′)(G + U)), at most (n/G)·(a/(G + U))·(U − U′). | `worst_case_not_lowered`, `work_le_deliberate`, `work_gain_eq`, `work_gain_le` |
+| `Veil.Judges` | V4′, the common-cause floor for findings. If in every trial all the judges are wrong at once with chance at least s_J, no panel size brings a party's chance of a wrongful finding below s_J; a lifetime tolerance ε_W then caps the number of trials at log(1 − ε_W)/log(1 − s_J) for independent trials (bounded above and below), and at ε_W/s_J whatever the dependence; V4's decaying charges cover the floor for fewer than √(ε_W/s_J) trials, even charges for all ⌊ε_W/s_J⌋. | `common_failure_floor`, `trials_cap_iff`, `trials_cap_le`, `trials_cap_ge`, `trials_cap_union`, `decaying_charge_stops`, `even_charges` |
 | `VeilCtl.Restart` | Why the ledger debits: two rounds at harm chance 1/10 with the allowance restarted at 1/10 give a harm within two rounds with chance 19/100. | `restart_value`, `restart_covers`, `restart_overspends` |
 | `VeilAudit.Core` | The axiom audit used by `audit/`. | |
 
@@ -54,7 +57,19 @@ Several results here restate, in our model and with our own proofs, results of "
 Bottlenecks", a draft built by ChatGPT (December 2026): the gate theorem and the bypass bound (`Veil.Gate`, after its
 Theorem 1 and Eq. (2)), continuation allowances (`Veil.Continuation`, after its Theorem 4), the contaminated role
 lottery (`Veil.RoleLottery`, after its Theorem 2, whose contamination weight is ϖ here), and the restart example's
-numbers (an allowance of 10% restarted at each decision gives 19% over two). The linear-programming form of Top_m is
+numbers (an allowance of 10% restarted at each decision gives 19% over two). With the certificates always valid,
+`Veil.Ledger`'s bound is Theorem 1 of M. Wang, "Spawn Freely, Act Sparingly: Progressive Risk Vesting for Recursive
+LLM-Agent Trees", arXiv:2609.01035 (2026); ours adds the certificate event, whose failure is charged once. The
+expected form in `Veil.Continuation` goes back to risk-to-go dynamic programming (Y.-L. Chow and M. Pavone,
+arXiv:1503.07461) and chance-constrained planning (P. Santana, S. Thiébaux and B. Williams, AAAI 2016). The gate
+theorem is the finite case of the range problem of supervisory control (P. J. Ramadge and W. M. Wonham, SIAM J.
+Control Optim. 25 (1987); F. Lin and W. M. Wonham, Inform. Sci. 44 (1988)), and the bypass bound is the
+Neyman–Pearson lemma at one observation plus a constant. The role lottery is the ignorant observer's criterion
+(T. Gajdos and F. Kandil, Soc. Choice Welf. 31 (2008), Theorem 5), maxmin expected utility over an ε-contaminated set
+(K. G. Nishimura and H. Ozaki, Econ. Theory 27 (2006)). The deliberate term c·Top_m is a budgeted-uncertainty
+constraint (D. Bertsimas and M. Sim, Oper. Res. 52 (2004)). The floors in `Veil.Authorization` and `Veil.Judges` are the common-cause failure of the
+beta-factor model of reliability (M. Rausand, Risk Assessment, Wiley, 2011, ch. 15), and `Veil.Findings`' charges
+are the online Bonferroni rule (J. Tian and A. Ramdas, Stat. Methods Med. Res. 30 (2021)). The linear-programming form of Top_m is
 Lemma 1 of W. Ogryczak and A. Tamir, "Minimizing the sum of the k largest functions in linear time", Information
 Processing Letters 85 (2003) 117–122. The Lean here is our own.
 
