@@ -281,7 +281,7 @@ theorem expected_charge_le_weak (pr : ℕ → ℝ) (K J : ℕ) (w : ℝ) (hpr : 
     _ ≤ 1 * (J : ℝ) := mul_le_mul_of_nonneg_right hsum (Nat.cast_nonneg J)
     _ = (J : ℝ) := one_mul _
 
-/-- **The expected wrongful charge (Proposition 7.8(a)).** If each trial is charged at most `w ≥ 0` and the cap is `J`,
+/-- **The expected wrongful charge (Proposition 7.15(a)).** If each trial is charged at most `w ≥ 0` and the cap is `J`,
 an honest party whose count of trials is distributed as `pr` on `0, …, K` (`pr n ≥ 0`, total `1`) is charged in
 expectation `w·Σ_n pr n·min(n, J)`, which is at most `w·J`. -/
 theorem expected_charge_le (pr : ℕ → ℝ) (K J : ℕ) (w : ℝ) (hpr : ∀ n, 0 ≤ pr n)

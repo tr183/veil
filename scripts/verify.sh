@@ -35,7 +35,9 @@ cd "$(dirname "$0")/.." || exit 2
 ROOT=$(pwd)
 MODULES="Veil.Gate Veil.Ledger Veil.Continuation Veil.TopSum Veil.RoleLottery Veil.Caps Veil.Generations Veil.Findings
   Veil.Authorization Veil.Restriction Veil.Incentives Veil.Judges Veil.Deposit Veil.History Veil.Round Veil.Removal
-  Veil.Bottleneck Veil.Defenses Veil.Checks Veil.Values Veil.Risk Veil.Horizon VeilCtl.Restart VeilAudit.Core"
+  Veil.Bottleneck Veil.Defenses Veil.Checks Veil.Values Veil.Risk Veil.Horizon Veil.Viability Veil.Mixtures
+  Veil.MixturesControls Veil.Gates Veil.GatesControls Veil.Worked Veil.WorkedControls Veil.Program Veil.ProgramControls
+  Veil.Guarantee Veil.GuaranteeControls Veil.Draws Veil.DrawsControls VeilCtl.Restart VeilAudit.Core"
 NMOD=$(echo $MODULES | wc -w | tr -d ' ')
 V="$ROOT/.lake/verify"
 mkdir -p "$V"

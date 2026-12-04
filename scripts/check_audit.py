@@ -5,7 +5,7 @@
 
 Release (tags `veil` and `restart`): no axiom declaration, no dependent of sorryAx, no extern or implemented_by, no
 constant whose axioms go beyond propext, Classical.choice and Quot.sound; the only unsafe entries are the compiler's
-`_unsafe_rec` copies of recursive definitions; every theorem of statements/*_Statements.lean is audited, in Veil.
+`_unsafe_rec` copies of recursive definitions; every theorem of statements/*_Statements.lean is audited, in its file's namespace.
 Control (tag `control`): the audit flags the planted `sorry` and axiom: sorryAx_dependents=1, axiom_declarations=1,
 nonallowlisted=3. Exits 0 only if both hold.
 """
@@ -47,7 +47,8 @@ def main():
     for st in glob.glob(os.path.join(ROOT, 'statements', '*_Statements.lean')):
         code = re.sub(r'/-(?:(?!-/).)*-/', '', open(st, encoding='utf-8').read(), flags=re.S)
         code = re.sub(r'--[^\n]*', '', code)
-        stated |= {'Veil.' + n for n in re.findall(r'^(?:theorem|lemma) (\S+)', code, re.M)}
+        ns = re.search(r'^namespace (\S+)', code, re.M)
+        stated |= {ns.group(1) + '.' + n for n in re.findall(r'^(?:theorem|lemma) (\S+)', code, re.M)}
     for tag in ('veil', 'restart'):
         t = rel.get(tag)
         need(t is not None, '%s: audit output present' % tag)
