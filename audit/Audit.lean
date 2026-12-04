@@ -14,9 +14,11 @@ import Veil.Authorization
 import Veil.Restriction
 import Veil.Incentives
 import Veil.Judges
+import Veil.Deposit
+import Veil.History
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
   `Veil.RoleLottery, `Veil.Caps, `Veil.Generations, `Veil.Findings, `Veil.Authorization, `Veil.Restriction,
-  `Veil.Incentives, `Veil.Judges]
+  `Veil.Incentives, `Veil.Judges, `Veil.Deposit, `Veil.History]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
