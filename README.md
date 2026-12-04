@@ -1,7 +1,7 @@
 # Staked Responsibility: the Lean formalization (release of 3 December 2026)
 
 This package holds the Lean 4 files that the papers *Staked Responsibility* I to III cite as machine-checked:
-61 modules in four libraries, 2,684 theorem and lemma declarations, and the statements files in which the cited
+63 modules in four libraries, 2,696 theorem and lemma declarations, and the statements files in which the cited
 statements were written first, with every proof open. Each module is its proof file of record, byte for byte;
 `SHA256SUMS` holds every file's hash. `concordance.csv` links each cited claim to its declaration, its line in a
 module and its line in a statements file.
@@ -19,6 +19,10 @@ in Lean and "not yet in the release package":
   50), **P50Cap** (Proposition 50(b)) and **Map52** (Proposition 52 and the certificates), all of §10;
 - **MapCert**, with **MapCertCommon** and the thirteen data files of **MapCertData** (the certificates of Table 7,
   checked end to end: the paragraph "The certificates of Table 7 in Lean" of Paper II's Computational record, §10);
+- **Prop22Bound** (§9, the paragraph "Proposition 22 as a bound": Corollaries 4.1 to 4.3 for a removal chance of at
+  least Λ and entries with mean at most b_E) and **Mix51** (§10, the paragraph "Mixing actions" after Proposition 51),
+  both added on 4 December 2026 and named in Paper II's Computational record ("Propositions 18 to 22" and "Lemma 45
+  and Propositions 47 to 49, 51 and 53 in Lean");
 - the library **Limits** (Propositions 16, 17 and 54 of §11, and **Arms**, Corollary 54.1);
 - the libraries **EnforceableCore** and **WorkCap**, the model of the runtime of Paper II, §9, in its eighth version
   (v8: the loss rule, the pending-report hold and the work cap), which checks Propositions 37 to 44.
@@ -84,14 +88,14 @@ Either way nothing of mathlib is built: if it is not up to date, the script stop
    `extern` and `@[csimp]`.
 4. **mathlib.** Up to date (`lake build --no-build +Mathlib:olean` fails if any module of mathlib would have to be
    built).
-5. **Build.** `lake build +<module>` for each of the 61 modules in dependency order, then `lake build` for the four
+5. **Build.** `lake build +<module>` for each of the 63 modules in dependency order, then `lake build` for the four
    libraries. Any error, or any declaration that uses `sorry`, fails the step. Other warnings are counted and
    listed in `.lake/verify/warnings.txt` and do not fail it.
 6. **Statements elaborated.** `lake env lean` on every statements file but the three of G, G2 and H, which give
    their statements without `:=` (their headers say they are not compiled), and on `statements/limits/Audit.lean`.
    Each must exit 0 with no error; the open statements report `sorry`, as they should, except in `Audit.lean`,
    where none may.
-7. **Joint axiom audit** (`scripts/joint_audit.py`). `#print axioms` on 1,615 names, in the nine files
+7. **Joint axiom audit** (`scripts/joint_audit.py`). `#print axioms` on 1,632 names, in the nine files
    `audit/Audit_Release_G1.lean` to `G9.lean`, then the checker. The names are every name the source folders' own
    audits covered (`audit/names.tsv`, with the audit each came from): the 421 declarations of the previous
    concordance and the audits of the added modules. Nine files, because M1 to M7b declare the same names (for
@@ -100,7 +104,7 @@ Either way nothing of mathlib is built: if it is not up to date, the script stop
    error, a name reported other than once, a name not asked for, a name of `names.tsv` printed in no group that
    imports its module, a declaration of `concordance.csv` not audited with its module, and any axiom other than
    `propext`, `Classical.choice` and `Quot.sound` (so on `sorryAx` and on `Lean.ofReduceBool`).
-8. **Kernel replay.** `lake env leanchecker <module>`, one module per call, for each of the 61 modules: every
+8. **Kernel replay.** `lake env leanchecker <module>`, one module per call, for each of the 63 modules: every
    declaration of the module is replayed through Lean's kernel in the environment of its imports.
 
 The run of record, on m41 with a local mathlib, is in `verify_record/`; it is not in `SHA256SUMS`,
@@ -138,8 +142,8 @@ constants too, and, on Linux, `lake check` with `--paranoid`, which needs `bwrap
 lean-toolchain            the Lean version
 lakefile.toml             the package: mathlib v4.36.0 and four libraries
 lake-manifest.json        the dependencies, by commit
-StakedResponsibility/     47 modules: M1 to M8b, G, G2, H, I, N1 to N6, Anytime, AnytimeDrift, MapA, MapB, MapC, Map46,
-                          Map52, P50Cap, MapCert, MapCertCommon
+StakedResponsibility/     49 modules: M1 to M8b, G, G2, H, I, N1 to N6, Anytime, AnytimeDrift, Prop22Bound, MapA, MapB,
+                          MapC, Mix51, Map46, Map52, P50Cap, MapCert, MapCertCommon
   MapCertData/            MapCert's 13 data files, generated (below), one for each map of Table 7 and one for H = 4
 Limits/                   8 modules: Defs, Ident, Ident2, Prop16, Prop17, Prop17b, Proofs, Arms
 WorkCap/                  2 modules: Model, Proofs
@@ -163,7 +167,8 @@ LICENSE, NOTICE, CITATION.cff
 `<Lib>.lean` exists. The modules of M1 to M8 import only `Mathlib`, and none imports another, because the two files
 of one milestone declare the same definitions. The added modules import the ones they build on, unchanged: N1
 imports M5a; N2, M6a; N3, M1; N4, N3; N5, N4; N6 and Anytime, N5; MapC, M4a and MapA; MapB, MapA; Map46 and Map52,
-MapB; P50Cap and MapCert, Map46; AnytimeDrift, Anytime; MapCertCommon, MapCert; each file of MapCertData,
+MapB; P50Cap and MapCert, Map46; AnytimeDrift, Anytime; Prop22Bound, AnytimeDrift (and through it M1, N3, N4, N5 and
+Anytime); Mix51, MapA; MapCertCommon, MapCert; each file of MapCertData,
 MapCertCommon; the limits' modules each other, and Arms, Ident2; EnforceableCore.Model, WorkCap.Model; Hold,
 Proofs and HoldDefs. Lake notes, for each module, that mathlib "is designed for use with the module system"; that is
 a suggestion, and the files are left as they are, so that their hashes stay those of the papers.
@@ -172,7 +177,7 @@ a suggestion, and the files are left as they are, so that their hashes stay thos
 
 "Theorems" counts theorem and lemma declarations in the file, comments aside. "Origin" is the folder of the
 author's working tree the file was taken from, byte for byte; `new_results_2026-12-03` is the folder of the
-results of 3 December, and `core_2026-12-03/v8_losshold_workcap` that of the core's eighth version.
+results of 3 December, `new_results_2026-12-04` that of 4 December, and `core_2026-12-03/v8_losshold_workcap` that of the core's eighth version.
 
 | Module | Origin (source folder) | sha256 | Theorems | Checks |
 | --- | --- | --- | ---: | --- |
@@ -216,6 +221,7 @@ results of 3 December, and `core_2026-12-03/v8_losshold_workcap` that of the cor
 | `StakedResponsibility.MapCertData.CertFFavorable` | new_results_2026-12-03/mapcert | 85c740ef6d9562d34119d62192b45fee20318ffdd56703fef8e3ac04e82f197f | 39 | Paper II §10, Table 7, plane F (ω_s = 0.95 and 3/4), favorable scenario: the lines of its cells, 16 boxes, 14 L and 4 U checks (generated) |
 | `StakedResponsibility.MapCertData.CertFPaper2` | new_results_2026-12-03/mapcert | c52dc05517ffa40672334a50694ae4c2924a036bbc4b9a93149f6077926cb986 | 7 | Paper II §10, Table 7, plane F (ω_s = 0.95 and 3/4), the rates of §5: the lines of its cells, 1 box, 2 L and 1 U checks (generated) |
 | `StakedResponsibility.MapCertData.CertFStressed` | new_results_2026-12-03/mapcert | d373feb5e1b1ba7f5d1fb8b9b256efe00c2eae4d6b12ce17b89113111242d93f | 57 | Paper II §10, Table 7, plane F (ω_s = 0.95 and 3/4), stressed scenario: the lines of its cells, 25 boxes, 16 L and 11 U checks (generated) |
+| `StakedResponsibility.Mix51` | new_results_2026-12-04/mix51 | ae4ba34675d58bac4328b394d36c488c726550b152c3fb0e05c8cce431f2f5ad | 9 | Paper II §10, "Mixing actions" after Proposition 51: a fixed random mixture of actions has Proposition 51's mean recursion with the averaged rates, which are rates and have κ > 0 when the actions used do, and its floor lies between the least and the largest floor of the actions used |
 | `StakedResponsibility.N1` | new_results_2026-12-03/StakedResponsibility | bd6c669c58dfa7f1211226bdf3a8a10f0586d90357bee164eaf237f6d263aedc | 15 | Paper II Corollary 8.1, Propositions 34 and 35 |
 | `StakedResponsibility.N2` | new_results_2026-12-03/StakedResponsibility | e6a6d0718f4eee0312605de339dae8c63098fad4de6be5b7dfa64d46661933c1 | 21 | Paper II Proposition 36 (keeper of forfeits) |
 | `StakedResponsibility.N3` | new_results_2026-12-03/StakedResponsibility | a6405c195543523c9de67ac916d195c3751036bad706b54db32c39599b8f98ae | 7 | Paper II §3, Proposition 3 with rates that change by round |
@@ -223,6 +229,7 @@ results of 3 December, and `core_2026-12-03/v8_losshold_workcap` that of the cor
 | `StakedResponsibility.N5` | new_results_2026-12-03/n5_arms | 858442b71887e69f50cfb1cfe577e50a6fa15e271c7ed25e8685241c92f23dea | 5 | Paper II Corollary 4.1(c), tail bound P(B_t ≥ b) ≤ δ + m_t/b |
 | `StakedResponsibility.N6` | new_results_2026-12-03/n6 | 8d406d185bdb7fe203a64bfbe23a48aba06c68d166b2c8388b0d8501ae2180e4 | 7 | Paper II §4, Corollary 4.1 (δ over the whole horizon) and Corollary 4.2 (δ cannot be dropped) |
 | `StakedResponsibility.P50Cap` | new_results_2026-12-03/p50cap | 5562e6b2ccdb2a6b26463cac488d6231e7fbf98f968cecb07470c61f56775823 | 28 | Paper II §10: Proposition 50 with a cap on the chance of an outbreak, and the counterexample after it |
+| `StakedResponsibility.Prop22Bound` | new_results_2026-12-04/prop22_bound | 6bbd05f4f603d3e391e9ef99dfd0c022d0d43a6b68076121500ca9de16a70d74 | 3 | Paper II §9, "Proposition 22 as a bound": the step E[B_{t+1} \| F_t] ≤ (1 − Λ)B_t + b_E under any dependence between roles, the closed form of the bound on the mean, and Corollaries 4.1, 4.2 and 4.3(ii) and (iv) with s_t = 1 − Λ and c_t = b_E |
 | `Limits.Arms` | new_results_2026-12-03/n5_arms | 6525bddbdbacc8b086c4090680eba3623ec2f18470d1797b8094ef6fbfc6c9a9 | 1 | Paper II Proposition 54 for two arms (Corollary 54.1) |
 | `Limits.Defs` | new_results_2026-12-03/limits | 9f76fce0b6c8334ce5eb05b60987ed6e039ca7099000cdf0e84ef399a6abaef8 | 0 | definitions for Proposition 54, Propositions 16 and 17 |
 | `Limits.Ident` | new_results_2026-12-03/limits | aef8abcb71beb3cfc1136fba3ff6f977e219424a8b4ae9f3393b23f6b7622c54 | 16 | Paper II Proposition 54 (identification limit), part 1 |
@@ -273,6 +280,8 @@ states.
 | `statements/Map52_Statements.lean` | dc4c76fa51e3e61eab338e66e3da20cbec67df979e3191c7b0074bb71cf008b0 | 26 | Map52 | `check_statements_map52.py` |
 | `statements/P50Cap_Statements.lean` | 9b445f7a23e0d2137e5c03a4cf1225dccab76b0d964f42f2aa78695f98bd55d2 | 9 | P50Cap | `check_statements_p50cap.py` |
 | `statements/MapCert_Statements.lean` | db57322d04c7e3711b590ef46d5ab895cbf90a4c1d556b0b25e13014746d992d | 21 | MapCert | `check_statements_mapcert.py` (every one of its 98 declarations, the 21 theorems with them, word for word in MapCert.lean) |
+| `statements/Prop22Bound_Statements.lean` | 1a3c5744099ad11224831813b7dc90423cee4527d929effa3691c56b0aa460e0 | 3 | Prop22Bound | `check_statements_anytime_drift.py` (the folder's `check_statements.py`, the same script byte for byte) |
+| `statements/Mix51_Statements.lean` | 9a519065d8e407c093aabc87adff0653b85d67d1933dd20f5dfc9ae15dba6b6a | 6 | Mix51 | `check_statements_anytime_drift.py` (the folder's `check_statements.py`, the same script byte for byte) |
 | `statements/limits/Statements.lean` | 3a55367831a9f612f0d1deb2e7f749169c8623d98e89d71ac4122530ad0d4970 | 18 | Limits | text check against `statements/limits/Audit.lean` (`scripts/run_statement_checks.py`), and that file elaborated |
 | `statements/limits/Audit.lean` | 03c361b7b85e9bb65d4b206cf54546c35eb77cc8682d47dddd62f4173e16c0ec | 18 | Limits | elaborated in step 6, with no `sorry` |
 | `statements/core/Statements.lean` | 186b4c967dfabb9528894a15f6317f16e02f22b94e802eb231a9b6ef5099bcec | 78 | EnforceableCore.Proofs | `extract.py check` |
@@ -298,12 +307,15 @@ scripts, byte for byte, sha256: `check_new_statements.py` d55489467c4f9652…, `
 `extract.py` b27ce15dcffc0dfc… and `hold_extract.py` 8b2504f5986c1a00…, and the work cap's `extract.py`, here
 `workcap_extract.py`, cd28275aad4dbb59…; AnytimeDrift's `audit/check_statements.py`, here
 `check_statements_anytime_drift.py`, 3ac1b6973f66b841…, and MapCert's `tools/check_statements_match.py`, here
-`check_statements_mapcert.py`, 5b9cc159c444e612…. Each reads its files under the names it was written for: the
+`check_statements_mapcert.py`, 5b9cc159c444e612…; the folders of Prop22Bound and Mix51 checked their statements with
+a `check_statements.py` byte for byte that of AnytimeDrift, so `check_statements_anytime_drift.py` checks them here
+too. Each reads its files under the names it was written for: the
 scripts of N1 to P50Cap read `statements/<file>` and `StakedResponsibility/<module>` under the package's root, and
-those of N6, AnytimeDrift and MapCert are given the two paths; the three of the core read their files from the
+those of N6, AnytimeDrift (with Prop22Bound and Mix51) and MapCert are given the two paths; the three of the core read their files from the
 directory they are run in, which `scripts/run_statement_checks.py` makes for each, a temporary directory of links to
 this package's files. `check_statements_N6.py` and `check_statements_anytime_drift.py` exit 0 whatever they find,
-so their verdicts are read from their last lines, `ALL_SAME` and `statements: 3  sorry in proofs: 0  overall: PASS`;
+so their verdicts are read from their last lines, `ALL_SAME` and `statements: 3  sorry in proofs: 0  overall: PASS`
+(for Mix51, `statements: 6  sorry in proofs: 0  overall: PASS`);
 that of `check_statements_mapcert.py` is its exit status and its last line, `98 declarations, 0 not found`.
 
 ## Concordance
@@ -311,7 +323,7 @@ that of `check_statements_mapcert.py` is its exit status and its last line, `98 
 `concordance.csv` has the previous release's columns: `paper`, `place` (the section and result, with the sentence
 quoted where the previous release quoted one), `declaration`, `module`, `module_line`, `statements_file`,
 `statements_line`, `tag`, `claim` and `record` (the paragraph of Paper II's Computational record that names the
-check). It has 779 rows:
+check). It has 788 rows:
 
 - the previous release's 421 rows, with six places brought to the papers' current text (four of Paper I, §2.6, and
   two of Paper III, §3.4, whose quoted sentences have changed), and the claim of `I5.stake_unbounded` changed for
@@ -332,7 +344,13 @@ check). It has 779 rows:
   ρ_c = 0, and no gain beyond m down from ρ_c = 1, for each cell that has them) and the 8 theorems of the example at
   the central point (both bounds of both classes, the gain and its bracket, at H = 3 and at H = 4). The three
   theorems of MapCert without a docstring have a short description as their `claim`. The other theorems of the data
-  files (the checks of the certificates and the boxes) are not cited one by one and have no row.
+  files (the checks of the certificates and the boxes) are not cited one by one and have no row;
+- 9 rows for the two results of 4 December, one for each theorem of their statements files, with the record's
+  paragraph each is named in: the 3 theorems of `statements/Prop22Bound_Statements.lean` (§9, "Proposition 22 as a
+  bound": the step, the closed form and Corollaries 4.1 to 4.3; record "Propositions 18 to 22") and the 6 of
+  `statements/Mix51_Statements.lean` (§10, "Mixing actions" after Proposition 51: the step, the mean, the floor
+  between the actions' floors and never below the best, the averaged rates and κ > 0; record "Lemma 45 and
+  Propositions 47 to 49, 51 and 53 in Lean"). The `claim` of `removal_entry_bound` is its docstring shortened.
 
 Every declaration of the concordance is audited in step 7 with its module imported. The previous release's
 `CONCORDANCE.md`, a reading copy of its 421 rows, is not carried over; the CSV is the concordance of this release.

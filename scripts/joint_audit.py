@@ -5,16 +5,18 @@
 
 Run from anywhere, after the build. OUT_DIR (default .lake/verify/audit) receives Lean's output of each file.
 
-What is audited. audit/names.tsv lists every name that the source folders' own axiom audits covered, 1,660 entries
-(1,615 distinct pairs of a name and the import set it was audited with): the 421 declarations of the previous
-release's concordance.csv, and the names of the audits of N1 to N6, Anytime, AnytimeDrift (9), the map (MapA, MapB,
-MapC), Map46, Map52, P50Cap, MapCert with its data files (619), the limits (with Arms) and the core (129). Its column
-`source_audit` names the audit each came from.
+What is audited. audit/names.tsv lists every name that the source folders' own axiom audits covered, 1,678 entries
+(1,633 distinct pairs of a name and the import set it was audited with): the 421 declarations of the previous
+release's concordance.csv, and the names of the audits of N1 to N6, Anytime, AnytimeDrift (9), Prop22Bound (8), the
+map (MapA, MapB, MapC), Mix51 (10), Map46, Map52, P50Cap, MapCert with its data files (619), the limits (with Arms) and
+the core (129). Its column `source_audit` names the audit each came from. Prop22Bound's audit, which imported
+Prop22Bound alone, printed its 3 declarations and 5 of the library's it uses; they are listed with that import.
 
 Why nine files. Several modules declare the same names (M1 to M7b share `AfS.Process` and more), so Lean refuses to
 import them all into one file. The groups were found on the test machine by asking Lean which import sets it accepts
 (68 tests), and audit/groups.tsv records them; G9, added with MapCert and AnytimeDrift, imports those modules alone
-(MapCert cannot be imported with Map52, which G2 imports): each group imports a set of modules that Lean accepts together, and
+(MapCert cannot be imported with Map52, which G2 imports), and since 4 December also Prop22Bound and Mix51, which
+Lean accepts with them (AfS.anytime_drift, in both AnytimeDrift's audit and Prop22Bound's, is printed once): each group imports a set of modules that Lean accepts together, and
 every name of names.tsv is printed in a group that imports its own modules. The generated files are shipped as they
 were run.
 

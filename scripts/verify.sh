@@ -20,14 +20,14 @@
 #      word for word, with the milestones' own scripts, and a scan of the modules for sorry, admit,
 #      native_decide, axiom, implemented_by and extern);
 #   4. mathlib: up to date from its cache (or the local checkout), nothing of it rebuilt;
-#   5. build: each of the 61 modules with `lake build +<module>`, in dependency order, then every library
+#   5. build: each of the 63 modules with `lake build +<module>`, in dependency order, then every library
 #      (`lake build`); any error, or a "declaration uses sorry", fails it; other warnings are counted;
 #   6. the statements files elaborated with `lake env lean` (the three of G, G2 and H give their statements
 #      without `:=` and are not Lean files to elaborate); statements/limits/Audit.lean, which restates the
 #      limits' statements and closes each with its proof, must also have no sorry;
 #   7. the joint axiom audit: the nine files audit/Audit_Release_G1..G9.lean and the checker
 #      (scripts/joint_audit.py); only propext, Classical.choice and Quot.sound may appear;
-#   8. kernel replay: `lake env leanchecker <module>`, one module per call, for each of the 61 modules.
+#   8. kernel replay: `lake env leanchecker <module>`, one module per call, for each of the 63 modules.
 # scripts/provenance/gen_mapcert_data.py, which generated the data files of MapCert, is provenance only: it reads the
 # decision map's certificate files, which are not in this package, and this script does not run it.
 # Logs go to .lake/verify/. Prints a summary. Exit status 0 only if every step passes.
@@ -44,8 +44,9 @@ StakedResponsibility.M6a StakedResponsibility.M6b StakedResponsibility.M7a Stake
 StakedResponsibility.M8 StakedResponsibility.M8b StakedResponsibility.G StakedResponsibility.G2
 StakedResponsibility.H StakedResponsibility.I StakedResponsibility.N1 StakedResponsibility.N2
 StakedResponsibility.N3 StakedResponsibility.N4 StakedResponsibility.N5 StakedResponsibility.N6
-StakedResponsibility.Anytime StakedResponsibility.AnytimeDrift StakedResponsibility.MapA StakedResponsibility.MapB
-StakedResponsibility.MapC StakedResponsibility.Map46 StakedResponsibility.Map52 StakedResponsibility.P50Cap
+StakedResponsibility.Anytime StakedResponsibility.AnytimeDrift StakedResponsibility.Prop22Bound
+StakedResponsibility.MapA StakedResponsibility.MapB StakedResponsibility.MapC StakedResponsibility.Mix51
+StakedResponsibility.Map46 StakedResponsibility.Map52 StakedResponsibility.P50Cap
 StakedResponsibility.MapCert StakedResponsibility.MapCertCommon StakedResponsibility.MapCertData.CertACentral
 StakedResponsibility.MapCertData.CertACentralH4 StakedResponsibility.MapCertData.CertAFavorable
 StakedResponsibility.MapCertData.CertAPaper2 StakedResponsibility.MapCertData.CertAStressed

@@ -8,7 +8,7 @@ name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
 rev = "v4.36.0"
 
-# Four libraries, 61 modules, each a proof file of record, byte for byte. Module names and namespaces are those
+# Four libraries, 63 modules, each a proof file of record, byte for byte. Module names and namespaces are those
 # of the source folders. The modules of M1 to M8 import only Mathlib, and no module imports another of them,
 # because the two files of one milestone declare the same definitions. The modules added on 3 December 2026
 # import the modules they build on (N1 imports M5a, MapB imports MapA, Hold imports Proofs, and so on). Each glob

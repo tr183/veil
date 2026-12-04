@@ -1,6 +1,7 @@
 /- Joint axiom audit of the Lean release of 3 December 2026, group G9 of 9: #print axioms on every name the
    source folders' own audits cover (audit/names.tsv); groups are the import sets Lean accepts together. G9 holds
-   the two results added last, MapCert with its data files and AnytimeDrift. -/
+   the two results added on 3 December, MapCert with its data files and AnytimeDrift, and those of 4 December,
+   Prop22Bound and Mix51, which Lean accepts with them. -/
 import StakedResponsibility.AnytimeDrift
 import StakedResponsibility.MapCert
 import StakedResponsibility.MapCertCommon
@@ -17,6 +18,8 @@ import StakedResponsibility.MapCertData.CertFCentral
 import StakedResponsibility.MapCertData.CertFFavorable
 import StakedResponsibility.MapCertData.CertFPaper2
 import StakedResponsibility.MapCertData.CertFStressed
+import StakedResponsibility.Mix51
+import StakedResponsibility.Prop22Bound
 
 #print axioms AfS.Map.law_cast
 #print axioms AfS.Map.clamp01_mem
@@ -646,3 +649,20 @@ import StakedResponsibility.MapCertData.CertFStressed
 #print axioms AfS.anytime_drift
 #print axioms AfS.drift_le_union
 #print axioms AfS.anytime_drift_two_rates
+#print axioms AfS.Map.mixSeq
+#print axioms AfS.Map.mix_kappa_eq
+#print axioms AfS.Map.mix_exists_active
+#print axioms AfS.Map.mix_kappa_sum_pos
+#print axioms AfS.Map.mix_step
+#print axioms AfS.Map.mix_mseq
+#print axioms AfS.Map.mix_floor_between
+#print axioms AfS.Map.mix_floor_ge_best
+#print axioms AfS.Map.mix_rates_bounds
+#print axioms AfS.Map.mix_kappa_pos
+#print axioms AfS.removal_entry_step
+#print axioms AfS.removal_entry_closed
+#print axioms AfS.removal_entry_bound
+#print axioms AfS.affine_delta
+#print axioms AfS.affine_delta_tail
+#print axioms AfS.anytime_maximal
+#print axioms AfS.sum_count

@@ -13,6 +13,7 @@ package:
   N6                                          original_checks/check_statements_N6.py    <statements> <module>
   Anytime                                     original_checks/check_statements_anytime.py <root>
   AnytimeDrift                                original_checks/check_statements_anytime_drift.py <statements> <module>
+  Prop22Bound, Mix51                          original_checks/check_statements_anytime_drift.py <statements> <module>
   MapA, MapB, MapC                            original_checks/check_statements_map.py     (run from the root)
   Map46, Map52, P50Cap                        original_checks/check_statements_map46.py, _map52.py, _p50cap.py
   MapCert                                     original_checks/check_statements_mapcert.py <statements> <module>
@@ -29,7 +30,9 @@ directory they are run in; each is run in a temporary directory of links to this
 script expects. check_statements_N6.py and check_statements_anytime_drift.py exit 0 whatever they find, so their
 verdicts are read from their last lines. check_statements_anytime_drift.py is the AnytimeDrift folder's
 audit/check_statements.py, and check_statements_mapcert.py the MapCert folder's tools/check_statements_match.py,
-each renamed and otherwise unchanged. MapCert's data files (StakedResponsibility/MapCertData/) have no statements
+each renamed and otherwise unchanged. The folders of Prop22Bound and Mix51 (4 December 2026) checked their statements
+with a byte-identical copy of that audit/check_statements.py (sha256 3ac1b6973f66b841...), so the same script checks
+them here. MapCert's data files (StakedResponsibility/MapCertData/) have no statements
 file: they were generated from the decision map's certificates (scripts/provenance/gen_mapcert_data.py, provenance
 only, not run here), and their theorems are the certified lines of Table 7.
 
@@ -160,6 +163,13 @@ def main():
                         'StakedResponsibility/AnytimeDrift.lean'], ROOT)
     add('AnytimeDrift: check_statements_anytime_drift.py', rc, out,
         ok_line='statements: 3  sorry in proofs: 0  overall: PASS')
+    for label, stm, mod, last in (
+            ('Prop22Bound', 'statements/Prop22Bound_Statements.lean', 'StakedResponsibility/Prop22Bound.lean',
+             'statements: 3  sorry in proofs: 0  overall: PASS'),
+            ('Mix51', 'statements/Mix51_Statements.lean', 'StakedResponsibility/Mix51.lean',
+             'statements: 6  sorry in proofs: 0  overall: PASS')):
+        rc, out = run(py + [os.path.join(OC, 'check_statements_anytime_drift.py'), stm, mod], ROOT)
+        add('%s: check_statements_anytime_drift.py' % label, rc, out, ok_line=last)
     for label, script, last in (('MapA, MapB, MapC', 'check_statements_map.py', 'ALL PASS'),
                                 ('Map46', 'check_statements_map46.py', None),
                                 ('Map52', 'check_statements_map52.py', None),
