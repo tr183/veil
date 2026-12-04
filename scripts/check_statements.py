@@ -8,7 +8,7 @@ across any blank lines, to the end of the declaration's header: through `:= by` 
 block for a definition or structure, modifiers such as `noncomputable` included), appears word for word in
 Veil/<N>.lean. Declarations are found in the code with comments blanked out, so a docstring line that begins with a
 keyword is not taken for a declaration. Then a scan of the proof modules (Veil/, VeilCtl/) for `sorry`, `admit` used
-as a tactic (a constructor or field named `admit`, always applied to arguments, is not one), `native_decide`, an
+as a tactic (a constructor or field named `admit`, always applied to arguments on the same line, is not one), `native_decide`, an
 `axiom` declaration, `implemented_by` and `extern`. Prints one line per check and exits 0 only if all pass.
 """
 import glob
@@ -22,7 +22,7 @@ KW = r'(?:theorem|lemma|def|abbrev|structure|inductive|instance|class)'
 DECL = re.compile(r'^' + MOD + KW + r' (\S+)', re.M)
 DOC_BEFORE = re.compile(r'/--(?:(?!-/).)*-/\n(?:[ \t]*\n)*$', re.S)
 END = re.compile(r'\n\n|\n/--|\nend ')
-FORBIDDEN = [(r'\bsorry\b', 'sorry'), (r"(?<![\w.'])admit(?![\w'])(?!\s+[\w(.])", 'admit (tactic)'),
+FORBIDDEN = [(r'\bsorry\b', 'sorry'), (r"(?<![\w.'])admit(?![\w'])(?![ \t]+[\w(.])", 'admit (tactic)'),
              (r'native_decide', 'native_decide'),
              (r'^\s*(?:private\s+|protected\s+)?axiom\b', 'axiom declaration'), (r'implemented_by', 'implemented_by'),
              (r'@\[\s*extern', 'extern')]
