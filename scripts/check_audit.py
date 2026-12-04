@@ -45,7 +45,9 @@ def main():
 
     stated = set()
     for st in glob.glob(os.path.join(ROOT, 'statements', '*_Statements.lean')):
-        stated |= {'Veil.' + n for n in re.findall(r'^theorem (\S+)', open(st, encoding='utf-8').read(), re.M)}
+        code = re.sub(r'/-(?:(?!-/).)*-/', '', open(st, encoding='utf-8').read(), flags=re.S)
+        code = re.sub(r'--[^\n]*', '', code)
+        stated |= {'Veil.' + n for n in re.findall(r'^(?:theorem|lemma) (\S+)', code, re.M)}
     for tag in ('veil', 'restart'):
         t = rel.get(tag)
         need(t is not None, '%s: audit output present' % tag)

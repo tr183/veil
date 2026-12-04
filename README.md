@@ -7,12 +7,16 @@ DOI: [10.5281/zenodo.24815194](https://doi.org/10.5281/zenodo.24815194)
 
 ## What is here (4 December 2026)
 
-Results are numbered V1, V2, … as in the working notes; the paper will renumber them.
+Results are numbered V0, V1, … as in the working notes; the paper will renumber them.
 
 | Module | Result | Theorems |
 | --- | --- | --- |
+| `Veil.Gate` | V0, what a gate can enforce. A public gate passes every required route and stops every prohibited one iff each prohibited route has a veto-capable visit whose observation no required route shows at a veto-capable visit; the minimal gate passes the fewest routes and the least mass; harm that shares an observation with service, or bypasses the gate, gets through in proportion (with useful mass α and harmful mass γ′ sharing one observation and harmful mass β bypassing, serving useful mass s lets through harm at least β + γ′s/α, and this is attained). | `gate_iff`, `mimic_passes`, `minimalGate_serves`, `minimalGate_least`, `minimalGate_least_mass`, `aliasing_bound`, `shared_observation_frontier` |
 | `Veil.Ledger` | V1, the risk ledger. Allotments may depend on everything observed, but each is debited from a finite allowance when its round is entered and never returned. Then the chance of a severe harm within T rounds is at most the chance that the confidence bounds relied on fail, plus the allowance. | `ledger`, `ledger_root`, `fail_le_sum`, `ledger_total` |
+| `Veil.Continuation` | V1 in expected form. Continuation allowances bound the chance of a harm before the confidence bounds fail, and exactly (some allowance meets a limit iff that chance does); a revised policy may be substituted where its chances stay within them; the ledger is the pathwise special case. An expected allowance can be earned back, which a ledger cannot, and it is checked against one law: changing only the chances of two quiet outcomes turns a two-round chance of 1/10 into 1/2. | `harmWithin_le_fail_add_before`, `before_le_allowance`, `allowance_bound`, `allowance_exists_iff`, `substitute_le`, `ledger_is_allowance`, `earn_process_exists`, `earn_back`, `fragile_process_exists`, `earn_back_fragile` |
 | `Veil.Caps` | V2, caps from the veil. When any m parties may be one adversary and cannot be told apart, the common cap maximizes both total work and the least exposure among allocations that keep every m-coalition within the same bound; with demands, min(demand, cap) is work-optimal. | `coalition_le_of_cap`, `exists_card_avg`, `total_le_of_coalitions`, `exists_le_of_coalitions`, `common_cap_optimal`, `demand_cap_optimal` |
+| `Veil.TopSum` | V2(a), V2(e). Top_m, the most that any m parties hold together: its linear-programming form (Ogryczak and Tamir 2003, Lemma 1), subadditivity, homogeneity, convexity and monotonicity, the cap bound and the average bound. Among rules that map stated demands to allocations and are safe at every profile, the cap rule min(D_p, K/m) is safe and anonymous and guarantees every party min(D_p, K/m), the most any anonymous safe rule can. | `le_topSum`, `exists_topSum_eq`, `topSum_le_iff`, `topSum_le_lp`, `topSum_eq_lp`, `topSum_add_le`, `topSum_smul`, `topSum_convex`, `topSum_mono`, `topSum_ge_avg`, `topSum_le_of_cap`, `topSum_const`, `anonymous_guarantee_le`, `capRule_safe`, `capRule_anonymous`, `largest_safe_cap_ge`, `cap_maximin` |
+| `Veil.RoleLottery` | The role lottery, the veil's family of objectives: a role drawn from a nominal lottery contaminated by weight ϖ. The value guaranteed is (1 − ϖ)·(expected value) + ϖ·(least value), and it is attained; the role vertices suffice to check a guarantee; which of two allocations is better can switch with ϖ. | `lottery_floor_le`, `lottery_floor_attained`, `guaranteed_iff_roles`, `ranking_switch` |
 | `Veil.Generations` | V3, sustainability across generations. A floor on harm per unit of work forces work to fall unless the floors are summable; geometric floors sustain constant work forever; the bound is intrinsic, not an artifact of certificates. | `work_floor_le`, `no_work_floor_forever`, `geometric_work_sustained`, `sum_le_neg_log` |
 | `Veil.Findings` | V4, a wrongful-finding ledger for every honest party, and panel sizes. | `trial_charges_sum`, `trial_charges_le`, `panel_size_iff` |
 | `Veil.Authorization` | V5, interception by several authorizers: the escape chance, the least number of authorizers, the blind-round floor no number of authorizers passes, and the cost to the honest. | `one_pass_le`, `all_pass_le`, `least_authorizers_iff`, `no_authorizers_below_floor`, `honest_refusal_le` |
@@ -46,8 +50,13 @@ and prints `VERIFIED` only if every step passes.
 
 ## Credit
 
-The restart example's numbers (an allowance of 10% restarted at each decision gives 19% over two) follow an example
-in "Governing AI at Enforceable Bottlenecks", a draft built by ChatGPT (December 2026). The Lean here is our own.
+Several results here restate, in our model and with our own proofs, results of "Governing AI at Enforceable
+Bottlenecks", a draft built by ChatGPT (December 2026): the gate theorem and the bypass bound (`Veil.Gate`, after its
+Theorem 1 and Eq. (2)), continuation allowances (`Veil.Continuation`, after its Theorem 4), the contaminated role
+lottery (`Veil.RoleLottery`, after its Theorem 2, whose contamination weight is ϖ here), and the restart example's
+numbers (an allowance of 10% restarted at each decision gives 19% over two). The linear-programming form of Top_m is
+Lemma 1 of W. Ogryczak and A. Tamir, "Minimizing the sum of the k largest functions in linear time", Information
+Processing Letters 85 (2003) 117–122. The Lean here is our own.
 
 ## The archive
 

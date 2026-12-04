@@ -2,12 +2,17 @@
 sorryAx_dependents=0, extern_or_implemented_by=0, nonallowlisted=0; the only unsafe entries are the compiler's
 `_unsafe_rec` copies of recursive definitions. -/
 import VeilAudit.Core
+import Veil.Gate
 import Veil.Ledger
+import Veil.Continuation
+import Veil.TopSum
+import Veil.RoleLottery
 import Veil.Caps
 import Veil.Generations
 import Veil.Findings
 import Veil.Authorization
 import VeilCtl.Restart
 
-run_cmd VeilAudit.run "veil" #[`Veil.Ledger, `Veil.Caps, `Veil.Generations, `Veil.Findings, `Veil.Authorization]
+run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
+  `Veil.RoleLottery, `Veil.Caps, `Veil.Generations, `Veil.Findings, `Veil.Authorization]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]

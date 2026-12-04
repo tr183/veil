@@ -33,7 +33,8 @@
 set -u
 cd "$(dirname "$0")/.." || exit 2
 ROOT=$(pwd)
-MODULES="Veil.Ledger Veil.Caps Veil.Generations Veil.Findings Veil.Authorization VeilCtl.Restart VeilAudit.Core"
+MODULES="Veil.Gate Veil.Ledger Veil.Continuation Veil.TopSum Veil.RoleLottery Veil.Caps Veil.Generations Veil.Findings
+  Veil.Authorization VeilCtl.Restart VeilAudit.Core"
 NMOD=$(echo $MODULES | wc -w | tr -d ' ')
 V="$ROOT/.lake/verify"
 mkdir -p "$V"
