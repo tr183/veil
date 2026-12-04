@@ -1,0 +1,23 @@
+name = "veil"
+description = "Lean 4 statements and proofs for the veil paper (in preparation)"
+license = "Apache-2.0"
+defaultTargets = ["Veil", "VeilCtl", "VeilAudit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+# Three libraries. Veil holds the results; VeilCtl the restart example (why the ledger debits); VeilAudit the axiom
+# audit. Each glob "<Lib>.+" selects every module under <Lib>/ and not a root module, so no file <Lib>.lean is needed.
+[[lean_lib]]
+name = "Veil"
+globs = ["Veil.+"]
+
+[[lean_lib]]
+name = "VeilCtl"
+globs = ["VeilCtl.+"]
+
+[[lean_lib]]
+name = "VeilAudit"
+globs = ["VeilAudit.+"]
