@@ -1,0 +1,9 @@
+main: c = gamma*iota(k=2) = 3.3479e-05; cap a_t/(c m + U) = 0.2904
+F at gamma/10, k=3: c_F = 1.3616e-06; same records: cap a_t/(c_F m + U_F) = 0.7681  (served min(1, cap) = 0.7681)
+F at gamma/10, k=3: c_F = 1.3616e-06; no record (u_0 = 1e-5 each): cap a_t/(c_F m + U_F) = 0.0893  (served min(1, cap) = 0.0893)
+F at gamma/100, k=3: c_F = 1.3616e-07; same records: cap a_t/(c_F m + U_F) = 0.8195  (served min(1, cap) = 0.8195)
+F at gamma/100, k=3: c_F = 1.3616e-07; no record (u_0 = 1e-5 each): cap a_t/(c_F m + U_F) = 0.0899  (served min(1, cap) = 0.0899)
+
+psi = 1/2: F part served in full at cost 5.858e-05; main cap 0.1014; each party served 0.6014 of 1 (main alone: 0.2904)
+psi = 4/5: F part not served in full; every party served 0.7681 on F and none on main (main alone: 0.2904)
+psi = 19/20: F part not served in full; every party served 0.7681 on F and none on main (main alone: 0.2904)

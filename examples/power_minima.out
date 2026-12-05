@@ -1,0 +1,15 @@
+Section 7, 2/100: truth p = 1/100, certify below x0 = 1/50, delta = 1/6000, power >= 4/5 = 0.800000; scan n = 2,000..4,500
+   first n with the power: 3,065 (largest certifying count y = 35, power 0.812695; at n = 3,064: y = 34, power 0.763051)
+   n from which the power holds at every n' up to 4,500: 3,195 (at n = 3,194: y = 36, power 0.794277)
+   the paper's n = 3,066: y = 35, power 0.812192 >= target: True; holds at every n' from it to 4,500: False
+   n between the first and the last of these with power below the target: 52 (from 3,090 to 3,194)
+Section 7, 15/1000: truth p = 1/100, certify below x0 = 3/200, delta = 1/6000, power >= 4/5 = 0.800000; scan n = 8,000..13,000
+   first n with the power: 10,010 (largest certifying count y = 108, power 0.801981; at n = 10,009: y = 107, power 0.773915)
+   n from which the power holds at every n' up to 13,000: 10,322 (at n = 10,321: y = 111, power 0.795473)
+   the paper's n = 10,248: y = 111, power 0.815663 >= target: True; holds at every n' from it to 13,000: False
+   n between the first and the last of these with power below the target: 176 (from 10,017 to 10,321)
+Appendix D item 4, five classes (delta_s/5 each, joint power 0.8): truth p = 1/100, certify below x0 = 3/200, delta = 1/30000, power >= 4/5^(1/5) = 0.956352; scan n = 14,000..19,000
+   first n with the power: 16,332 (largest certifying count y = 185, power 0.957272; at n = 16,331: y = 184, power 0.950038)
+   n from which the power holds at every n' up to 19,000: 16,637 (at n = 16,636: y = 188, power 0.955597)
+   the paper's n = 16,512: y = 187, power 0.957812 >= target: True; holds at every n' from it to 19,000: False
+   n between the first and the last of these with power below the target: 147 (from 16,345 to 16,636)

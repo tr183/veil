@@ -1,0 +1,93 @@
+
+======== 1. Zero-failure counts n = ceil(ln(1/delta_s)/(-ln(1 - x))) (Section 7, "What can be certified"), delta_s = 1/6000
+   x = 0.1      n = 83
+   x = 0.05     n = 170
+   x = 0.015    n = 576
+   x = 0.01     n = 866
+   x = 0.005    n = 1,736
+   x = 0.0025   n = 3,476
+   x = 0.001    n = 8,696
+   x = 0.0002   n = 43,494
+   x = 0.0001   n = 86,991
+   x = 1e-05    n = 869,948
+   x = 1e-06    n = 8,699,511
+   (paper: 866 for 1/100 and 8,699,511 for 1e-6)
+
+======== 2. Certifying a rate below x0 when the truth is p (exact Clopper-Pearson, fixed n, power 0.8)
+   truth p = 0      certify below x0 = 0.01   : n = 866 (approx ln(1/delta)/KL = 866)
+   truth p = 0.005  certify below x0 = 0.01   : n = 6,144 (approx ln(1/delta)/KL = 5,624)
+   truth p = 0.01   certify below x0 = 0.02   : n = 3,066 (approx ln(1/delta)/KL = 2,789)
+   truth p = 0.01   certify below x0 = 0.015  : n = 10,248 (approx ln(1/delta)/KL = 9,081)
+   truth p = 0.01   certify below x0 = 0.0114 : n = 108,096 (approx ln(1/delta)/KL = 95,907)
+   truth p = 0.1    certify below x0 = 0.12   : n = 4,924 (approx ln(1/delta)/KL = 4,364)
+   truth p = 0      certify below x0 = 0.005  : n = 1,736 (approx ln(1/delta)/KL = 1,736)
+   truth p = 0      certify below x0 = 0.0002 : n = 43,520 (approx ln(1/delta)/KL = 43,493)
+   The count grows as ln(1/delta_s)/KL(p || x0): from ln(1/delta_s)/x0 at p = 0 to ~1e5 when x0 is 14% above p.
+   Each n is found by bisection to within n/1000 and is a sufficient count, not the least: the power is not monotone in n. The least counts for 2/100 and 15/1000 at truth 1/100 are in power_minima.py.
+
+======== 3. Served share at the best k against the number of plant items (worked example; A authorizers per item)
+   with the true rates: 0.9703 (k = 3, examples/worked.py: 0.9703)
+   route 1 (Section 10 step 2: s_bar from the all-4-pass rate, theta_bar from single passes, each at delta_s; independence outside blind rounds):
+   route 2 (no independence: one bound on the per-item statistic sum_j C(3,j) q^(3-j) (1-q)^j C(y,j)/C(A,j), the k = 3 escape bound of Prop 7.11 with honest moments, at delta_s):
+      items   route 1 mean share (5%-95%)      route 2 mean share (5%-95%)
+       250   0.2451 (0.1739-0.4101)          0.2209 (0.1628-0.3063)
+       500   0.3637 (0.2578-0.4858)          0.3190 (0.2420-0.4241)
+     1,000   0.4996 (0.3669-0.6811)          0.4279 (0.3357-0.5437)
+     2,000   0.6434 (0.5060-0.8253)          0.5388 (0.4456-0.6515)
+     4,000   0.7870 (0.6629-0.9510)          0.6481 (0.5627-0.7550)
+     8,000   0.9003 (0.7932-0.9606)          0.7411 (0.6608-0.8296)
+    16,000   0.9549 (0.9275-0.9606)          0.8216 (0.7572-0.8947)
+    32,000   0.9606 (0.9606-0.9606)          0.8837 (0.8307-0.9380)
+    64,000   0.9606 (0.9606-0.9606)          0.9321 (0.8901-0.9703)
+   128,000   0.9607 (0.9606-0.9606)          0.9623 (0.9389-0.9703)
+   50% of 0.9703: route 1 from 1,000 items, route 2 from 2,000 items
+   90% of 0.9703: route 1 from 8,000 items, route 2 from 32,000 items
+   95% of 0.9703: route 1 from 16,000 items, route 2 from 64,000 items
+   99% of 0.9703: route 1 from 64,000 items, route 2 from 128,000 items
+   decisions per item: 4 authorizer calls
+
+======== 4. The plant-to-attack gap Delta (honest authorizers pass real attempts with chance theta + Delta)
+   certified gap 0.0  : served share at the best k 0.9703
+   certified gap 0.01 : served share at the best k 0.9703
+   certified gap 0.02 : served share at the best k 0.9634
+   certified gap 0.03 : served share at the best k 0.9606
+   certified gap 0.05 : served share at the best k 0.9606
+   certified gap 0.1  : served share at the best k 0.9606
+   certified gap 0.2  : served share at the best k 0.9510
+   test: certify Delta <= D0 from n paired decisions (truth Delta = 0, theta = 0.109 per decision); X = (1 + Z)/2 in [0,1]
+   D0 = 0.02 : about 51,203 pairs (KL bound on [0,1], power 0.8); normal approximation 9,528; at delta = 0.05 (a pilot, not a certificate) 3,002
+   D0 = 0.03 : about 23,044 pairs (KL bound on [0,1], power 0.8); normal approximation 4,235; at delta = 0.05 (a pilot, not a certificate) 1,334
+   D0 = 0.05 : about 8,321 pairs (KL bound on [0,1], power 0.8); normal approximation 1,524; at delta = 0.05 (a pilot, not a certificate) 480
+   D0 = 0.1  : about 2,041 pairs (KL bound on [0,1], power 0.8); normal approximation 381; at delta = 0.05 (a pilot, not a certificate) 120
+
+======== 5. Judges: certify the panel's wrongful-finding rate w <= epsW/Jbar on planted honest cases (zero failures)
+   Jbar =   1: w <= 1.00e-02:       866 honest cases with no wrongful finding; window       5,025 rounds (referral by evidence),       50 (every refusal referred)
+   Jbar =   2: w <= 5.00e-03:     1,736 honest cases with no wrongful finding; window      10,050 rounds (referral by evidence),      101 (every refusal referred)
+   Jbar =   5: w <= 2.00e-03:     4,346 honest cases with no wrongful finding; window      25,126 rounds (referral by evidence),      251 (every refusal referred)
+   Jbar =  10: w <= 1.00e-03:     8,696 honest cases with no wrongful finding; window      50,251 rounds (referral by evidence),      503 (every refusal referred)
+   Jbar =  20: w <= 5.00e-04:    17,395 honest cases with no wrongful finding; window     100,503 rounds (referral by evidence),    1,005 (every refusal referred)
+   Jbar =  50: w <= 2.00e-04:    43,494 honest cases with no wrongful finding; window     251,256 rounds (referral by evidence),    2,513 (every refusal referred)
+   Jbar = 200: w <= 5.00e-05:   173,986 honest cases with no wrongful finding; window   1,005,025 rounds (referral by evidence),   10,050 (every refusal referred)
+   power g = 0.9: 10 planted guilty cases certify g >= 0.0104 (B1's need at k = 2) with chance 1.000
+   power g = 0.72: 10 planted guilty cases certify g >= 0.0104 (B1's need at k = 2) with chance 0.993
+   power g = 0.5: 10 planted guilty cases certify g >= 0.0104 (B1's need at k = 2) with chance 0.828
+
+======== 6. Shape of harm in exposure on proxy tasks: detect P(theta) > 2 P(theta/2) (one-sided 0.05, power 0.8)
+   P(theta/2) = 0.1, P(theta) = 0.25: about 1,354 runs at each of the two levels
+   P(theta/2) = 0.05, P(theta) = 0.13: about 2,083 runs at each of the two levels
+   P(theta/2) = 0.2, P(theta) = 0.45: about 2,195 runs at each of the two levels
+
+======== 7. Records: the common cap needs U = sum u_p only; pooled bound against the sum of individual bounds
+       100 plants per party: certified sum of rates 14.170 (individual) vs 0.285 (pooled), truth 0.109; common cap 0.0063 vs 0.1873 (truth 0.2904, no records 0.0009)
+     1,000 plants per party: certified sum of rates 1.749 (individual) vs 0.155 (pooled), truth 0.109; common cap 0.0462 vs 0.2533 (truth 0.2904, no records 0.0009)
+    10,000 plants per party: certified sum of rates 0.333 (individual) vs 0.122 (pooled), truth 0.109; common cap 0.1687 vs 0.2784 (truth 0.2904, no records 0.0009)
+   100,000 plants per party: certified sum of rates 0.153 (individual) vs 0.113 (pooled), truth 0.109; common cap 0.2541 vs 0.2867 (truth 0.2904, no records 0.0009)
+   (Section 10 step 1 splits delta/(2p(p+1)) to the p-th party; the pooled bound takes delta/2 once. Hoeffding's bound holds for independent, not identically distributed, variables, so pooling needs no exchangeability.)
+
+======== 8. Records counted in severe harms alone: exposure needed to certify u_p with no harm observed
+   u_p = 1e-05, party  1 (delta/(2p(p+1)) = 2.5e-04): 8.29e+05 exposure units, 2.86e+06 rounds at the cap 0.29
+   u_p = 1e-05, party 50 (delta/(2p(p+1)) = 2.0e-07): 1.54e+06 exposure units, 5.33e+06 rounds at the cap 0.29
+   u_p = 1e-06, party  1 (delta/(2p(p+1)) = 2.5e-04): 8.29e+06 exposure units, 2.86e+07 rounds at the cap 0.29
+   u_p = 1e-06, party 50 (delta/(2p(p+1)) = 2.0e-07): 1.54e+07 exposure units, 5.33e+07 rounds at the cap 0.29
+   u_p = 1e-07, party  1 (delta/(2p(p+1)) = 2.5e-04): 8.29e+07 exposure units, 2.86e+08 rounds at the cap 0.29
+   u_p = 1e-07, party 50 (delta/(2p(p+1)) = 2.0e-07): 1.54e+08 exposure units, 5.33e+08 rounds at the cap 0.29

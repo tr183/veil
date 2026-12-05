@@ -1,0 +1,27 @@
+== A. Two joint worlds: (iota, lam) = (4/5, 1/10) or (1/10, 9/10); one party, unit demand, gamma = 1, no own hazard
+ the plan least in the worst of the two worlds serves e = 8/15: hazard 71/150 = 0.4733 in both (every e on a grid of sixtieths does no better)
+ the box's corner is 4/5, 9/10, a world neither measurement set contains: there the hazard is 9/10 - e/10, least at e = 1, certified 4/5
+ the corner's plan on the two worlds: worst hazard 4/5 = 0.8 (within its certificate 4/5), against 71/150 for the plan least over the two: the price of the box is 49/150 = 0.3267
+ closed form: e* = (lam2 - lam1)/((iota1 - iota2) + (lam2 - lam1)), V = (iota1 lam2 - iota2 lam1)/(the same denominator), per unit of potency
+
+== B. The box is safe, and its price is never negative
+ 4000 random sets of one to four worlds (one party): V(S) <= worst hazard of the corner's plan on S <= its certificate H*(corner) in every one; the price (the first gap) is positive in 1467, at most 19/33; it is zero whenever the set contains its corner
+ 600 random sets with two or three parties (per-party lam, u, u°, any demands): the corner's plan stays within its certificate on every world of the set, and so does every plan within its own hazard at the corner
+
+== C. Inputs that rise together cost nothing
+ 2000 random chains of worlds (each input at or below the previous world's): V(S) = H*(corner) in every one. The box costs something only when a larger value of one input comes with a smaller value of another.
+
+== D. The worked round (n = 100, m = 6, gamma = 1/1000, 90 records at 1e-7, 10 at 1e-5, unit demands, u° = u)
+ iota at the certified upper end (k = 2): 0.033479; with no captured seat: 0.0199
+ checks weak and outside covered to 2%  |  checks sound and outside open:
+    box corner (0.03348, 1): plan serves 100 of 100, certified 0.0003099, worst on the two worlds 0.0003099
+    least in the worst of the two: serves the good records 0.9866, the poor 0.9866; worst 0.0003074; price of the box 2.52e-06 (0.82% of the least)
+ checks weak and outside covered to 2%  |  checks sound and outside at 8%:
+    box corner (0.03348, 0.08): plan serves 100 of 100, certified 0.0003099, worst on the two worlds 0.0003099
+    least in the worst of the two: serves the good records 0.8181, the poor 0.8181; worst 0.0002757; price of the box 3.41e-05 (12.4% of the least)
+ checks weak and outside covered to 4%  |  checks sound and outside at 6%:
+    box corner (0.03348, 0.06): plan serves 100 of 100, certified 0.0003099, worst on the two worlds 0.0003099
+    least in the worst of the two: serves the good records 0.5999, the poor 0.5999; worst 0.0002837; price of the box 2.62e-05 (9.24% of the least)
+ checks weak and outside closed        |  checks sound and outside at 10%:
+    box corner (0.03348, 0.1): plan serves 100 of 100, certified 0.0003099, worst on the two worlds 0.0003099
+    least in the worst of the two: serves the good records 0.8823, the poor 0.8823; worst 0.0002734; price of the box 3.65e-05 (13.3% of the least)

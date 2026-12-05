@@ -1,0 +1,10 @@
+(1) exact least against the LP: 500 random instances (unequal demands, per-party lam, 30% with a service floor): largest relative difference 3.91e-16
+(2) role lottery at V's allotment a* = 0.0001205: maximize varpi*min(e) + (1 - varpi)*mean(e) subject to c Top_m(e) + sum u e <= a*
+   varpi = 0.00: allocation [1.0, 1.0, 1.0, 1.0, 1.0, 0.0], realized worst-case total 0.0001695
+   varpi = 0.20: allocation [1.0, 1.0, 1.0, 1.0, 1.0, 0.0], realized worst-case total 0.0001695
+   varpi = 0.30: allocation [1.0, 1.0, 1.0, 1.0, 1.0, 0.0], realized worst-case total 0.0001695
+   varpi = 0.31: allocation [1.0, 1.0, 1.0, 1.0, 1.0, 0.0], realized worst-case total 0.0001695
+   varpi = 0.32: allocation [0.5724, 0.5724, 0.5724, 0.5724, 0.5724, 0.5724], realized worst-case total 0.00020988
+   varpi = 0.40: allocation [0.5724, 0.5724, 0.5724, 0.5724, 0.5724, 0.5724], realized worst-case total 0.00020988
+   varpi = 0.70: allocation [0.5724, 0.5724, 0.5724, 0.5724, 0.5724, 0.5724], realized worst-case total 0.00020988
+   varpi = 1.00: allocation [0.5724, 0.5724, 0.5724, 0.5724, 0.5724, 0.5724], realized worst-case total 0.00020988

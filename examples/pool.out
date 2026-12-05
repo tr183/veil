@@ -1,0 +1,24 @@
+== Base example: one seat per party, A = 6 of 100 (q = 6/100)
+seats kept while held: q = 0.0600, iota(k=2) = 0.033479, cap = 0.2904, work = 29.04, least k for 0.015 = 3
+  held share of a framed honest party (paper form): every refusal referred 0.5129; referral reads evidence 0.0067
+  held share of a framed honest party (renewal form): every refusal referred 0.4012; referral reads evidence 0.0067
+seats removed while held (renewal), every refusal referred: fixed point q = 0.1258, held share 0.5566; iota(k=2) = 0.055022 (1.64x); cap = 0.2050, work = 20.50; least k for 0.015 = 4
+    one pass without feedback: q = 0.0963, iota(k=2) = 0.044505, cap = 0.2393
+seats removed while held (renewal), referral reads evidence: fixed point q = 0.0604, held share 0.0067; iota(k=2) = 0.033583 (1.00x); cap = 0.2899, work = 28.99; least k for 0.015 = 3
+    one pass without feedback: q = 0.0604, iota(k=2) = 0.033583, cap = 0.2899
+seats removed while held (paper), every refusal referred: fixed point q = 1.0000, held share 1.0000; iota(k=2) = 1.000000 (29.87x); cap = 0.0147, work = 1.47; least k for 0.015 = None
+    one pass without feedback: q = 0.1159, iota(k=2) = 0.051309, cap = 0.2159
+seats removed while held (paper), referral reads evidence: fixed point q = 0.0604, held share 0.0067; iota(k=2) = 0.033584 (1.00x); cap = 0.2899, work = 28.99; least k for 0.015 = 3
+    one pass without feedback: q = 0.0604, iota(k=2) = 0.033583, cap = 0.2899
+
+== Caps example: six units of five seats and a room of two, 32 of the 95 seats left after the requester's five
+seats kept while held: q = 0.3368, least k for 0.015 = 6, honest action refused by at least one = 0.9199
+seats removed while held (renewal), every refusal referred, k = 6: fixed point q = 0.7529, held share 0.8333, iota = 0.2289 against target 0.015; least k for 0.015 = 22
+seats removed while held (renewal), referral reads evidence, k = 6: fixed point q = 0.3470, held share 0.0443, iota = 0.0149 against target 0.015; least k for 0.015 = 6
+
+== Exact share per draw after h honest seats are held (Proposition 7.3's q_k = A/(N' - h - k + 1))
+  A = 6, N' = 100, k = 2, h =  0: q_k = 2/33 = 0.0606
+  A = 6, N' = 100, k = 2, h = 10: q_k = 6/89 = 0.0674
+  A = 6, N' = 100, k = 2, h = 30: q_k = 2/23 = 0.0870
+  A = 6, N' = 100, k = 2, h = 47: q_k = 3/26 = 0.1154
+  A = 6, N' = 100, k = 2, h = 60: q_k = 2/13 = 0.1538

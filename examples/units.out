@@ -1,0 +1,29 @@
+== 19 eligible units of 5 seats, 6 adversarial (share 0.3158)
+  k = 2: escape seats 0.15430, units 0.14652 (ratio 0.950); honest refused seats 0.5434, units 0.5529
+  k = 3: escape seats 0.06404, units 0.05543 (ratio 0.866); honest refused seats 0.6938, units 0.7136
+  k = 4: escape seats 0.02997, units 0.02392 (ratio 0.798); honest refused seats 0.7957, units 0.8228
+  k = 6: escape seats 0.01262, units 0.01100 (ratio 0.872); honest refused seats 0.9105, units 0.9405
+  least k for escape 0.015: seats 6, units 5
+== 19 eligible units of 5 seats, 1 adversarial (share 0.0526)
+  k = 2: escape seats 0.03107, units 0.02928 (ratio 0.942); honest refused seats 0.1209, units 0.1231
+  k = 3: escape seats 0.01299, units 0.01240 (ratio 0.955); honest refused seats 0.1765, units 0.1829
+  k = 4: escape seats 0.01042, units 0.01029 (ratio 0.988); honest refused seats 0.2290, units 0.2416
+  k = 6: escape seats 0.01001, units 0.01000 (ratio 1.000); honest refused seats 0.3255, units 0.3558
+  least k for escape 0.015: seats 3, units 3
+== 20 eligible units of 5 seats, 6 adversarial (share 0.3000)
+  k = 2: escape seats 0.14383, units 0.13667 (ratio 0.950); honest refused seats 0.5218, units 0.5306
+  k = 3: escape seats 0.05827, units 0.05066 (ratio 0.869); honest refused seats 0.6715, units 0.6902
+  k = 4: escape seats 0.02718, units 0.02204 (ratio 0.811); honest refused seats 0.7754, units 0.8015
+  k = 6: escape seats 0.01209, units 0.01082 (ratio 0.894); honest refused seats 0.8964, units 0.9271
+  least k for escape 0.015: seats 6, units 5
+== 95 eligible units of 1 seats, 30 adversarial (share 0.3158)
+  k = 2: escape seats 0.15430, units 0.15430 (ratio 1.000); honest refused seats 0.5434, units 0.5434
+  k = 3: escape seats 0.06404, units 0.06404 (ratio 1.000); honest refused seats 0.6938, units 0.6938
+  k = 4: escape seats 0.02997, units 0.02997 (ratio 1.000); honest refused seats 0.7957, units 0.7957
+  k = 6: escape seats 0.01262, units 0.01262 (ratio 1.000); honest refused seats 0.9105, units 0.9105
+  least k for escape 0.015: seats 6, units 6
+== factor check: (m-i)/(U-i) <= (mc-i)/(Uc-i) for 1 <= m <= U <= 40, c <= 6, i < m
+  holds in every case: True
+== at the least k for each rule (19 units of 5, 6 adversarial)
+  seats: k = 6, escape 0.01262, honest refused 0.9105
+  units: k = 5, escape 0.01390, honest refused 0.8947

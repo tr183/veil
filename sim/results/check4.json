@@ -1,0 +1,517 @@
+{
+ "exact_least_k": {
+  "checked": 16016,
+  "failures": []
+ },
+ "lifetime": [
+  {
+   "qw": 0.1,
+   "epsW": 0.01,
+   "J": 1,
+   "lifetime": 0.0010000000000000002,
+   "sum_charges": 0.005,
+   "within": true,
+   "k_first": 3,
+   "k_last": 3,
+   "judges_total": 3
+  },
+  {
+   "qw": 0.1,
+   "epsW": 0.01,
+   "J": 10,
+   "lifetime": 0.0027073641808049954,
+   "sum_charges": 0.00909090909090909,
+   "within": true,
+   "k_first": 3,
+   "k_last": 5,
+   "judges_total": 39
+  },
+  {
+   "qw": 0.1,
+   "epsW": 0.01,
+   "J": 100,
+   "lifetime": 0.002984673782065897,
+   "sum_charges": 0.009900990099009901,
+   "within": true,
+   "k_first": 3,
+   "k_last": 7,
+   "judges_total": 559
+  },
+  {
+   "qw": 0.1,
+   "epsW": 0.01,
+   "J": 10000,
+   "lifetime": 0.0030157660288824308,
+   "sum_charges": 0.009999000099990002,
+   "within": true,
+   "k_first": 3,
+   "k_last": 11,
+   "judges_total": 95385
+  },
+  {
+   "qw": 0.1,
+   "epsW": 0.01,
+   "J": 1000000,
+   "lifetime": 0.0030160781422463386,
+   "sum_charges": 0.00999999000001,
+   "within": true,
+   "k_first": 3,
+   "k_last": 15,
+   "judges_total": 13537538
+  },
+  {
+   "qw": 0.1,
+   "epsW": 0.001,
+   "J": 1,
+   "lifetime": 0.00010000000000000002,
+   "sum_charges": 0.0005,
+   "within": true,
+   "k_first": 4,
+   "k_last": 4,
+   "judges_total": 4
+  },
+  {
+   "qw": 0.1,
+   "epsW": 0.001,
+   "J": 10,
+   "lifetime": 0.00027097363118107055,
+   "sum_charges": 0.0009090909090909091,
+   "within": true,
+   "k_first": 4,
+   "k_last": 6,
+   "judges_total": 49
+  },
+  {
+   "qw": 0.1,
+   "epsW": 0.001,
+   "J": 100,
+   "lifetime": 0.0002987757196515245,
+   "sum_charges": 0.0009900990099009901,
+   "within": true,
+   "k_first": 4,
+   "k_last": 8,
+   "judges_total": 659
+  },
+  {
+   "qw": 0.1,
+   "epsW": 0.001,
+   "J": 10000,
+   "lifetime": 0.0003018933640450258,
+   "sum_charges": 0.000999900009999,
+   "within": true,
+   "k_first": 4,
+   "k_last": 12,
+   "judges_total": 105385
+  },
+  {
+   "qw": 0.1,
+   "epsW": 0.001,
+   "J": 1000000,
+   "lifetime": 0.00030192466034563724,
+   "sum_charges": 0.000999999000001,
+   "within": true,
+   "k_first": 4,
+   "k_last": 16,
+   "judges_total": 14537538
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.01,
+   "J": 1,
+   "lifetime": 0.0039062499999999996,
+   "sum_charges": 0.005,
+   "within": true,
+   "k_first": 4,
+   "k_last": 4,
+   "judges_total": 4
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.01,
+   "J": 10,
+   "lifetime": 0.005911095680960746,
+   "sum_charges": 0.00909090909090909,
+   "within": true,
+   "k_first": 4,
+   "k_last": 7,
+   "judges_total": 62
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.01,
+   "J": 100,
+   "lifetime": 0.006371740341015231,
+   "sum_charges": 0.009900990099009901,
+   "within": true,
+   "k_first": 4,
+   "k_last": 10,
+   "judges_total": 905
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.01,
+   "J": 10000,
+   "lifetime": 0.0064207899839852445,
+   "sum_charges": 0.009999000099990002,
+   "within": true,
+   "k_first": 4,
+   "k_last": 17,
+   "judges_total": 156907
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.01,
+   "J": 1000000,
+   "lifetime": 0.006421343282316029,
+   "sum_charges": 0.00999999000001,
+   "within": true,
+   "k_first": 4,
+   "k_last": 24,
+   "judges_total": 22322300
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.001,
+   "J": 1,
+   "lifetime": 0.000244140625,
+   "sum_charges": 0.0005,
+   "within": true,
+   "k_first": 6,
+   "k_last": 6,
+   "judges_total": 6
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.001,
+   "J": 10,
+   "lifetime": 0.00043862798026496607,
+   "sum_charges": 0.0009090909090909091,
+   "within": true,
+   "k_first": 6,
+   "k_last": 9,
+   "judges_total": 79
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.001,
+   "J": 100,
+   "lifetime": 0.00048295344644923456,
+   "sum_charges": 0.0009900990099009901,
+   "within": true,
+   "k_first": 6,
+   "k_last": 12,
+   "judges_total": 1079
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.001,
+   "J": 10000,
+   "lifetime": 0.0004884772412930995,
+   "sum_charges": 0.000999900009999,
+   "within": true,
+   "k_first": 6,
+   "k_last": 19,
+   "judges_total": 173436
+  },
+  {
+   "qw": 0.25,
+   "epsW": 0.001,
+   "J": 1000000,
+   "lifetime": 0.0004885307786513857,
+   "sum_charges": 0.000999999000001,
+   "within": true,
+   "k_first": 6,
+   "k_last": 25,
+   "judges_total": 23938937
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.01,
+   "J": 1,
+   "lifetime": 0.0039062499999999996,
+   "sum_charges": 0.005,
+   "within": true,
+   "k_first": 8,
+   "k_last": 8,
+   "judges_total": 8
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.01,
+   "J": 10,
+   "lifetime": 0.006578484131114444,
+   "sum_charges": 0.00909090909090909,
+   "within": true,
+   "k_first": 8,
+   "k_last": 14,
+   "judges_total": 119
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.01,
+   "J": 100,
+   "lifetime": 0.00717233411838204,
+   "sum_charges": 0.009900990099009901,
+   "within": true,
+   "k_first": 8,
+   "k_last": 20,
+   "judges_total": 1769
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.01,
+   "J": 10000,
+   "lifetime": 0.007241407685208397,
+   "sum_charges": 0.009999000099990002,
+   "within": true,
+   "k_first": 8,
+   "k_last": 34,
+   "judges_total": 308386
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.01,
+   "J": 1000000,
+   "lifetime": 0.007242115509366625,
+   "sum_charges": 0.00999999000001,
+   "within": true,
+   "k_first": 8,
+   "k_last": 47,
+   "judges_total": 44135993
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.001,
+   "J": 1,
+   "lifetime": 0.00048828125,
+   "sum_charges": 0.0005,
+   "within": true,
+   "k_first": 11,
+   "k_last": 11,
+   "judges_total": 11
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.001,
+   "J": 10,
+   "lifetime": 0.0007856486665674773,
+   "sum_charges": 0.0009090909090909091,
+   "within": true,
+   "k_first": 11,
+   "k_last": 17,
+   "judges_total": 151
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.001,
+   "J": 100,
+   "lifetime": 0.0008415719467356313,
+   "sum_charges": 0.0009900990099009901,
+   "within": true,
+   "k_first": 11,
+   "k_last": 24,
+   "judges_total": 2103
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.001,
+   "J": 10000,
+   "lifetime": 0.0008486621257019005,
+   "sum_charges": 0.000999900009999,
+   "within": true,
+   "k_first": 11,
+   "k_last": 37,
+   "judges_total": 341726
+  },
+  {
+   "qw": 0.5,
+   "epsW": 0.001,
+   "J": 1000000,
+   "lifetime": 0.0008487341897151463,
+   "sum_charges": 0.000999999000001,
+   "within": true,
+   "k_first": 11,
+   "k_last": 50,
+   "judges_total": 47438358
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.01,
+   "J": 1,
+   "lifetime": 0.004638397686588108,
+   "sum_charges": 0.005,
+   "within": true,
+   "k_first": 51,
+   "k_last": 51,
+   "judges_total": 51
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.01,
+   "J": 10,
+   "lifetime": 0.008508818925119035,
+   "sum_charges": 0.00909090909090909,
+   "within": true,
+   "k_first": 51,
+   "k_last": 89,
+   "judges_total": 752
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.01,
+   "J": 100,
+   "lifetime": 0.009266769561998171,
+   "sum_charges": 0.009900990099009901,
+   "within": true,
+   "k_first": 51,
+   "k_last": 132,
+   "judges_total": 11370
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.01,
+   "J": 10000,
+   "lifetime": 0.00935891025938399,
+   "sum_charges": 0.009999000099990002,
+   "within": true,
+   "k_first": 51,
+   "k_last": 219,
+   "judges_total": 2000825
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.01,
+   "J": 1000000,
+   "lifetime": 0.009359841213452201,
+   "sum_charges": 0.00999999000001,
+   "within": true,
+   "k_first": 51,
+   "k_last": 306,
+   "judges_total": 287475263
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.001,
+   "J": 1,
+   "lifetime": 0.00045677590745077487,
+   "sum_charges": 0.0005,
+   "within": true,
+   "k_first": 73,
+   "k_last": 73,
+   "judges_total": 73
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.001,
+   "J": 10,
+   "lifetime": 0.0008450295947601707,
+   "sum_charges": 0.0009090909090909091,
+   "within": true,
+   "k_first": 73,
+   "k_last": 111,
+   "judges_total": 971
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.001,
+   "J": 100,
+   "lifetime": 0.0009228514321309022,
+   "sum_charges": 0.0009900990099009901,
+   "within": true,
+   "k_first": 73,
+   "k_last": 154,
+   "judges_total": 13555
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.001,
+   "J": 10000,
+   "lifetime": 0.0009321503129179145,
+   "sum_charges": 0.000999900009999,
+   "within": true,
+   "k_first": 73,
+   "k_last": 241,
+   "judges_total": 2219370
+  },
+  {
+   "qw": 0.9,
+   "epsW": 0.001,
+   "J": 1000000,
+   "lifetime": 0.0009322441981663241,
+   "sum_charges": 0.000999999000001,
+   "within": true,
+   "k_first": 73,
+   "k_last": 328,
+   "judges_total": 309332572
+  }
+ ],
+ "mc": {
+  "qw": 0.25,
+  "epsW": 0.01,
+  "J": 200,
+  "parties": 2000000,
+  "mc": 0.006445,
+  "lo": 0.006334095672935724,
+  "hi": 0.006555904327064276,
+  "exact": 0.006396140686756379,
+  "exact_in_interval": true,
+  "bound": 0.01
+ },
+ "common_cause": [
+  {
+   "sJ": 1e-05,
+   "J": 10,
+   "lifetime_at_least": 9.999550011952074e-05,
+   "exceeds_epsW_001": false
+  },
+  {
+   "sJ": 1e-05,
+   "J": 100,
+   "lifetime_at_least": 0.0009995051616562556,
+   "exceeds_epsW_001": false
+  },
+  {
+   "sJ": 1e-05,
+   "J": 1000,
+   "lifetime_at_least": 0.009950215753607328,
+   "exceeds_epsW_001": false
+  },
+  {
+   "sJ": 0.0001,
+   "J": 10,
+   "lifetime_at_least": 0.0009995501199788759,
+   "exceeds_epsW_001": false
+  },
+  {
+   "sJ": 0.0001,
+   "J": 100,
+   "lifetime_at_least": 0.009950661308628095,
+   "exceeds_epsW_001": false
+  },
+  {
+   "sJ": 0.0001,
+   "J": 1000,
+   "lifetime_at_least": 0.09516710644144377,
+   "exceeds_epsW_001": true
+  },
+  {
+   "sJ": 0.001,
+   "J": 10,
+   "lifetime_at_least": 0.009955119790251765,
+   "exceeds_epsW_001": false
+  },
+  {
+   "sJ": 0.001,
+   "J": 100,
+   "lifetime_at_least": 0.09520785288629108,
+   "exceeds_epsW_001": true
+  },
+  {
+   "sJ": 0.001,
+   "J": 1000,
+   "lifetime_at_least": 0.6323045752290363,
+   "exceeds_epsW_001": true
+  }
+ ],
+ "secs": 21.110473155975342
+}

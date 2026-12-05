@@ -1,0 +1,22 @@
+== A. Proposition 7.8(1): draws that never pass
+two independent draws that never pass: each passes with chance 0 <= iota = 1/10 (the premise holds);
+  escape chance 0; the proposition's value 1-(1-iota)^2 = 19/100
+
+== B. The bound, and equality exactly when every draw passes with chance iota
+3000 random instances (1 to 5 draws): escape = 1 - prod(1-p_i) failed 0 times;
+  escape <= 1-(1-iota)^(r+1) failed 0 times; 'equal iff every p_i = iota' failed 0 times
+  at iota = 1: p = (1, 0) escapes with chance 1 = 1-(1-1)^2 = 1, with p_2 < iota
+
+== C. The worked numbers (examples/resample.py)
+iota = 0.033479, two redraws: 1-(1-iota)^3 = 0.0971, 2.90 times iota;
+  this is the escape chance when every draw passes with chance exactly iota, and an upper bound otherwise.
+
+== D. A bound per identity is not a bound per person
+a trial's wrongful chance w = 1.376e-04, cap J = 50: one identity's bound w J = 43/6250 = 0.00688
+   1 identities in turn: union bound 0.0069; independent identities 0.0069
+   2 identities in turn: union bound 0.0138; independent identities 0.0137
+   5 identities in turn: union bound 0.0344; independent identities 0.0339
+  27 identities in turn: union bound 0.1858; independent identities 0.1701
+  framed party, every refusal referred: window J/psi = 373.2 rounds, so 10,000 rounds are 26.8 windows: the 27th identity is in use
+2,000 random (eps, j >= 2): eps < 1-(1-eps)^j <= j eps failed 0 times
+what holds per person is a rate: at most w r_H a round (2.738e-06 with every refusal referred), whatever the cap

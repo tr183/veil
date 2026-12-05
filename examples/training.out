@@ -1,0 +1,11 @@
+G = gamma*iota*m at k=3: 8.169e-05 (paper 8.17e-5)
+  u = 0e+00 per party and unit: work served 110.2
+  u = 1e-06 per party and unit: work served 49.5
+  u = 5e-06 per party and unit: work served 15.5
+  u = 5e-07 per party and unit: work served 68.3
+a fall of u from 5e-6 to 5e-7 gains 52.9 units (paper 52.9), within 85.2 (paper 85.2)
+  party   1: certifying u = 5e-07 needs 1.66e+07 units, 5.71e+07 rounds at the cap 0.2904
+  party   1: certifying u = 1e-07 needs 8.29e+07 units, 2.86e+08 rounds at the cap 0.2904
+  party 100: certifying u = 5e-07 needs 3.36e+07 units, 1.16e+08 rounds at the cap 0.2904
+So in the examples the certified gain of a retraining is nil for the life of the regime's worked horizon; the true gain is the work above, if the training works and the hazard is linear in exposure.
+ceiling on work whatever training does to U: n*a/G = 110.2

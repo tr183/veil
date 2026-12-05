@@ -1,0 +1,28 @@
+==== box x3 (N = 400000)
+A. share of the box on which each branch differs from its worked value; first-order index per premise (premises with index < 0.02 omitted)
+   K3 least k for 15/1000 is 3        flips on  66.8%   s 0.28, miss 0.14, q 0.02
+   B4 full service by authorizers     flips on  36.2%   m 0.22, gamma 0.21, s 0.20
+   B1 removal beats ledger            flips on   8.2%   qJ 0.50, sJ 0.03
+   B2 removal-backed full service     flips on  12.6%   qJ 0.42, q 0.02, dJ 0.02
+   B3 window >= 1e4 (evidence)        flips on   0.0%   
+   B5 deposit gives full service      flips on   1.7%   gamma 0.08, miss 0.05
+B(i) k fixed in advance: best fixed k = 5, expected least served share 0.7778; total EVPI 0.0190
+      partial EVPI: gamma 0.0020, s -0.0000, q 0.0008, miss 0.0036, f 0.0007, m 0.0021, dummy -0.0000
+      EVPI of the in-loop measurable group (s, q, miss, f via iota_3 and f): 0.0041 of the total 0.0190; the rest (gamma, m) is modeled
+B(ii) build removal: E[level] without 0.3304, with 0.5212; removal is worse on 9.12% of the box; total EVPI 0.02463
+      partial EVPI: s -0.00000, q -0.00000, miss -0.00000, qJ 0.01337, dJ -0.00000, sJ -0.00000, piA -0.00000, M -0.00000, T -0.00000, m -0.00000, gamma -0.00000, dummy -0.00000
+
+==== box x10 (N = 400000)
+A. share of the box on which each branch differs from its worked value; first-order index per premise (premises with index < 0.02 omitted)
+   K3 least k for 15/1000 is 3        flips on  85.6%   s 0.12, miss 0.10, q 0.06
+   B4 full service by authorizers     flips on  43.4%   gamma 0.22, s 0.22, m 0.22
+   B1 removal beats ledger            flips on  41.0%   qJ 0.61, T 0.03, M 0.03, dJ 0.02
+   B2 removal-backed full service     flips on  52.9%   qJ 0.40, gamma 0.06, M 0.05, q 0.04, miss 0.03, dJ 0.02
+   B3 window >= 1e4 (evidence)        flips on   4.4%   sJ 0.17, f 0.15
+   B5 deposit gives full service      flips on  30.1%   gamma 0.40, miss 0.11, s 0.06, q 0.04
+B(i) k fixed in advance: best fixed k = 6, expected least served share 0.5910; total EVPI 0.0314
+      partial EVPI: gamma 0.0007, s 0.0000, q 0.0000, miss 0.0022, f 0.0027, m 0.0005, dummy 0.0000
+      EVPI of the in-loop measurable group (s, q, miss, f via iota_3 and f): 0.0085 of the total 0.0314; the rest (gamma, m) is modeled
+B(ii) build removal: E[level] without 0.3256, with 0.2803; removal is worse on 48.02% of the box; total EVPI 0.08058
+      partial EVPI: s -0.00000, q -0.00000, miss -0.00000, qJ 0.05367, dJ -0.00000, sJ -0.00000, piA -0.00000, M 0.00001, T 0.00529, m 0.03577, gamma 0.00000, dummy -0.00000
+

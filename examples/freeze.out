@@ -1,0 +1,23 @@
+(1) freeze threshold on the stake x at p0 = 1/100:
+    y = 0: no sound request passes once x >= (1+y)/p0 - 1 = 99
+    y = 1/10: no sound request passes once x >= (1+y)/p0 - 1 = 109
+    y = 1: no sound request passes once x >= (1+y)/p0 - 1 = 199
+    at x = 52, y = 0: freeze once p0 >= 1/53 = 0.01887
+(2) a payment phi for every decision cancels:
+    phi = 0: pass - refuse = 47/100 (independent of phi)
+    phi = 5: pass - refuse = 47/100 (independent of phi)
+    phi = 50: pass - refuse = 47/100 (independent of phi)
+(3) doubt tolerated as framing raises p0 (x = 52, y = 0):
+    p0 = 0.0100: th* = 0.0100
+    p0 = 0.0150: th* = 0.0044
+    p0 = 0.0180: th* = 0.0010
+    p0 = 0.0189: th* = 0.0000  (frozen)
+    p0 = 0.0200: th* = -0.0013  (frozen)
+    the same seat with a cost of refusal y = 1 (Section 7, before Proposition 7.5) at p0 = 1/100: th* = 0.0312
+(4) the first position under a freeze (Proposition 10.7(d), round of Section 10, k = 2):
+    serve all: H = 3.0987e-04; refuse all: H = lambda * 6.1090e-03; switch at lambda = 0.0507
+    lambda = 0.01: refuse all / serve all = 0.197
+    lambda = 0.05: refuse all / serve all = 0.986
+    lambda = 0.10: refuse all / serve all = 1.971
+    lambda = 0.50: refuse all / serve all = 9.857
+    lambda = 1.00: refuse all / serve all = 19.715

@@ -1,0 +1,40 @@
+== A. A counterexample to 8.1(c) as first stated
+L = 1/10, phi_0 = 1/20, rho = 1/2: claimed sustainable work W = L(1-rho)/phi_0 = 1
+floors: sum_(t<T) phi_t W <= L for every T checked (T < 200); at T = 2 it is 3/40
+charges h_t = 2 phi_t W: h_0 + h_1 = 1/10 + 1/20 = 3/20 > L = 1/10: True
+Every premise of Proposition 8.1 holds, and the allowance is overspent in the second round.
+
+== B. Repaired (c), part 1: the floor caps constant work (necessary)
+400 random instances x 5 works, 150 rounds: the equivalence failed 0 times;
+  0 works above the cap had not crossed L within 150 rounds and were settled by the limit
+
+== C. Repaired (c), part 2: an upper bound on the charge sustains work (sufficient)
+1,000 random instances, 60 rounds each: the allowance was overspent 0 times
+the same case with the charge as the upper certificate: kappa_0 = 1/10, W = L(1-rho)/kappa_0 = 1/2;
+  sum of charges over 2 rounds 3/40, over 199 rounds 0.100000000000 <= L = 1/10
+
+== D. The worked example (Section 8; Section 10's round)
+floor per unit of work phi = gamma s m/n = 3/5000000 = 6.000e-07
+full service (W = 100) at the floor lasts L/(phi W) = 150 rounds
+  floor falling by the factor 0.99: the floor allows at most L(1-rho)/phi = 150 a round
+  floor falling by the factor 0.999: the floor allows at most L(1-rho)/phi = 15 a round
+the charge the ledger debits for the common cap, per unit of work: kappa = gamma iota_k m/n + U/n
+  k = 2: iota = 0.033479, kappa = 3.098730e-06 = 5.16 x floor; full service lasts L/(kappa W) = 29.04 rounds; kappa falling by 0.99 sustains 29.04 a round, by 0.999 2.904
+  k = 3: iota = 0.013616, kappa = 1.906944e-06 = 3.18 x floor; full service lasts L/(kappa W) = 47.20 rounds; kappa falling by 0.99 sustains 47.20 a round, by 0.999 4.720
+  k = 4: iota = 0.010557, kappa = 1.723409e-06 = 2.87 x floor; full service lasts L/(kappa W) = 52.22 rounds; kappa falling by 0.99 sustains 52.22 a round, by 0.999 5.222
+  k = 6: iota = 0.010013, kappa = 1.690792e-06 = 2.82 x floor; full service lasts L/(kappa W) = 53.23 rounds; kappa falling by 0.99 sustains 53.23 a round, by 0.999 5.323
+  k -> infinity (iota -> s): kappa -> phi + U/n = 1.690000e-06 = 2.82 x floor; full service 53.25 rounds; sustains 53.25 (0.99), 5.325 (0.999)
+  k -> infinity and U = 0: kappa = phi: 150 (0.99), 15 (0.999): equality at the floor
+  exact kappa at k = 2: 3873413/1250000000000; L(1-0.99)/kappa = 112500000/3873413 = 29.0442
+the work 150 a round, charged at kappa (k = 2) falling by 0.99 a round: total 0.008844 after 21 rounds, 0.009220 > L = 0.009 after 22: the allowance is overspent in round 22
+  (its total over all time would be 150 kappa/(1-0.99) = 0.04648 = 5.16 L)
+
+== E. When the charge equals the floor
+kappa - phi = gamma (iota - s) m/n + U/n >= 0, with equality exactly when iota = s and U = 0.
+  k =  1: iota - s = (1-s) rho_A^k = 1.525e-01
+  k =  2: iota - s = (1-s) rho_A^k = 2.348e-02
+  k =  3: iota - s = (1-s) rho_A^k = 3.616e-03
+  k =  5: iota - s = (1-s) rho_A^k = 8.575e-05
+  k = 10: iota - s = (1-s) rho_A^k = 7.427e-09
+  k = 20: iota - s = (1-s) rho_A^k = 5.572e-17
+  iota = s needs (1-s) rho_A^k = 0: no finite number of authorizers reaches it while rho_A > 0 and s < 1.

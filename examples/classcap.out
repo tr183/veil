@@ -1,0 +1,11 @@
+(1) live grants: Top_m(sum) <= sum of Top_m
+    2000 random cases (12 parties, m = 3, 2-6 grants): holds; largest ratio 1.0000
+    equality when the same m parties hold the largest exposure under every grant: Top_3(sum) = 15, sum of Top_3 = 15
+(2) common cap at m = 6: theta* = 0.2904, work 29.04
+    true coalition m' = 6: certified hazard at that cap = 1.00 x the allotment
+    true coalition m' = 11: certified hazard at that cap = 1.54 x the allotment
+    true coalition m' = 51: certified hazard at that cap = 5.86 x the allotment
+(3) class charged at m = n: level 0.0260, work 2.60 = 0.090 of the common cap's; its hazard is within the allotment for every m'
+    class = 0.01 of demand, served at the common level: allotment 1.102 x a (the class's part 0.112 x a)
+    class = 0.05 of demand, served at the common level: allotment 1.508 x a (the class's part 0.558 x a)
+    class = 0.10 of demand, served at the common level: allotment 2.016 x a (the class's part 1.116 x a)

@@ -1,0 +1,54 @@
+== A. A level chosen after the evidence
+ level fixed in advance at 1/100: the bound fails with chance 1/100 (its level); mean reported total 1
+ level fixed in advance at 1/20: the bound fails with chance 1/20 (its level); mean reported total 1
+ level chosen after the sample, between 1/100 and 1/20, as the one with the smaller bound + level:
+   the chosen bound fails with chance 1/20 = 0.05; the level it reports averages 29/2500 = 0.0116;
+   the reported total averages 601/625 = 0.9616, below the true rate 1
+   K =   2 levels up to 1/20: failure chance 1/20 (the largest level), mean reported level 0.02562, ratio 2.0
+   K =   5 levels up to 1/20: failure chance 1/20 (the largest level), mean reported level 0.01100, ratio 4.5
+   K =  10 levels up to 1/20: failure chance 1/20 (the largest level), mean reported level 0.00613, ratio 8.2
+   K = 100 levels up to 1/20: failure chance 1/20 (the largest level), mean reported level 0.00174, ratio 28.8
+ The failure chance of a level chosen after the evidence is that of the largest level it could have chosen.
+
+== B. The sum on one history is a report; the bound is the expected sum, or the largest sum
+ chance of a harm within two rounds: 199/10000 = 0.0199
+ sum of allotments on the two histories: 1/100 and 3/100; expected sum 1/50 (counting only rounds reached without harm: 199/10000); largest sum 3/100
+ the sum on the first history, 1/100, is below the chance 199/10000: a realized sum does not bound it. The expected sum and the largest sum do.
+
+== C. The level fixed before the evidence: the design's least point (inputs of examples/horizon.py)
+ T =   100 rounds, 866 plants planned, no pass expected: least point delta* = 6.693e-04 (G/n = 6.764e-04); bound at delta* 2.1023e-02
+ T =  1000 rounds, 866 plants planned, no pass expected: least point delta* = 6.711e-03 (G/n = 6.764e-03); bound at delta* 1.9479e-01
+ (these are the values the paper quotes, 6.7e-4 and 6.7e-3: they use the number of plants and the exposure, and no outcome of a plant)
+ What a committed level costs when it is not the least point (the bound is flat there):
+   T =   100: committed at 1/10 x delta*: excess 9.368e-04 (4.46% of the bound); delta*(x - 1 - ln x) = 9.388e-04
+   T =   100: committed at  1/2 x delta*: excess 1.291e-04 (0.61% of the bound); delta*(x - 1 - ln x) = 1.293e-04
+   T =   100: committed at    2 x delta*: excess 2.052e-04 (0.98% of the bound); delta*(x - 1 - ln x) = 2.054e-04
+   T =   100: committed at   10 x delta*: excess 4.481e-03 (21.31% of the bound); delta*(x - 1 - ln x) = 4.483e-03
+   T =  1000: committed at 1/10 x delta*: excess 9.393e-03 (4.82% of the bound); delta*(x - 1 - ln x) = 9.413e-03
+   T =  1000: committed at  1/2 x delta*: excess 1.294e-03 (0.66% of the bound); delta*(x - 1 - ln x) = 1.296e-03
+   T =  1000: committed at    2 x delta*: excess 2.057e-03 (1.06% of the bound); delta*(x - 1 - ln x) = 2.059e-03
+   T =  1000: committed at   10 x delta*: excess 4.493e-02 (23.06% of the bound); delta*(x - 1 - ln x) = 4.495e-02
+ the level fixed for a report of 100 rounds, kept for a report of 1,000: excess 9.409e-03 (4.83%); the level for 1,000 used at 100: excess 4.497e-03 (21.39%)
+   at the committed level 6.693e-04, with 0 of 866 plants passed: s_bar = 0.01045, iota_bar = 0.03392, 100-round bound 2.1023e-02
+   at the committed level 6.693e-04, with 1 of 866 plants passed: s_bar = 0.01336, iota_bar = 0.03676, 100-round bound 2.2723e-02
+   at the committed level 6.693e-04, with 2 of 866 plants passed: s_bar = 0.01583, iota_bar = 0.03917, 100-round bound 2.4171e-02
+
+== D. A grid of levels kept open until the plants are graded (100-round report, 866 plants, no pass)
+ grid (delta*/2, delta*, 2 delta*) = (3.347e-04, 6.693e-04, 1.339e-03)
+ fixed at delta*:                     bound 2.1023e-02
+ grid, bounds nested, charge max:     bound 2.1228e-02 (excess 2.052e-04, 0.98%) = the bound of the single level 2 delta*
+ grid, union bound, charge the sum:   bound 2.2232e-02 (excess 1.209e-03, 5.75%)
+ Keeping the grid open buys nothing: with nested bounds it is the single level at the top of the grid.
+
+== E. Which bound the level makes least
+ E1. one party, unit demand and potency, escape 3/10, no own hazard; two settings fixed in advance
+   level 1/100, outside share at most 31/100: least plan serve; ledger + level = 31/100 = 0.31; every route + level = 31/100 = 0.31
+   level 1/50, outside share at most 299/1000: least plan refuse; ledger + level = 1/50 = 0.02; every route + level = 319/1000 = 0.319
+   the ledger's total prefers the second setting (1/50 < 31/100); the bound over every route prefers the first (31/100 < 319/1000)
+ E2. the worked round over 100 rounds, 866 clean plants, 150 resolved refusals with none run elsewhere
+   below delta = 2.941e-03 the least plan serves all (the outside share's bound 0.0495 is above the switch); above it, it refuses all
+   the ledger's total sum a* + delta: 3.1923e-02 at its best serving level 6.693e-04; just above the flip it is delta alone, 2.941e-03: the ledger's least point is the flip
+   the bound over every route there: 3.3203e-02
+   the bound over every route is least at delta = 6.693e-04: 3.1923e-02 (serve all); its best refusing level 3.878e-03 gives 3.3068e-02
+   choosing the level by the ledger's total costs 1.280e-03 in the bound over every route (4.01%), reports 2.941e-03 and serves no one
+ E3. outside share uncertified (upper end 1): serve all at every level; least point of the bound over every route 6.693e-04 (part C: 6.693e-04); the paper's 6.7e-4 stands

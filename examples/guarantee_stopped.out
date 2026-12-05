@@ -1,0 +1,33 @@
+== 1. An instance outside the released theorem: the ratio holds only while the certificate holds
+  history (): certificate holds; kappa E[harms] = 1/50, eta E[catches] = 1/50: ratio premise holds
+  history (0,): certificate holds; kappa E[harms] = 1/50, eta E[catches] = 1/50: ratio premise holds
+  history (3,): certificate has failed; kappa E[harms] = 1/10, eta E[catches] = 0: ratio premise FAILS
+  [PASS] the ratio premise holds at every history where the certificate has held
+  [PASS] it fails after the certificate has failed, so `hratio` of the released theorem does not hold
+  chance of a harm within 2 rounds: 23/100 = 0.2300; chance the certificate fails: 19/100; lives (most catches through the failing round): 2; bound fail + lives * eta/kappa = 119/100
+  [PASS] the stopped statement's conclusion holds here
+
+== 2. The stopped statement on random processes
+  [PASS] harm <= fail + (M0 + sum lam) rho + L0 on 2554 of 3000 random instances (the rest had no finite rate); least slack 0
+
+== 3. Control: the lives bound asked only where the certificate has held
+  E[harms] = 1/2, E[catches] = 1, so eta/kappa = 1/2; catches on histories where the certificate held: 0; through the failing round: 1000
+  chance of a harm 1/2; fail + lives_on_held * rho = 1/1000; fail + lives_through * rho = 500001/1000
+  [PASS] with lives counted only where the certificate held the bound fails: 1/2 > 1/1000
+  [PASS] with lives counted through the failing round it holds
+
+== 4. The form eta/(eta+kappa): one race for each deposit, on random processes
+  [PASS] harm <= fail + (deposits) rho + L0 with rho = max eta_t/(eta_t + kappa_t), on 1438 of 3000 random instances; least slack 0
+  one deposit, each attempt harms with chance 3/100 and is caught with chance 7/10: harm within 60 attempts 0.0410958904; eta/(eta+kappa) = 0.0410958904; eta/kappa = 0.0428571429
+  [PASS] the race bound is approached and eta/kappa is not
+
+== 5. One deposit backing two identities at once
+  each attempt: H = 3/10, C = 7/10, kappa H = 21/100 <= eta C = 21/100 (the premise of Proposition 7.12)
+  deposits the adversary can forfeit: 1; expected harms 3/5, expected removals 7/5, expected forfeits 91/100
+  chance of a harm: 51/100 = 0.51;  M eta/kappa = 3/7 = 0.4286;  M eta/(eta+kappa) = 3/10
+  [PASS] each attempt meets the race premise
+  [PASS] the chance of a harm exceeds M eta/kappa with M = 1 deposit
+  [PASS] counting lives as removals (2) restores it: 2 eta/kappa
+  [PASS] the round's ratio with forfeits as catches is 0.6/0.91, above eta/kappa
+
+ALL PASS

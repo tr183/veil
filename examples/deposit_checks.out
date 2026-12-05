@@ -1,0 +1,31 @@
+V6 exact checks, failures: 0 []
+V7 exact checks, failures: 0
+V8 exact checks, failures: 0
+
+== V6 worked example (inputs of examples/worked.py; beta = 1 is the unit of capital; nu illustrative) ==
+allotment a = 9/100000, rho_A = 77/500
+ k  escape      A=a/(g*iota)  c   J=floor(A/dem-c)  least deposit beta/(J+1)  honest served (1-f)^k
+ 1  0.162460     0.5540   1   none: A/dem < c, no deposit gives full service
+ 2  0.033479     2.6883   1     1               >   1/2 = 0.5000           0.9801
+ 3  0.013616     6.6100   1     5               >   1/6 = 0.1667           0.9703
+ 4  0.010557     8.5253   1     7               >   1/8 = 0.1250           0.9606
+ 5  0.010086     8.9235   1     7               >   1/8 = 0.1250           0.9510
+ 6  0.010013     8.9881   1     7               >   1/8 = 0.1250           0.9415
+
+== V6 exact rule vs relaxation (no demand bound), beta = 1 ==
+A=2.688 c=1 nu*beta=0.10: exact sup 2.5880 at j=0 (deposit just above 1.0000);  relaxed max 1.7511 at b*=4.1846 (ratio 0.677); relaxed on [0, beta]: 1.2440 at 1.0000
+A=6.610 c=1 nu*beta=0.10: exact sup 6.5100 at j=0 (deposit just above 1.0000);  relaxed max 5.0840 at b*=7.1302 (ratio 0.781); relaxed on [0, beta]: 3.2050 at 1.0000
+A=6.610 c=5 nu*beta=0.10: exact sup 1.2220 at j=0 (deposit just above 1.0000);  relaxed max 1.0168 at b*=1.4260 (ratio 0.832); relaxed on [0, beta]: 1.0017 at 1.0000
+A=6.610 c=5 nu*beta=1.00: exact sup 0.6110 at j=2 (deposit just above 0.3333);  relaxed max 0.4936 at b*=0.3142 (ratio 0.808); relaxed on [0, beta]: 0.4936 at 0.3142
+A=20.000 c=3 nu*beta=0.50: exact sup 6.1667 at j=0 (deposit just above 1.0000);  relaxed max 4.7251 at b*=1.7749 (ratio 0.766); relaxed on [0, beta]: 4.5000 at 1.0000
+
+== V7 example (illustrative hazards per unit of honest work) ==
+leaving share 0.0 -> 0.05: change in hazard per unit +1.000e-08 (raises); break-even share 0.0476
+leaving share 0.0 -> 0.1: change in hazard per unit +2.200e-07 (raises); break-even share 0.0476
+leaving share 0.0 -> 0.02: change in hazard per unit -1.160e-07 (lowers); break-even share 0.0476
+
+== V8 example (inputs of worked.py at k = 3; U illustrative) ==
+u per party per unit 0.0e+00: G=8.169e-05, U=0.0e+00: work at common cap 110.17 (cap 1.1017), ceiling n*a/G 110.17
+u per party per unit 1.0e-06: G=8.169e-05, U=1.0e-04: work at common cap 49.53 (cap 0.4953), ceiling n*a/G 110.17
+u per party per unit 5.0e-06: G=8.169e-05, U=5.0e-04: work at common cap 15.47 (cap 0.1547), ceiling n*a/G 110.17
+stake lowering u from 5.0e-06 to 5.0e-07: work gain 52.87 units; bound n/G*(a/(G+U))*(U-U') = 85.23

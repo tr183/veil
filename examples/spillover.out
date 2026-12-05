@@ -1,0 +1,112 @@
+Inputs: rho_A = 77/500 ; iota(1), iota(2), iota(3) = 0.16246 0.0334788 0.0136157
+        common cap at k = 2 with records theta* = 0.290442 ; adversary exposure m*theta* = 1.74265
+
+== A. One-for-one swap (equal seat-time per review, no load effect)
+  third authorizer saves 0.0198631 escape per unit; second saves 0.128981
+  ratio (iota(1)-iota(2))/(iota(2)-iota(3)) = 500/77 = 1/rho_A exactly: True = 6.4935
+  class A share 1/4: change in certified hazard at fixed exposure 4.754e-05 (0.5282 of the allotment); does not pay
+    common cap at the same allotment: 0.1901 (was 0.2904)
+  class A share 1/2: change in certified hazard at fixed exposure 9.508e-05 (1.056 of the allotment); does not pay
+    common cap at the same allotment: 0.1412 (was 0.2904)
+  M1 (the attacker picks its class): the bound is gamma*max_j iota_j, which rises from 0.03348 to 0.1625 whatever the shares
+  classes of different potency per request, gamma_A x_A / (gamma_B x_B) = 5: pays = False
+  classes of different potency per request, gamma_A x_A / (gamma_B x_B) = 6.5: pays = True
+  classes of different potency per request, gamma_A x_A / (gamma_B x_B) = 10: pays = True
+
+== B. A third authorizer on class A from slack, with a load effect
+  model: honest miss 1 - d(l) = (1 - d0)(l/l0)^eta, l = reviews per unit of exposure, l0 = 2
+  share 0.5: load x1.25; change in gamma-free hazard at eta = 0, 1, 2: -0.01731, -0.008914, 0.003639; break-even elasticity eta* = 1.750 (honest miss at break-even 0.1478)
+  share 1.0: load x1.50; change in gamma-free hazard at eta = 0, 1, 2: -0.03461, -0.02691, -0.006389; break-even elasticity eta* = 2.178 (honest miss at break-even 0.2418)
+  certified, plants only at the old load (upper end iota = 1 at the new one), share 1/2: change 0.001684 = 18.71 allotments; never pays until measured
+  certified, plants only at the old load (upper end iota = 1 at the new one), share 1: change 0.001684 = 18.71 allotments; never pays until measured
+
+== C. Paid for by delaying honest work: G > H D + U (gamma cancels at f_out = 1)
+  G/gamma = X_A (iota(2) - iota(3)) = 0.017307 (share 1/2); G = 1.731e-05 a round
+  the review work it adds: one more review on n*theta*/2 = 14.522 units of class-A exposure
+  lambda_A = 1 (custody not certified), added leave chance 0: break-even delayed mass D* = 0.2984
+  lambda_A = 1 (custody not certified), added leave chance 0.001: break-even delayed mass D* = 0.2934
+  lambda_A = 1 (custody not certified), added leave chance 0.01: break-even delayed mass D* = 0.2546
+  lambda_A <= iota (custody holds), added leave chance 0: break-even delayed mass D* = none (no cost)
+  lambda_A <= iota (custody holds), added leave chance 0.001: break-even delayed mass D* = 17.31
+  lambda_A <= iota (custody holds), added leave chance 0.01: break-even delayed mass D* = 1.731
+  so with lambda_A = 1 any delay of counted work costs more than the review saves unless D < 0.2984 units
+  -- the delayed work is class A itself: the gain counts only what still runs, G(D) = gamma v3 (X_A - (m/n) D)
+  lambda_A = 1 (custody not certified), added leave chance 0: break-even delayed class-A mass D* = 0.2924
+  lambda_A = 1 (custody not certified), added leave chance 0.001: break-even delayed class-A mass D* = 0.2876
+  lambda_A = 1 (custody not certified), added leave chance 0.01: break-even delayed class-A mass D* = 0.2502
+  lambda_A <= iota (custody holds), added leave chance 0: break-even delayed class-A mass D* = 14.52
+  lambda_A <= iota (custody holds), added leave chance 0.001: break-even delayed class-A mass D* = 7.896
+  lambda_A <= iota (custody holds), added leave chance 0.01: break-even delayed class-A mass D* = 1.546
+  at D = 0.295 class-A units, lambda_A = 1: gain on the whole class less HD = 0.0001998 gamma (reads as paying); the change in the certified hazard is 0.0001518 gamma (it rises)
+  least case (one party, two requests of the class, one delayed; gamma 1/10, iota 1/2 -> 1/10, outside 19/20):
+    certified hazard 0.1 -> 0.105, change 0.005; gain on the whole class 0.08, HD 0.045: reads as a fall of 0.035; gain on the work that still runs 0.04: HD - G = 0.005
+  random check, 4000 instances (1-6 parties, 1-3 classes): the change is at most HD + U - G with G on the work that still runs, and at most Top_m(Delta) + own, in all; the first is the smaller in 924, the second in 2248; with G on the whole class the bound fails in 898, and holds in all once each delayed unit of the class is charged from its new bound
+
+== D. The swap a -> b on a box of shared inputs: maxmin (the least-hazard rule) vs dominance vs bounds taken apart
+  box: rho in [0.12, 0.154] shared by both classes, s in [0, 0.01]
+  thresholds on R = gamma_A x_A / (gamma_B x_B): maxmin 6.494, dominance 8.333, bounds taken apart 10.39
+  R = 7: maxmin switches True; dominates False; T rule switches False
+  R = 9: maxmin switches True; dominates True; T rule switches False
+  R = 11: maxmin switches True; dominates True; T rule switches True
+  if the two classes are checked by separate pools (rho_A, rho_B separate coordinates): dominance 10.28 while s is shared, and the bounds-apart rule 10.39 equals dominance only once s is separate too
+
+== E. Exchange optimality: separable convex values with unit slot costs (brute force)
+  8400 full allocations on 300 random instances (3 classes, 6 slots):
+  separable sum (classes separate, M2): no improving one-for-one swap but not optimal: 0
+  worst class (attacker picks its class, M1): no improving one-for-one swap but not optimal: 48
+    e.g. X = ['7', '13', '7'], rho = ['13/100', '13/100', '9/20'], s = ['3/100', '0', '3/100']: allocation (0, 6, 0) has max 7, optimum 1.093
+  diminishing returns: E[theta^k] - E[theta^(k+1)] never rises with k on 2,000 random laws: True
+
+== F. No finite horizon: the one-round test against the reach test (illustrative)
+  round 0: the candidate saves G = 1.731e-05
+  its review work b = 14.52 joins the flood of Prop 14.1: wait bound +0.726 rounds, drained in 3.63 rounds, up to 66 units waiting a round
+  added leave chance 0.0001 per unit-round: reach of the backlog 2.396e-05; one-round test passes; reach test passes: False
+  added leave chance 0.001 per unit-round: reach of the backlog 0.0002396; one-round test passes; reach test passes: False
+  fixed margin 1e-06 per passing step against a reach of at most L = 9/1000: at most 9,000 steps in all time
+  fixed margin 1e-07 per passing step against a reach of at most L = 9/1000: at most 90,000 steps in all time
+
+== G. ChatGPT's two-queue numbers and its multi-peer bound
+  table (own, peer): {(0, 0): '1/50', (0, 1): '1/25', (1, 0): '1/100', (1, 1): '3/100'}
+  coverage 0: mean risk 1/50
+  coverage 1/2: mean risk 1/40
+  coverage 1: mean risk 3/100
+  trial effect at peer uptake 0: -1/100;  trial effect at peer uptake 1/4: -1/100;  trial effect at peer uptake 1/2: -1/100;  trial effect at peer uptake 1: -1/100;
+  rollout effect: 1/100; strict gain at every coverage f > 0 iff peer harm < own benefit = 1/100
+  multi-peer bound sum_j[(1-q_j)a_j + q_j b_j] on 2,000 random 3-peer instances: violations 0, attained 0
+  additive peer effects at their caps: rollout 1/25, bound 1/25
+  veil reading: peers are the classes sharing seats; a_j, b_j cap the rise in the focal class's escape bound when class j adds its review; the caps must hold at every setting of the other classes
+
+== H. Order of service with non-preemptible reviews (Proposition 14.3)
+  review occupies a seat up to 0 rounds: urgent waits <= 1.5; the rest <= 3.889
+  review occupies a seat up to 0.25 rounds: urgent waits <= 1.75; the rest <= 3.889
+  review occupies a seat up to 0.5 rounds: urgent waits <= 2; the rest <= 3.889
+  review occupies a seat up to 1 rounds: urgent waits <= 2.5; the rest <= 3.889
+  review occupies a seat up to 2 rounds: urgent waits <= 3.5; the rest <= 3.889
+  reserve of rate 5 that starts no non-preemptible review: urgent <= 3; better than priority when tau_R > 1.5 rounds
+  reserve of rate 10 that starts no non-preemptible review: urgent <= 2; better than priority when tau_R > 0.5 rounds
+  5 of 20 a round on seats that start no review they cannot leave, tau_R = 0: urgent <= 1.5 (priority alone 1.5, reserve alone 3)
+  5 of 20 a round on seats that start no review they cannot leave, tau_R = 0.5: urgent <= 1.875 (priority alone 2, reserve alone 3)
+  5 of 20 a round on seats that start no review they cannot leave, tau_R = 1: urgent <= 2.25 (priority alone 2.5, reserve alone 3)
+  5 of 20 a round on seats that start no review they cannot leave, tau_R = 2: urgent <= 3 (priority alone 3.5, reserve alone 3)
+  simulation, 4 seats, every seat blocked 0.5 rounds at the burst: worst urgent wait 1.001; bound tau_R + Y0u/Omega = 1.000
+  simulation, 10 seats, every seat blocked 1.0 rounds at the burst: worst urgent wait 1.501; bound tau_R + Y0u/Omega = 1.500
+  simulation, 1 seats, every seat blocked 0.5 rounds at the burst: worst urgent wait 1.001; bound tau_R + Y0u/Omega = 1.000
+
+== I. Authorizers for a composite (Prop 14.9) in hazard terms
+  S = 6, N = 20: P(k) for k = 1..4: ['0.3', '0.07895', '0.01754', '0.003096']; P(7) = 0
+    steps P(k) - P(k+1), k = 1..4: ['0.2211', '0.0614', '0.01445', '0.002709']; non-increasing: True
+  S = 32, N = 100: P(k) for k = 1..4: ['0.32', '0.1002', '0.03067', '0.009171']; P(33) = 0
+    steps P(k) - P(k+1), k = 1..4: ['0.2198', '0.06953', '0.0215', '0.006496']; non-increasing: True
+  with review slack (nothing displaced) every step is positive up to k = S + 1, where P = 0; the work price omega_C/r stops earlier
+
+== J. Lever 202: a second scarce resource (reviewer time) beside the hazard
+  reviewer time 60: hazard cap 0.2904, review cap 0.3: common cap 0.2904 for all 100
+    dominant-resource shares: least exposure 0.09449, most 0.5381 (floor below the common cap: True)
+  reviewer time 40: hazard cap 0.2904, review cap 0.2: common cap 0.2 for all 100
+    dominant-resource shares: least exposure 0.07838, most 0.4183 (floor below the common cap: True)
+
+== K. Pool-rounds needed for a pool-level event (Appendix D)
+  bound 1/100 on the chance a pool-round is blind, at confidence 1 - 1/6000: 866 pool-rounds with none blind
+  bound 1/100 on the chance a pool-round is blind, at confidence 1 - 1/8000: 895 pool-rounds with none blind
+  bound 1/10 on the chance a pool-round is blind, at confidence 1 - 1/6000: 83 pool-rounds with none blind
+  bound 1/10 on the chance a pool-round is blind, at confidence 1 - 1/8000: 86 pool-rounds with none blind

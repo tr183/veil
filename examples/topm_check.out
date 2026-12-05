@@ -1,0 +1,14 @@
+Top_m identities: 15069 (n, m) cases, failures 0
+cap rule safe and largest safe cap >= K/m: 3000 profiles, failures 0
+proportional rule, n = 3, m = 1, K = 1, party demands 1, the other two demand M:
+  M = 1: proportional gives 1, the cap rule gives 1
+  M = 10: proportional gives 1/10, the cap rule gives 1
+  M = 100: proportional gives 1/100, the cap rule gives 1
+  M = 1000: proportional gives 1/1000, the cap rule gives 1
+proportional rule, n = 5, m = 2, K = 2, party demands 1, the other four demand M:
+  M = 1: proportional gives 1, the cap rule gives 1
+  M = 10: proportional gives 1/10, the cap rule gives 1
+  M = 100: proportional gives 1/100, the cap rule gives 1
+  M = 1000: proportional gives 1/1000, the cap rule gives 1
+D = (10, 3, 3), m = 2, K = 6: proportional ['60/13', '18/13', '18/13'] total 96/13, least share 6/13; tight cap theta = 3, allocation ['3', '3', '3'] total 9, least share 3/10
+ALL PASS

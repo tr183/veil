@@ -1,0 +1,28 @@
+== 1. Proposition 9.2: the supremum of net service need not be attained
+ A = beta = nu = w = D = 1, c = 2: affordable counts j >= 1; net(j) = -1/((j+1)(j+2)): net(1) = -1/6, net(2) = -1/12, net(100) = -1/10302; it rises at every count and stays below 0, so the supremum 0 is attained by no count and by no deposit (1,000 deposits in (0, w] checked: all negative).
+ the earlier text's "net rises and then never rises again" presumes a count at which it stops rising; here there is none.
+ 600 random instances (c >= 1): with nu beta < A a best count exists and is the first at which one more front stops raising netFree (232 instances); with nu beta >= A net service is negative at every count and rises toward 0 without reaching it (306); with nu beta = A and c = 1 netFree is 0 at every count (62).
+ deposits in whole units of a least deposit d0: the best net service is attained at some k d0 with k <= floor(beta/d0) + 1, in 400 of 400 random instances (beyond beta a larger deposit only costs).
+ the instance above with d0 = 1/10: best affordable deposit 1/10 (count 10), net service -1/60 = -0.01667, attained and still negative: not serving (net service 0) is better.
+ the instance above with d0 = 1/100: best affordable deposit 1/100 (count 100), net service -1/5100 = -0.00020, attained and still negative: not serving (net service 0) is better.
+
+== 2. Proposition 10.1: the largest cap
+ two parties, D = (1, 1), m = 1, c = 1, u = 0, a_t = 5: C(min(D, theta)) = min(1, theta) <= 5 for every theta, so "the largest theta with C(min(D, theta)) <= a_t" does not exist; every theta >= 1 gives the allocation (1, 1). The largest theta in [0, max_p D_p] = [0, 1] is 1.
+ 800 random rounds: the largest theta in [0, max D] exists in every one; when all demand fits (592 rounds) it is max D, everyone is served in full and no largest unrestricted theta exists; otherwise (208) it is below max D and uses the whole allotment. With phi restricted to [0, max D] as well, the floor F is defined for every allocation, and no feasible allocation tried had a higher floor than the cap's.
+
+== 3. Proposition 10.10(c): coverage exactly at the floor of the checks
+ m gamma = 1, U = U° = 0, s = 1/10, rho_A = 1/2, lambda_V = 1/10: R_V = 1/10 = m gamma s + U, so the earlier text sends the case to "otherwise", with iota_V = 1/10 = s; but A_k - R_V = (9/10)(1/2)^k > 0 for every k (checked to k = 399): no number of authorizers matches the coverage.
+ 1,500 random cases (a quarter with R_V exactly at m gamma s + U): when lambda_V (m gamma + U°) <= m gamma s + U no number of authorizers matches (1139 cases, k up to 299); otherwise the least number that matches is Proposition 7.1's at the target iota_V > s (361 cases).
+ Section 10's round, u° = u: at lambda_V = lambda*(s) = 169/6109 exactly, refusing behind the coverage has hazard 1.690e-04 = m gamma s + U, below m gamma iota_k + U for every k: the coverage beats every number of authorizers at or below lambda*(s), not only below it.
+
+== 4. Proposition 10.10(d): no crossing, a win at every share, plateaus
+ Section 10's round, k0 = 2, u° = u, one common share lambda in [0, 1] (2,001 grid points): the least hazard H*(lambda) never falls, and it is flat, equal to A_2 = 3.0987e-04, on [0.0507, 1] (a plateau).
+   against a third authorizer, c = A_3 (1.9069e-04): coverage beats it exactly below a threshold in (0.0310, 0.0315]; no ties on the grid.
+   against the design it started from, c = A_2 (3.0987e-04): coverage beats it exactly below a threshold in (0.0505, 0.0510]; ties with it on [0.0510, 1.0000].
+   against one authorizer, c = A_1 (1.0838e-03): coverage beats it at every share in [0, 1]; no ties on the grid.
+   against a rival with hazard 0 (0.0000e+00): coverage never beats it (no crossing); ties with it on [0.0000, 0.0000].
+   exact thresholds: against a third authorizer 0.0312 (the earlier text's 0.0312); against the design it started from 0.0507 (the earlier text's 0.0507), above which the two tie.
+   lowering lambda_A alone (lambda_H = 1, u° = u): H* at lambda_A = 0 is 1.0900e-04; against a rival at or below that level there is no crossing: coverage never beats it, at any share.
+ 500 random nondecreasing continuous piecewise-linear least hazards on [0, 1] with flat pieces, against a random rival: the shares that beat it are empty, all of [0, 1] or [0, t); the shares at least as safe form a closed initial segment, and between the two ends the designs tie.
+
+ALL PASS: 20268 exact checks.

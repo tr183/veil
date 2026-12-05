@@ -1,0 +1,14 @@
+upgrade: allowance 1/10 ; first-round hazard 1/25 passes the round's own check: True
+  reach 3/25 fits: False ; left after its first round 3/50 ; still owed 2/25 ; viable after the first round: False
+rising bound: reserved 9.00e-05, carried 1.35e-04, carried/reserved = 3/2
+quorums: N 100 Q 67 coalition 32 ; harmful level min(2Q-N, N-Q+1) = 34
+  live after losing 1 more seat: True ; after 2: False
+  some quorum among 100 tolerates 32 captured and 2 lost: False ; seats needed: 101
+  seats needed for 32 captured and 15 lost: 127
+  one state's 31 seats cut off: live with no coalition: True ; with the coalition of 32 withholding as well: False
+fallback: capacity 10 ; each fits alone: True ; as copies each sees 10 ; together need 12 > capacity: True
+  reservation 1 of 6: admitted; free after 4
+  reservation 2 of 6: refused at admission; free after 4
+participation: other adopts=0: adopting changes my payoff by -1
+participation: other adopts=1: adopting changes my payoff by -1
+  both adopt 1 each; neither 0 each

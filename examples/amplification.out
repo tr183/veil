@@ -1,0 +1,16 @@
+1. trace domination: 83580 events on random laws, 0 violations of P'(H) <= min(1, K P0(H))
+2. per-step cap 1.01 over 100 steps: K = 2.705
+2. per-step cap 1.01 over 1000 steps: K = 2.096e+04
+2. per-step cap 2.0 over 10 steps: K = 1024
+2. per-step cap 10.0 over 2 steps: K = 100
+2. per-step cap 10.0 over 3 steps: K = 1000
+3. KL budget 0.01 nat, P0(H) = 1e-07: P'(H) can reach 0.001192 (1.19e+04 times P0(H))
+3. KL budget 0.1 nat, P0(H) = 1e-07: P'(H) can reach 0.00955 (9.55e+04 times P0(H))
+3. KL budget 1.0 nat, P0(H) = 1e-07: P'(H) can reach 0.07922 (7.92e+05 times P0(H))
+4. best-of-n: largest P_best(a) / (n P0(a)) over 300 random laws, n = 2..4: 0.9914 (<= 1)
+5. ten changed configurations, restart at u0: their bound 1e-05, common cap 0.290, total work 29.04
+5. ten changed configurations, K = 100: their bound 1e-05, common cap 0.290, total work 29.04
+5. ten changed configurations, K = 10: their bound 1e-06, common cap 0.409, total work 40.93
+5. ten changed configurations, K = 1: their bound 1e-07, common cap 0.427, total work 42.68
+6. change confined to a class reached by a share 1/20 of the units: bound 5.95e-07 per unit against u0 = 1e-05
+6. change confined to a class reached by a share 1/5 of the units: bound 2.08e-06 per unit against u0 = 1e-05

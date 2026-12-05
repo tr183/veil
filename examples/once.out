@@ -1,0 +1,44 @@
+1. The paper's bound with no event (Section 7, "What can be certified")
+   x = 0.01, d = 1/6000: n0 = 866; ln(1/d)/x = 870.0; exact bound after n0, 1 - d^(1/n0) = 0.00999534 <= ln(1/d)/n0 = 0.0100456
+   x = 1e-06, d = 1/6000: n0 = 8,699,511; ln(1/d)/x = 8,699,514.7; exact bound after n0, 1 - d^(1/n0) = 1e-06 <= ln(1/d)/n0 = 1e-06
+   with no event, the anytime-valid test (Ville on (1-x)^(-n)) certifies at the same n0.
+
+2. Trials needed when the truth is below the target (level, power 0.9)
+   joint pass / blind round s (Sec 7, 10): target 0.01, n0 (truth 0) = 866; truth 0.5x: KL bound 4,851 (exact 4,851.41), CP 7,435; truth 0.9x: KL bound 143,598 (exact 143,598.59), CP 226,449
+   escape target of Sec 7 example, k = 3: target 0.015, n0 (truth 0) = 576; truth 0.5x: KL bound 3,220 (exact 3,220.98), CP 4,945; truth 0.9x: KL bound 95,265 (exact 95,265.45), CP 150,042
+   plant pass pi_1 (Sec 7 example): target 0.094, n0 (truth 0) = 89; truth 0.5x: KL bound 480 (exact 480.42), CP 750; truth 0.9x: KL bound 14,024 (exact 14,024.57), CP 22,162
+   honest refusal f_A (Sec 7 example): target 0.0694, n0 (truth 0) = 121; truth 0.5x: KL bound 664 (exact 664.89), CP 1,024; truth 0.9x: KL bound 19,492 (exact 19,492.41), CP 30,613
+   judge error q_J (Sec 7): target 0.25, n0 (truth 0) = 31; truth 0.5x: KL bound 155 (exact 155.57), CP 243; truth 0.9x: KL bound 4,398 (exact 4,398.89), CP 7,008
+   judges wrong together s_J (Sec 7): target 1e-06, n0 (truth 0) = 8,699,511; truth 0.5x: KL bound 48,912,640 (exact 48,912,640.67); truth 0.9x: KL bound 1,449,992,789 (exact 1,449,992,789.72)
+   escape 0.013616 (Sec 7 truth) against target 0.015: KL bound 112,208 (exact 112,208.34), CP 177,061
+
+3. Classes and windows
+   1 classes: level 1/6,000 per bound; n0 for 1/100 per class = 866; all classes 866
+   10 classes: level 1/60,000 per bound; n0 for 1/100 per class = 1,095; all classes 10,950
+   100 classes: level 1/600,000 per bound; n0 for 1/100 per class = 1,324; all classes 132,400
+   window of 100 rounds (Sec 11, drift): joint plants per round to certify 1/100 = 8.66
+   window of 1000 rounds (Sec 11, drift): joint plants per round to certify 1/100 = 0.87
+
+4. Records: exposure needed to certify a party's own hazard u_p with no event (Sec 10 step 1)
+   u = 1e-07, first party, d = delta/4: 82,940,493 units of exposure; the example's record over T = 100 rounds at the cap 0.2904 is 29.04 units, 2,855,669 times short
+   u = 1e-07, 100th party, d = delta/20200: 168,211,924 units of exposure; the example's record over T = 100 rounds at the cap 0.2904 is 29.04 units, 5,791,593 times short
+   best bound a record of 29.04 units can certify (first party): 0.2484 per unit
+   u = 1e-05, first party, d = delta/4: 829,401 units of exposure; the example's record over T = 100 rounds at the cap 0.2904 is 29.04 units, 28,557 times short
+   u = 1e-05, 100th party, d = delta/20200: 1,682,111 units of exposure; the example's record over T = 100 rounds at the cap 0.2904 is 29.04 units, 57,916 times short
+   best bound a record of 29.04 units can certify (first party): 0.2484 per unit
+
+5. Direct certification of a once-only harm (the single-shot proposition)
+   2000 random valid procedures, x = 1/1000: largest excess of the bound over the computed chance = 3.6e-13 (held, to rounding)
+   potency gamma = 1/1000: n0 = 8,696 harm-free units; harm during it at truth 1x: 0.9998; harm during it at truth 0.1x: 0.5809; harm during it at truth 0.01x: 0.0833; harm during it at truth 0.001x: 0.0087
+   outside hazard h = 5e-6: n0 = 1,739,899 harm-free units; harm during it at truth 1x: 0.9998; harm during it at truth 0.1x: 0.5810; harm during it at truth 0.01x: 0.0833; harm during it at truth 0.001x: 0.0087
+   record u = 1e-7: n0 = 86,995,144 harm-free units; harm during it at truth 1x: 0.9998; harm during it at truth 0.1x: 0.5810; harm during it at truth 0.01x: 0.0833; harm during it at truth 0.001x: 0.0087
+   certified level / true rate, for any direct procedure whose run risks at most eps = 1/100 (b = 1): at least about 866 (exact factor 1 - (1-p)^K with K = ln(1/d)/-ln(1-eps) = 865.6)
+   with power b = 0.5: K = 796.6
+
+6. Proxies: a proxy event at r times the harm's rate cuts the trials by the factor r, if r is known
+   ratio 10: n0 for u = 1e-7 via the proxy = 8,294,046 units (direct 82,940,493)
+   ratio 1000: n0 for u = 1e-7 via the proxy = 82,937 units (direct 82,940,493)
+
+7. Cross-check against Kalra and Paddock (2016), Table 1, column (A): 1.09 fatalities per 100 million miles
+   row (1), no failure, 95%: n0 = 274,837,822 miles (table: 275 million)
+   row (3), 95% and power 0.8, truth 20% better: exact one-sided CP 13,430,014,586 miles, KL lower bound 8,140,642,025 (table, normal approximation: 11 billion)

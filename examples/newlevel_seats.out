@@ -1,0 +1,18 @@
+sigma = 0    k = 10: flaw passes with chance 0.1074
+sigma = 0    k = 20: flaw passes with chance 0.0115
+sigma = 1/10 k = 10: flaw passes with chance 0.1374
+sigma = 1/10 k = 20: flaw passes with chance 0.0189
+sigma = 1/5  k = 10: flaw passes with chance 0.1749
+sigma = 1/5  k = 20: flaw passes with chance 0.0306
+sigma = 1/2  k = 10: flaw passes with chance 0.3487
+sigma = 1/2  k = 20: flaw passes with chance 0.1216
+
+seats needed to bring the pass to 0.0115 (twenty seats' value at sigma = 0): 26 at sigma = 1/5
+seats needed to bring the pass to 0.0115 (twenty seats' value at sigma = 0): 43 at sigma = 1/2
+
+without replacement,  0 of 95 seats new-level, k = 10: 0.1074
+without replacement,  0 of 95 seats new-level, k = 20: 0.0115
+without replacement, 19 of 95 seats new-level, k = 10: 0.1741
+without replacement, 19 of 95 seats new-level, k = 20: 0.0300
+without replacement, 48 of 95 seats new-level, k = 10: 0.3507
+without replacement, 48 of 95 seats new-level, k = 20: 0.1214

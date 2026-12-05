@@ -1,0 +1,7 @@
+N | separate | only if none fails (fund, mean paid) | best rule on the count (fund, mean paid)
+ 1 |     12.5 |     12.5,   12.2 |     12.5,   12.2
+10 |    125.0 |     21.3,   17.4 |     21.3,   17.4
+20 |    250.0 |     36.6,   24.5 |     36.5,   32.4
+40 |    500.0 |     92.8,   41.4 |     54.8,   49.1
+80 |   1000.0 |    403.2,   80.1 |     90.3,   83.1
+N = 80, shared blind round s = 5%: best rule fund 95.1 (= 90.3/(1 - 0.05) = 95.1)

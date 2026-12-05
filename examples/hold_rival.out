@@ -1,0 +1,64 @@
+== 1. Budget and certified escape (any law of states with P(theta > th0) <= s)
+   policy                          extra seat reviews/request   escape bound   common cap (Section 10)
+   plain(2)                                0.000                0.033479       0.2904
+   plain(3)                                1.000                0.013616       0.4720
+   mixed(2, x = 0.54)                      0.540                0.022753       0.3666
+   hold(2; kP = 2, P = 3)                  0.540                0.024808       0.3490
+   hold(2; kP = 1, P = 5)  [best within 1]  0.450                0.023716       0.3581
+
+   plain(3)                                0.000                0.013616       0.4720
+   plain(4)                                1.000                0.010557       0.5222
+   mixed(3, x = 0.54)                      0.540                0.011964       0.4978
+   hold(3; kP = 2, P = 3)                  0.540                0.004387       0.6651
+   hold(3; kP = 1, P = 8)  [best within 1]  0.720                0.003652       0.6875
+
+== 2. Service, at k = 3 (per draw; f = 1/100; requests of a halted batch are not refused)
+   honest seats only:
+     policy            refused   halted   delivered in its round with j draws: j=1     j=2     j=3    seat reviews per delivered request (j=1, re-drawn next round)
+     plain(3)          0.0297    0.0000                                        0.9703  0.9703  0.9703    3.092
+     plain(4)          0.0394    0.0000                                        0.9606  0.9606  0.9606    4.164
+     mixed(3, 0.54)    0.0349    0.0000                                        0.9651  0.9651  0.9651    3.668
+     hold(3; 2, 3)     0.0297    0.0263                                        0.9448  0.9696  0.9703    3.747
+     hold(3; 3, 3)     0.0297    0.0025                                        0.9679  0.9703  0.9703    3.936
+     hold(3; 2, 5)     0.0297    0.0434                                        0.9282  0.9685  0.9702    4.202
+
+   adversarial seats refuse honest requests and pass plants:
+     policy            refused   halted   delivered in its round with j draws: j=1     j=2     j=3    seat reviews per delivered request (j=1, re-drawn next round)
+     plain(3)          0.1941    0.0000                                        0.8059  0.8059  0.8059    3.722
+     plain(4)          0.2500    0.0000                                        0.7500  0.7500  0.7500    5.333
+     mixed(3, 0.54)    0.2243    0.0000                                        0.7757  0.7757  0.7757    4.564
+     hold(3; 2, 3)     0.1941    0.0695                                        0.7499  0.8020  0.8056    4.720
+     hold(3; 3, 3)     0.1941    0.0109                                        0.7971  0.8058  0.8059    4.780
+     hold(3; 2, 5)     0.1941    0.1131                                        0.7148  0.7956  0.8047    5.456
+
+   In a blind round (chance at most s = 0.01) a batch of hold(3; 2, 3) halts with chance at least 0.9984:
+   the round's work waits for the next round or goes to the fallback. Expected share of a round's honest work
+   delivered in its round, hold(3; 2, 3), j = 1, honest seats only: 0.9354  (plain(4): 0.9606, plain(3): 0.9703)
+   delivered in its round, hold(3; 2, 3), j = 1, adversarial seats: 0.7424  (plain(4): 0.7500, plain(3): 0.8059)
+
+== 3. Retries. A request of a halted batch drawn again within the same state of the common cause, up to j draws
+   takes effect with chance pass^k (1 - halt^j) in that state: G_P becomes G^(j) = max_theta of that, at most j G_P and
+   at most 1; as j grows it tends to 1 (theta = 1) and the bound returns to s + (1 - s) rho^k, the bound with no hold.
+   hold(3; kP = 2, P = 3):   plain(3) = 0.013616, plain(4) = 0.010557
+     j =   1: G^(j) = 0.0771 (j G_P = 0.0771); in a fully blind round 0.0016; escape bound 0.004387; floor q = 4.62e-06, 1% after 2,174 rounds
+     j =   2: G^(j) = 0.1311 (j G_P = 0.1542); in a fully blind round 0.0032; escape bound 0.004927; floor q = 7.87e-06, 1% after 1,278 rounds
+     j =   3: G^(j) = 0.1728 (j G_P = 0.2312); in a fully blind round 0.0047; escape bound 0.005343; floor q = 1.04e-05, 1% after 970 rounds
+     j =   9: G^(j) = 0.3176 (j G_P = 0.6937); in a fully blind round 0.0141; escape bound 0.006791; floor q = 1.91e-05, 1% after 528 rounds
+     j = 100: G^(j) = 0.6743 (j G_P = 1.0000); in a fully blind round 0.1460; escape bound 0.010358; floor q = 4.05e-05, 1% after 249 rounds
+     the hold's bound stays below plain(4) (0.010557) for j up to 116
+     the hold's bound stays below mixed(3, 0.54) (0.011964) for j up to 400
+   hold(2; kP = 2, P = 3):   plain(2) = 0.033479, plain(3) = 0.013616
+     j =   1: G^(j) = 0.1329 (j G_P = 0.1329); in a fully blind round 0.0016; escape bound 0.024808; floor q = 7.98e-06, 1% after 1,261 rounds
+     j =   2: G^(j) = 0.2108 (j G_P = 0.2658); in a fully blind round 0.0032; escape bound 0.025586; floor q = 1.26e-05, 1% after 795 rounds
+     j =   3: G^(j) = 0.2654 (j G_P = 0.3988); in a fully blind round 0.0047; escape bound 0.026132; floor q = 1.59e-05, 1% after 632 rounds
+     j =   9: G^(j) = 0.4313 (j G_P = 1.0000); in a fully blind round 0.0141; escape bound 0.027792; floor q = 2.59e-05, 1% after 389 rounds
+     j = 100: G^(j) = 0.7550 (j G_P = 1.0000); in a fully blind round 0.1460; escape bound 0.031029; floor q = 4.53e-05, 1% after 222 rounds
+     the hold's bound stays below plain(3) (0.013616) for j up to 0
+     the hold's bound stays below mixed(2, 0.54) (0.022753) for j up to 0
+   Re-drawn in a later round, where the premise on the next round's state holds again given every history, and
+   counted in its party's exposure there, each draw meets the bound of j = 1.
+
+== 4. Fallback. If a halted batch is served on a fallback that delivers the share phi of its work's value, the
+   hold delivers (1 - refused) ((1 - halt) + halt phi) within the round. Least phi to match plain(4):
+   honest seats only: halt 0.0263, phi >= 0.619
+   adversarial seats: halt 0.0695, phi >= 0.001

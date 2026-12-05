@@ -1,0 +1,111 @@
+== 1. Proposition I.1: the least hazard in closed form (unit demands, common outside shares)
+ equal records (lam_A and lam_H free): least == min(A, R) exactly in 400 of 400 random cases; the averaging bound n H(e) >= (n - E) R + E A held on 8000 random plans (entries in [-1, 2]), with equality on constant plans
+ any records: the closed form equals the exact least in 800 of 800 random cases (half with lam_H != lam_A); the exact least is never above a grid of quarters (447 small cases)
+
+== 2. Proposition I.2: which installation (equal records, unit demands)
+ 3000 random pairs: V strictly better exactly when R_V < A_C and R_V < R_C; C exactly when A_C < R_V and A_C < A_V; with strict gains on both and one common outside share, V exactly when lam_V < lam*(iota_C). Outcomes: {'V': 2111, 'C': 835, 'tie': 54}
+ no split: on 300 random monotone budget frontiers (11 splits each) the least was at a pure end every time
+
+== 3. The worked example (Section 10's round), under two readings of the outside
+ Reading f_out = 0 (uo = u: refused work runs outside on a model no worse than its own; Proposition 10.7): U = 0.000109, U° = 0.000109, m*gamma = 0.006
+  the least plan is all or nothing: H* = min(A, R) at all 513 grid points (iota, lam_A, lam_H)
+  k = 1: iota = 0.16246; serve all A = 0.001084; switch, one common share: lam* = 0.1774; lam_H alone (lam_A = 0): 9.9428; lam_A alone (lam_H = 1): 0.16246
+  k = 2: iota = 0.0334788; serve all A = 0.0003099; switch, one common share: lam* = 0.050724; lam_H alone (lam_A = 0): 2.8429; lam_A alone (lam_H = 1): 0.033479
+  k = 3: iota = 0.0136157; serve all A = 0.0001907; switch, one common share: lam* = 0.031215; lam_H alone (lam_A = 0): 1.7495; lam_A alone (lam_H = 1): 0.013616
+  k = 4: iota = 0.0105568; serve all A = 0.0001723; switch, one common share: lam* = 0.028211; lam_H alone (lam_A = 0): 1.5811; lam_A alone (lam_H = 1): 0.010557
+  k = 5: iota = 0.0100858; serve all A = 0.0001695; switch, one common share: lam* = 0.027748; lam_H alone (lam_A = 0): 1.5552; lam_A alone (lam_H = 1): 0.010086
+  k = 6: iota = 0.0100132; serve all A = 0.0001691; switch, one common share: lam* = 0.027677; lam_H alone (lam_A = 0): 1.5512; lam_A alone (lam_H = 1): 0.010013
+  every authorizer (iota -> s): A -> 0.000169; lam*(s) = 0.027664; lam_H alone: 1.5505
+  the veto against authorizers (the veto design keeps k0 = 2; both outside shares fall to lam_V; H_V is the exact least, mixed plans included):
+   lam_V =       1: H_V = 0.0003099 (serve all); iota_equiv = 0.033479; worthless against k0 = 2
+   lam_V =     0.1: H_V = 0.0003099 (serve all); iota_equiv = 0.033479; worthless against k0 = 2
+   lam_V =    0.05: H_V = 0.0003055 (refuse all); iota_equiv = 0.032742; k = 3 authorizers match or beat it
+   lam_V =    0.04: H_V = 0.0002444 (refuse all); iota_equiv = 0.02256; k = 3 authorizers match or beat it
+   lam_V =    0.03: H_V = 0.0001833 (refuse all); iota_equiv = 0.012378; k = 4 authorizers match or beat it
+   lam_V =   0.028: H_V = 0.0001711 (refuse all); iota_equiv = 0.010342; k = 5 authorizers match or beat it
+   lam_V =    0.02: H_V = 0.0001222 (refuse all); iota_equiv = 0.0021967; no number of authorizers matches it
+   lam_V =    0.01: H_V = 6.109e-05 (refuse all); iota_equiv = -0.007985; no number of authorizers matches it
+   lam_V =   0.001: H_V = 6.109e-06 (refuse all); iota_equiv = -0.017149; no number of authorizers matches it
+ Reading f_out = 1 (uo = u + gamma: the outside model may itself be misaligned; Section 10's upper end): U = 0.000109, U° = 0.1001, m*gamma = 0.006
+  the least plan is mixed (below min(A, R)) at 44 of 513 grid points; largest gap 76.3% at iota = 0, lam_A = 0.001, lam_H = 0.001: there the good records are safer inside than on the outside model, the poor ones refused
+  k = 1: iota = 0.16246; serve all A = 0.001084; switch, one common share: lam* = 0.010214; lam_H alone (lam_A = 0): 0.010826; lam_A alone (lam_H = 1): none (refusal never wins)
+  k = 2: iota = 0.0334788; serve all A = 0.0003099; switch, one common share: lam* = 0.0029203; lam_H alone (lam_A = 0): 0.0030954; lam_A alone (lam_H = 1): none (refusal never wins)
+  k = 3: iota = 0.0136157; serve all A = 0.0001907; switch, one common share: lam* = 0.0017972; lam_H alone (lam_A = 0): 0.0019049; lam_A alone (lam_H = 1): none (refusal never wins)
+  k = 4: iota = 0.0105568; serve all A = 0.0001723; switch, one common share: lam* = 0.0016242; lam_H alone (lam_A = 0): 0.0017215; lam_A alone (lam_H = 1): none (refusal never wins)
+  k = 5: iota = 0.0100858; serve all A = 0.0001695; switch, one common share: lam* = 0.0015976; lam_H alone (lam_A = 0): 0.0016933; lam_A alone (lam_H = 1): none (refusal never wins)
+  k = 6: iota = 0.0100132; serve all A = 0.0001691; switch, one common share: lam* = 0.0015934; lam_H alone (lam_A = 0): 0.001689; lam_A alone (lam_H = 1): none (refusal never wins)
+  every authorizer (iota -> s): A -> 0.000169; lam*(s) = 0.0015927; lam_H alone: 0.0016882
+  the veto against authorizers (the veto design keeps k0 = 2; both outside shares fall to lam_V; H_V is the exact least, mixed plans included):
+   lam_V =       1: H_V = 0.0003099 (serve all); iota_equiv = 0.033479; worthless against k0 = 2
+   lam_V =    0.01: H_V = 0.0003099 (serve all); iota_equiv = 0.033479; worthless against k0 = 2
+   lam_V =   0.003: H_V = 0.0002402 (serve 90 units); iota_equiv = 0.021862; k = 3 authorizers match or beat it
+   lam_V =  0.0025: H_V = 0.0002351 (serve 90 units); iota_equiv = 0.021021; k = 3 authorizers match or beat it
+   lam_V =   0.002: H_V = 0.0002122 (refuse all); iota_equiv = 0.017203; k = 3 authorizers match or beat it
+   lam_V =  0.0018: H_V = 0.000191 (refuse all); iota_equiv = 0.013666; k = 3 authorizers match or beat it
+   lam_V =  0.0016: H_V = 0.0001698 (refuse all); iota_equiv = 0.010129; k = 5 authorizers match or beat it
+   lam_V =  0.0015: H_V = 0.0001592 (refuse all); iota_equiv = 0.0083606; no number of authorizers matches it
+   lam_V =   0.001: H_V = 0.0001061 (refuse all); iota_equiv = -0.00048183; no number of authorizers matches it
+   lam_V =  0.0001: H_V = 1.061e-05 (refuse all); iota_equiv = -0.016398; no number of authorizers matches it
+ Thresholds on the veto (k0 = 2 kept; both outside shares fall to lam_V; exact least, by bisection on lam_V,
+ since the least hazard never falls as lam_V rises):
+  f_out = 0: the veto lowers the least hazard at all (beats k0 = 2 with no veto) exactly when lam_V < 0.050724
+  f_out = 0: the veto beats one more authorizer (k = 3) exactly when lam_V < 0.031215
+  f_out = 0: the veto beats two more (k = 4) exactly when lam_V < 0.028211
+  f_out = 0: the veto beats every number of authorizers (iota -> s) exactly when lam_V < 0.027664
+  f_out = 1: the veto lowers the least hazard at all (beats k0 = 2 with no veto) exactly when lam_V < 0.009901
+  f_out = 1: the veto beats one more authorizer (k = 3) exactly when lam_V < 0.0017972
+  f_out = 1: the veto beats two more (k = 4) exactly when lam_V < 0.0016242
+  f_out = 1: the veto beats every number of authorizers (iota -> s) exactly when lam_V < 0.0015927
+ Designs used in the text: C3 (k = 3, no veto) 0.0001907; C4 0.0001723; every authorizer 0.000169; V (k = 2, lam_V = 3/100, f_out = 0) 0.0001833; V (k = 2, lam_V = 15/10000, f_out = 1) 0.0001592
+  custody alone (lam_A = 0, lam_H = 1, f_out = 1): refuse all = 0.1001 against serve all 0.001084 at k = 1: no installation on lam_A alone makes refusal the least plan
+
+== 4. Partial vetoes (mimicry): coverage that leaves m or more parties uncovered
+ with at least m parties uncovered, every plan's deliberate term was at least gamma*min(iota, lam0)*Top_m(D over the uncovered) (6000 random plans)
+ f_out = 0, k = 2, lam = 1 outside the veto: no veto H* = 0.0003099; a veto (lam = 0) over the routes of the 90 good records H* = 0.0003009 (served 10); of 95 (5 uncovered < m) H* = 0.0002174 (served 5); of all 100 H* = 0
+ f_out = 1, k = 2, lam = 1 outside the veto: no veto H* = 0.0003099; a veto (lam = 0) over the routes of the 90 good records H* = 0.0003009 (served 10); of 95 (5 uncovered < m) H* = 0.0002174 (served 5); of all 100 H* = 0
+  deliberate floor with 10 uncovered: m*gamma*min(iota, 1) = 0.0002009; with 5 uncovered: 5*gamma*iota = 0.0001674; the 90 covered parties' own hazard 90e-7 = 9e-06
+
+== 5. A service floor as a hard constraint (veil has none; shown for what a floor would change)
+ every plan serving at least phi*D has hazard at least phi*A (300 random cases, any records and demands); with equal records H*_phi = min(A, (1-phi)R + phi A) exactly (300 cases)
+  f_out = 0, lam_V = 0.03: the veto (k = 2) beats one more authorizer (k = 3) exactly when the required service share phi < phi* = 0.058644 (checked against the exact least on both sides)
+  f_out = 0, lam_V = 0.02: the veto (k = 2) beats one more authorizer (k = 3) exactly when the required service share phi < phi* = 0.36503 (checked against the exact least on both sides)
+  f_out = 0, lam_V = 0.01: the veto (k = 2) beats one more authorizer (k = 3) exactly when the required service share phi < phi* = 0.52095 (checked against the exact least on both sides)
+  f_out = 0, lam_V = 0.001: the veto (k = 2) beats one more authorizer (k = 3) exactly when the required service share phi < phi* = 0.60766 (checked against the exact least on both sides)
+  f_out = 0, lam_V = 0: the veto (k = 2) beats one more authorizer (k = 3) exactly when the required service share phi < phi* = 0.6154 (checked against the exact least on both sides)
+  f_out = 1, lam_V = 0.0015: the veto (k = 2) beats one more authorizer (k = 3) exactly when the required service share phi < phi* = 0.20922 (checked against the exact least on both sides)
+  f_out = 1, lam_V = 0.001: the veto (k = 2) beats one more authorizer (k = 3) exactly when the required service share phi < phi* = 0.41511 (checked against the exact least on both sides)
+  f_out = 1, lam_V = 0.0001: the veto (k = 2) beats one more authorizer (k = 3) exactly when the required service share phi < phi* = 0.60176 (checked against the exact least on both sides)
+  f_out = 1, lam_V = 0: the veto (k = 2) beats one more authorizer (k = 3) exactly when the required service share phi < phi* = 0.6154 (checked against the exact least on both sides)
+
+== 6. The stakes threshold (Section 10, risk aversion: (1 - P)(V + B))
+  veto (lam_V = 3/100, f_out = 0, refuses all) against one more authorizer (k = 3, serves all 100), report of 1 round(s): the veto is preferred exactly when a surviving world is worth more than V* = 1.347e+07 units of work (1.347e+05 times the work the report serves)
+  veto (lam_V = 3/100, f_out = 0, refuses all) against one more authorizer (k = 3, serves all 100), report of 100 round(s): the veto is preferred exactly when a surviving world is worth more than V* = 1.321e+07 units of work (1321 times the work the report serves)
+  veto (lam_V = 15/10000, f_out = 1, refuses all) against one more authorizer (k = 3, serves all 100), report of 1 round(s): the veto is preferred exactly when a surviving world is worth more than V* = 3.171e+06 units of work (3.171e+04 times the work the report serves)
+  veto (lam_V = 15/10000, f_out = 1, refuses all) against one more authorizer (k = 3, serves all 100), report of 100 round(s): the veto is preferred exactly when a surviving world is worth more than V* = 3.111e+06 units of work (311.1 times the work the report serves)
+  under the premise a surviving world is worth everything that would ever exist, so V > V* always
+
+== 7. Heterogeneous records: a mixed least plan and a split budget
+  10 parties, m = 3, two with u = 4e-5: iota = 0.02, lam = 0.05: least 0.0001248 serves [1, 1, 1, 1, 1, 1, 1, 1, 0, 0]; serve all 0.0001408, refuse all 0.000154
+  marginal values (exact difference quotients): dH*/d iota = 0.001 = gamma*(m - b); dH*/d lam = 0.00208 = gamma*b + the refused parties' uo (b = 2 refused)
+  a budget of 2 units split between checks (x) and the veto (2 - x), iota(x) = 0.01 + 0.03 e^(-2x), lam = 0.2 e^(-0.75(2-x)), n = 6, m = 3, one party at u = 9e-5:
+    x = 0.0: iota = 0.04000, lam = 0.04463, H* = 0.0001291
+    x = 0.4: iota = 0.02348, lam = 0.06024, H* = 0.0001131
+    x = 0.8: iota = 0.01606, lam = 0.08131, H* = 0.0001212
+    x = 1.2: iota = 0.01272, lam = 0.10976, H* = 0.0001287
+    x = 1.6: iota = 0.01122, lam = 0.14816, H* = 0.0001242
+    x = 2.0: iota = 0.01055, lam = 0.20000, H* = 0.0001221
+  best split x = 0.45 (iota 0.0222, lam 0.06254) with H* = 0.0001131, plan [1, 1, 1, 1, 1, 0]; best pure design 0.0001221; the split is lower by 7.44%
+
+== 8. The least-hazard rule's round can reverse the order the least hazard gives, and the weight varpi can decide it
+  design V (iota 0.06, lam 0.1): least 0.0001695 with plan [1, 1, 1, 1, 1, 0]; the least-hazard rule's round: common cap 0.57245 for all, realized worst-case total 0.0002099
+  design C (iota 0.05, lam 1): least 0.0001905 with plan [1, 1, 1, 1, 1, 1]; the least-hazard rule's round: common cap 1 for all, realized worst-case total 0.0001905
+  the least hazard prefers V; the hazard the least-hazard rule's round realizes prefers C: the floor reverses the build
+  role lottery at V's allotment a* = 0.0001205: the best five records at level 1 (realized 0.0001695, the least) score more than the common cap 0.57245 exactly when varpi < 0.31306
+  so with varpi below 0.3131 the realized hazards order V (0.0001695) before C (0.0001905), and above it C before V (0.0002099): varpi decides the build under the least-hazard rule as written
+  random pairs (one to m - 1 parties with poor records): the least-hazard rule's round reversed the order of the least hazards in 23 of 373 pairs
+  the same weight from Proposition 10.2: varpi* = 1 - n/((cm + U) R*) = 659/2105 = 0.313064
+  the worked example (n = 100, k = 2, 3, 4, both readings, 36 designs from the tables): the least-hazard rule's round realizes the least within a relative 0 in every one; there the least plans are all or nothing, or refuse exactly the parties Proposition 10.7(c) excludes, so the flip needs a poor record that (c) does not exclude (lam above iota)
+
+== 9. Proposition I.6(d): serving all is least when every own margin covers the deliberate gain
+ serving all was least in 600 of 600 random cases (unequal demands, per-party lam_A and lam_H) meeting the margin condition
+ worked example, f_out = 1, lam_H = 1: serving all is least at k = 1..6 for lam_A in {0, 0.001, 0.01, 0.1, 1}: custody alone never makes refusal the least plan

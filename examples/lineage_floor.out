@@ -1,0 +1,10 @@
+no lineage term: phi = 3/5000000 = 6.000e-07; full service lasts 150.0 rounds
+m_L = 1 of n_L =    2: phi = 5.300e-06 (8.83 times); full service lasts 17.0 rounds
+m_L = 1 of n_L =    5: phi = 2.480e-06 (4.13 times); full service lasts 36.3 rounds
+m_L = 1 of n_L =   20: phi = 1.070e-06 (1.78 times); full service lasts 84.1 rounds
+m_L = 1 of n_L =  100: phi = 6.940e-07 (1.16 times); full service lasts 129.7 rounds
+m_L = 1 of n_L = 1000: phi = 6.094e-07 (1.02 times); full service lasts 147.7 rounds
+
+n_L = 5 + t/10: sum over      100 rounds of m_L/n_L(t) = 11.053
+n_L = 5 + t/10: sum over    10000 rounds of m_L/n_L(t) = 53.133
+n_L = 5 + t/10: sum over  1000000 rounds of m_L/n_L(t) = 99.136

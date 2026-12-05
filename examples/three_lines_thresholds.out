@@ -1,0 +1,41 @@
+== 1. Proposition 10.15(c) as stated: a marginal batch chance
+ m* = 2: one cause drawn once with chance 1/10 makes a batch of m* in every round. In every round B_t in {0, m*} and Pr(B_t = m*) = b_t/m* = 1/10, so b_t = 1/5 and sum_t b_t = 1/5 T diverges; Pr(capture within T) = 1/10 for every T >= 1, not 1.
+    for comparison, independent rounds at the same marginal chance: Pr(capture within 10) = 0.651322
+    for comparison, independent rounds at the same marginal chance: Pr(capture within 100) = 0.999973
+ m* = 7: one cause drawn once with chance 1/10 makes a batch of m* in every round. In every round B_t in {0, m*} and Pr(B_t = m*) = b_t/m* = 1/10, so b_t = 7/10 and sum_t b_t = 7/10 T diverges; Pr(capture within T) = 1/10 for every T >= 1, not 1.
+    for comparison, independent rounds at the same marginal chance: Pr(capture within 10) = 0.651322
+    for comparison, independent rounds at the same marginal chance: Pr(capture within 100) = 0.999973
+ the claim "a capture happens in round t with chance b_t/m* whatever the state" fails for this law: given no capture in round 0, the chance in round 1 is 0.
+
+== 2. (c) repaired: a batch chance of at least beta_t given every history free of capture
+ 300 random history-dependent processes (T <= 6): Pr(no capture within T) <= prod_t (1 - beta_t) in every one, largest ratio 1.0000; equality in 50 of 50 processes whose batch chance is exactly beta_t given every history.
+ the cause drawn once has conditional batch chance 0 after a round with no batch, so its only floors are beta_0 = 1/10 and beta_t = 0 for t >= 1; the repaired bound gives Pr(no capture) <= 9/10, with equality.
+ m* = 7, b = 1/1000: a batch with chance 1.429e-04 given every history free of capture; Pr(capture within T) >= 1/2 from T = 4,852 on (exact).
+ m* = 2, b = 1/1000: a batch with chance 5.000e-04 given every history free of capture; Pr(capture within T) >= 1/2 from T = 1,386 on (exact).
+
+== 3. Proposition 10.15(e) as stated: each replacement harmful with chance eps0
+ two seats, tau = 1, exactly one of the two fresh holders harmful each round (a fair draw, independent of the past): each replacement is harmful with chance 1/2 given the past, b = tau n_L eps0 = 1 a round, constant; the number of harmful holders is 1 in every round, so Pr(capture within T) = 0 for every T at m* = 2. Part (b) does not apply: B_t = 1 is not Poisson, and the entries are not independent of the seats.
+ with independent replacements the statement still fails when m* > n_L: n_L = 6 seats never hold m* = 7 harmful units, whatever tau and eps0.
+
+== 4. (e) repaired: the finite-seat replacement kernel
+ (i) from every state k (n_L <= 6, m* <= n_L, tau and eps over grids): Pr(at least m* harmful next round) >= Pr(Bin(n_L, tau eps) >= m*) >= (tau eps)^m* > 0 in 1008 of 1008 cases; the floor is attained from k = 0.
+ the count of harmful holders is a Markov chain with the same law as the seat-level kernel (brute force over seat vectors, n_L <= 4).
+ (ii) 250 random instances (n_L <= 5, T <= 7, eps_t varying): 1 - prod_t (1 - Pr(Bin(n_L, tau eps_t) >= m*)) <= exact Pr(capture within T) <= C(n_L, m*) sum_t p_(t+1)^m* <= C(n_L, m*) sum_t eps_t^m* in every one; largest exact/upper 1.0000, largest lower/exact 1.0000.
+      sum_t p_(t+1)^m* <= sum_t eps_t^m* in 300 of 300 random sequences (T <= 30, m* <= 6), with equality at tau = 1.
+ (iii) the paper's example: n_L = 20 lineages hold seats, each replacement harmful with chance eps0 = 1/10000:
+    tau = 1/100: harmful replacements arrive at tau n_L eps0 = 2.000e-05 a round on average; one-round floor Pr(Bin(20, tau eps0) >= 2) = 1.900e-10; exact mean rounds until two harmful units hold seats at once (m* = 2), from none: 2.6548e+07  [the earlier text's figure, from part (b)'s Poisson model at the same mean: 2.5226e+07]
+    tau = 1/1000: harmful replacements arrive at tau n_L eps0 = 2.000e-06 a round on average; one-round floor Pr(Bin(20, tau eps0) >= 2) = 1.900e-12; exact mean rounds until two harmful units hold seats at once (m* = 2), from none: 2.6429e+08  [the earlier text's figure, from part (b)'s Poisson model at the same mean: 2.5113e+08]
+    tau = 1/100, m* = 7 (the quorum example): exact mean rounds from none 1.902e+24
+    tau = 1/100, eps0 = 1/100: mean rounds to m* = 2: 3.6450e+03; to m* = 7: 2.2363e+10
+    tau = 1/100, eps0 = 1/10: mean rounds to m* = 2: 1.2687e+02; to m* = 7: 1.1492e+04
+    with eps0 constant the floor 1.900e-10 holds in every round given every history, so Pr(no capture within T) <= (1 - 1.900e-10)^T -> 0: capture is certain (m* = 2 <= n_L = 20).
+ (iii) a chance per replacement that falls, eps_t = eps0/(t+1), n_L = 20, tau = 1/100, from none:
+    eps0 = 1/10, m* = 1: Pr(capture within T) T=1,000: 1.391e-01, T=10,000: 1.778e-01, T=100,000: 2.148e-01; bound C(20, m*) sum_t p_(t+1)^m* to 1e5 = 2.418e+01; closed form C(20, m*) sum_t eps_t^m* = inf
+    eps0 = 1/10, m* = 2: Pr(capture within T) T=1,000: 4.616e-03, T=10,000: 4.652e-03, T=100,000: 4.656e-03; bound C(20, m*) sum_t p_(t+1)^m* to 1e5 = 2.485e-01; closed form C(20, m*) sum_t eps_t^m* = 3.125e+00
+    eps0 = 1/10, m* = 3: Pr(capture within T) T=1,000: 9.914e-05, T=10,000: 9.916e-05, T=100,000: 9.916e-05; bound C(20, m*) sum_t p_(t+1)^m* to 1e5 = 3.540e-03; closed form C(20, m*) sum_t eps_t^m* = 1.370e+00
+    eps0 = 1/100, m* = 1: Pr(capture within T) T=1,000: 1.486e-02, T=10,000: 1.939e-02, T=100,000: 2.389e-02; bound C(20, m*) sum_t p_(t+1)^m* to 1e5 = 2.418e+00; closed form C(20, m*) sum_t eps_t^m* = inf
+    eps0 = 1/100, m* = 2: Pr(capture within T) T=1,000: 4.876e-05, T=10,000: 4.912e-05, T=100,000: 4.915e-05; bound C(20, m*) sum_t p_(t+1)^m* to 1e5 = 2.485e-03; closed form C(20, m*) sum_t eps_t^m* = 3.125e-02
+    eps0 = 1/100, m* = 3: Pr(capture within T) T=1,000: 1.045e-07, T=10,000: 1.045e-07, T=100,000: 1.045e-07; bound C(20, m*) sum_t p_(t+1)^m* to 1e5 = 3.540e-06; closed form C(20, m*) sum_t eps_t^m* = 1.370e-03
+    m* = 1: sum_t eps_t diverges and capture is certain; m* >= 2: sum_t eps_t^m* is finite and the chance levels off below the bound.
+
+ALL PASS: 3051 exact checks.

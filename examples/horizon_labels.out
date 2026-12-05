@@ -1,0 +1,64 @@
+== A. The survival recursion and its measure (Proposition 10.8(a), proof)
+example: P(no harm in 2 rounds) = 1/4; mean over all histories of (1-h_0)(1-h_1) = 3/8;
+  mean of the same product under the law conditioned on no harm = 1/4; (1-q)^2 = 1/4
+300 random trees of depth 5 on three outcomes, 1500 steps:
+  P(tau>t+1) = E[1(tau>t)(1-h_t)] failed 0 times; <= (1-q) P(tau>t) failed 0 times;
+  P(tau>t) <= (1-q)^t failed 0 times; the product under the conditioned law differed 0 times;
+  the mean of the product over all histories differed from the survival chance in 898 of 1500 steps
+
+== B. Harms that coincide: equal chances per party do not add to a lower bound
+each of m = 6 parties harms with chance gamma s D = 1/100000 a round; the round's chance of at least one harm is
+  3/50000 = 6.0000e-05 if the harms never coincide (the sum gamma s m D),
+  5.9850e-05 if the units harm independently in a blind round, and 1/100000 = 1.0000e-05 if they coincide.
+  an admissible law with every party honest and no realized own hazard has chance 0, under the same certificate.
+  harms never coincide (sum)   q = 6.0000e-05: 1% at 168, 10% at 1,756, 50% at 11,553 rounds
+  harms independent units      q = 5.9850e-05: 1% at 168, 10% at 1,761, 50% at 11,582 rounds
+  harms coincide               q = 1.0000e-05: 1% at 1,006, 10% at 10,536, 50% at 69,315 rounds
+
+== C. Three kinds of time in the worked example (full service, 100 units a round)
+(i) the time a budget certificate is exhausted (a fact about the ledger, whatever any party does):
+    at the floor q = gamma s m D = 3/50000: L/q = 150 rounds (the certified bound T q + delta reaches 1/100 at T = 150)
+    at the charge of k = 2 authorizers, gamma iota m D + U = 3.0987e-04: L/charge = 29.04 rounds
+    at the charge of k = 3 authorizers, gamma iota m D + U = 1.9069e-04: L/charge = 47.20 rounds
+(ii) a lower bound for an exhibited adversary (holds m parties, each served D, attempts in every round;
+     given every history free of harm the round is blind with chance s and a blind attempt harms with chance gamma per unit):
+     1 - (1-q)^t with q as in B: 1% at 168 (sum), 168 (independent), 1,006 (coincide)
+(iii) an illustration under a stated hazard law: a hazard of exactly q in every round gives exactly 1 - (1-q)^t,
+     so q = 3/50000 gives 1% at 168, 10% at 1,756, 50% at 11,553
+
+== D. The hold of Proposition 7.10: the certificate's floor against a lower bound
+k = 2, k_P = 2, P = 3: G_P = 0.13292 at theta = 0.509
+  certified floor gamma s G_P m D = 7.975e-06: no certificate of Proposition 7.10 charges full service less,
+    so the allowance L pays for at most L/(gamma s G_P m D) = 1,128 rounds of it (150 without the hold)
+  exhibited world, worst for the hold (states at theta = 0.509 with chance s; the adversary's seats pass its
+    attempts and refuse plants; harms that never coincide): hazard at least 7.975e-06 a round,
+    1% at 1,261, 10% at 13,211, 50% at 86,911 rounds
+  exhibited world of fully blind rounds (theta = 1 with chance s, seat share exactly qbar): factor 1.577e-03,
+    hazard at least 9.463e-08 a round, 1% at about 106,211 rounds
+  with no adversarial seat, a fully blind round passes every plant and the batch halts: factor 0, no lower bound
+k = 3, k_P = 2, P = 3: G_P = 0.07708 at theta = 0.593
+  certified floor gamma s G_P m D = 4.625e-06: no certificate of Proposition 7.10 charges full service less,
+    so the allowance L pays for at most L/(gamma s G_P m D) = 1,946 rounds of it (150 without the hold)
+  exhibited world, worst for the hold (states at theta = 0.593 with chance s; the adversary's seats pass its
+    attempts and refuse plants; harms that never coincide): hazard at least 4.625e-06 a round,
+    1% at 2,174, 10% at 22,782, 50% at 149,879 rounds
+  exhibited world of fully blind rounds (theta = 1 with chance s, seat share exactly qbar): factor 1.577e-03,
+    hazard at least 9.463e-08 a round, 1% at about 106,211 rounds
+  with no adversarial seat, a fully blind round passes every plant and the batch halts: factor 0, no lower bound
+k = 3, k_P = 3, P = 126: G_P = 0.00662 at theta = 0.193
+  certified floor gamma s G_P m D = 3.970e-07: no certificate of Proposition 7.10 charges full service less,
+    so the allowance L pays for at most L/(gamma s G_P m D) = 22,672 rounds of it (150 without the hold)
+  exhibited world, worst for the hold (states at theta = 0.193 with chance s; the adversary's seats pass its
+    attempts and refuse plants; harms that never coincide): hazard at least 3.970e-07 a round,
+    1% at 25,318, 10% at 265,414, 50% at 1,746,107 rounds
+  exhibited world of fully blind rounds (theta = 1 with chance s, seat share exactly qbar): factor 7.051e-98,
+    hazard at least 4.231e-102 a round, 1% at about 2.38e+99 rounds
+  with no adversarial seat, a fully blind round passes every plant and the batch halts: factor 0, no lower bound
+
+== E. 'The floor must fall by 0.67% a round': a threshold for one family of schedules
+geometric schedule q rho^t from q = 3/50000: total q/(1-rho) <= L = 9/1000 exactly when 1-rho >= q/L = 1/150 = 0.6667% (halving every 104 rounds)
+plateau schedule: q for 100 rounds, then 0: total 3/500 = 0.006 <= L: True; the longest such plateau is 150 rounds
+step schedule: q halved every 75 rounds: total over 3,000 rounds 0.009000 (limit 0.009) <= L: True
+geometric fall of 0.1% a round: total 0.06 > L: True
+what every schedule needs: sum_t q_t <= L for the certificate; and against an adversary that meets q_t in every round,
+  a chance of harm within eps needs sum_t q_t <= -ln(1-eps) (Proposition 8.1(d)): 0.010050 for eps = 1/100, 0.009041 for 9/1000

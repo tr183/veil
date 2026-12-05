@@ -1,0 +1,48 @@
+iota (k=2) = 0.03347884 ; common cap theta* = 0.2904
+eta_b = gamma*m*theta* = 1.7426e-03 a round of use
+never closed: harm within 100 rounds 0.1601 (paper, Prop 7.7: 0.160); over all time the chance tends to 1
+  never closed, within 1000 rounds: 0.8252
+  never closed, within 10000 rounds: 1.0000
+
+Proposition 7.14 bound eta/(eta+kappa) + D*eta, kappa = (1-eta)*omega, against L = 0.009:
+ omega   D   bound        exact(const)  bound/L   factor below 'charged in delta at 1'
+  0.01   0   1.4862e-01   1.4862e-01    16.514        6.7
+  0.01   1   1.5037e-01   1.5011e-01    16.707        6.7
+  0.01   5   1.5734e-01   1.5602e-01    17.482        6.4
+  0.05   0   3.3736e-02   3.3736e-02     3.748       29.6
+  0.05   1   3.5479e-02   3.5420e-02     3.942       28.2
+  0.05   5   4.2449e-02   4.2126e-02     4.717       23.6
+  0.10   0   1.7157e-02   1.7157e-02     1.906       58.3
+  0.10   1   1.8900e-02   1.8870e-02     2.100       52.9
+  0.10   5   2.5871e-02   2.5691e-02     2.875       38.7
+  0.50   0   3.4792e-03   3.4792e-03     0.387      287.4
+  0.50   1   5.2219e-03   5.2158e-03     0.580      191.5
+  0.50   5   1.2192e-02   1.2132e-02     1.355       82.0
+  0.90   0   1.9359e-03   1.9359e-03     0.215      516.6
+  0.90   1   3.6786e-03   3.6752e-03     0.409      271.8
+  0.90   5   1.0649e-02   1.0602e-02     1.183       93.9
+
+Replay test (close the class if at least x of R replays pass):
+  R=10 x=3: ordinary escape closes the class with chance 3.77e-03; a bypass passing replays with chance 0.5 escapes the test with chance 5.47e-02
+  R=10 x=3: ordinary escape closes the class with chance 3.77e-03; a bypass passing replays with chance 1.0 escapes the test with chance 0.00e+00
+  R=10 x=5: ordinary escape closes the class with chance 9.20e-06; a bypass passing replays with chance 0.5 escapes the test with chance 3.77e-01
+  R=10 x=5: ordinary escape closes the class with chance 9.20e-06; a bypass passing replays with chance 1.0 escapes the test with chance 0.00e+00
+  R=20 x=5: ordinary escape closes the class with chance 4.28e-04; a bypass passing replays with chance 0.5 escapes the test with chance 5.91e-03
+  R=20 x=5: ordinary escape closes the class with chance 4.28e-04; a bypass passing replays with chance 1.0 escapes the test with chance 0.00e+00
+
+Charge for one bypass class existing unfound with chance p_b = 1/1000 (illustrative):
+  omega=0.10, D=1: 1.890e-05 against 1.000e-03 without closure
+  omega=0.50, D=1: 5.222e-06 against 1.000e-03 without closure
+  omega=0.90, D=0: 1.936e-06 against 1.000e-03 without closure
+  B=1 bypass classes, omega=0.5, D=1: total at most 5.2219e-03  (0.58 L)
+  B=3 bypass classes, omega=0.5, D=1: total at most 1.5666e-02  (1.74 L)
+  B=10 bypass classes, omega=0.5, D=1: total at most 5.2219e-02  (5.80 L)
+
+notes: omega per use is the chance that a check of realized effects finds the use, given no harm; it is certified on planted escapes (illustrative here).
+eta per unit of exposure is gamma = 0.001 ; per-decision sampling share sigma with power w2 gives omega = sigma*w2 per decision
+  one decision at the cap, sigma*w2=0.01: bound 2.8232e-02
+  one decision at the cap, sigma*w2=0.10: bound 2.8968e-03
+planted escapes, none missed, to certify omega at delta_s = 1/6000:
+  omega >= 0.5: 13 planted escapes
+  omega >= 0.9: 83 planted escapes
+  omega >= 0.99: 866 planted escapes

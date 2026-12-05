@@ -1,0 +1,23 @@
+== 1. Wrongful findings on the honest cases that reach a panel
+ charge per trial eps_W/Jbar = 0.0002
+ w measured on planted honest cases drawn like all honest requests: 0.00019 (meets the charge: True)
+ w on the cases honest authorizers' refusals send to a panel: 0.0005737 (meets the charge: False); lifetime over 50 trials up to 0.02868 against eps_W = 0.01
+ w when adversarial seats choose which honest requests are refused: 0.001; lifetime over 50 trials up to 0.05, 5 times eps_W
+ So w is certified per class of honest request, and the largest bound is used, as the least detectable class governs pi_j (Section 7, "Classes"); a class is defined by what the authorizers and review see.
+
+== 2. The catch chance: product of marginals against the joint chance
+ interception 0.745; panel power on guilty cases drawn like attempts 0.575, on obvious ones 0.95
+ product with the first: 0.4284; with the second: 0.7077; joint (end to end): 0.5202
+ per kind, end to end: obvious 0.9405, subtle 0.1: the subtle kind governs (Section 10, the conditions after Proposition 10.5), at 0.1
+ The product can be above or below the joint chance; planted attempts run through interception, referral and trial measure kappa per class directly, with no independence between the stages.
+
+== 3. The wrongful-finding budget eps_W* = w J_beta(T) (cf. Proposition 7.15(a)), when seats refuse at will
+ k = 2: refusal chance of an honest request 0.0199 (Section 7) against 0.1340 with adversarial seats refusing (per-seat 0.0694, as the worked example of Section 7 uses)
+   T =    100: J_beta    7 ->    25; eps_W* at w = 1.376e-4: 0.000963 -> 0.00344; at the selected-class w = 1e-3: 0.025
+   T =  1,000: J_beta   35 ->   168; eps_W* at w = 1.376e-4: 0.00482 -> 0.0231; at the selected-class w = 1e-3: 0.168
+   T = 10,000: J_beta  243 ->  1446; eps_W* at w = 1.376e-4: 0.0334 -> 0.199; at the selected-class w = 1e-3: 1.45
+ k = 3: refusal chance of an honest request 0.0297 (Section 7) against 0.1941 with adversarial seats refusing (per-seat 0.0694, as the worked example of Section 7 uses)
+   T =    100: J_beta    9 ->    32; eps_W* at w = 1.376e-4: 0.00124 -> 0.0044; at the selected-class w = 1e-3: 0.032
+   T =  1,000: J_beta   48 ->   234; eps_W* at w = 1.376e-4: 0.0066 -> 0.0322; at the selected-class w = 1e-3: 0.234
+   T = 10,000: J_beta  351 ->  2064; eps_W* at w = 1.376e-4: 0.0483 -> 0.284; at the selected-class w = 1e-3: 2.06
+ Every refusal referred; beta = 1e-3. The adversary sets both factors of eps_W*: through its seats it raises the number of trials an honest party faces, and by choosing which honest requests to refuse it raises w per trial.

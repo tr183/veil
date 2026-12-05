@@ -1,0 +1,16 @@
+1. X4: B1 needs r >= M/(T mP (1 - iota_2)) = 0.01035 (iota_2 = 0.033479)
+   truth r = 0.72 : 5 cases certify r >= 0.0103 with chance >= 0.8
+   truth r = 0.3  : 18 cases certify r >= 0.0103 with chance >= 0.8
+   truth r = 0.1  : 101 cases certify r >= 0.0103 with chance >= 0.8
+   truth r = 0.05 : 339 cases certify r >= 0.0103 with chance >= 0.8
+   truth r = 0.03 : 1,075 cases certify r >= 0.0103 with chance >= 0.8
+   truth r = 0.02 : 3,645 cases certify r >= 0.0103 with chance >= 0.8
+
+2. X2: window per planted honest case (psi = 0.0199)
+   piH = 1.0 , Jbar =  2: 1,736 cases, window 101 rounds, 0.058 rounds per case
+   piH = 1.0 , Jbar = 50: 43,494 cases, window 2,513 rounds, 0.058 rounds per case
+   piH = 0.01, Jbar =  2: 1,736 cases, window 10,050 rounds, 5.789 rounds per case
+   piH = 0.01, Jbar = 50: 43,494 cases, window 251,256 rounds, 5.777 rounds per case
+   in closed form, rounds per case ~ epsW/(ln(1/delta_s) psi piH): 0.0578 (piH = 1), 5.776 (piH = 1/100)
+
+3. D.2 break-even: M/(mP (1 - s) kappa') = 1.4332 rounds (kappa' = 0.7048; the paper's M/(mP kappa) = 1.4332)

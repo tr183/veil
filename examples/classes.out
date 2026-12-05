@@ -1,0 +1,7 @@
+class judged as in the worked example: iota = 0.03348, cap 0.2904
+a second class judged at detection 0.6: iota = 0.19820
+certificate takes the largest: iota = 0.19820, cap 0.0693, work 6.93
+second class moved to the checker, fault chance 0.001 (seeded-fault tested): largest iota = 0.03348, cap 0.2904, work 29.04
+second class moved to the checker, fault chance 0.01 (seeded-fault tested): largest iota = 0.03348, cap 0.2904, work 29.04
+floor s = 0.01: iota(k=2) = 0.03348, cap 0.2904, work 29.04
+floor s = 0.001: iota(k=2) = 0.02469, cap 0.3500, work 35.00

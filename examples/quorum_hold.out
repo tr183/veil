@@ -1,0 +1,11 @@
+coalition 32 seats; N = 100 Q = 67 harmful level z = 34
+h =  0 silent honest seats: (a) Q fixed: blocks from 34 (no), two conflicting entries from 34 (no); (b) Q recomputed = 67 of 100: conflicting from 34, blocks from 34, z = 34 (below)
+h =  1 silent honest seats: (a) Q fixed: blocks from 33 (no), two conflicting entries from 35 (no); (b) Q recomputed = 66 of 99: conflicting from 33, blocks from 34, z = 33 (below)
+h =  2 silent honest seats: (a) Q fixed: blocks from 32 (BLOCKS), two conflicting entries from 36 (no); (b) Q recomputed = 66 of 98: conflicting from 34, blocks from 33, z = 33 (below)
+h =  5 silent honest seats: (a) Q fixed: blocks from 29 (BLOCKS), two conflicting entries from 39 (no); (b) Q recomputed = 64 of 95: conflicting from 33, blocks from 32, z = 32 (HARMFUL)
+h = 10 silent honest seats: (a) Q fixed: blocks from 24 (BLOCKS), two conflicting entries from 44 (no); (b) Q recomputed = 60 of 90: conflicting from 30, blocks from 31, z = 30 (HARMFUL)
+authorizer pool, 32 adversarial of 95:
+   0 honest seats removed: q = 32/95 = 0.3368
+   5 honest seats removed: q = 32/90 = 0.3556
+  10 honest seats removed: q = 32/85 = 0.3765
+  20 honest seats removed: q = 32/75 = 0.4267

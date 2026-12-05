@@ -1,0 +1,10 @@
+d_q = 0.5, z = 0.050: 5 qualifications; with T_q = 10, unseen beyond 50 rounds (+ up to 10 before the first) with chance <= 0.0312
+d_q = 0.5, z = 0.050: 5 qualifications; with T_q = 50, unseen beyond 250 rounds (+ up to 50 before the first) with chance <= 0.0312
+d_q = 0.5, z = 0.010: 7 qualifications; with T_q = 10, unseen beyond 70 rounds (+ up to 10 before the first) with chance <= 0.0078
+d_q = 0.5, z = 0.010: 7 qualifications; with T_q = 50, unseen beyond 350 rounds (+ up to 50 before the first) with chance <= 0.0078
+d_q = 0.2, z = 0.050: 14 qualifications; with T_q = 10, unseen beyond 140 rounds (+ up to 10 before the first) with chance <= 0.0440
+d_q = 0.2, z = 0.050: 14 qualifications; with T_q = 50, unseen beyond 700 rounds (+ up to 50 before the first) with chance <= 0.0440
+d_q = 0.2, z = 0.010: 21 qualifications; with T_q = 10, unseen beyond 210 rounds (+ up to 10 before the first) with chance <= 0.0092
+d_q = 0.2, z = 0.010: 21 qualifications; with T_q = 50, unseen beyond 1050 rounds (+ up to 50 before the first) with chance <= 0.0092
+
+d_q = 1/2, T_q = 50: unseen beyond 4 qualifications (200 rounds) with chance 0.0625

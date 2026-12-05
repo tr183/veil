@@ -1,0 +1,60 @@
+== Lever 164: a discount by depth of derivation (comparator)
+  one adversarial lineage of 20, counted by origin record (veil's rule): cap 0.1926
+  it derives 5 configurations counted as new lineages: regime counts 1 of 25, cap 0.2065; true share 6/25: hazard 2.44 times the allotment
+  it derives 20 configurations counted as new lineages: regime counts 1 of 40, cap 0.2316; true share 21/40: hazard 5.05 times the allotment
+  it derives 80 configurations counted as new lineages: regime counts 1 of 100, cap 0.2637; true share 81/100: hazard 8.38 times the allotment
+  charge lambda^d of the origin's term, lambda = 4/5, d = 5: hazard understated by the factor 3.1
+  charge lambda^d of the origin's term, lambda = 4/5, d = 20: hazard understated by the factor 86.7
+  charge lambda^d of the origin's term, lambda = 1/2, d = 10: hazard understated by the factor 1,024.0
+
+== Lever 158: removing a whole lineage on a finding against one party that runs it (comparator)
+  every refusal referred,   1 parties run the lineage: an honest member's rate of wrongful loss 2.74e-06 a round; 1% after 3,670 rounds
+  every refusal referred,  20 parties run the lineage: an honest member's rate of wrongful loss 5.48e-05 a round; 1% after 184 rounds
+  every refusal referred, 100 parties run the lineage: an honest member's rate of wrongful loss 2.74e-04 a round; 1% after 37 rounds
+  referral reads evidence,   1 parties run the lineage: an honest member's rate of wrongful loss 2.74e-08 a round; 1% after 367,036 rounds
+  referral reads evidence,  20 parties run the lineage: an honest member's rate of wrongful loss 5.48e-07 a round; 1% after 18,352 rounds
+  referral reads evidence, 100 parties run the lineage: an honest member's rate of wrongful loss 2.74e-06 a round; 1% after 3,670 rounds
+  framing: one forfeited life (one priced front running the lineage, caught once) removes every honest party
+  that runs it; with N_L honest users that is N_L removals per life against 1 under veil's rule.
+  the defensible gain: a confirmed finding that the act is the lineage's lowers m_L from 1 to 0 among 5: cap 0.0958 -> 0.2904
+  the defensible gain: a confirmed finding that the act is the lineage's lowers m_L from 1 to 0 among 20: cap 0.1926 -> 0.2904
+  the defensible gain: a confirmed finding that the act is the lineage's lowers m_L from 1 to 0 among 100: cap 0.2637 -> 0.2904
+
+== Lever 159: a co-signer chosen by the requester (comparator)
+  k = 2: all seats drawn 0.033479; one seat chosen by the requester 0.162460 (4.85 times)
+  k = 3: all seats drawn 0.013616; one seat chosen by the requester 0.033479 (2.46 times)
+  a party with no partner is served nothing: the floor F(e) of position 2 is 0
+
+== Lever 163: a mandatory finite lifetime (comparator)
+  share 0.10 of parties without a record (u0): common cap 0.2904
+  share 0.25 of parties without a record (u0): common cap 0.1963
+  share 0.50 of parties without a record (u0): common cap 0.1275
+  share 1.00 of parties without a record (u0): common cap 0.0749
+  lifetime 100 rounds: 1.00 newcomers a round through the room; every position 0.2547 (0.2904 without)
+  lifetime 1000 rounds: 0.10 newcomers a round through the room; every position 0.2864 (0.2904 without)
+  gamble region of Proposition 9.8 (10 last rounds): share 0.100 of each life of 100 rounds without the floor rule of Proposition 9.9; 0 with it
+  gamble region of Proposition 9.8 (10 last rounds): share 0.010 of each life of 1000 rounds without the floor rule of Proposition 9.9; 0 with it
+
+== Lever 131: random audits of admitted work as a second removal channel
+  audit share 0.1, power 0.72: kappa 0.700 -> 0.7024; one life's chance 4.785e-05 -> 4.769e-05 (0.3% lower)
+  audit share 1.0, power 0.72: kappa 0.700 -> 0.7241; one life's chance 4.785e-05 -> 4.626e-05 (3.3% lower)
+
+== Lever 145: an urgent class taken first against a reserve (Proposition 14.1, network calculus)
+  all work first in, first out: wait <= 3.50 rounds
+  urgent first (strict priority): urgent wait <= T + Y0u/Omega = 1.50; the rest <= (Omega T + Y0)/(Omega - Y1u) = 3.89
+  reserve of rate 5 for urgent work: urgent wait <= T + Y0u/Omega_r = 3.00; the rest <= T + (Y0-Y0u)/(Omega-Omega_r) = 3.67
+  reserve of rate 10 for urgent work: urgent wait <= T + Y0u/Omega_r = 2.00; the rest <= T + (Y0-Y0u)/(Omega-Omega_r) = 5.00
+
+== Lever 139: spreading the fall over factors whose stock buys a reciprocal cut (Proposition 8.4)
+  cut the floor     10-fold with 1 factor(s): each stock grows 10.00-fold (total spending 10.00 times one stock's start)
+  cut the floor     10-fold with 2 factor(s): each stock grows 3.16-fold (total spending 6.32 times one stock's start)
+  cut the floor     10-fold with 3 factor(s): each stock grows 2.15-fold (total spending 6.46 times one stock's start)
+  cut the floor    100-fold with 1 factor(s): each stock grows 100.00-fold (total spending 100.00 times one stock's start)
+  cut the floor    100-fold with 2 factor(s): each stock grows 10.00-fold (total spending 20.00 times one stock's start)
+  cut the floor    100-fold with 3 factor(s): each stock grows 4.64-fold (total spending 13.92 times one stock's start)
+  cut the floor  10000-fold with 1 factor(s): each stock grows 10,000.00-fold (total spending 10,000.00 times one stock's start)
+  cut the floor  10000-fold with 2 factor(s): each stock grows 100.00-fold (total spending 200.00 times one stock's start)
+  cut the floor  10000-fold with 3 factor(s): each stock grows 21.54-fold (total spending 64.63 times one stock's start)
+  a summable floor (falls as t^-(1+0.1)): each stock grows as t^1.100
+  a summable floor (falls as t^-(1+0.1)): each stock grows as t^0.550
+  a summable floor (falls as t^-(1+0.1)): each stock grows as t^0.367

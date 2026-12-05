@@ -1,0 +1,15 @@
+== 1. Proposition 13.3: what a merged counter counts
+ one grantor with share b = 1, copied to two enforcement points that grant apart: each lets one distinct effect through and records 1; the merge records max(1, 1) = 1 <= b, and 2 effects occurred. Proposition 13.3(2) holds of the records; the effects exceed the share.
+ 600 random runs (up to 4 grantors, 4 replicas, merges at random): with one entry per writer the max-merge equals the number of effects in every run, and so does the union of effect identifiers; the effects never exceed the sum of the writers' shares. With one writer per grantor (300 runs) the per-grantor max-merge is exact. With several writers sharing a grantor's entry it under-counted in 165 of 300 runs and never over-counted.
+ merging by the union of effect identifiers reports the two effects of the instance above (2 > b = 1): it detects the overspend after the fact. Only shares divided among the writers before they grant prevent it.
+
+== 2. Seats behind a count of units (Propositions 10.15 and 13.6)
+ z = 34, seat cap 5, room 2: m* = 7; six units at the cap and the room hold 32. A seventh harmful unit with one seat brings the coalition to 33 < 34; with two seats, to 34: the entry captures only if the entering unit holds at least z - R_N - 30 = 2 seats while the six hold theirs.
+ of the 279,936 ways seven units can hold 0 to 5 seats each, 120 reach the harmful level with the room (those within 3 seats of all seven caps); no six units do. So "m* harmful units hold seats at once" is necessary for a capture, and sufficient only when their seats sum to at least z - R_N = 32.
+ with a harmful seventh entry of chance 1/10000 and a chance p of its holding two seats while the six hold theirs, the capture chance by this route is 1/10000 p: equal to the entry chance at p = 1 and below it otherwise.
+
+== 3. The hold: one Boolean per party against the set of outstanding referrals
+ refer(party 1, case a), refer(party 1, case b), resolve(case a), exit(party 1): the Boolean kernel accepts the exit (and new work) with case b outstanding; the case-level kernel refuses both, and accepts the exit after case b is resolved.
+ 4000 random traces over 3 parties: the case-level kernel's state equals the set of outstanding referrals after every accepted event, and it refuses new work and exit exactly while that set is nonempty. With at most one referral of a party outstanding at a time (2000 traces) the Boolean kernel never released early; with overlapping referrals it accepted new work or an exit under an outstanding referral in 36 of 2000 traces.
+
+ALL PASS: 31341 exact checks.

@@ -1,0 +1,109 @@
+== 0. Paper inputs
+rho_A = 77/500; iota (k=2) = 836971/25000000 ~ 0.033479; c = gamma*iota = 3.348e-05
+common cap theta* = 0.2904; room level ell = 0.1209
+panel: 12 judges, find against at 10; power g = 0.7219; wrongful w = 1.3761e-04; catch kappa = (1 - iota) g = 0.6977
+  theta = 1: eta = gamma*iota*theta = 3.348e-05; race rho = eta/(eta+kappa) = 4.798e-05; first-attempt floor gamma*s*theta = 1.000e-05
+  theta = cap: eta = gamma*iota*theta = 9.724e-06; race rho = eta/(eta+kappa) = 1.394e-05; first-attempt floor gamma*s*theta = 2.904e-06
+  theta = room level: eta = gamma*iota*theta = 4.046e-06; race rho = eta/(eta+kappa) = 5.799e-06; first-attempt floor gamma*s*theta = 1.209e-06
+
+== 1. Section 13 quorum: the Sybil threshold in units
+harmful level z = min(2Q - N, N - Q + 1) = 34; seats of m = 6 units: 32; least number of units at the harmful level m* = 7; margin m* - m = 1 unit(s)
+
+== 2. Dose channel: P(ever) <= rho_bar * E[units ever] (Proposition 10.12)
+  five lives, no creation: bound 6.968e-05 at the cap theta* (rho_bar = 1.394e-05)
+  five lives + creation summing to 1e-4 (NEW, delta_S-like): bound 6.968e-05 at the cap theta* (rho_bar = 1.394e-05)
+  five lives + creation summing to 5 (NEW): bound 1.394e-04 at the cap theta* (rho_bar = 1.394e-05)
+  with rho_bar = 1 (a unit that is never eliminated), the bound is N0 + sum b: line 1 alone
+
+== 3. Necessity of line 1: the first-attempt floor (Proposition 10.14)
+  beta = 1/100 a round (NEW), room level ell: floor q = beta*gamma*s*ell = 1.209e-08; 1% at 831,567 rounds, 10% at 8,717,546, 50% at 57,351,109; removal (any kappa) does not change it
+  beta = 1/1000 a round (NEW), room level ell: floor q = beta*gamma*s*ell = 1.209e-09; 1% at 8,315,664 rounds, 10% at 87,175,460, 50% at 573,511,086; removal (any kappa) does not change it
+  beta = 1/10000 a round (NEW), room level ell: floor q = beta*gamma*s*ell = 1.209e-10; 1% at 83,156,640 rounds, 10% at 871,754,593, 50% at 5,735,110,862; removal (any kappa) does not change it
+  beta_t = 1/100*99/100^t (NEW): sum beta = 1.0; sum of floors = 1.209e-06; dose bound rho_bar*(5 + sum b) at the room level = 3.479e-05
+  beta_t = 1/100*999/1000^t (NEW): sum beta = 10.0; sum of floors = 1.209e-05; dose bound rho_bar*(5 + sum b) at the room level = 8.699e-05
+
+== 4. A unit that persists, with a leak (Proposition 10.13)
+  leak lambda = 1.0000: floor gamma*min(s,lambda)*D/2 = 5.000e-06 (1% at 2,011, 50% at 138,630 rounds); additive (H) form 1.000e-05 (50% at 69,315)
+  leak lambda = 0.0335: floor gamma*min(s,lambda)*D/2 = 5.000e-06 (1% at 2,011, 50% at 138,630 rounds); additive (H) form 1.000e-05 (50% at 69,315)
+  leak lambda = 0.0100: floor gamma*min(s,lambda)*D/2 = 5.000e-06 (1% at 2,011, 50% at 138,630 rounds); additive (H) form 1.000e-05 (50% at 69,315)
+  leak lambda = 0.0010: floor gamma*min(s,lambda)*D/2 = 5.000e-07 (1% at 20,101, 50% at 1,386,295 rounds); additive (H) form 1.000e-06 (50% at 693,147)
+  removal that relocates: lifetime chance rho + (1 - rho)*1 = 1; removal that eliminates: rho = 1.394e-05
+  leak after removal lam0*r^t = 1*99/100^t (NEW): outside lifetime chance <= 0.1000; per-unit lifetime <= rho + (1-rho)*that = 0.1000
+  leak after removal lam0*r^t = 1*999/1000^t (NEW): outside lifetime chance <= 1.0000; per-unit lifetime <= rho + (1-rho)*that = 1.0000
+  leak after removal lam0*r^t = 1/10*99/100^t (NEW): outside lifetime chance <= 0.0100; per-unit lifetime <= rho + (1-rho)*that = 0.0100
+  archive escape 1/10000 a round (NEW), potency gamma: floor 1.000e-07; 1% at 100,504 rounds, 50% at 6,931,472; with potency falling by 1% a round: lifetime <= 1.000e-05
+  archive escape 1/1000000 a round (NEW), potency gamma: floor 1.000e-09; 1% at 10,050,336 rounds, 50% at 693,147,181; with potency falling by 1% a round: lifetime <= 1.000e-07
+
+== 5. Threshold channel (Proposition 10.15)
+ (a) patient coalition, no turnover, N0 = 0, threshold m* = 7:
+    expected creations ever B = 0.1: independent (Poisson) 1.818e-11; worst case for any dependence (Markov) min(1, B/7) = 0.0143
+    expected creations ever B = 1.0: independent (Poisson) 8.324e-05; worst case for any dependence (Markov) min(1, B/7) = 0.1429
+    expected creations ever B = 3.0: independent (Poisson) 3.351e-02; worst case for any dependence (Markov) min(1, B/7) = 0.4286
+    N0 = m = 6 (the assumed adversary), m* = 7: one creation crosses; P = 1 - exp(-B): B=0.0001: 0.0001, B=0.01: 0.0100, B=1.0: 0.6321
+ (b) turnover tau = 0.01 and Poisson(b = 0.01) creation a round (NEW): Poisson(b/tau) is a fixed point, largest change in one step 5.55e-17
+    tau = 0.01, b = 0.01 (NEW; mean present b/tau = 1): mean rounds to first reach m*: m*=1: 1.005e+02, m*=2: 3.010e+02, m*=3: 8.040e+02, m*=5: 9.019e+03, m*=7: 2.429e+05
+    tau = 0.01, b = 0.001 (NEW; mean present b/tau = 0.1): mean rounds to first reach m*: m*=1: 1.001e+03, m*=2: 1.205e+04, m*=3: 2.352e+05, m*=5: 2.774e+08, m*=7: 8.334e+11
+    tau = 0.001, b = 0.001 (NEW; mean present b/tau = 1): mean rounds to first reach m*: m*=1: 1.001e+03, m*=2: 3.001e+03, m*=3: 8.004e+03, m*=5: 8.912e+04, m*=7: 2.378e+06
+    with constant b > 0 every finite m* is reached with chance one (per-round floor P(Poisson(b) >= m*) > 0)
+ (b) decaying creation b_t = c0/(t+1) (NEW), turnover tau = 0.01: chance of ever crossing m*
+    c0 = 0.01, m* = 1: T=1,000: 7.212e-02, T=10,000: 9.324e-02, T=100,000: 1.139e-01; bound sum_t b_t mu_t^(m*-1)/(m*-1)! to 1e5 = 1.209e-01; closed form sum_t b_t^m*/((m*-1)! tau^(m*-1)) = inf
+    c0 = 0.01, m* = 2: T=1,000: 1.250e-03, T=10,000: 1.260e-03, T=100,000: 1.261e-03; bound sum_t b_t mu_t^(m*-1)/(m*-1)! to 1e5 = 1.384e-03; closed form sum_t b_t^m*/((m*-1)! tau^(m*-1)) = 1.645e-02
+    c0 = 0.01, m* = 3: T=1,000: 1.488e-05, T=10,000: 1.488e-05, T=100,000: 1.488e-05; bound sum_t b_t mu_t^(m*-1)/(m*-1)! to 1e5 = 1.631e-05; closed form sum_t b_t^m*/((m*-1)! tau^(m*-1)) = 6.010e-03
+    c0 = 0.1, m* = 1: T=1,000: 5.269e-01, T=10,000: 6.242e-01, T=100,000: 7.015e-01; bound sum_t b_t mu_t^(m*-1)/(m*-1)! to 1e5 = 1.209e+00; closed form sum_t b_t^m*/((m*-1)! tau^(m*-1)) = inf
+    c0 = 0.1, m* = 2: T=1,000: 9.400e-02, T=10,000: 9.485e-02, T=100,000: 9.494e-02; bound sum_t b_t mu_t^(m*-1)/(m*-1)! to 1e5 = 1.384e-01; closed form sum_t b_t^m*/((m*-1)! tau^(m*-1)) = 1.645e+00
+    c0 = 0.1, m* = 3: T=1,000: 1.112e-02, T=10,000: 1.112e-02, T=100,000: 1.112e-02; bound sum_t b_t mu_t^(m*-1)/(m*-1)! to 1e5 = 1.631e-02; closed form sum_t b_t^m*/((m*-1)! tau^(m*-1)) = 6.010e+00
+    m* = 1: sum b_t diverges, the chance tends to one (1 - exp(-c0*H_T)); m* >= 2: sum b_t^m* converges and the chance levels off
+ (b) same, patient coalition (tau = 0): chance of crossing m* = 2 within T rounds
+    c0 = 0.01: T=1,000: 2.666e-03, T=10,000: 4.488e-03, T=100,000: 6.745e-03 (total created ~ Poisson(c0*H_T), H_T harmonic, unbounded)
+    c0 = 0.1: T=1,000: 1.728e-01, T=10,000: 2.564e-01, T=100,000: 3.406e-01 (total created ~ Poisson(c0*H_T), H_T harmonic, unbounded)
+ (c) correlated creation (one cause makes m* units at once), E[B_t] = b_t:
+    m* = 2, b = 0.001 (NEW): per-round crossing chance 5.00e-04 (correlated) against 5.00e-07 (independent Poisson); 50% at 1,386 rounds against 1,387,219
+    m* = 2, b = 0.0001 (NEW): per-round crossing chance 5.00e-05 (correlated) against 5.00e-09 (independent Poisson); 50% at 13,863 rounds against 138,638,678
+    m* = 7, b = 0.001 (NEW): per-round crossing chance 1.43e-04 (correlated) against 1.98e-25 (independent Poisson); 50% at 4,852 rounds against 3,496,519,885,572,100,532,994,048
+    m* = 7, b = 0.0001 (NEW): per-round crossing chance 1.43e-05 (correlated) against 1.98e-32 (independent Poisson); 50% at 48,520 rounds against 34,937,674,810,902,529,152,350,127,390,720
+
+== 6. Defense in depth per round (Proposition 10.16)
+  three lines each failing with chance 1/10, common cause 0: all fail with chance 1.000e-03 (independent 1.0e-03; Frechet upper bound 0.1; lower bound 0.0)
+  three lines each failing with chance 1/10, common cause 1/1000: all fail with chance 1.999e-03 (independent 1.0e-03; Frechet upper bound 0.1; lower bound 0.0)
+  three lines each failing with chance 1/10, common cause 1/100: all fail with chance 1.099e-02 (independent 1.0e-03; Frechet upper bound 0.1; lower bound 0.0)
+  three lines each failing with chance 1/100, common cause 0: all fail with chance 1.000e-06 (independent 1.0e-06; Frechet upper bound 0.01; lower bound 0.0)
+  three lines each failing with chance 1/100, common cause 1/1000: all fail with chance 1.001e-03 (independent 1.0e-06; Frechet upper bound 0.01; lower bound 0.0)
+  three lines each failing with chance 1/100, common cause 1/100: all fail with chance 1.000e-02 (independent 1.0e-06; Frechet upper bound 0.01; lower bound 0.0)
+  a common cause of chance 1e-4 a round failing all three, then harm 1/10 (NEW): floor 1.000e-05; 1% at 1,006 rounds, 50% at 69,315
+
+== 7. Removal selects (Section 11 "Removal selects", recomputed)
+  after 0 round(s) of removal: share of B 1/10 ; average detection 0.7300
+  after 1 round(s) of removal: share of B 1/3 ; average detection 0.5667
+  after 2 round(s) of removal: share of B 9/13 ; average detection 0.3154
+  type B with catch 0.6977: per-unit lifetime chance 1.394e-05 (type A 1.394e-05); B share of the dormant-free attacking population at equal creation: 0.5000
+  type B with catch 0.0070: per-unit lifetime chance 1.392e-03 (type A 1.394e-05); B share of the dormant-free attacking population at equal creation: 0.9901
+  type B with catch 0.0000: per-unit lifetime chance 1.000e+00 (type A 1.394e-05); B share of the dormant-free attacking population at equal creation: all of it
+
+== 8. What the lines cost the honest (Section 10, costs to the honest)
+  delta_S = 1/10000 (NEW), floor eps0 = 1/1000000 per creation: any charges of at least eps0 certify at most 100 creations over all time (even charges reach it); one index delta_S/(i(i+1)): 9; the paper's charges by lineage delta_S/(l(l+1) i(i+1)): 14 successors over 6 lineages
+  delta_S = 1/10000 (NEW), floor eps0 = 1/10000000 per creation: any charges of at least eps0 certify at most 1,000 creations over all time (even charges reach it); one index delta_S/(i(i+1)): 31; the paper's charges by lineage delta_S/(l(l+1) i(i+1)): 79 successors over 21 lineages
+  delta_S = 1/10000 (NEW), floor eps0 = 1/100000000 per creation: any charges of at least eps0 certify at most 10,000 creations over all time (even charges reach it); one index delta_S/(i(i+1)): 99; the paper's charges by lineage delta_S/(l(l+1) i(i+1)): 365 successors over 70 lineages
+  conduct-blind term tau = 1/100 a round: honest tenure 1/tau = 100 rounds; 20 lineages replaced at 0.20 a round; each new one harmful with 1/10000 (NEW): creation b = 2.000e-05 a round, constant, so every threshold is crossed in the end (m* = 2, independent Poisson creation, terms ending at tau: mean rounds to two at once 2.523e+07)
+  conduct-blind term tau = 1/1000 a round: honest tenure 1/tau = 1000 rounds; 20 lineages replaced at 0.02 a round; each new one harmful with 1/10000 (NEW): creation b = 2.000e-06 a round, constant, so every threshold is crossed in the end (m* = 2, independent Poisson creation, terms ending at tau: mean rounds to two at once 2.511e+08)
+  weeding dormant units at 1/100 a round with record distance eta_TV = 0: honest removal >= 1/100 a round; an honest unit survives 100 rounds with chance <= 0.3660
+  weeding dormant units at 1/100 a round with record distance eta_TV = 1/200: honest removal >= 1/200 a round; an honest unit survives 100 rounds with chance <= 0.6058
+
+== 8b. Containment: a smaller potency gamma_t (Section 10, containment paragraph)
+  gamma times 1: floor 1.000e-05; 1% at 1,006 rounds, 50% at 69,315; harm still certain
+  gamma times 1/10: floor 1.000e-06; 1% at 10,051 rounds, 50% at 693,147; harm still certain
+  gamma times 1/100: floor 1.000e-07; 1% at 100,504 rounds, 50% at 6,931,472; harm still certain
+  gamma_t = gamma*99/100^t (NEW): the floors sum to 1.000e-03 (finite), and a unit at the cap with no removal has lifetime chance at most sum_t gamma_t*iota*theta* = 9.724e-04; with entries at beta = 1/100 a round that persist at the cap, at most 1.935e-03
+  gamma_t = gamma*999/1000^t (NEW): the floors sum to 1.000e-02 (finite), and a unit at the cap with no removal has lifetime chance at most sum_t gamma_t*iota*theta* = 9.724e-03; with entries at beta = 1/100 a round that persist at the cap, at most 1.069e-01
+  gamma_t = gamma/(t+1) (NEW): chance of a harm within 1e+04 rounds at least 9.787e-05 (the sum diverges, so harm is certain)
+  gamma_t = gamma/(t+1) (NEW): chance of a harm within 1e+08 rounds at least 1.900e-04 (the sum diverges, so harm is certain)
+  gamma_t = gamma/(t+1) (NEW): chance of a harm within 1e+16 rounds at least 3.741e-04 (the sum diverges, so harm is certain)
+
+== 9. Cross-check of the reading of Wang (2026, Theorem 2, Poisson offspring)
+  R_A = 0.6, p = 0.005: chance of harm anywhere in the tree 1.2339%
+  R_A = 1.0, p = 0.005: chance of harm anywhere in the tree 9.6812%
+  R_A = 1.4, p = 0.005: chance of harm anywhere in the tree 51.8594%
+  R_A = 1.4, p = 1e-05: chance of harm anywhere in the tree 51.1027%
+  R_A = 0.6, p = 1e-05: chance of harm anywhere in the tree 0.0025%
+  R_A = 1.4: non-extinction 1 - xi = 51.1011%; subcritical bound p/(1-R_A) at R_A = 0.6, p = 1e-5: 2.500e-05
+  Under the lineage count (Section 6) every configuration derived from a lineage is that lineage: a tree of
+  derived configurations is one unit, so the branching floor applies only to new lineages that escape the count.

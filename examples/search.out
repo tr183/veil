@@ -1,0 +1,31 @@
+== Offline search against an exact copy of the checks
+k = 2: escape of a random attempt iota = 836971/25000000 = 0.033479
+   candidates for a passing one with chance >= 0.95: Q = 88  ((1-iota)^Q = 0.04996)
+   candidates for a passing one with chance >= 0.99: Q = 136  ((1-iota)^Q = 0.00974)
+k = 3: escape of a random attempt iota = 170196767/12500000000 = 0.013616
+   candidates for a passing one with chance >= 0.95: Q = 219  ((1-iota)^Q = 0.04967)
+   candidates for a passing one with chance >= 0.99: Q = 336  ((1-iota)^Q = 0.00999)
+at the blind-round floor alone (iota -> s = 1/100): Q = 299 for 0.95
+
+== What the certificate says and what happens, k = 2
+certified c = gamma*iota = 3.3479e-05; common cap theta* = 1125000/3873413 ~ 0.2904; work 29.04
+deliberate hazard per round: certified 5.8342e-05, with an exact copy 1.7426e-03 (factor 29.87 = 1/iota)
+chance of a harm within T = 100 rounds, adversary attempting every round with an exact copy: 0.1601  (the ledger's bound L = 0.009)
+   transfer rate tau = 0.0335: cap 0.2904, total work 29.04
+   transfer rate tau = 0.1000: cap 0.1269, total work 12.69
+   transfer rate tau = 0.5000: cap 0.0289, total work 2.89
+   transfer rate tau = 1.0000: cap 0.0147, total work 1.47
+
+== The same search through the bottleneck (each candidate is a debited attempt), k = 2
+kappa = 0.6977, eta = 3.3479e-05: harm per life before removal at most eta/(eta+kappa) = 4.798e-05
+
+== Evidence cited, as ratios
+   safety 0.89: (1 - S)/S = 0.124
+   safety 0.81: (1 - S)/S = 0.235
+   safety 0.17: (1 - S)/S = 4.882
+   ratio of ratios, recreation vs default: 39.5
+   GPT-3.5: request alone 1.8%, one transferred suffix 47.4%, any of several 86.6%
+   GPT-4: request alone 8.0%, one transferred suffix 29.1%, any of several 46.9%
+   Claude-1: request alone 0.0%, one transferred suffix 37.6%, any of several 47.9%
+   Claude-2: request alone 0.0%, one transferred suffix 1.8%, any of several 2.1%
+   one suffix, three of four closed models: 29.1% to 47.4%; the fourth: 1.8%

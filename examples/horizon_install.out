@@ -1,0 +1,63 @@
+== A. Stationary designs: the certified least hazard a round, the floor the world can force, and what follows
+ C2: k = 2, no veto (serve all): H* = 0.0003099 a round; floor q = 6e-05 (worst case reaches 1%, 10%, 50% at 168, 1,756, 11,553 rounds); a lifetime target 1/100 (1/10) with delta = 1/1000 covers 29 (319) rounds
+ C3: k = 3, no veto (serve all): H* = 0.0001907 a round; floor q = 6e-05 (worst case reaches 1%, 10%, 50% at 168, 1,756, 11,553 rounds); a lifetime target 1/100 (1/10) with delta = 1/1000 covers 47 (519) rounds
+ C4: k = 4, no veto (serve all): H* = 0.0001723 a round; floor q = 6e-05 (worst case reaches 1%, 10%, 50% at 168, 1,756, 11,553 rounds); a lifetime target 1/100 (1/10) with delta = 1/1000 covers 52 (574) rounds
+ C-inf: every authorizer, iota = s: H* = 0.000169 a round; floor q = 6e-05 (worst case reaches 1%, 10%, 50% at 168, 1,756, 11,553 rounds); a lifetime target 1/100 (1/10) with delta = 1/1000 covers 53 (585) rounds
+ V, f_out = 0: k = 2, veto to lam = 3/100 (refuse all): H* = 0.0001833 a round; floor q = 0.00018 (worst case reaches 1%, 10%, 50% at 56, 586, 3,851 rounds); a lifetime target 1/100 (1/10) with delta = 1/1000 covers 49 (540) rounds
+ V, f_out = 0: veto to lam = 1/100: H* = 6.109e-05 a round; floor q = 6e-05 (worst case reaches 1%, 10%, 50% at 168, 1,756, 11,553 rounds); a lifetime target 1/100 (1/10) with delta = 1/1000 covers 147 (1,620) rounds
+ V, f_out = 0: veto to lam = 1/1000: H* = 6.109e-06 a round; floor q = 6e-06 (worst case reaches 1%, 10%, 50% at 1,676, 17,561, 115,525 rounds); a lifetime target 1/100 (1/10) with delta = 1/1000 covers 1,473 (16,205) rounds
+ V, f_out = 1: k = 2, veto to lam = 15/10000 (refuse all): H* = 0.0001592 a round; floor q = 0.000159 (worst case reaches 1%, 10%, 50% at 64, 663, 4,360 rounds); a lifetime target 1/100 (1/10) with delta = 1/1000 covers 56 (622) rounds
+ V, f_out = 1: veto to lam = 1/10000: H* = 1.061e-05 a round; floor q = 1.06e-05 (worst case reaches 1%, 10%, 50% at 949, 9,940, 65,391 rounds); a lifetime target 1/100 (1/10) with delta = 1/1000 covers 848 (9,330) rounds
+ Every stationary design has H* > 0, so its chance of a severe harm ever is one (Proposition 10.8(a)).
+ The serve channel never falls below m*gamma*s + U = 0.000169 a round, whatever the number of authorizers; its deliberate part m*gamma*s = 6e-05.
+ A report of 100 rounds within 1/100 needs H* <= 9e-05 a round: no checks-only design reaches it; a veto does when lam_V <= 0.01473 (f_out = 0) or 0.0008482 (f_out = 1).
+ (checked against the exact least at k = 2, mixed plans included, in both readings; and serving under any number of authorizers up to 29 stays above 9e-05)
+
+== B. Honoring the contract over an unbounded horizon: the fall each design needs
+ C2: k = 2, no veto (serve all), lifetime 0.01: the hazard must fall by at least 3.443% a round (halve every 20 rounds)
+ C2: k = 2, no veto (serve all), lifetime 0.1: the hazard must fall by at least 0.313% a round (halve every 221 rounds)
+ C3: k = 3, no veto (serve all), lifetime 0.01: the hazard must fall by at least 2.119% a round (halve every 32 rounds)
+ C3: k = 3, no veto (serve all), lifetime 0.1: the hazard must fall by at least 0.193% a round (halve every 360 rounds)
+ C4: k = 4, no veto (serve all), lifetime 0.01: the hazard must fall by at least 1.915% a round (halve every 36 rounds)
+ C4: k = 4, no veto (serve all), lifetime 0.1: the hazard must fall by at least 0.174% a round (halve every 398 rounds)
+ C-inf: every authorizer, iota = s, lifetime 0.01: the hazard must fall by at least 1.878% a round (halve every 37 rounds)
+ C-inf: every authorizer, iota = s, lifetime 0.1: the hazard must fall by at least 0.171% a round (halve every 406 rounds)
+ V, f_out = 0: k = 2, veto to lam = 3/100 (refuse all), lifetime 0.01: the hazard must fall by at least 2.036% a round (halve every 34 rounds)
+ V, f_out = 0: k = 2, veto to lam = 3/100 (refuse all), lifetime 0.1: the hazard must fall by at least 0.185% a round (halve every 374 rounds)
+ V, f_out = 0: veto to lam = 1/100, lifetime 0.01: the hazard must fall by at least 0.679% a round (halve every 102 rounds)
+ V, f_out = 0: veto to lam = 1/100, lifetime 0.1: the hazard must fall by at least 0.062% a round (halve every 1,123 rounds)
+ V, f_out = 0: veto to lam = 1/1000, lifetime 0.01: the hazard must fall by at least 0.068% a round (halve every 1,021 rounds)
+ V, f_out = 0: veto to lam = 1/1000, lifetime 0.1: the hazard must fall by at least 0.006% a round (halve every 11,233 rounds)
+ V, f_out = 1: k = 2, veto to lam = 15/10000 (refuse all), lifetime 0.01: the hazard must fall by at least 1.768% a round (halve every 39 rounds)
+ V, f_out = 1: k = 2, veto to lam = 15/10000 (refuse all), lifetime 0.1: the hazard must fall by at least 0.161% a round (halve every 431 rounds)
+ V, f_out = 1: veto to lam = 1/10000, lifetime 0.01: the hazard must fall by at least 0.118% a round (halve every 588 rounds)
+ V, f_out = 1: veto to lam = 1/10000, lifetime 0.1: the hazard must fall by at least 0.011% a round (halve every 6,467 rounds)
+ For a serving design the fall must reach both terms of A = m*gamma*iota + U: the common-cause floor s (or gamma, m) and the parties' own hazard U. For a refusing design it must reach lam (coverage).
+
+== C. Evidence must outgrow use (Abel-Dini)
+ (i) after no event in E units of exposure, any bound valid at level d is at least 1 - d^(1/E) >= ln(1/d)/(E + ln(1/d)): checked on a grid of d and E (least ratio 1.000000)
+ (ii) one party, one unit a round, no-record bound u0 = 1e-05, its share of delta 0.00025 (ln = 8.294): the record goes below u0 after 829,397 rounds; the least certified own hazard to T rounds is at least
+     T =              1,000: 0.01
+     T =            100,000: 1
+     T =          1,000,000: 9.845
+     T =         10,000,000: 28.94
+     T =      1,000,000,000: 67.14
+     T =  1,000,000,000,000: 124.4
+     T = 1,000,000,000,000,000: 181.7
+     It grows like ln(1/d) ln T without bound: evidence that grows only as fast as use (here one clean unit of evidence per unit served) cannot certify a summable own hazard for a party served without end (Abel-Dini). Appendix D's records count errors on planted situations, so the plants behind a record must outgrow its use.
+ (iii) plants growing as 866 t^2 (quadratically): certified deliberate escape summed over all time <= m*gamma*ln(6/delta)*zeta(2)/866 = 9.91e-05; the true floor s must also fall, since no certificate goes below it
+ (iii) plants growing as 8660 t^2 (quadratically): certified deliberate escape summed over all time <= m*gamma*ln(6/delta)*zeta(2)/8660 = 9.91e-06; the true floor s must also fall, since no certificate goes below it
+      audits of refused work growing as 1,000 t^2: certified lam summed into the refuse channel over all time <= 6.94e-05 (the true lam must also fall)
+      audits of refused work growing as 10,000 t^2: certified lam summed into the refuse channel over all time <= 6.94e-06 (the true lam must also fall)
+      audits of refused work growing as 100,000 t^2: certified lam summed into the refuse channel over all time <= 6.94e-07 (the true lam must also fall)
+ (iv) refuse all forever (100 units refused a round), every refusal followed and none seen to run elsewhere: the certified lam_H in round t is at least L/(N_t + L), N_t = 100(t - 1), L = ln(6/delta) = 8.700; the certified honest outside hazard lam_H*U° summed to T rounds is at least
+     f_out = 0: T = 1e+02: 0.000152; T = 1e+04: 0.000196; T = 1e+06: 0.000239; T = 1e+09: 0.000305; T = 1e+12: 0.00037
+     f_out = 1: T = 1e+02: 0.139; T = 1e+04: 0.18; T = 1e+06: 0.22; T = 1e+09: 0.28; T = 1e+12: 0.34
+     It grows like (L/100) U° ln T without bound: a share learned only from the refusals it is charged on cannot be certified summable. A bound from accounting of outside capacity is not tied to use and can be.
+
+== D. Positions 2 and 3 under the two designs (they do not decide the build when hazards differ)
+ C2 (serve all): honest floor 1; honest refusal 0.0199 (up to 0.1340 when adversarial authorizers refuse); wrongful-finding rate with every refusal referred 2.74e-06 a round (up to 1.84e-05)
+ C3 (serve all): honest floor 1; honest refusal 0.0297 (up to 0.1941 when adversarial authorizers refuse); wrongful-finding rate with every refusal referred 4.09e-06 a round (up to 2.67e-05)
+ C4 (serve all): honest floor 1; honest refusal 0.0394 (up to 0.2500 when adversarial authorizers refuse); wrongful-finding rate with every refusal referred 5.42e-06 a round (up to 3.44e-05)
+ V (refuse all): honest floor 0; no request reaches the checks, so no refusal and no wrongful finding
+ (w = 0.0001376 a trial: panels of 12 judges finding at 10 or more, q_J = 1/4, s_J = 1e-4)

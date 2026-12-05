@@ -1,0 +1,6 @@
+unconditional: adopt vs not, by the other's choice: [(0, -1, 0), (1, 1, 2)]
+conditional: I stay out, other stays out: my payoff 0
+conditional: I stay out, other commits: my payoff 0
+conditional: I commit, other stays out: my payoff 0
+conditional: I commit, other commits: my payoff 1
+pure equilibria of the conditional game: [(0, 0), (1, 1)] ; committing is weakly dominant: True

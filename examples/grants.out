@@ -1,0 +1,8 @@
+2 branches, copied : generated  121 states, all within B: False; criterion (leaves safe and safe pairs merge safe): False; agree: True; largest total 2
+2 branches, divided: generated   36 states, all within B: True; criterion (leaves safe and safe pairs merge safe): True; agree: True; largest total 1
+3 branches, copied : generated 1331 states, all within B: False; criterion (leaves safe and safe pairs merge safe): False; agree: True; largest total 3
+3 branches, divided: generated   64 states, all within B: True; criterion (leaves safe and safe pairs merge safe): True; agree: True; largest total 9/10
+merge-tree criterion on 2000 random merge tables: 2000 agree
+allowance: free 1/10; two grants of reach 3/50 each, each within what it saw: True; together 3/25 > 1/10: True; divided shares 1/20 each: each grant fits False
+fallback: capacity 10; two services of 6 admitted at once against the whole capacity: total 12 > 10: True
+quorum: N 100, Q 67, coalition 32: margin for lost seats 1; two seats withdrawn at once, each seeing margin 1: lost 2, live = False; margin divided: at most 1 withdrawal(s) granted in all

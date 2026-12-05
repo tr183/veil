@@ -1,0 +1,12 @@
+== 1. An upper bound on each round's chance given the past bounds the chance within t rounds
+ 300 random history-dependent processes (t <= 5): the chance of a finding within t rounds is at most 1 - (1 - rho)^t, with rho the largest chance in a round given a past with no finding; largest ratio 1.0000; equality when every round has exactly that chance given the past.
+
+== 2. The quoted times, at the bound
+ every refusal referred, 1%: rate at most 2.7382e-06 a round; the bound 1 - (1 - rate)^t is below 1% through round 3,670 and reaches it at round 3,671; the earlier text quoted 3,670 (the last round below).
+ every refusal referred, 50%: rate at most 2.7382e-06 a round; the bound 1 - (1 - rate)^t is below 50% through round 253,135 and reaches it at round 253,136; the earlier text quoted 253,136 (the first round at the level).
+ adversarial authorizers refuse at will, 1%: rate at most 1.8436e-05 a round; the bound 1 - (1 - rate)^t is below 1% through round 545 and reaches it at round 546; the earlier text quoted 545 (the last round below).
+ referral reads evidence (pi_H = 1/100), 1%: rate at most 2.7382e-08 a round; the bound 1 - (1 - rate)^t is below 1% through round 367,036 and reaches it at round 367,037; the earlier text quoted 367,036 (the last round below).
+ a lineage removed whole, 20 parties, 1%: rate at most 5.4765e-05 a round; the bound 1 - (1 - rate)^t is below 1% through round 183 and reaches it at round 184; the earlier text quoted 184 (the first round at the level).
+ So with a rate of at most w r_H given the past, the chance stays below the level through the first round listed in each line, whatever the dependence between rounds, and reaches it no sooner than the second; at exactly that rate in every round given the past it reaches it then.
+
+ALL PASS: 1522 checks (exact fractions; powers in 120-digit decimals).

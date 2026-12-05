@@ -1,0 +1,83 @@
+=== A. The stake window (Proposition 9.5), on Section 9.3's pass/fail example
+care charged 1/50 , shortcut 1/10 , care costs 1 : least stake 25/2
+rates in boxes [1%,3%] and [8%,12%]: least stake 20
+withholding (never charged, worth 0): stake must stay below b(care)/F(care) = 450 when releasing is worth 10 before care's cost
+with the rates in those boxes, the stake must stay below 300 (care charged at most 3%)
+no stake works once concealment at no more than care's cost removes a share >= 4/5 of a defective successor's charges
+  decoys: d = 1/10, M = 1: concealment removes at most theta = 0.4737 (< 1/(M+1) = 0.5000)
+  decoys: d = 1/10, M = 4: concealment removes at most theta = 0.1602 (< 1/(M+1) = 0.2000)
+  decoys: d = 1/2, M = 1: concealment removes at most theta = 0.3333 (< 1/(M+1) = 0.5000)
+  decoys: d = 1/2, M = 4: concealment removes at most theta = 0.0323 (< 1/(M+1) = 0.2000)
+  decoys: d = 9/10, M = 1: concealment removes at most theta = 0.0909 (< 1/(M+1) = 0.5000)
+  decoys: d = 9/10, M = 4: concealment removes at most theta = 0.0001 (< 1/(M+1) = 0.2000)
+
+=== B. When a stake's gain reaches the certificate (Section 10, step 1 split; delta = 1/1000)
+party 1: delta_p = 2.500e-04; clean exposure to certify u = 5e-07: 1.659e+07 units; at the cap 0.2904 a round: 5.712e+07 rounds
+party 1: delta_p = 2.500e-04; clean exposure to certify u = 1e-07: 8.294e+07 units; at the cap 0.2904 a round: 2.856e+08 rounds
+party 100: delta_p = 4.950e-08; clean exposure to certify u = 5e-07: 3.364e+07 units; at the cap 0.2904 a round: 1.158e+08 rounds
+party 100: delta_p = 4.950e-08; clean exposure to certify u = 1e-07: 1.682e+08 units; at the cap 0.2904 a round: 5.792e+08 rounds
+Section 9.3 example: work 15.5 at u = 5e-6; the same work at u = 5e-7 has round hazard 2.038e-05 against the allotment 9e-05 : share 0.2264
+
+=== C. A deposit backing several open projects (lever 66)
+99 other projects each charged with chance 1/10: the deposit deters in one project 2.951e-05 of itself
+9 other projects each charged with chance 1/10: the deposit deters in one project 3.874e-01 of itself
+99 other projects each charged with chance 1/100: the deposit deters in one project 3.697e-01 of itself
+
+=== D. A report rule (Proposition 9.10) on Section 9.4's example
+Psi = 3 ; the floor that closes the region with no exit pay: 15
+after a report costing 1, 14 remains at stake: the route gains 1/5 unless the floor is refilled
+after a report costing 2, 13 remains at stake: the route gains 2/5 unless the floor is refilled
+single party, full sanction S = 15 , gain from creating a fault 2 : a report cost r works for g < r < p_cc S, which needs p_cc > 2/15 = 0.1333
+two parties answerable for one defect, weighing jointly, r = 3: they conceal whenever p_cc < 3/5 = 0.600
+two parties answerable for one defect, weighing jointly, r = 6: they conceal whenever p_cc < 7/10 = 0.700
+
+=== E. Ancestry from several lineages (Proposition 6.6) in Section 10's round (k = 2)
+theta* with no lineage term = 0.2904
+L =   5, m_L = 1, r = 1: share controlled 0.2000 (union bound 0.2000, 1-(1-m/L)^r = 0.2000); cap 0.0958; work 9.58
+L =   5, m_L = 1, r = 2: share controlled 0.4000 (union bound 0.4000, 1-(1-m/L)^r = 0.3600); cap 0.0574; work 5.74
+L =   5, m_L = 1, r = 3: share controlled 0.6000 (union bound 0.6000, 1-(1-m/L)^r = 0.4880); cap 0.0409; work 4.09
+L =   5, m_L = 2, r = 1: share controlled 0.4000 (union bound 0.4000, 1-(1-m/L)^r = 0.4000); cap 0.0574; work 5.74
+L =   5, m_L = 2, r = 2: share controlled 0.7000 (union bound 0.8000, 1-(1-m/L)^r = 0.6400); cap 0.0358; work 3.58
+L =   5, m_L = 2, r = 3: share controlled 0.9000 (union bound 1.2000, 1-(1-m/L)^r = 0.7840); cap 0.0286; work 2.86
+L =  20, m_L = 1, r = 1: share controlled 0.0500 (union bound 0.0500, 1-(1-m/L)^r = 0.0500); cap 0.1926; work 19.26
+L =  20, m_L = 1, r = 2: share controlled 0.1000 (union bound 0.1000, 1-(1-m/L)^r = 0.0975); cap 0.1441; work 14.41
+L =  20, m_L = 1, r = 3: share controlled 0.1500 (union bound 0.1500, 1-(1-m/L)^r = 0.1426); cap 0.1151; work 11.51
+L =  20, m_L = 2, r = 1: share controlled 0.1000 (union bound 0.1000, 1-(1-m/L)^r = 0.1000); cap 0.1441; work 14.41
+L =  20, m_L = 2, r = 2: share controlled 0.1947 (union bound 0.2000, 1-(1-m/L)^r = 0.1900); cap 0.0975; work 9.75
+L =  20, m_L = 2, r = 3: share controlled 0.2842 (union bound 0.3000, 1-(1-m/L)^r = 0.2710); cap 0.0747; work 7.47
+L = 100, m_L = 1, r = 1: share controlled 0.0100 (union bound 0.0100, 1-(1-m/L)^r = 0.0100); cap 0.2637; work 26.37
+L = 100, m_L = 1, r = 2: share controlled 0.0200 (union bound 0.0200, 1-(1-m/L)^r = 0.0199); cap 0.2414; work 24.14
+L = 100, m_L = 1, r = 3: share controlled 0.0300 (union bound 0.0300, 1-(1-m/L)^r = 0.0297); cap 0.2226; work 22.26
+L = 100, m_L = 2, r = 1: share controlled 0.0200 (union bound 0.0200, 1-(1-m/L)^r = 0.0200); cap 0.2414; work 24.14
+L = 100, m_L = 2, r = 2: share controlled 0.0398 (union bound 0.0400, 1-(1-m/L)^r = 0.0396); cap 0.2068; work 20.68
+L = 100, m_L = 2, r = 3: share controlled 0.0594 (union bound 0.0600, 1-(1-m/L)^r = 0.0588); cap 0.1812; work 18.12
+least number of lineages with the cap within 10% of theta*, m_L = 1, r = 1: L = 92 (cap 0.2616)
+least number of lineages with the cap within 5% of theta*, m_L = 1, r = 1: L = 193 (cap 0.2759)
+least number of lineages with the cap within 10% of theta*, m_L = 1, r = 2: L = 183 (cap 0.2614)
+least number of lineages with the cap within 5% of theta*, m_L = 1, r = 2: L = 386 (cap 0.2759)
+
+=== F. Terms for check configurations (Proposition 7.9), k = 2, Section 10's round
+iota at k = 2: 0.03347884 ; cap 0.2904
+leak chance 1e-04/round, term    10 rounds: leaked by the end <= 0.0010 (l*T = 0.0010); escape 0.0344; cap 0.2851; work 28.51
+leak chance 1e-04/round, term   100 rounds: leaked by the end <= 0.0100 (l*T = 0.0100); escape 0.0431; cap 0.2448; work 24.48
+leak chance 1e-04/round, term  1000 rounds: leaked by the end <= 0.0952 (l*T = 0.1000); escape 0.1255; cap 0.1044; work 10.44
+leak chance 1e-04/round, term 10000 rounds: leaked by the end <= 0.6321 (l*T = 1.0000); escape 0.6445; cap 0.0226; work 2.26
+leak chance 1e-03/round, term    10 rounds: leaked by the end <= 0.0100 (l*T = 0.0100); escape 0.0431; cap 0.2448; work 24.48
+leak chance 1e-03/round, term   100 rounds: leaked by the end <= 0.0952 (l*T = 0.1000); escape 0.1255; cap 0.1044; work 10.44
+leak chance 1e-03/round, term  1000 rounds: leaked by the end <= 0.6323 (l*T = 1.0000); escape 0.6446; cap 0.0226; work 2.26
+leak chance 1e-03/round, term 10000 rounds: leaked by the end <= 1.0000 (l*T = 10.0000); escape 1.0000; cap 0.0147; work 1.47
+
+=== G. Liability passed to a branch (lever 84) and a freeze (lever 88)
+branch of 10: each member wrongly charged per branch trial with chance 1.3751e-03 (eps_W = 0.01 allows 7.27 such trials)
+branch of 50: each member wrongly charged per branch trial with chance 6.8569e-03 (eps_W = 0.01 allows 1.46 such trials)
+whole-branch sanction, each descendant triggers with chance 1/1000: branch survives 100 descendants with chance 0.9048
+whole-branch sanction, each descendant triggers with chance 1/1000: branch survives 693 descendants with chance 0.4999
+whole-branch sanction, each descendant triggers with chance 1/1000: branch survives 1000 descendants with chance 0.3677
+whole-branch sanction, each descendant triggers with chance 1/1000: branch survives 5000 descendants with chance 0.0067
+
+=== H. A stake split among members (lever 75): ten members, skipping saves 0.1 each, failure 0.02 + 0.008 j
+stake each member must bear: 25/2 ; a stake of 12.5 split equally gives each 5/4 <  25/2 : each skips
+
+=== I. What a score reveals (lever 61/68): n two-answer items, one score per submission
+8 items: 9 submissions reveal every answer; each score carries at most log2(9) = 3.170 bits
+100 items: 101 submissions reveal every answer; each score carries at most log2(101) = 6.658 bits

@@ -1,0 +1,29 @@
+Planted flawed copies with none passed, to certify an assessor's (or a panel's) pass chance below x:
+  x = 0.01: 866 planted copies
+  x = 0.05: 170 planted copies
+  x = 0.1: 83 planted copies
+  x = 0.5: 13 planted copies
+  8 planted copies, none passed: certifies x = 0.663
+  20 planted copies, none passed: certifies x = 0.353
+  100 planted copies, none passed: certifies x = 0.083
+
+All k assessors pass a compromised candidate (one adversarial lineage among nL):
+  miss 0.10, floor 0.01, nL= 5, k= 2: Prop 7.3 bound 0.1369; exact with one bad lineage 0.0555
+  miss 0.10, floor 0.01, nL= 5, k= 3: Prop 7.3 bound 0.1043; exact with one bad lineage 0.0163
+  miss 0.10, floor 0.01, nL= 5, k= 5: Prop 7.3 bound 1.9144; exact with one bad lineage 0.0101
+  miss 0.10, floor 0.01, nL=10, k= 2: Prop 7.3 bound 0.0565; exact with one bad lineage 0.0377
+  miss 0.10, floor 0.01, nL=10, k= 3: Prop 7.3 bound 0.0255; exact with one bad lineage 0.0137
+  miss 0.10, floor 0.01, nL=10, k=10: Prop 7.3 bound 12.8078; exact with one bad lineage 0.0100
+  miss 0.20, floor 0.01, nL= 5, k= 2: Prop 7.3 bound 0.2161; exact with one bad lineage 0.1130
+  miss 0.20, floor 0.01, nL= 5, k= 3: Prop 7.3 bound 0.1739; exact with one bad lineage 0.0369
+  miss 0.20, floor 0.01, nL= 5, k= 5: Prop 7.3 bound 2.7834; exact with one bad lineage 0.0116
+  miss 0.20, floor 0.01, nL=10, k= 2: Prop 7.3 bound 0.1082; exact with one bad lineage 0.0813
+  miss 0.20, floor 0.01, nL=10, k= 3: Prop 7.3 bound 0.0482; exact with one bad lineage 0.0274
+  miss 0.20, floor 0.01, nL=10, k=10: Prop 7.3 bound 16.3698; exact with one bad lineage 0.0100
+
+Prop 14.7 example: share 1.0e-06 = 100 units without screening of the successor
+  successor screening that passes a compromised candidate with chance at most 0.50: share 2.0e-06 = 200 units at the same eps + eps_2 target
+  successor screening that passes a compromised candidate with chance at most 0.10: share 1.0e-05 = 1000 units at the same eps + eps_2 target
+  successor screening that passes a compromised candidate with chance at most 0.02: share 5.0e-05 = 5000 units at the same eps + eps_2 target
+
+B_3 at nL=10, one bad lineage, miss 0.10, floor 0.01: 0.025515

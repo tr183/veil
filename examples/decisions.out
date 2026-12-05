@@ -1,0 +1,110 @@
+Worked inputs: {'gamma': 0.001, 's': 0.01, 'q': 0.06, 'miss': 0.1, 'f': 0.01, 'm': 6, 'a': 9e-05, 'qJ': 0.25, 'dJ': 0.9, 'sJ': 0.0001, 'piA': 1.0, 'M': 5, 'T': 100}
+rho_A = 0.1540; iota_2 = 0.033479; iota_3 = 0.013616; g = 0.7219; kappa = 0.6977
+
+== K3: least authorizers for the target 15/1000 (Proposition 7.1 and the worked example of Section 7) is 3: at the worked inputs True
+   s      worked     0.01: unchanged on [1e-05*, 0.01139]  range [0.001009, 0.09174] CROSSES
+   q      worked     0.06: unchanged on [6e-05*, 0.07952]  range [0.006342, 0.3896] CROSSES
+   miss   worked      0.1: unchanged on [0.01177, 0.1187]  range [0.01099, 0.5263] CROSSES
+
+== B4: full service reachable by adding authorizers, a/(gamma m D) > s (Section 7, blind-round floor; Section 10, "How it moves"): at the worked inputs True
+   gamma  worked    0.001: unchanged on [1e-06*, 0.0015]  range [0.0001, 0.01] CROSSES
+   s      worked     0.01: unchanged on [1e-05*, 0.015]  range [0.001009, 0.09174] CROSSES
+   m      worked        6: unchanged on [1*, 8.977]  range [0.6, 60] CROSSES
+   a      worked    9e-05: unchanged on [6e-05, 0.09*]  range [9e-06, 0.0009] CROSSES
+
+== BK: best k by the least served share is 3 (examples/worked.py): at the worked inputs True
+   gamma  worked    0.001: unchanged on [0.000453, 0.001113]  range [0.0001, 0.01] CROSSES
+   s      worked     0.01: unchanged on [1e-05*, 0.01154]  range [0.001009, 0.09174] CROSSES
+   q      worked     0.06: unchanged on [6e-05*, 0.08143]  range [0.006342, 0.3896] CROSSES
+   miss   worked      0.1: unchanged on [0.01291, 0.1205]  range [0.01099, 0.5263] CROSSES
+   f      worked     0.01: unchanged on [1e-05*, 0.552]  range [0.001009, 0.09174] inside
+   m      worked        6: unchanged on [2.389, 6.732]  range [0.6, 60] CROSSES
+
+== B1: removal beats the ledger alone over T, M <= T mP kappa (Proposition 10.5(2) and the conditions after it): at the worked inputs True
+   s      worked     0.01: unchanged on [1e-05*, 0.999*]  range [0.001009, 0.09174] inside
+   q      worked     0.06: unchanged on [6e-05*, 0.466]  range [0.006342, 0.3896] inside
+   miss   worked      0.1: unchanged on [0.0001*, 0.9925]  range [0.01099, 0.5263] inside
+   qJ     worked     0.25: unchanged on [0.00025*, 0.4642]  range [0.03226, 0.7692] CROSSES
+   dJ     worked      0.9: unchanged on [0.4942, 1*]  range [0.4737, 0.989] CROSSES
+   sJ     worked   0.0001: unchanged on [1e-07*, 0.005]  range [1e-05, 0.000999] inside
+   piA    worked        1: unchanged on [0.01433, 1*]  range [0.1, 1] inside
+   M      worked        5: unchanged on [1*, 348.9]  range [0.5, 50] inside
+   T      worked      100: unchanged on [1.496, 1e+05*]  range [10, 1000] inside
+
+== B2: removal-backed full service forever, theta_R = L kappa/(c(M - L)) >= 1 (Section 10, removal worked example; Section 9.1): at the worked inputs True
+   gamma  worked    0.001: unchanged on [1e-06*, 0.03758]  range [0.0001, 0.01] inside
+   s      worked     0.01: unchanged on [1e-05*, 0.555]  range [0.001009, 0.09174] inside
+   q      worked     0.06: unchanged on [6e-05*, 0.3152]  range [0.006342, 0.3896] CROSSES
+   miss   worked      0.1: unchanged on [0.0001*, 0.7331]  range [0.01099, 0.5263] inside
+   qJ     worked     0.25: unchanged on [0.00025*, 0.4642]  range [0.03226, 0.7692] CROSSES
+   dJ     worked      0.9: unchanged on [0.5317, 1*]  range [0.4737, 0.989] CROSSES
+   sJ     worked   0.0001: unchanged on [1e-07*, 0.005]  range [1e-05, 0.000999] inside
+   piA    worked        1: unchanged on [0.02661, 1*]  range [0.1, 1] inside
+   M      worked        5: unchanged on [1*, 187.9]  range [0.5, 50] inside
+
+== B3: honest window with referral by evidence reaches 10,000 rounds, Jbar/(psi piH) >= 1e4 (the exit rule, Section 10): at the worked inputs True
+   sJ     worked   0.0001: unchanged on [1e-07*, 0.0025]  range [1e-05, 0.000999] inside
+   f      worked     0.01: unchanged on [1e-05*, 0.2929]  range [0.001009, 0.09174] inside
+
+== B5: some deposit gives full service, A/D >= c (Proposition 9.1; examples/entry.py, k = 3, U = 0, xi = 0): at the worked inputs True
+   gamma  worked    0.001: unchanged on [1e-06*, 0.00661]  range [0.0001, 0.01] CROSSES
+   s      worked     0.01: unchanged on [1e-05*, 0.08666]  range [0.001009, 0.09174] CROSSES
+   q      worked     0.06: unchanged on [6e-05*, 0.3693]  range [0.006342, 0.3896] CROSSES
+   miss   worked      0.1: unchanged on [0.0001*, 0.3961]  range [0.01099, 0.5263] CROSSES
+   a      worked    9e-05: unchanged on [1.36e-05, 0.09*]  range [9e-06, 0.0009] CROSSES
+
+(* = the interval reaches the end of the premise's domain or of the scan, x/1000 .. 1000x)
+K3 ends to six figures (the text rounds them inward): s [1e-05, 0.0113893]; q [6e-05, 0.0795238]; miss [0.0117733, 0.118693]
+
+== Margins in closed form
+B1: kappa = 0.6977 against M/(T mP) = 0.0100: margin x70
+B2: kappa = 0.6977 against c(M - L)/L = 0.0186: margin x37.6
+B4: target a/(gamma m D) = 0.0150 against s = 0.01: switch at gamma = 0.0015, s = 0.015, m = 9
+B5: A/D = a/(gamma iota_3 D) = 6.610 against 1: switch at gamma = 0.00661
+
+== B3: honest removal-backed window Jbar/(psi piH) (the exit rule, Section 10), k = 2, f = 1/100, even charges 2 sJ
+   sJ        Jbar   power g   kappa    window (every refusal referred)   window (referral reads evidence, piH = 1/100)
+   0.01          0    0.0000   0.0000              0                                 0
+   0.005         1    0.9685   0.9361             50                              5025
+   0.0025        2    0.9224   0.8915            101                             10050
+   0.001         5    0.8995   0.8693            251                             25126
+   0.0001       50    0.7219   0.6977           2513                            251256
+   1e-05       499    0.4770   0.4610          25075                           2507538
+   1e-06      5000    0.1878   0.1815         251256                          25125628
+   largest sJ for which the window reaches a horizon H (Jbar = floor(epsW/(2 sJ)) >= H psi piH):
+     H =    100, piH = 1.0 : Jbar >=    2, so sJ <= 0.0025
+     H =    100, piH = 0.01: Jbar >=    1, so sJ <= 0.005
+     H =   1000, piH = 1.0 : Jbar >=   20, so sJ <= 0.00025
+     H =   1000, piH = 0.01: Jbar >=    1, so sJ <= 0.005
+     H =  10000, piH = 1.0 : Jbar >=  200, so sJ <= 2.5e-05
+     H =  10000, piH = 0.01: Jbar >=    2, so sJ <= 0.0025
+     H = 100000, piH = 1.0 : Jbar >= 1991, so sJ <= 2.51e-06
+     H = 100000, piH = 0.01: Jbar >=   20, so sJ <= 0.00025
+
+== B6: tightening raises the hazard per unit of honest work exactly when (1 - phi2)(h1 - h2) < phi2 (hout - h1)
+   switch at the leaving share phi2 = 0.0476 (paper: 0.2/4.2 = 0.0476)
+   at phi2 = 0.01: tightening pays only while hout < 2.08e-05 (worked hout 5e-6)
+   at phi2 = 0.02: tightening pays only while hout < 1.08e-05 (worked hout 5e-6)
+   at phi2 = 0.05: tightening pays only while hout < 4.8e-06 (worked hout 5e-6)
+   at phi2 = 0.1: tightening pays only while hout < 2.8e-06 (worked hout 5e-6)
+
+== B7: a coalition of m units at a cap of c seats each plus a room R_N stays below the harmful level z = 34
+   cap 5: m <= 6 units (worked m = 6) -> inside ; at 10x m = 60 the cap must be <= 0
+   cap 6: m <= 5 units (worked m = 6) -> CROSSES ; at 10x m = 60 the cap must be <= 0
+
+== B8: allowed share (mq + psi) <= eps2 (n_eps + 1)/((1 - d) M_in); eps2 = 1/100, d = 99/100, M_in = 1e8
+   n_eps + 1 =      10: allowed share 1e-07
+   n_eps + 1 =     100: allowed share 1e-06
+   n_eps + 1 =     250: allowed share 2.5e-06
+   n_eps + 1 =    1000: allowed share 1e-05
+   n_eps + 1 = 1000000: allowed share 0.01
+   "a share limit alone cannot protect a large training run" holds while the allowed share is far below a usable coalition share; a share of 1/100 needs n_eps + 1 >= 1e+06
+
+== the least-hazard rule (Section 10, "Where the tolerance comes from"; the worked example of examples/values.py)
+   switching values of hbar for the round of Section 10 (c = 3.348e-05, 90 records at 1e-7, 10 at 1e-5):
+     1e-05: the ten records at 1e-5 are served at all (u_p < hbar)
+     4.35e-05: the ten are served in full (u_p + c < hbar)
+     2.33e-06: the ninety are served at all, all or nothing (90 (hbar - u) > c m)
+     3.36e-05: the ninety are served in full (u + c < hbar)
+     3.1e-06: the cap rule over all hundred serves anyone ((c m + U)/n < hbar)
+   worked hbar = 5e-6; the range 5e-7 .. 5e-5 contains 5 of these 5 switches

@@ -1,0 +1,32 @@
+a = ln(1/delta_s) = 8.6995;  W = 29.0442;  gamma*(m/n)*W = 1.7426e-03;  L = 0.009
+
+First-round cost of a new level, kept at work W, by plants ready when it starts (P):
+  P =      0: certified escape >= 1.000000; first round >= 1.7426e-03 = 0.1936 of L; levels L buys at most 5
+  P =     10: certified escape >= 0.581028; first round >= 1.0125e-03 = 0.1125 of L; levels L buys at most 8
+  P =    100: certified escape >= 0.083318; first round >= 1.4519e-04 = 0.0161 of L; levels L buys at most 61
+  P =    866: certified escape >= 0.009995; first round >= 1.7418e-05 = 0.0019 of L; levels L buys at most 516
+  P =   3066: certified escape >= 0.002833; first round >= 4.9376e-06 = 0.0005 of L; levels L buys at most 1822
+  P =  10000: certified escape >= 0.000870; first round >= 1.5154e-06 = 0.0002 of L; levels L buys at most 5939
+
+Slice of L spent on one level held tau rounds at work W, B = 9 draws a round:
+  P =    0, tau =     1: >= 1.7426e-03 = 0.1936 of L; levels at most 5
+  P =    0, tau =    10: >= 5.5106e-03 = 0.6123 of L; levels at most 1
+  P =    0, tau =   100: >= 9.3904e-03 = 1.0434 of L; levels at most 0
+  P =    0, tau =  1000: >= 1.3269e-02 = 1.4744 of L; levels at most 0
+  P =  866, tau =     1: >= 1.7418e-05 = 0.0019 of L; levels at most 516
+  P =  866, tau =    10: >= 1.6657e-04 = 0.0185 of L; levels at most 54
+  P =  866, tau =   100: >= 1.2005e-03 = 0.1334 of L; levels at most 7
+  P =  866, tau =  1000: >= 4.0985e-03 = 0.4554 of L; levels at most 2
+
+cap on a level with no plants of its strength (c = gamma): a_t/(gamma*m + U) = 0.01473 per party
+
+Sum over levels i = 1..K of a/(P_i + a), plants ready growing as P_i:
+  P_i = 866 (constant)   K =     10: 0.09946  (times gamma*(m/n)*W: 1.7332e-04)
+  P_i = 866 (constant)   K =   1000: 9.94572  (times gamma*(m/n)*W: 1.7332e-02)
+  P_i = 866 (constant)   K = 100000: 994.57180  (times gamma*(m/n)*W: 1.7332e+00)
+  P_i = 866 i (linear)   K =     10: 0.02927  (times gamma*(m/n)*W: 5.1004e-05)
+  P_i = 866 i (linear)   K =   1000: 0.07503  (times gamma*(m/n)*W: 1.3075e-04)
+  P_i = 866 i (linear)   K = 100000: 0.12129  (times gamma*(m/n)*W: 2.1136e-04)
+  P_i = 866 i^2          K =     10: 0.01546  (times gamma*(m/n)*W: 2.6942e-05)
+  P_i = 866 i^2          K =   1000: 0.01641  (times gamma*(m/n)*W: 2.8590e-05)
+  P_i = 866 i^2          K = 100000: 0.01642  (times gamma*(m/n)*W: 2.8607e-05)

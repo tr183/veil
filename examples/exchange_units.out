@@ -1,0 +1,37 @@
+== 1. A bundled example
+  two slots; class 1 has one request, a review of it saves 0.3; class 2 has two requests, a review of both saves 0.8 in all (0.4 each); further reviews save nothing; the steps never rise and the hazards add
+  slots (0, 2): layers (0, 1), saves 4/5; no move of one slot improves it: True
+  slots (1, 1): layers (1, 0), saves 3/10; no move of one slot improves it: False
+  slots (2, 0): layers (2, 0), saves 3/10; no move of one slot improves it: True
+  so the allocation (2, 0) passes the test of part 1 and saves 3/10; the least hazard saves 4/5
+  read with one unit of K per class-wide review (the count of the Lean statement exchange_optimal): k = (1, 1) passes the test and "saves" 11/10, but it needs 3 slots of 2
+  per request (three units of one slot each): no single move improves exactly the least allocations; the least saves 4/5
+
+== 2. Brute force (seed 20261204)
+  unit slots, 400 instances (3 units, 6 reviews, 11200 allocations of exactly 6): "no move of one review improves it" and "least" disagree on 0
+  bundles of 1-3 slots a layer: instances with an allocation that no move of one slot improves and that is not least: 378 of 400
+  priced test (a price per slot separates used from unused steps): saving within price x idle slots of the least: violations 0; priced allocations using all 6 slots (all least): 221; with idle slots: 1515
+  least allocations with no separating price (the test is sufficient, not necessary): 141 of 402
+
+== 3. Part 4: the three thresholds on the box rho in [0.12, 0.154], s in [0, 0.01]
+  R = exposure of the class that gains the third authorizer over that of the class that loses its second
+  corner (the least-hazard rule, the upper end of every input): the move is made above R = 6.494 = 1/rho at the upper end (500/77)
+  pointwise (the bound falls at every point of the box), rho and s shared by the two classes: above 8.333 = 1/rho at the lower end (25/3)
+  separate ends (least new saving against largest saving displaced): above 10.39 (8225/792)
+  pointwise when the two classes have separate rho and share s: above 10.28; when they share neither: above 10.39
+  at R = 9: corner moves True; pointwise holds True (least gain per unit 0.008364, at rho = 0.12); separate ends pass False (least new saving 0.1129 against largest displaced 0.1303)
+  R = 7: corner True; pointwise shared False; pointwise with separate rho False; separate ends False
+  R = 9: corner True; pointwise shared True; pointwise with separate rho False; separate ends False
+  R = 10: corner True; pointwise shared True; pointwise with separate rho False; separate ends False
+  R = 11: corner True; pointwise shared True; pointwise with separate rho True; separate ends True
+
+== 4. Part 4: when the two tests agree
+  the example v_a = 1 + x, v_b = 4 - x on [0, 1] (one shared input): least of v_b - v_a = 1; least v_b - largest v_a = 1; equal: True (x = 1 gives v_b its least and v_a its largest value)
+  v_a = 10x, v_b = 10x + 1 on [0, 1]: least of v_b - v_a = 1; least v_b - largest v_a = -9: the second test is strictly stronger
+  on 20,000 random finite boxes: least(v_b - v_a) >= least v_b - largest v_a, with equality exactly when one point gives v_b its least and v_a its largest value: True
+
+== 5. The direction of the worked sentence
+  the third authorizer saves 0.0199 per unit, the second 0.129; ratio 6.49
+  exposure gaining the third authorizer 7, exposure losing its second 1: change in hazard per unit of potency -0.01006 (falls)
+  exposure gaining the third authorizer 1, exposure losing its second 7: change in hazard per unit of potency 0.883 (rises)
+  so the move pays only if the exposure that gains the third authorizer is more than 6.49 times the exposure that loses its second

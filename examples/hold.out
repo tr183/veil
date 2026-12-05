@@ -1,0 +1,83 @@
+== 1. Escape chance at the worked inputs (Proposition 7.1 form, independent draws)
+  k = 2: without a hold s + (1-s) rho^k = 0.033479
+  k = 3: without a hold s + (1-s) rho^k = 0.013616
+  k = 4: without a hold s + (1-s) rho^k = 0.010557
+
+  k  kP   P   two-point   any law(s*G+..)   G_P     argmax   false halts (honest / adversary pushes)
+  2  1    1   0.021872    0.025243        0.17645  0.688    0.0940 / 0.1540
+  2  1    3   0.017463    0.023941        0.04625  0.387    0.2563 / 0.3945
+  2  1   10   0.008749    0.023569        0.00903  0.124    0.6274 / 0.8122
+  2  1   30   0.001215    0.023491        0.00123  0.100    0.9483 / 0.9934
+  2  2    1   0.024435    0.026426        0.29470  0.736    0.0088 / 0.0237
+  2  2    3   0.022878    0.024808        0.13292  0.509    0.0263 / 0.0695
+  2  2   10   0.021485    0.023990        0.05112  0.293    0.0849 / 0.2134
+  2  2   30   0.017990    0.023702        0.02229  0.163    0.2338 / 0.5133
+  2  3    1   0.025153    0.027293        0.38140  0.771    0.0008 / 0.0037
+  2  3    3   0.023469    0.025634        0.21556  0.586    0.0025 / 0.0109
+  2  3   10   0.023285    0.024580        0.11011  0.403    0.0083 / 0.0359
+  2  3   30   0.022901    0.024080        0.06016  0.277    0.0246 / 0.1040
+  3  1    1   0.003876    0.004947        0.13315  0.782    0.0940 / 0.1540
+  3  1    3   0.002691    0.003837        0.02216  0.500    0.2563 / 0.3945
+  3  1   10   0.001347    0.003635        0.00190  0.196    0.6274 / 0.8122
+  3  1   30   0.000187    0.003618        0.00019  0.100    0.9483 / 0.9934
+  3  2    1   0.004748    0.005945        0.23292  0.811    0.0088 / 0.0237
+  3  2    3   0.003537    0.004387        0.07708  0.593    0.0263 / 0.0695
+  3  2   10   0.003309    0.003803        0.01874  0.357    0.0849 / 0.2134
+  3  2   30   0.002771    0.003668        0.00519  0.204    0.2338 / 0.5133
+  3  3    1   0.005307    0.006731        0.31149  0.834    0.0008 / 0.0037
+  3  3    3   0.003655    0.005006        0.13898  0.655    0.0025 / 0.0109
+  3  3   10   0.003586    0.004130        0.05139  0.460    0.0083 / 0.0359
+  3  3   30   0.003527    0.003821        0.02053  0.319    0.0246 / 0.1040
+
+== 2. The blind-round floor s becomes s*G_P (any state law), s*(1-(1-qb)^kP)^P (fully blind rounds only)
+  k = 2, kP = 2, P =   3: G_P = 0.13292  floor s*G_P = 1.329e-03   fully blind only: s*1.577e-03 = 1.577e-05
+  k = 2, kP = 2, P =  10: G_P = 0.05112  floor s*G_P = 5.112e-04   fully blind only: s*4.566e-10 = 4.566e-12
+  k = 2, kP = 2, P =  30: G_P = 0.02229  floor s*G_P = 2.229e-04   fully blind only: s*9.519e-29 = 9.519e-31
+  k = 2, kP = 2, P = 100: G_P = 0.00976  floor s*G_P = 9.763e-05   fully blind only: s*3.938e-94 = 3.938e-96
+  k = 3, kP = 3, P =   3: G_P = 0.13898  floor s*G_P = 1.390e-03   fully blind only: s*4.863e-03 = 4.863e-05
+  k = 3, kP = 3, P =  10: G_P = 0.05139  floor s*G_P = 5.139e-04   fully blind only: s*1.948e-08 = 1.948e-10
+  k = 3, kP = 3, P =  30: G_P = 0.02053  floor s*G_P = 2.053e-04   fully blind only: s*7.390e-24 = 7.390e-26
+  k = 3, kP = 3, P = 100: G_P = 0.00788  floor s*G_P = 7.879e-05   fully blind only: s*7.860e-78 = 7.860e-80
+  k = 3, kP = 2, P =   3: G_P = 0.07708  floor s*G_P = 7.708e-04   fully blind only: s*1.577e-03 = 1.577e-05
+  k = 3, kP = 2, P =  10: G_P = 0.01874  floor s*G_P = 1.874e-04   fully blind only: s*4.566e-10 = 4.566e-12
+  k = 3, kP = 2, P =  30: G_P = 0.00519  floor s*G_P = 5.186e-05   fully blind only: s*9.519e-29 = 9.519e-31
+  k = 3, kP = 2, P = 100: G_P = 0.00150  floor s*G_P = 1.504e-05   fully blind only: s*3.938e-94 = 3.938e-96
+
+== 3. Matched rival (lever 136): the same seat reviews spent on one more authorizer per request
+  k = 2, hold P = 3 plants of kP = 2 seats: escape (any law) 0.024808, extra reviews/request 0.540;  rival k = 3 without hold: 0.013616, extra reviews/request 1
+  k = 3, hold P = 3 plants of kP = 2 seats: escape (any law) 0.004387, extra reviews/request 0.540;  rival k = 4 without hold: 0.010557, extra reviews/request 1
+  k = 3, hold P = 3 plants of kP = 3 seats: escape (any law) 0.005006, extra reviews/request 0.810;  rival k = 4 without hold: 0.010557, extra reviews/request 1
+
+== 4. The round's common cap theta* = a_t/(c m + U), c = gamma*iota (Section 10, after Proposition 10.1)
+  no hold: k = 2 cap 0.2904 (paper 0.290); k = 3 cap 0.4720
+  hold k = 2, kP = 2, P = 3: iota 0.024808, cap 0.3490
+  hold k = 2, kP = 2, P = 10: iota 0.023990, cap 0.3558
+  hold k = 2, kP = 2, P = 3: iota 0.024808, cap 0.3490
+  hold k = 3, kP = 2, P = 3: iota 0.004387, cap 0.6651
+  hold k = 3, kP = 2, P = 10: iota 0.003803, cap 0.6828
+  hold k = 3, kP = 3, P = 3: iota 0.005006, cap 0.6473
+
+== 5. Floor of Proposition 10.8, q = gamma*s*m*D, and the time it buys (examples/horizon.py form)
+  no hold: q = 6.000e-05: 1% at 168, 10% at 1,756, 50% at 11,553 rounds
+  hold (k=2, kP=2, P=3): G_P = 0.1329, q = 7.975e-06: 1% at 1,261, 10% at 13,211, 50% at 86,911 rounds
+  hold (k=3, kP=2, P=3): G_P = 0.0771, q = 4.625e-06: 1% at 2,174, 10% at 22,782, 50% at 149,879 rounds
+  hold (k=3, kP=2, P=10): G_P = 0.0187, q = 1.125e-06: 1% at 8,938, 10% at 93,691, 50% at 616,373 rounds
+  hold (k=3, kP=2, P=30): G_P = 0.0052, q = 3.112e-07: 1% at 32,300, 10% at 338,603, 50% at 2,227,605 rounds
+
+== 6. How far plants can push the floor within a budget of false halts (honest seats only, k = 3)
+  P is the most plants per batch whose false halts stay within h; G_P the floor factor at that P.
+  h = 0.05, kP = 2: P =      5, G_P = 4.283e-02 (argmax theta 0.487), floor s*G_P = 4.28e-04, escape (any law) 0.004044; halts if the adversary's seats pass plants 0.113; floor q = 2.570e-06, worst case 1% at 3,911 rounds
+  h = 0.05, kP = 3: P =     61, G_P = 1.157e-02 (argmax theta 0.249), floor s*G_P = 1.16e-04, escape (any law) 0.003731; halts if the adversary's seats pass plants 0.200; floor q = 6.943e-07, worst case 1% at 14,475 rounds
+  h = 0.05, kP = 4: P =    656, G_P = 7.033e-03 (argmax theta 0.181), floor s*G_P = 7.03e-05, escape (any law) 0.003686; halts if the adversary's seats pass plants 0.309; floor q = 4.220e-07, worst case 1% at 23,817 rounds
+  h = 0.05, kP = 5: P =   6989, G_P = 5.508e-03 (argmax theta 0.152), floor s*G_P = 5.51e-05, escape (any law) 0.003671; halts if the adversary's seats pass plants 0.454; floor q = 3.305e-07, worst case 1% at 30,412 rounds
+  h = 0.10, kP = 2: P =     11, G_P = 1.672e-02 (argmax theta 0.342), floor s*G_P = 1.67e-04, escape (any law) 0.003783; halts if the adversary's seats pass plants 0.232; floor q = 1.003e-06, worst case 1% at 10,018 rounds
+  h = 0.10, kP = 3: P =    126, G_P = 6.616e-03 (argmax theta 0.193), floor s*G_P = 6.62e-05, escape (any law) 0.003682; halts if the adversary's seats pass plants 0.369; floor q = 3.970e-07, worst case 1% at 25,318 rounds
+  h = 0.10, kP = 4: P =   1349, G_P = 4.764e-03 (argmax theta 0.149), floor s*G_P = 4.76e-05, escape (any law) 0.003663; halts if the adversary's seats pass plants 0.532; floor q = 2.859e-07, worst case 1% at 35,159 rounds
+  h = 0.10, kP = 5: P =  14356, G_P = 4.091e-03 (argmax theta 0.131), floor s*G_P = 4.09e-05, escape (any law) 0.003657; halts if the adversary's seats pass plants 0.712; floor q = 2.455e-07, worst case 1% at 40,946 rounds
+  limit as kP and P grow (false halts held at h): grey and blind rounds no worse than ordinary ones, escape -> rho^3 = 0.003652
+
+== 7. What evidence certifies: the top moment counts plants (Proposition 7.10(c))
+  delta_s = 1/6000, N = 100 independent draws, none passed: s-type bound 0.08332;  with P+1 plants a batch: P=3: 2.08e-02, P=10: 7.57e-03, P=30: 2.69e-03
+  delta_s = 1/6000, N = 900 independent draws, none passed: s-type bound 0.00962;  with P+1 plants a batch: P=3: 2.40e-03, P=10: 8.75e-04, P=30: 3.10e-04
+  delta_s = 1/8000, N = 100 independent draws, none passed: s-type bound 0.08595;  with P+1 plants a batch: P=3: 2.15e-02, P=10: 7.81e-03, P=30: 2.77e-03
+  delta_s = 1/8000, N = 900 independent draws, none passed: s-type bound 0.00994;  with P+1 plants a batch: P=3: 2.48e-03, P=10: 9.03e-04, P=30: 3.21e-04

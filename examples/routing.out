@@ -1,0 +1,44 @@
+== 1. A routing example
+  share routed r = 1/2; chance of harm under the certified configuration, all units: 1/10 (record u_p = 1/10)
+  chance of harm of a routed unit under the changed configuration: 1/5 (u_0 = 1/5)
+  chance of harm of a unit kept on the certified configuration: 1/5  (above u_p)
+  chance of harm per unit: 1/5 = 0.2
+  the paper's charge (1 - r) u_p + r u_0 = 3/20 = 0.15
+  the charge under any route u_p + r u_0 = 1/5 = 0.2
+  [PASS] premise: a share r of units is routed to the changed part
+  [PASS] premise: the changed part's chance on its units is at most u_0
+  [PASS] premise: the certified configuration's record u_p bounds its chance on the units as they arrive
+  [PASS] the paper's charge is exceeded: 1/5 > 3/20
+  [PASS] the charge under any route holds, with equality
+  [PASS] the route is not independent of the unit's risk: P(y0 | kept) = 1/5, P(y0) = 1/10
+
+== 2. The repaired bounds on random finite instances
+  [PASS] any route: P(harm) <= u_p + r u_0 on 4000 random instances (851 attain it)
+  [PASS] independent route: P(harm) = (1 - r) P(y0) + r P(y1 | routed) on 2000 random instances
+
+== 3. The paper's number (Section 8, after Proposition 8.7): r = 1/20, u_p = 1e-7, u_0 = 1e-5
+  independent route: (1 - r) u_p + r u_0 = 119/200000000 = 5.9500e-07
+  any route:          u_p + r u_0       = 3/5000000 = 6.0000e-07   (larger by r u_p = 5.0e-09)
+  [PASS] the paper's 5.95e-7 is the independent-route value
+  [PASS] the any-route value is 6.0e-7
+
+== 4. Part 1: opposite halves, on grids of N points and in the limit
+  N =    2: traces with P > 0 = P0: 1 (no finite K); P(H) = 1, P0(H) = 0; largest single-trace chance 1
+  N =    4: traces with P > 0 = P0: 2 (no finite K); P(H) = 1, P0(H) = 0; largest single-trace chance 1/2
+  N =    8: traces with P > 0 = P0: 4 (no finite K); P(H) = 1, P0(H) = 0; largest single-trace chance 1/4
+  N =   64: traces with P > 0 = P0: 32 (no finite K); P(H) = 1, P0(H) = 0; largest single-trace chance 1/32
+  N = 1024: traces with P > 0 = P0: 512 (no finite K); P(H) = 1, P0(H) = 0; largest single-trace chance 1/512
+  [PASS] on every finite grid the per-trace premise fails for every K, so the finite statement does not apply
+  As N grows the largest single-trace chance 2/N tends to 0: on [0, 1] with the uniform laws on [0, 1/2] and
+  (1/2, 1] every single trace has chance 0 under both, the per-trace premise holds with K = 1, and
+  P(H) = 1 > min(1, K P0(H)) = 0 for H = [0, 1/2]. The premise for events, P(E) <= K P0(E), fails at E = H.
+
+== 5. The text's samplers satisfy the premise for events (random finite checks)
+  [PASS] best of n by any rule: P(E) <= n P0(E) for every event, 300 random samplers
+  [PASS] a draw from a top share q of the old law: P(E) <= P0(E) / q for every event, 300 random cases
+
+== 6. Part 2 in the round, on the chances of the harm
+  [PASS] harm of the round <= c Top_m(e) + sum_p min(u0, K u_p) e_p on 3000 random rounds (142 attain it)
+  [PASS] attained with n = m = 2, both parties adversarial at d = c and zero records
+
+ALL PASS

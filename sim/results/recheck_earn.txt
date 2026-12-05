@@ -1,0 +1,2 @@
+recheck of (inf, earn, replenish), seeds 777000-777079, 4e7 runs, m22 16 workers:
+exact 0.9567613694056694 mc 0.956783925 se 3.2151378610253396e-05 z 0.70

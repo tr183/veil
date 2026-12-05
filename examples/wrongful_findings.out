@@ -1,0 +1,35 @@
+== 1. Proposition 7.11(1): a floor is a necessary limit, an upper certificate a sufficient one
+ s_J = 1/1000, eps_W = 1/100: the earlier text allows floor(eps_W/s_J) = 10 trials. Ten independent trials, each wrong with chance 1/500 >= s_J (the premise holds), give a lifetime chance of 1 - (1 - 1/500)^10 = 0.019821 > eps_W = 0.01.
+   the union bound charges each trial an upper bound on its wrongful chance: at w = 1/500 it covers floor(eps_W/w) = 5 trials, not 10.
+ 2000 random instances with s_J <= each chance <= w: J w <= eps_W gives sum of chances <= eps_W (sufficient, whatever the dependence); sum of chances <= eps_W gives J s_J <= eps_W (necessary). Between floor(eps_W/w) and floor(eps_W/s_J) the floor decides nothing.
+ the paper's example (s_J = 1e-6, q_J = 1/4, eps_W = 1/100; a panel of k finds when all k are wrong, and they are wrong together with chance s_J and independently otherwise): w_k = s_J + (1 - s_J) q_J^k
+    k =  4: w_k = 3.907246e-03; even charges cover floor(eps_W/w_k) = 2 trials
+    k =  8: w_k = 1.625877e-05; even charges cover floor(eps_W/w_k) = 615 trials
+    k = 10: w_k = 1.953673e-06; even charges cover floor(eps_W/w_k) = 5,118 trials
+    k = 12: w_k = 1.059605e-06; even charges cover floor(eps_W/w_k) = 9,437 trials
+    k = 16: w_k = 1.000233e-06; even charges cover floor(eps_W/w_k) = 9,997 trials
+    k = 17: w_k = 1.000058e-06; even charges cover floor(eps_W/w_k) = 9,999 trials
+    k = 20: w_k = 1.000001e-06; even charges cover floor(eps_W/w_k) = 9,999 trials
+    k = 40: w_k = 1.000000e-06; even charges cover floor(eps_W/w_k) = 9,999 trials
+    eps_W/s_J = 10,000 is not reached by any panel: the most is 9,999, from k = 17 on. The paper's 5,000 trials at a charge of 2 s_J before panels of 10 stand: w_10 <= 2 s_J.
+
+== 2. Proposition 7.11(2) and Appendix B: the product floor needs a law across trials
+ a cause drawn once with chance 1/10000: every one of J = 1 trials is wrong with chance 1/10000, and the lifetime chance is 1/10000; independent trials at the same chance give 1 - (1 - s_J)^J = 0.000100
+ a cause drawn once with chance 1/10000: every one of J = 10 trials is wrong with chance 1/10000, and the lifetime chance is 1/10000; independent trials at the same chance give 1 - (1 - s_J)^J = 0.001000
+ a cause drawn once with chance 1/10000: every one of J = 1,000 trials is wrong with chance 1/10000, and the lifetime chance is 1/10000; independent trials at the same chance give 1 - (1 - s_J)^J = 0.095167
+ a cause drawn once with chance 1/10000: every one of J = 1,000,000 trials is wrong with chance 1/10000, and the lifetime chance is 1/10000; independent trials at the same chance give 1 - (1 - s_J)^J = 1.000000
+ 300 random history-dependent trial processes whose wrongful chance is at least s_J given every history with no wrongful finding so far: the lifetime chance is at least 1 - (1 - s_J)^J in every one. Independence across trials is one way to have that premise; a marginal floor is not.
+
+== 3. Proposition 7.15(b): the number of trials is the number under the rule in force
+ referred every round, one round out after each exit, 4 rounds: cap 1 gives 2 trials, cap 2 gives 3, cap 4 gives 4: E[N_t] depends on the cap.
+ 17280 cases (cap <= 24, d <= 11, t < 60): a larger cap never gives fewer trials in the same rounds; with an immediate return (d = 0) the count is t whatever the cap.
+ exact E[N_t] by recursion agrees with r t when the return is immediate, whatever the cap, and is smaller when it is not.
+ Section 7's worked example (w = 1.376e-4 a trial, an honest party referred with chance 0.0199 a round while in the class), t = 10,000 rounds [floats]:
+    cap   2: d = 0: E[N_t] = 199.0, bound w E[N_t] = 0.02738 (long-run 0.01990 trials a round); d = 100: E[N_t] = 100.1, bound w E[N_t] = 0.01378 (long-run 0.00997 trials a round); d = 1000: E[N_t] = 19.1, bound w E[N_t] = 0.00263 (long-run 0.00182 trials a round)
+    cap  10: d = 0: E[N_t] = 199.0, bound w E[N_t] = 0.02738 (long-run 0.01990 trials a round); d = 100: E[N_t] = 166.7, bound w E[N_t] = 0.02294 (long-run 0.01660 trials a round); d = 1000: E[N_t] = 69.8, bound w E[N_t] = 0.00960 (long-run 0.00666 trials a round)
+    cap  50: d = 0: E[N_t] = 199.0, bound w E[N_t] = 0.02738 (long-run 0.01990 trials a round); d = 100: E[N_t] = 192.5, bound w E[N_t] = 0.02648 (long-run 0.01914 trials a round); d = 1000: E[N_t] = 149.5, bound w E[N_t] = 0.02058 (long-run 0.01423 trials a round)
+    cap 200: d = 0: E[N_t] = 199.0, bound w E[N_t] = 0.02738 (long-run 0.01990 trials a round); d = 100: E[N_t] = 198.1, bound w E[N_t] = 0.02726 (long-run 0.01970 trials a round); d = 1000: E[N_t] = 194.3, bound w E[N_t] = 0.02673 (long-run 0.01810 trials a round)
+    per identity the bound is w J: 0.00688 at the cap of 50 (within eps_W = 0.01); over the party's first 10,000 rounds with an immediate return it is w E[N_t] = 0.02738, above eps_W.
+ the earlier text's rounds are those of independent rounds at exactly the rate w r_H = 2.738e-06: 1 - (1 - w r_H)^t = 1% at t = 3670.4 and 50% at t = 253135.7 (the earlier text rounds these to 3,670 and 253,136). With w and r_H only upper bounds given the past, the chance within t rounds is at most 1 - (1 - w r_H)^t <= w r_H t, so these are the earliest such rounds.
+
+ALL PASS: 21596 exact checks.

@@ -1,0 +1,25 @@
+1. race_le: 150 random adaptive trees of depth 8, exact; largest value/bound 0.9394
+   constant eta = 1/10, kappa = 3/10: 200 attempts give 0.250000 against 0.250000
+   race_ge: 2,000 random sequences, exact
+2. lives_le and lives_le_mul: 150 random adaptive trees, exact; largest value/bound 0.9549
+3. k = 2, r = 0.7219: worst adversary with 5 fronts 2.3988e-04 (attacks with 1); 5 eta/(eta+kappa) = 2.3990e-04, 1-(kappa/(eta+kappa))^5 = 2.3988e-04, 5 eta/kappa = 2.3991e-04
+3. k = 2, r = 0.1: worst adversary with 5 fronts 1.7301e-03 (attacks with 1); 5 eta/(eta+kappa) = 1.7313e-03, 1-(kappa/(eta+kappa))^5 = 1.7301e-03, 5 eta/kappa = 1.7319e-03
+3. k = 2, r = 0.01: worst adversary with 5 fronts 1.7141e-02 (attacks with 1); 5 eta/(eta+kappa) = 1.7259e-02, 1-(kappa/(eta+kappa))^5 = 1.7141e-02, 5 eta/kappa = 1.7319e-02
+3. k = 3, r = 0.7219: worst adversary with 5 fronts 9.5601e-05 (attacks with 1); 5 eta/(eta+kappa) = 9.5605e-05, 1-(kappa/(eta+kappa))^5 = 9.5601e-05, 5 eta/kappa = 9.5607e-05
+3. k = 3, r = 0.1: worst adversary with 5 fronts 6.8990e-04 (attacks with 1); 5 eta/(eta+kappa) = 6.9009e-04, 1-(kappa/(eta+kappa))^5 = 6.8990e-04, 5 eta/kappa = 6.9018e-04
+3. k = 3, r = 0.01: worst adversary with 5 fronts 6.8734e-03 (attacks with 1); 5 eta/(eta+kappa) = 6.8923e-03, 1-(kappa/(eta+kappa))^5 = 6.8734e-03, 5 eta/kappa = 6.9018e-03
+   300 random parameter sets (s <= 1/5, any pass chance, potency and r; 1 to 6 fronts): the worst adversary stays within M eta/(eta+kappa) in all
+   foreseen blind rounds: value 1 for every number of fronts (never caught), against the bound above
+4. k = 3, r = 0.7219, renewal 0/round, launder to 49 of 50 trials: P(harm within 2000) = 0.0047 +- 0.0005; bound (lives eta/kappa) = 0.0048 with 5 lives; mean forfeits 4.98
+4. k = 3, r = 0.7219, renewal 0/round, launder to 0 of 50 trials: P(harm within 2000) = 0.0046 +- 0.0005; bound (lives eta/kappa) = 0.0048 with 5 lives; mean forfeits 4.98
+4. k = 2, r = 0.3, renewal 0.01/round, launder to 49 of 50 trials: P(harm within 2000) = 0.1232 +- 0.0023; bound (lives eta/kappa) = 0.1443 with 25 lives; mean forfeits 21.80
+5. unanimity_power_le: power pi_J^k_j <= w_j^0.1206 at 203 trial indices (the least unanimous panel)
+   threshold panel by Hoeffding for w = 1e-02: 26 judges at 15: wrongful 3.90e-04, miss 2.04e-04
+   threshold panel by Hoeffding for w = 1e-04: 52 judges at 29: wrongful 2.18e-06, miss 1.56e-07
+   threshold panel by Hoeffding for w = 1e-08: 104 judges at 57: wrongful 8.66e-11, miss 1.26e-13
+6. once_cap_iff, removal_level_feasible, removal_level_ge_iff, catch_antitone: 5,000 random rational cases
+7. honest referral rate 0.01990/round: mean rounds to 50 trials 2511 (formula 2513); median first of 94 parties 1733
+7. honest referral rate 0.13400/round: mean rounds to 50 trials 372 (formula 373); median first of 94 parties 262
+7. honest referral rate 0.00100/round: mean rounds to 50 trials 50141 (formula 50251); median first of 94 parties 34805
+
+failures: 0

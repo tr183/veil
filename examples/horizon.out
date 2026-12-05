@@ -1,0 +1,40 @@
+== A. No finite horizon: what a per-round floor does to the lifetime chance
+floor q = gamma*s*m*D = 3/50000 = 6.000e-05 a round (serve all, every check missing together with chance s)
+  worst case: P(severe harm by t) >= 1-(1-q)^t reaches 0.01 at t = 168 rounds
+  worst case: P(severe harm by t) >= 1-(1-q)^t reaches 0.1 at t = 1,756 rounds
+  worst case: P(severe harm by t) >= 1-(1-q)^t reaches 0.5 at t = 11,553 rounds
+certified deliberate hazard a round at k = 2: gamma*iota*m*D = 2.009e-04
+A falling hazard keeps the lifetime chance bounded only if its sum converges.
+  lifetime budget 0.01 (delta 1/1000 kept): geometric fall by at least 0.6667% a round (floor halves every 104 rounds), or a power law t^-p with p >= 1.0067
+  lifetime budget 0.1 (delta 1/1000 kept): geometric fall by at least 0.0606% a round (floor halves every 1143 rounds), or a power law t^-p with p >= 1.0006
+
+== B. delta: the level that makes the certified bound least
+  T =    100 rounds, 866 plants: delta* = 6.693e-04 (approximation G/n = 6.764e-04); bound at delta* 2.1023e-02, at delta = 1/1000 2.1085e-02
+  T =   1000 rounds, 866 plants: delta* = 6.711e-03 (approximation G/n = 6.764e-03); bound at delta* 1.9479e-01, at delta = 1/1000 2.0185e-01
+  T =  10000 rounds, 866 plants: delta* = 6.729e-02 (approximation G/n = 6.764e-02); bound at delta* 1.7932e+00, at delta = 1/1000 2.0095e+00
+  T = 1000, n =    866 plants: delta* ~ G/n = 6.764e-03
+  T = 1000, n =   8660 plants: delta* ~ G/n = 6.764e-04
+  T = 1000, n =  86600 plants: delta* ~ G/n = 6.764e-05
+  With an unbounded horizon the sum over rounds of g_t/n_t must converge: plants must outgrow exposure.
+
+== C. beta at an unbounded horizon
+  every refusal referred: referral rate 1.99e-02 a round; expected window J/r = 2,513 rounds; wrongful-finding rate w*r = 2.738e-06 a round, whatever the cap;
+     a person's chance of a wrongful finding reaches 1% after 3,670 rounds and 50% after 253,136
+     T =    10,000: chance the identity is still under the cap of 50: 1.444e-36
+     T =   100,000: chance the identity is still under the cap of 50: 0.000e+00
+     T = 1,000,000: chance the identity is still under the cap of 50: 0.000e+00
+  referral reads evidence: referral rate 1.99e-04 a round; expected window J/r = 251,256 rounds; wrongful-finding rate w*r = 2.738e-08 a round, whatever the cap;
+     a person's chance of a wrongful finding reaches 1% after 367,036 rounds and 50% after 25,313,602
+     T =    10,000: chance the identity is still under the cap of 50: 1.000e+00
+     T =   100,000: chance the identity is still under the cap of 50: 1.000e+00
+     T = 1,000,000: chance the identity is still under the cap of 50: 1.444e-36
+  every refusal referred, adversarial authorizers framing: referral rate 1.34e-01 a round; expected window J/r = 373 rounds; wrongful-finding rate w*r = 1.844e-05 a round, whatever the cap;
+     a person's chance of a wrongful finding reaches 1% after 545 rounds and 50% after 37,597
+     T =    10,000: chance the identity is still under the cap of 50: 0.000e+00
+     T =   100,000: chance the identity is still under the cap of 50: 0.000e+00
+     T = 1,000,000: chance the identity is still under the cap of 50: 0.000e+00
+  referral reads evidence, adversarial authorizers framing: referral rate 1.34e-03 a round; expected window J/r = 37,318 rounds; wrongful-finding rate w*r = 1.844e-07 a round, whatever the cap;
+     a person's chance of a wrongful finding reaches 1% after 54,514 rounds and 50% after 3,759,718
+     T =    10,000: chance the identity is still under the cap of 50: 1.000e+00
+     T =   100,000: chance the identity is still under the cap of 50: 7.604e-17
+     T = 1,000,000: chance the identity is still under the cap of 50: 0.000e+00

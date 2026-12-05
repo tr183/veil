@@ -1,0 +1,31 @@
+1. One fair bit repeated: X_1 = X_2 = ... = B, P(B = 1) = 1/2; x0 = 1/2; bet 2 = 1/(1 - x0)
+   delta = 1/20: on B = 0 the wealth is 32 after 5 observations (>= 20); on B = 1 it is 0 from the first. Certifies "mean below 1/2" with chance 1/2; nominal 1/20
+   delta = 1/6000: on B = 0 the wealth is 8192 after 13 observations (>= 6000); on B = 1 it is 0 from the first. Certifies "mean below 1/2" with chance 1/2; nominal 1/6000
+   each X_i has mean 1/2 >= x0; given X_1 = 0 the mean of X_2 is 0 < x0: the null given the past fails
+
+2. The paper's model: a round is blind with chance s = 1/100 (independently); x0 = 1/100; delta_s = 1/6000
+   with no joint pass and the largest bet the wealth reaches 1/delta_s after 866 plants; one joint pass sets it to 0
+   the chance that a plant is passed jointly is exactly x0, so "below x0" is false
+     1 plants a round entered one by one: certifies after 866 rounds with none blind, chance 0.000166 (<= delta_s = 0.000167)
+    10 plants a round entered one by one: certifies after 87 rounds with none blind, chance 0.417121 (> delta_s = 0.000167)
+   100 plants a round entered one by one: certifies after 9 rounds with none blind, chance 0.913517 (> delta_s = 0.000167)
+   866 plants a round entered one by one: certifies after 1 rounds with none blind, chance 0.990000 (> delta_s = 0.000167)
+   one observation a round (the round's plants averaged): 866 rounds, chance 0.000166 <= delta_s: True
+
+3. The null given the past: exhaustive check on random trees (depth 6, outcomes X in {0, 1/2, 1})
+   300 random trees and bets: the chance of ever reaching 1/delta never exceeds delta (largest ratio 0.8333)
+
+4. Selection by the number of answers (Proposition D.3 selects plants with "at least k answers")
+   two seats drawn, each would pass with chance 1/2; a seat that would pass answers with chance 1/2, one that would refuse always
+   the rule's chance that both pass: 1/4; mean of C(y,2)/C(n,2) over plants with two answers: 1/9 (selected with chance 9/16)
+   selected by seats drawn, a seat without an answer counted as passing: mean 1/4 >= 1/4: True
+   (if instead seats that would refuse answer with chance 1/2: mean 9/16 >= 1/4: True)
+
+5. Transport inside a band: loads lo and hi both in the band; all k pass with chance 0 at lo and 1 at hi
+   recorded plants: 1/100 of them at hi; mean of the selected plants' chances 1/100; the change runs every round at hi: chance 1
+   the records certify "below 1/50" with chance 0.8127 at n = 3,065 selected plants (y <= 35); the chance under the change is 1, so the certificate is wrong whenever it issues
+   every recorded field is right, and each plant's estimate is unbiased for its own round
+
+6. The repaired selection: plants at loads at or above the load the change induces (here: at hi only)
+   every selected plant passes jointly: each factor is 1 + lam (x0 - 1) <= 1 for every bet (at the largest bet: 0); the wealth never rises above 1 and nothing is certified
+   with K candidate changes or bands tried, each at delta_s, the chance that some false certificate issues is at most K delta_s (Boole); for K = 10 tests on independent records, each wrong with chance delta_s, it is 0.001665 = 9.993 delta_s: delta_s is split over them

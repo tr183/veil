@@ -1,0 +1,69 @@
+== A. The bin example, exactly
+    40 bins: value of knowing the bin = 0 = 0.0000; value of knowing the input = 1/2
+    20 bins: value of knowing the bin = 0 = 0.0000; value of knowing the input = 1/2
+    10 bins: value of knowing the bin = 0 = 0.0000; value of knowing the input = 1/2
+    80 bins: value of knowing the bin = 1/2 = 0.5000; value of knowing the input = 1/2
+    79 bins: value of knowing the bin = 39/158 = 0.2468; value of knowing the input = 1/2
+   160 bins: value of knowing the bin = 1/2 = 0.5000; value of knowing the input = 1/2
+   With the 40 bins of the example the binned value is 0 and the exact value 1/2.
+
+== C. Monte Carlo error of the published estimates (box x3 and x10; N = 400000; 20 independent replicates)
+  box x3: E[U0] = 0.3307 (sd 0.0005), E[U1] = 0.5212 (sd 0.0006), removal worse on 9.14%; total EVPI 0.02496 (sd of one run 0.00017)
+     binned partial EVPI, mean over replicates (sd of one run), by number of bins:
+       input                       10                    20                    40                    80                   160                   320
+       s          2.66e-16 (5.8e-15)   2.11e-16 (5.7e-15)   1.61e-16 (5.8e-15)   1.72e-16 (5.6e-15)   1.89e-16 (5.6e-15)   1.05e-16 (5.7e-15)
+       q          3.72e-16 (6.0e-15)   2.05e-16 (5.7e-15)   1.28e-16 (5.7e-15)   1.39e-16 (5.7e-15)   8.33e-17 (5.6e-15)   1.11e-16 (5.6e-15)
+       miss       4.39e-16 (6.0e-15)   2.28e-16 (5.7e-15)   8.33e-17 (5.7e-15)   1.39e-16 (5.7e-15)   1.11e-16 (5.7e-15)   9.44e-17 (5.7e-15)
+       qJ         1.38e-02 (1.8e-04)   1.38e-02 (1.8e-04)   1.38e-02 (1.8e-04)   1.38e-02 (1.8e-04)   1.38e-02 (1.7e-04)   1.39e-02 (1.7e-04)
+       dJ         3.39e-16 (5.9e-15)   1.39e-16 (5.7e-15)   1.72e-16 (5.7e-15)   1.44e-16 (5.6e-15)   6.66e-17 (5.6e-15)   1.89e-16 (5.7e-15)
+       sJ         3.44e-16 (5.9e-15)   1.61e-16 (5.7e-15)   1.44e-16 (5.7e-15)   8.33e-17 (5.7e-15)   1.33e-16 (5.6e-15)   2.11e-16 (5.6e-15)
+       piA        4.22e-16 (5.9e-15)   1.83e-16 (5.7e-15)   1.61e-16 (5.7e-15)   1.55e-16 (5.7e-15)   8.88e-17 (5.6e-15)   1.05e-16 (5.8e-15)
+       M          4.88e-16 (6.0e-15)   2.55e-16 (5.7e-15)   2.55e-16 (5.7e-15)   2.55e-16 (5.7e-15)   2.55e-16 (5.7e-15)   2.55e-16 (5.7e-15)
+       T          1.28e-16 (5.9e-15)   2.16e-16 (5.7e-15)   1.22e-16 (5.7e-15)   1.50e-16 (5.6e-15)   1.67e-16 (5.6e-15)   1.22e-16 (5.5e-15)
+       m          5.16e-16 (5.8e-15)   2.94e-16 (5.7e-15)   2.94e-16 (5.7e-15)   2.94e-16 (5.7e-15)   2.94e-16 (5.7e-15)   2.94e-16 (5.7e-15)
+       gamma      2.50e-16 (5.8e-15)   1.78e-16 (5.7e-15)   1.33e-16 (5.7e-15)   1.61e-16 (5.7e-15)   1.28e-16 (5.6e-15)   1.28e-16 (5.6e-15)
+       dummy      4.16e-16 (5.8e-15)   1.39e-16 (5.7e-15)   1.61e-16 (5.7e-15)   1.33e-16 (5.7e-15)   1.83e-16 (5.6e-15)   1.39e-16 (5.6e-15)
+
+  box x10: E[U0] = 0.3259 (sd 0.0003), E[U1] = 0.2804 (sd 0.0005), removal worse on 48.00%; total EVPI 0.08058 (sd of one run 0.00026)
+     binned partial EVPI, mean over replicates (sd of one run), by number of bins:
+       input                       10                    20                    40                    80                   160                   320
+       s          1.48e-15 (4.9e-15)   1.48e-15 (4.8e-15)   1.52e-15 (4.7e-15)   1.50e-15 (4.8e-15)   1.59e-15 (4.8e-15)   9.80e-07 (3.1e-06)
+       q          1.52e-15 (4.8e-15)   1.48e-15 (4.8e-15)   1.52e-15 (4.7e-15)   1.50e-15 (4.7e-15)   1.47e-15 (4.7e-15)   1.53e-15 (4.8e-15)
+       miss       1.43e-15 (4.8e-15)   1.51e-15 (4.8e-15)   1.52e-15 (4.7e-15)   1.50e-15 (4.8e-15)   3.09e-07 (1.4e-06)   1.10e-05 (9.8e-06)
+       qJ         5.35e-02 (3.5e-04)   5.35e-02 (3.5e-04)   5.37e-02 (3.5e-04)   5.37e-02 (3.5e-04)   5.37e-02 (3.5e-04)   5.37e-02 (3.4e-04)
+       dJ         1.46e-15 (4.9e-15)   1.49e-15 (4.8e-15)   1.49e-15 (4.7e-15)   1.50e-15 (4.8e-15)   1.86e-06 (4.7e-06)   2.30e-05 (1.8e-05)
+       sJ         1.46e-15 (4.9e-15)   1.48e-15 (4.8e-15)   1.52e-15 (4.7e-15)   2.01e-07 (9.0e-07)   1.25e-05 (1.4e-05)   7.05e-05 (3.6e-05)
+       piA        1.45e-15 (4.9e-15)   1.50e-15 (4.8e-15)   1.51e-15 (4.7e-15)   1.53e-15 (4.7e-15)   1.85e-06 (8.3e-06)   2.32e-05 (2.1e-05)
+       M          1.78e-05 (4.7e-05)   1.78e-05 (4.7e-05)   1.78e-05 (4.7e-05)   1.78e-05 (4.7e-05)   1.78e-05 (4.7e-05)   1.78e-05 (4.7e-05)
+       T          4.82e-03 (1.9e-04)   4.97e-03 (2.2e-04)   5.00e-03 (2.1e-04)   5.04e-03 (2.0e-04)   5.10e-03 (2.0e-04)   5.22e-03 (2.0e-04)
+       m          3.60e-02 (2.6e-04)   3.60e-02 (2.6e-04)   3.60e-02 (2.6e-04)   3.60e-02 (2.7e-04)   3.60e-02 (2.7e-04)   3.60e-02 (2.7e-04)
+       gamma      1.47e-15 (4.9e-15)   7.17e-07 (3.2e-06)   1.86e-05 (2.3e-05)   6.62e-05 (4.9e-05)   1.68e-04 (5.2e-05)   3.52e-04 (5.5e-05)
+       dummy      1.44e-15 (4.9e-15)   1.47e-15 (4.8e-15)   1.54e-15 (4.7e-15)   1.49e-15 (4.7e-15)   1.56e-15 (4.7e-15)   1.52e-15 (4.7e-15)
+
+== D. Bounds without bins (N = 100000 common draws of the other inputs at every grid point)
+  box x3: E[U0] = 0.3309, E[U1] = 0.5208; best on average: build removal; total EVPI 0.02531 (standard error 0.00035)
+    1871 conditional means; simultaneous Hoeffding half-width at level 1e-3: 0.0174
+    least advantage of the on-average best action over the other, over the whole range of the input
+    (a positive value, beyond the half-width, means the partial value of information is exactly 0):
+      s     (200 cells; both fall; monotone draw by draw: True): +0.1737 (standard error 0.0008)  exactly 0
+      miss  (200 cells; both fall; monotone draw by draw: True): +0.1568 (standard error 0.0008)  exactly 0
+      q     (100 cells; both fall; monotone draw by draw: True): +0.1679 (standard error 0.0007)  exactly 0
+      dJ    (50 cells; U1 rises; monotone draw by draw: True): +0.1327 (standard error 0.0008)  exactly 0
+      piA   (50 cells; U1 rises; monotone draw by draw: True): +0.1690 (standard error 0.0007)  exactly 0
+      sJ    (134 intervals of constant trial cap): +0.1444 (standard error 0.0009), at cap J = 149; partial value in [0.00000, 0.00000]  exactly 0
+      f     enters neither utility: exactly 0
+    qJ (1000 cells; U1 falls draw by draw: True): partial value of information in [0.01360, 0.01388]; u1 crosses u0 near qJ = 0.4475
+
+  box x10: E[U0] = 0.3274, E[U1] = 0.2805; best on average: do not build; total EVPI 0.08031 (standard error 0.00054)
+    2593 conditional means; simultaneous Hoeffding half-width at level 1e-3: 0.0176
+    least advantage of the on-average best action over the other, over the whole range of the input
+    (a positive value, beyond the half-width, means the partial value of information is exactly 0):
+      s     (200 cells; both fall; monotone draw by draw: True): +0.0226 (standard error 0.0010)  exactly 0
+      miss  (200 cells; both fall; monotone draw by draw: True): +0.0172 (standard error 0.0009)  not shown 0
+      q     (100 cells; both fall; monotone draw by draw: True): +0.0370 (standard error 0.0011)  exactly 0
+      dJ    (50 cells; U1 rises; partial value in [0.00000, 0.00000]; monotone draw by draw: True): +0.0203 (standard error 0.0011)  exactly 0
+      piA   (50 cells; U1 rises; partial value in [0.00000, 0.00000]; monotone draw by draw: True): +0.0154 (standard error 0.0011)  
+      sJ    (495 intervals of constant trial cap): +0.0072 (standard error 0.0010), at cap J = 5; partial value in [0.00000, 0.00000]  
+      f     enters neither utility: exactly 0
+    qJ (1000 cells; U1 falls draw by draw: True): partial value of information in [0.05346, 0.05358]; u1 crosses u0 near qJ = 0.3252
+

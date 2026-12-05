@@ -1,0 +1,5 @@
+without reports: lambda = 0.02, least window for z = 1/20: 149 rounds
+reports finding r = 0.005 a round: lambda = 0.0249, least window 119; with the window kept at 149, hidden at its end 0.02335 (against 0.04928); caught within 50 rounds 0.745 (against 0.672)
+reports finding r = 0.01 a round: lambda = 0.0298, least window 100; with the window kept at 149, hidden at its end 0.01102 (against 0.04928); caught within 50 rounds 0.802 (against 0.672)
+reports finding r = 0.02 a round: lambda = 0.0396, least window 75; with the window kept at 149, hidden at its end 0.00243 (against 0.04928); caught within 50 rounds 0.881 (against 0.672)
+reports finding r = 0.05 a round: lambda = 0.0690, least window 42; with the window kept at 149, hidden at its end 0.00002 (against 0.04928); caught within 50 rounds 0.975 (against 0.672)

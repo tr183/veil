@@ -226,6 +226,7 @@ Release 10.5 (README only): the table below follows the paper's last renames of 
 Release 10.6 (no statement or proof changed): the release that accompanies the paper of December 6, 2026. Module headers
 of `Veil.Gate`, `Veil.Continuation` and `Veil.RoleLottery` and this README's credits now cite published work only;
 `CITATION.cff` gives the version and date.
+Release 10.7 (no statement or proof changed): adds `examples/` and `sim/`, the scripts behind the paper's numbers.
 
 The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings keep the earlier ones:
 
@@ -273,6 +274,15 @@ MATHLIB_PATH=/path/to/mathlib4 scripts/verify.sh    # a mathlib v4.36.0 already 
 It checks the files against `SHA256SUMS`, the statements word for word, builds every module with no `sorry`,
 elaborates the statements files, runs the axiom audit and its control, the negative control, and the kernel replay,
 and prints `VERIFIED` only if every step passes.
+
+## The paper's numbers: `examples/` and `sim/`
+
+Every number in the paper comes from a script named next to it. `examples/` holds those scripts with the output
+each one printed when the paper was written (`NAME.out`, where it prints one); `sim/` holds the exact dynamic programs and Monte Carlo checks of
+the paper's Appendix B, with their results in `sim/results/`. They are Python 3; eight need numpy or scipy, the rest only
+the standard library. Run one from the package's root, for example `python3 examples/once.py`, and compare its output
+with `examples/once.py`'s recorded `examples/once.out`. They are not part of `scripts/verify.sh`, which checks the Lean
+only; `SHA256SUMS` lists them.
 
 ## Credit
 

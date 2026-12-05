@@ -1,0 +1,90 @@
+{
+ "geometric": [
+  {
+   "phi0": "3/5000000",
+   "rho": "99/100",
+   "L": "9/1000",
+   "W": 150.0,
+   "within_L_5000": true,
+   "partial_equals_closed": true,
+   "larger_W_fails_at": 688
+  },
+  {
+   "phi0": "3/5000000",
+   "rho": "999/1000",
+   "L": "9/1000",
+   "W": 15.0,
+   "within_L_5000": true,
+   "partial_equals_closed": true,
+   "larger_W_fails_at": 6906
+  },
+  {
+   "phi0": "1/1000",
+   "rho": "1/2",
+   "L": "1/100",
+   "W": 5.0,
+   "within_L_5000": true,
+   "partial_equals_closed": true,
+   "larger_W_fails_at": 10
+  }
+ ],
+ "constant_floor": [
+  {
+   "T": 10,
+   "best_constant_work": 1500.0
+  },
+  {
+   "T": 100,
+   "best_constant_work": 150.0
+  },
+  {
+   "T": 10000,
+   "best_constant_work": 1.5
+  },
+  {
+   "T": 1000000,
+   "best_constant_work": 0.015
+  }
+ ],
+ "harmonic_floor": [
+  {
+   "T": 10,
+   "best_constant_work": 5121.257282211082
+  },
+  {
+   "T": 100,
+   "best_constant_work": 2891.6345396094007
+  },
+  {
+   "T": 1000,
+   "best_constant_work": 2003.8819573866024
+  },
+  {
+   "T": 5000,
+   "best_constant_work": 1649.346901793122
+  }
+ ],
+ "top_m_floor": {
+  "trials": 20000,
+  "failures": 0
+ },
+ "intrinsic": {
+  "trials": 20000,
+  "failures": 0,
+  "max_ratio": 0.9999978584675768
+ },
+ "mc_geometric": {
+  "T": 2000,
+  "rho": 0.995,
+  "work_per_round": 55.08330249304916,
+  "L": 0.009,
+  "certified_sum": 0.00899960152231935,
+  "exact": 0.008954801233548304,
+  "mc": 0.008996,
+  "lo": 0.008865141029092893,
+  "hi": 0.009126858970907108,
+  "within_L": true,
+  "exact_in_interval": true
+ },
+ "secs": 69.26279711723328
+}

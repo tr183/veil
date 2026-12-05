@@ -1,0 +1,32 @@
+== Draws needed, and what one draw a round gives
+   certify 0.01 with no blind draw seen: N = 866 draws
+   certify 0.001 with no blind draw seen: N = 8696 draws
+   certify 1e-06 with no blind draw seen: N = 8699511 draws
+   after N = 10 draws with none blind: bound >= 0.58103; check a/(N+a) = 0.46523 <= it: True
+   after N = 100 draws with none blind: bound >= 0.08332; check a/(N+a) = 0.08003 <= it: True
+   after N = 866 draws with none blind: bound >= 0.01000; check a/(N+a) = 0.00995 <= it: True
+   after N = 900 draws with none blind: bound >= 0.00962; check a/(N+a) = 0.00957 <= it: True
+   batches a round needed to reach N = 866 within 100 rounds: B = 9
+
+== The cap when s-bar is what 100 single draws certify (k = 2)
+   s-bar = 0.0100: escape 0.0335, common cap 0.2904, total work 29.04
+   s-bar = 0.0833: escape 0.1051, common cap 0.1217, total work 12.17
+
+== Generations: the most constant work W over T rounds, W * sum_t phi_t <= L (Proposition 8.1(a))
+   T =     100: constant s = 1/100: W <= 100.0000 | N0=866,B=1: W <=  100.00 | N0=866,B=10: W <=  100.00 | N0=0,B=10: W <=   31.79
+   T =   10000: constant s = 1/100: W <=   1.5000 | N0=866,B=1: W <=    6.84 | N0=866,B=10: W <=   36.27 | N0=0,B=10: W <=   17.20
+   T = 1000000: constant s = 1/100: W <=   0.0150 | N0=866,B=1: W <=    2.45 | N0=866,B=10: W <=   18.44 | N0=0,B=10: W <=   11.79
+   T = 10000: sum of s-bar_t = 4.1353; (a/B) ln((N0+BT+a)/(N0+a)) = 4.1303
+   T = 1000000: sum of s-bar_t = 8.1341; (a/B) ln((N0+BT+a)/(N0+a)) = 8.1291
+
+== Necessity: s-bar_t >= a/(N_t + a), so a finite sum of s-bar_t needs sum 1/N_t finite
+   N_t = 10 t: partial sums of a/(N_t+a) from t=3 to 10^4, 10^5, 10^6: 6.9525, 8.9556, 10.9588
+   N_t = 10 t (ln t)^2: partial sums of a/(N_t+a) from t=3 to 10^4, 10^5, 10^6: 0.7681, 0.7870, 0.7996
+
+== How long the worked example's work 29.04 a round can last on evidence alone (N0 = 866, B = 10)
+   work 29.04 a round: the floor's sum first exceeds L/W after T = 32844 rounds
+   for comparison, at the constant floor s = 1/100 the same work fits L for 516 rounds
+
+== If s-bar is certified as two bounds (configuration part from batches, world part from rounds)
+   delta_s = 1/8000: certify 1/100 with no blind draw seen: N = 895 draws; nine batches a round for 100 rounds give 900 >= 895: True
+   after N = 100 draws with none blind: bound >= 0.0860

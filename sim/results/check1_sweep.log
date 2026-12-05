@@ -1,0 +1,19 @@
+const    lose       cases  6912 over L     0 max ratio 0.995515
+const    lose_seer  cases  6912 over L     0 max ratio 0.995954
+const    replenish  cases  6912 over L     0 max ratio 0.995960
+earn     lose       cases  6912 over L  2005 max ratio 111.096179
+earn     lose_seer  cases  6912 over L  2643 max ratio 111.096211
+earn     replenish  cases  6912 over L  4868 max ratio 111.111111
+front    lose       cases  6912 over L     0 max ratio 0.995527
+front    lose_seer  cases  6912 over L     0 max ratio 0.996998
+front    replenish  cases  6912 over L     0 max ratio 0.997004
+geom     lose       cases  6912 over L     0 max ratio 0.948375
+geom     lose_seer  cases  6912 over L     0 max ratio 0.948439
+geom     replenish  cases  6912 over L     0 max ratio 0.948445
+react    lose       cases  6912 over L     0 max ratio 0.995515
+react    lose_seer  cases  6912 over L     0 max ratio 0.995954
+react    replenish  cases  6912 over L     0 max ratio 0.995515
+restart  lose       cases  6912 over L  3259 max ratio 65.938425
+restart  lose_seer  cases  6912 over L  4088 max ratio 66.120151
+restart  replenish  cases  6912 over L  4873 max ratio 66.120392
+cases 41472 secs 46.7

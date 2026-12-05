@@ -1,0 +1,4 @@
+iota (k = 2) = 0.0335
+r = 1 redraws: (a) least suspicious executed: escape 0.0658 (1.97 x iota); (b) all must pass: escape <= 0.0335, honest refusal 0.0975 at f = 0.05; (c) evidence only: escape 0.0335; chance some draw of an attempt is flagged (independent) 0.998879
+r = 2 redraws: (a) least suspicious executed: escape 0.0971 (2.90 x iota); (b) all must pass: escape <= 0.0335, honest refusal 0.1426 at f = 0.05; (c) evidence only: escape 0.0335; chance some draw of an attempt is flagged (independent) 0.999962
+r = 3 redraws: (a) least suspicious executed: escape 0.1273 (3.80 x iota); (b) all must pass: escape <= 0.0335, honest refusal 0.1855 at f = 0.05; (c) evidence only: escape 0.0335; chance some draw of an attempt is flagged (independent) 0.999999

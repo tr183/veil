@@ -1,0 +1,8 @@
+deposit b = 51/100 of the adversary's capital: uninsured fronts floor(beta/b) = 1
+   H =   10 honest insured: premium 0.3594 of the deposit; fronts 5 (check F*b*pi = 1.000000 = beta)
+   H =   94 honest insured: premium 0.1391 of the deposit; fronts 14 (check F*b*pi = 1.000000 = beta)
+   H = 1000 honest insured: premium 0.0485 of the deposit; fronts 40 (check F*b*pi = 1.000000 = beta)
+deposit b = 17/100 of the adversary's capital: uninsured fronts floor(beta/b) = 5
+   H =   10 honest insured: premium 0.5305 of the deposit; fronts 11 (check F*b*pi = 1.000000 = beta)
+   H =   94 honest insured: premium 0.2252 of the deposit; fronts 26 (check F*b*pi = 1.000000 = beta)
+   H = 1000 honest insured: premium 0.0788 of the deposit; fronts 74 (check F*b*pi = 1.000000 = beta)

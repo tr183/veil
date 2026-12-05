@@ -1,0 +1,56 @@
+
+======== 1. Ledger with foresight of blind rounds (worked example, k = 2, U = 0, ledger-only cap)
+cap theta = 0.4480; allotment a = 9.000e-05
+harm chance given the adversary's information in a round it knows is blind: 2.685e-03 = 29.8 a  (premise "given every history" fails there)
+per-round harm chance given the controller's information: attempting always 8.9968e-05, attempting only in blind rounds 2.6853e-05; both <= a = 9.0e-05: True
+P(harm within 100) independent blind rounds: always 0.00896, foresight 0.00268; L = 0.009
+   persistent spells p11 = 0.5: P(harm within 100) = 0.00267 <= sum of allotments 0.0090
+   persistent spells p11 = 0.9: P(harm within 100) = 0.00263 <= sum of allotments 0.0090
+   persistent spells p11 = 0.99: P(harm within 100) = 0.00244 <= sum of allotments 0.0090
+
+======== 2. Removal against an adversary that foresees blind rounds: exact dynamic program, one front at a time
+T=200, M=5, s=0.05, gamma theta=0.05, rho^k=0.1000, r=0.7:
+   no foresight 0.05843 <= paper bound 1-(kappa/(eta+kappa))^M = 0.05843: True
+   foresight    0.41573  > paper bound: True;  <= robust bound T s gamma theta + M eta'/kappa' = 0.53968: True
+T=1000, M=3, s=0.01, gamma theta=0.02, rho^k=0.0500, r=0.5:
+   no foresight 0.00755 <= paper bound 1-(kappa/(eta+kappa))^M = 0.00755: True
+   foresight    0.18599  > paper bound: True;  <= robust bound T s gamma theta + M eta'/kappa' = 0.20632: True
+T=100, M=5, s=0.01, gamma theta=0.4, rho^k=0.0237, r=0.72:
+   no foresight 0.09090 <= paper bound 1-(kappa/(eta+kappa))^M = 0.09090: True
+   foresight    0.37117  > paper bound: True;  <= robust bound T s gamma theta + M eta'/kappa' = 0.46748: True
+
+Worked example, common level over T = 100 (Prop 10.5.2 form, unlinked unit open, no room, k = 2):
+   ledger alone 0.2904; removal with the foresight premise 0.6212 (paper 0.621); removal without it (blind part charged every round) 0.4635
+   the robust form keeps 52% of removal's gain over the ledger alone
+   break-even horizon: paper M/(mP kappa) = 1.433 rounds; robust M/(mP (1 - s) kappa') = 1.433 rounds
+   no records, no room, unlinked unit closed: ledger alone serves full demand for 44.8 rounds; removal with the premise forever after a one-time 2.40e-04; without it 147.2 rounds (one-time 1.68e-04, then 6.0e-05 a round)
+
+======== 3. Sequential certification by a betting e-process (Bernoulli, H0: rate >= x0)
+   zero failures, maximal bet, x0 = 0.01: certifies at n = 866 (zero-failure count 866)
+   zero failures, maximal bet, x0 = 0.001: certifies at n = 8,696 (zero-failure count 8,696)
+   at the boundary p = x0 = 0.05, delta = 0.05: false certification in 125 of 4000 runs of 20,000 (0.031 <= 0.05)
+   stopping time (median, 90th percentile) against the fixed-n Clopper-Pearson count at power 0.8:
+   truth 0.0    target 0.01  : median    1,068, 90th percentile    1,068; fixed n 866 (by bisection, sufficient)
+   truth 0.005  target 0.01  : median    6,288, 90th percentile   10,613; fixed n 6,144 (by bisection, sufficient)
+   truth 0.01   target 0.02  : median    3,184, 90th percentile    5,092; fixed n 3,066 (by bisection, sufficient)
+   truth 0.01   target 0.015 : median   10,592, 90th percentile   17,308; fixed n 10,248 (by bisection, sufficient)
+   the least fixed counts for target 0.02 and 0.015 (truth 0.01) are in power_minima.py
+   paired plant-attack gap, H0: E[(1 + Z)/2] >= (1 + D0)/2, Z = X_real - X_plant, truth Delta = 0, theta = 0.109:
+      D0 = 0.05: median 1,600 pairs, 90th percentile 2,825 (fixed-n KL bound on [0,1], sample_sizes.out section 4: about 8,321 pairs)
+      D0 = 0.1: median 380 pairs, 90th percentile 678 (fixed-n KL bound on [0,1], sample_sizes.out section 4: about 2,041 pairs)
+
+======== 4. Certifying every class below x0 = 0.015 when the hardest governs (K = 5 classes, delta_s/5 each)
+   equal fixed allocation (each class sized for the hardest, joint power 0.8): 5 x 16,512 = 82,560 by bisection to within n/500, a sufficient count; the least is in power_minima.py
+   sequential allocation (each class stops when certified): median 25,488, 90th percentile 34,102
+
+======== 5. In-loop learning: mean served share over T = 100 rounds, bounds learned from plants inside the loop
+   full information: 0.9703 every round. Conservative start (no plants): 0.0149.
+      10 plants a round, head start      0: mean served share 0.2168 (22.3% of full information)
+      10 plants a round, head start  1,000: mean served share 0.4451 (45.9% of full information)
+      10 plants a round, head start 10,000: mean served share 0.8469 (87.3% of full information)
+     100 plants a round, head start      0: mean served share 0.6354 (65.5% of full information)
+     100 plants a round, head start  1,000: mean served share 0.7045 (72.6% of full information)
+     100 plants a round, head start 10,000: mean served share 0.9026 (93.0% of full information)
+    1000 plants a round, head start      0: mean served share 0.9235 (95.2% of full information)
+    1000 plants a round, head start  1,000: mean served share 0.9329 (96.1% of full information)
+    1000 plants a round, head start 10,000: mean served share 0.9561 (98.5% of full information)

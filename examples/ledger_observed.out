@@ -1,0 +1,16 @@
+1. Constant observation; certificates hold after round one with chance 1/2 (unseen); harm in round two iff they hold
+   P(harm in round two | observations) = 1/2
+   P(harm in round two | observations, certificates hold) = 1   <- what Corollary 5.2 as stated asks an allotment to cover
+   P(harm in round two and certificates hold | observations) = 1/2   <- what the repaired corollary asks
+   with a_1 = 0, a_2 = 1/2, L0 = 1/2: Corollary 5.2's cover fails (1 > 1/2); the joint cover holds; P(harm by 2) = 1/2 <= P(certificates fail by 2) + L0 = 1/2 + 1/2: True
+
+2. Brute force of the repaired corollary
+   400 random worlds (2 or 3 rounds, 16 outcomes a round): P(harm) <= P(certificates fail) + L0 in every one (largest ratio 0.5778)
+   in 400 of them the same allotments do not cover the harm chance given the observations and the certificate flag (Corollary 5.2's first form), and the bound holds all the same
+   200 more with a certificate event that is not nested (it may hold again after failing; the joint cover is asked wherever it holds, the failure term counts the first failure): the bound holds in every one
+
+3. Proposition D.1's round with the certificate's indicator
+   2000 random rounds: E[g alpha (b + (1 - b) rho_k)] <= s_bar + (1 - s_bar) rho_k whenever P(blind and certificates hold | O_t) <= s_bar: violations 0
+
+4. Two authorizers outside a blind round, each passing an attempt with chance 1/2, drawn independently of it
+   verdicts independent given the state: both pass with chance 1/4; verdicts that always agree: 1/2 > rho^2 = 1/4. The premise must bound the joint pass, or state that the verdicts are independent

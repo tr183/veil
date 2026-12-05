@@ -1,0 +1,39 @@
+== 1. A counterexample to the earlier wording
+  round            :  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15
+  urgent admitted  :  0  0  0  0  1  0  0  0  0  0  0  0  0  0  0  0
+  ordinary admitted: 12  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+  urgent completed :  0  0  0  0  0  0  0  0  1  0  0  0  0  0  0  0
+  ordinary complete:  2  2  2  2  0  0  0  0  0  1  1  1  1  0  0  0
+  waiting at start :  0 10  8  6  4  5  5  5  5  4  3  2  1  0  0  0
+  Omega = 1. Least T for which review completes Omega (x - T) over every stretch that starts with nothing waiting and throughout which work waits: 0  (the premise holds with T = 0)
+    prefix of the one busy period: 1: 2, 2: 4, 3: 6, 4: 8, 5: 8, 6: 8, 7: 8, 8: 8, 9: 9, 10: 10, 11: 11, 12: 12, 13: 13
+  ordinary work is completed in a round only when no urgent work waited at its start: True
+  ordinary work completed while urgent work waits (blocking): 0; one unit in progress at most, so b = 1
+  arrival bounds: urgent Y0 = 1, Y1 = 0; ordinary Y0 = 12, Y1 = 0; sum of rates 0 <= Omega; R_1 = R_2 = 1 > 0
+  part 1 claims the first class waits at most T + (b + Y0)/Omega = 2 rounds (b = 1); 1 with b = 0
+  the urgent unit is admitted in round 4 and completed in round 8: done by round 9, 4 rounds after the end of its round of admission; it starts 4 rounds after it is admitted
+  conclusion of part 1 in the form of Veil.wait_le (done by round u + 1 + bound) holds: False
+
+== 2. The same trace against Proposition 14.1 and against the strict premise
+  Proposition 14.1 on the whole queue, Y1 = 0, Y0 = 13: wait bound T + Y0/Omega = 13; holds (first in, first out over all work): True; worst wait of the whole queue 11
+  Proposition 14.1 on the whole queue, Y1 = 1/4, Y0 = 47/4: wait bound T + Y0/Omega = 47/4; holds (first in, first out over all work): True; worst wait of the whole queue 11
+  least T over every stretch throughout which work waits (strict): 4; over every stretch that starts with no urgent work waiting and throughout which urgent work waits: 4
+  repaired part 1 with T = 4, b = 0: bound 5; holds: True
+  repaired part 1 with T = 4, b = 1: bound 6; holds: True
+  Lean control first_class_wait_from_empty_false: Omega = 1, T = 0, b = 1, Y0 = 1, Y1 = 0; u = 4, t = 7: u + 1 + T + (b + Y0)/Omega = 7 <= t; admitted through round u: 1; completed before round t: 0
+
+== 3. Random traces: a priority server with reviews that cannot be left (seed 20261204)
+  capacity drawn afresh each round: 2900 drained traces of 40 rounds; Omega = 2, earlier classes' rate 1/2, class c's rate 1, R_c = 3/2
+    part 1 as stated (T from stretches that start with nothing waiting): fails on 1 traces
+    part 1 repaired (T over every stretch that starts with no work of class c or earlier waiting and throughout which such work waits): holds on 2900 of 2900
+    that T is at most the strict T (every stretch throughout which any work waits) on every trace, and strictly below it on 1573
+    repaired bound less the worst wait seen: least 2/3, median 16/3
+    first failing trace: T (from empty) = 2, T (class) = 5, b = 0, earlier burst 2, own burst 4: stated bound 20/3, worst wait 8, repaired bound 32/3
+  capacity in blocks (works ahead, then stalls): 2946 drained traces of 40 rounds; Omega = 2, earlier classes' rate 1/2, class c's rate 1, R_c = 3/2
+    part 1 as stated (T from stretches that start with nothing waiting): fails on 0 traces
+    part 1 repaired (T over every stretch that starts with no work of class c or earlier waiting and throughout which such work waits): holds on 2946 of 2946
+    that T is at most the strict T (every stretch throughout which any work waits) on every trace, and strictly below it on 811
+    repaired bound less the worst wait seen: least 1, median 7
+
+== 4. Part 2: two services at once (random sequences meeting the premise of urgent_wait_two_le)
+  3000 drained sequences at the slowest service allowed: the bound T + min(Y0/Omega_r, (b' + Y0)/Omega) fails on 0

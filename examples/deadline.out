@@ -1,0 +1,5 @@
+clock trigger exists iff R + D <= T: 64 cases (T, R, D <= 3, every trigger on (tick, bit)), 0 mismatches
+request-only triggers that fail even at R = D = 0: all of them (30 checked)
+decision of 10 rounds at 9e-06: reach charged by term alone 9.00e-05; with a stop delay of 1 round 9.90e-05 (+10%)
+fallback: detection 2 + switch 1 = R 3, completion D 3, deadline T 8: admit = True
+fallback: detection 4 + switch 2 = R 6, completion D 3, deadline T 8: admit = False

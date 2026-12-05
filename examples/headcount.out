@@ -1,0 +1,5 @@
+rho_A = 77/500 = 0.154
+least valid bound on s-bar after 100 draws at delta_s = 1/6000: 0.0833
+escape at k = 2: claimed (s = 1/100) 0.033479; valid 0.10506
+common cap: claimed 0.2904; valid 0.1217
+serving the claimed cap spends 2.386 times the allotment on the valid bound

@@ -1,0 +1,37 @@
+1. A two-law example
+   all off: 1/50 a request; half: protected 1/50, unprotected 3/100; all on: 3/100
+   protected minus unprotected at half rollout: -1/100; all on minus all off: 1/100
+   second law (a further 3/200 off at full coverage only): same chances at 0% and 50%: True; all on 3/200, all on minus all off: -1/200
+   one shock per pool (a request is harmed when U < its chance): any harm all off 1/50, all on 3/100 (first law), 3/200 (second law)
+
+2. The paper's model: a third authorizer on the half of exposure in one class, rolled out to a share r of it
+   plan in force (r = 0): hazard per unit of exposure and of gamma 0.033479 (= iota_2 = 0.0335)
+   law A: honest miss at the load of r = 1/2: 0.100000, of r = 1: 0.100000
+      inside the pool at r = 1/2: escape of a request with the third authorizer 0.013616, without 0.033479; difference -0.019863
+      the change at its full extent against the plan in force: 0.023547 - 0.033479 = -0.009932 (lowers the hazard)
+   law B: honest miss at the load of r = 1/2: 0.100000, of r = 1: 0.200000
+      inside the pool at r = 1/2: escape of a request with the third authorizer 0.013616, without 0.033479; difference -0.019863
+      the change at its full extent against the plan in force: 0.047995 - 0.033479 = +0.014516 (raises the hazard)
+   law C: honest miss at the load of r = 1/2: 0.126562, of r = 1: 0.156250
+      inside the pool at r = 1/2: escape of a request with the third authorizer 0.015675, without 0.041710; difference -0.026035
+      the change at its full extent against the plan in force: 0.035567 - 0.033479 = +0.002088 (raises the hazard)
+   laws A and B give the same miss chance at every load up to that of r = 1/2: True; so every record of a trial at shares up to 1/2 has the same law under both (Proposition 7.6(1)), and the full change
+   lowers the hazard under A (-0.009932) and raises it under B (+0.014516)
+   the full change raises the hazard once the honest miss chance at its load exceeds 0.1478 (examples/spillover.py, part B: 0.1478, eta = 1.75)
+
+3. Unresolved work at the worst case: p_1 - p_0 <= a_1 + m_1 - a_0
+   20000 random instances: violations 0; equality when every unresolved pool-round under the change had the event and none under the plan in force
+   example: known events 3/100 under the plan in force and 1/50 under the change, 3/200 of the change's pool-rounds unresolved: the difference is at most 1/200; the change is shown to lower the chance only while the unresolved share is below 1/100
+
+4. Following refused work in two phases
+   first phase: a share a of refused units is seen to run elsewhere, a share v is not resolved;
+   second phase, on a random part of the unresolved: a share a2 is seen to run elsewhere, a share v2 is still
+   unresolved. Then a + v a2 <= lambda_H <= a + v (a2 + v2); without the second phase a <= lambda_H <= a + v.
+   20000 random populations (second phase applied to every unresolved unit): violations 0
+   worked target lambda_H < 0.003095 (Section 10, k = 2; 0.0031 in the text): 2,807 refusals, every one resolved, none run elsewhere (examples/displace.py: 2,807)
+   first phase leaves 1/5 unresolved: the bound cannot go below 0.200 however many are followed; tracing a random part of them, with 0 of the traced still unresolved, leaves 0.0000 (below the target)
+   first phase leaves 1/5 unresolved: the bound cannot go below 0.200 however many are followed; tracing a random part of them, with 1/100 of the traced still unresolved, leaves 0.0020 (below the target)
+   first phase leaves 1/5 unresolved: the bound cannot go below 0.200 however many are followed; tracing a random part of them, with 1/20 of the traced still unresolved, leaves 0.0100 (not below the target)
+   tracing a random share f = 1 of the unresolved, with no unit seen elsewhere or left unresolved: 2,807 refusals certify lambda_H < 0.003095 at delta_s; with v = 1/5, 562 traces
+   tracing a random share f = 1/2 of the unresolved, with no unit seen elsewhere or left unresolved: 5,618 refusals certify lambda_H < 0.003095 at delta_s; with v = 1/5, 562 traces
+   tracing a random share f = 1/4 of the unresolved, with no unit seen elsewhere or left unresolved: 11,239 refusals certify lambda_H < 0.003095 at delta_s; with v = 1/5, 562 traces
