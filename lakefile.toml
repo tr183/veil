@@ -21,3 +21,10 @@ globs = ["VeilCtl.+"]
 [[lean_lib]]
 name = "VeilAudit"
 globs = ["VeilAudit.+"]
+
+# The native program veil-kernel (VeilApp/Main.lean): Appendix B's replay through Veil.KernelExec.xstep, which
+# Veil.Capstone.xstep_eq proves is Veil.KernelLimits.step. Not a default target; scripts/native_replay.sh builds it
+# without mathlib, since it imports only Lean's core library.
+[[lean_exe]]
+name = "veil-kernel"
+root = "VeilApp.Main"

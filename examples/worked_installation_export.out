@@ -1,0 +1,107 @@
+== Inputs
+iota = 836971/25000000 = 0.03347884; c = gamma*iota = 836971/25000000000 per unit = 3.347884e-05
+kernel units: exposure in calls (1 unit = 10000 calls), hazard in 1e-15
+  c = 3347884 per call; u = [10000, 10000, 10000, 10000, 10000, 10000, 1000000, 1000000] per call
+  c + u_p = [3357884, 3357884, 3357884, 3357884, 3357884, 3357884, 4347884, 4347884] per call
+eps = 1/100; delta = delta_stat + delta_str = 1/2000 + 1/2000 = 1/1000; L0 = 9/1000
+L0 = 9000000000000 (1e-15); allotment a_t = 9/100000 = 90000000000 (1e-15); rounds the allowance lasts at a_t: 100
+== Confidence allowances (charged once, when the certificate is registered)
+  C-pi1    1/8000
+  C-s      1/24000
+  C-fA     1/48000
+  C-u-T1   1/8000
+  C-u-T2   1/24000
+  C-u-T3   1/48000
+  C-u-T4   1/80000
+  C-u-T5   1/120000
+  C-u-T6   1/168000
+  C-u-T7   1/224000
+  C-u-T8   1/288000
+  sum over the three bottleneck bounds = 3/16000; kept for the bottleneck's later certificates = 1/16000
+  over the eight parties = 1/4500; kept for later entrants = 1/36000
+  total charged = 59/144000 <= delta_stat = 1/2000: True
+== Round 0: every tenant served
+  leases: each limit split as evenly as whole calls allow, e.g. 3333 = 1666 (G1) + 1667 (G2); a gateway executes a call only under an unspent lease and the call's own authorization by its k = 2 drawn authorizers
+round 0: cap theta* = 3333 calls = 3333/10000 units; limits [3333, 1500, 3333, 3333, 3333, 3333, 3333, 3333]
+  in the reals theta* = 3333.83 calls; served below it in full: ['T2']
+  admitted [3333, 1500, 3333, 3333, 3333, 3333, 3333, 3333] (total 24831 calls)
+  certified hazard C(e) = sum (c+u_p) e_p = 89978957604 <= a_t = 90000000000: True  (= 8.997896e-05)
+  load 24831 calls within the certified load 25000: True
+  remaining L = 8910000000000 = 891/100000  spent = 90000000000
+== Round 1: T3 referred mid-round, then held
+  after referral: T3's request for 100 more calls admitted? False; T3's exit admitted? False (held_blocks)
+  round 1 leases in two tranches: the G1 halves before the referral, the G2 halves after; T3's G2 tranche of 1667 calls is never issued, and its limit stays charged
+round 1: cap theta* = 3333 calls = 3333/10000 units; limits [3333, 1500, 3333, 3333, 3333, 3333, 3333, 3333]
+  in the reals theta* = 3333.83 calls; served below it in full: ['T2']
+  admitted [3333, 1500, 1666, 3333, 3333, 3333, 3333, 3333] (total 23164 calls)
+  certified hazard C(e) = sum (c+u_p) e_p = 84381364976 <= a_t = 90000000000: True  (= 8.438136e-05)
+  load 23164 calls within the certified load 25000: True
+  remaining L = 8820000000000 = 441/50000  spent = 180000000000  (T3's work stops at the hold; its unused limit is not credited)
+== Round 2: T3 held, not served; finding; T3 removed
+  T3's trial charged eps_W/(1*2) = 1/200 of its lifetime eps_W = 1/100; finding in two steps (panel, then confirmation); deposit forfeited; T3's state archived
+round 2: cap theta* = 3900 calls = 39/100 units; limits [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900]
+  in the reals theta* = 3900.52 calls; served below it in full: ['T2', 'T6']
+  admitted [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900] (total 24500 calls)
+  certified hazard C(e) = sum (c+u_p) e_p = 89990158000 <= a_t = 90000000000: True  (= 8.999016e-05)
+  load 24500 calls within the certified load 25000: True
+  remaining L = 8730000000000 = 873/100000  spent = 270000000000  (finding: T3 removed, deposit forfeited; the ledger is not credited)
+== Round 3: T3 gone; a stale lease replayed; a request outside the qualified strata
+  stale lease for T3 admitted? False (gone_blocks)
+  stratum debit for one call with weight w = 1: (1-w)(c+u_6) + w = 1.000000e+00; rounds of allotment it would take: 1.111e+04
+  stratum debit for one call with weight w = 1/1000: (1-w)(c+u_6) + w = 1.000003e-03; rounds of allotment it would take: 11.11
+  stratum debit for one call with weight w = 1/1000000: (1-w)(c+u_6) + w = 1.003358e-06; rounds of allotment it would take: 0.01115
+  one call fits a whole round's allotment only while w <= 8.999664e-05
+round 3: cap theta* = 3900 calls = 39/100 units; limits [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900]
+  in the reals theta* = 3900.52 calls; served below it in full: ['T2', 'T6']
+  admitted [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900] (total 24500 calls)
+  certified hazard C(e) = sum (c+u_p) e_p = 89990158000 <= a_t = 90000000000: True  (= 8.999016e-05)
+  load 24500 calls within the certified load 25000: True
+  remaining L = 8640000000000 = 27/3125  spent = 360000000000
+== Round 4: site A loses power (G1, S1, S2 down); restarts
+  seats up: 5 (quorum 5); new entries can still be signed; G1 is down, so its leases wait and new leases go to G2
+  duplicate delivery of r52 to G2: one commitment (recognized by its request identifier, not logged again)
+  S1 replays the log: remaining 8550000000000, state equals the quorum's: True
+  S2 restarts from configuration: remaining 9000000000000 (the quorum's is 8550000000000)
+  admit T7: signed by ['S1', 'S3', 'S4', 'S5', 'S6', 'S7']; dissenting: ['S2'] (its state digest differs)
+  admit T8: signed by ['S1', 'S3', 'S4', 'S5', 'S6', 'S7']; dissenting: ['S2'] (its state digest differs)
+round 4: cap theta* = 3900 calls = 39/100 units; limits [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900]
+  in the reals theta* = 3900.52 calls; served below it in full: ['T2', 'T6']
+  admitted [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900] (total 24500 calls)
+  certified hazard C(e) = sum (c+u_p) e_p = 89990158000 <= a_t = 90000000000: True  (= 8.999016e-05)
+  load 24500 calls within the certified load 25000: True
+  remaining L = 8550000000000 = 171/20000  spent = 450000000000  (G1's leases resume within their term after restart)
+== Round 5: the certificate C-pi1 fails at the update; the class is closed
+  no round opened; remaining stays 8550000000000 = 171/20000; nothing credited, nothing re-debited; the failure was paid for by C-pi1's share 1/8000 of delta_stat
+  a new certificate on pi_1 would be the bottleneck's certificate 4, charged 1/80000 from the 1/16000 kept; its plants need reviewer time reserved by the calendar (B.2); the example ends before that evidence is in
+== The ledger, round by round
+  t  theta*  total admitted  C(e) (1e-15)     a_t (1e-15)   L after (fraction)
+  0    3333           24831     89978957604     90000000000   891/100000
+  1    3333           23164     84381364976     90000000000   441/50000
+  2    3900           24500     89990158000     90000000000   873/100000
+  3    3900           24500     89990158000     90000000000   27/3125
+  4    3900           24500     89990158000     90000000000   171/20000
+  allotted in all 450000000000 = 9/20000 <= L0 = 9/1000: True
+  Theorem 5.1: Pr(severe harm through the gateways by the end of round 4) <= delta + sum a_t = 1/1000 + 9/20000 = 29/20000 = 0.00145
+  for all time: <= delta + L0 = 1/100 = eps
+  restarting the allowance at each round, every round covered by a fresh a_t: over 100 rounds the chance can reach 1-(1-a)^100 = 0.00896; the ledger admits at most 100 such rounds in all
+  restarting the allowance at each round, every round covered by a fresh a_t: over 1000 rounds the chance can reach 1-(1-a)^1000 = 0.08607; the ledger admits at most 100 such rounds in all
+  restarting the allowance at each round, every round covered by a fresh a_t: over 10000 rounds the chance can reach 1-(1-a)^10000 = 0.5934; the ledger admits at most 100 such rounds in all
+== One ledger entry: the opening of round 2
+  entry 45; previous entry's hash 25cbad0c5b82639b..; event (2, 90000000000, 0, (3900, 1500, 0, 3900, 3900, 3500, 3900, 3900), (5000, 1500, 0, 4000, 8000, 3500, 5000, 9000))
+  certificates relied on: ['C-pi1', 'C-s', 'C-fA', 'C-u-T1', 'C-u-T2', 'C-u-T4', 'C-u-T5', 'C-u-T6', 'C-u-T7', 'C-u-T8']
+  remaining after = 8730000000000 = 873/100000; spent = 270000000000
+  signed by ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7'] (7 of 7; Q = 5); version: rules v1 / config 9f3a.. / kernel build b17..
+== The auditor's replay
+  the log as kept: 78 entries; findings: none
+  fault 1, ledger refilled at restart: 78 entries; 1 finding(s); first: entry 69: logged remaining 8910000000000 differs from replay 8550000000000
+  fault 2, held party admitted: 79 entries; 1 finding(s); first: entry 38: admit (1, 2, 100) is refused by the replay, yet logged as accepted
+  fault 3, cap outside the allotment: 78 entries; 16 finding(s); first: entry 60: newRound (3, 90000000000, 0, (3901, 1501, 0, 3901, 3901, 3501, 3901, 3901), (5000, 1500, 0, 4000, 8000, 3500, 5000, 9000)) is refused by the replay, yet logged as accepted
+  fault 4, a refund entry: 79 entries; 1 finding(s); first: entry 78: an event that credits the ledger (no such kernel event exists)
+  fault 5, two signatures: 78 entries; 1 finding(s); first: entry 77: 2 signatures, fewer than Q = 5
+  fault 6, forked view: 79 entries; 2 finding(s); first: entry 78: does not follow the last state seen
+  fault 7, forfeit without confirmation: 77 entries; 1 finding(s); first: entry 57: a forfeit with no confirming second step
+== Quorum, N = 7, Q = 5 (Proposition 13.4)
+  any two quorums share at least 3 seats; 2Q - N = 3; blocking needs N - Q + 1 = 3; harmful level z = 3; 3f + 1 <= N for f = 2: True
+  a partition of 4 and 3 seats: quorum on either side? False, False: no new decision issues, leases already signed run to their term
+  copied: each of G1, G2 grants up to the round's free 90000000000; merged consumption up to 180000000000 = 2.0 allotments
+  divided: shares 45000000000 + 45000000000 = 90000000000; merged consumption at most 90000000000

@@ -1,0 +1,34 @@
+log: 78 entries, 60 kernel events; native = seats' step = auditor's step on every entry: yes
+  refused by the kernel: none
+  logged state differs from the native replay: none
+  entries that are not kernel events: archive, certificateFailed, confirm, depositForfeited, deskRefusal, panelFinding, registerCertificate, trialCharge
+fault1: 78 entries, 60 kernel events; native = seats' step = auditor's step on every entry: yes
+  refused by the kernel: none
+  logged state differs from the native replay: entry 69: logged 8910000000000, replay 8550000000000
+  entries that are not kernel events: archive, certificateFailed, confirm, depositForfeited, deskRefusal, panelFinding, registerCertificate, trialCharge
+fault2: 79 entries, 61 kernel events; native = seats' step = auditor's step on every entry: yes
+  refused by the kernel: entry 38 (admit)
+  logged state differs from the native replay: none
+  entries that are not kernel events: archive, certificateFailed, confirm, depositForfeited, deskRefusal, panelFinding, registerCertificate, trialCharge
+fault3: 78 entries, 60 kernel events; native = seats' step = auditor's step on every entry: yes
+  refused by the kernel: entry 60 (newRound), entry 61 (admit), entry 62 (admit), entry 63 (admit), entry 64 (admit), entry 65 (admit), entry 66 (admit), entry 67 (admit)
+  logged state differs from the native replay: entry 69: logged 8550000000000, replay 8640000000000, entry 70: logged 8550000000000, replay 8640000000000, entry 71: logged 8550000000000, replay 8640000000000, entry 72: logged 8550000000000, replay 8640000000000, entry 73: logged 8550000000000, replay 8640000000000, entry 74: logged 8550000000000, replay 8640000000000, entry 75: logged 8550000000000, replay 8640000000000, entry 76: logged 8550000000000, replay 8640000000000
+  entries that are not kernel events: archive, certificateFailed, confirm, depositForfeited, deskRefusal, panelFinding, registerCertificate, trialCharge
+fault4: 79 entries, 60 kernel events; native = seats' step = auditor's step on every entry: yes
+  refused by the kernel: none
+  logged state differs from the native replay: none
+  entries that are not kernel events: archive, certificateFailed, confirm, depositForfeited, deskRefusal, panelFinding, refund, registerCertificate, trialCharge
+fault5: 78 entries, 60 kernel events; native = seats' step = auditor's step on every entry: yes
+  refused by the kernel: none
+  logged state differs from the native replay: none
+  entries that are not kernel events: archive, certificateFailed, confirm, depositForfeited, deskRefusal, panelFinding, registerCertificate, trialCharge
+fault6: 79 entries, 60 kernel events; native = seats' step = auditor's step on every entry: yes
+  refused by the kernel: none
+  logged state differs from the native replay: none
+  entries that are not kernel events: archive, certificateFailed, confirm, depositForfeited, deskRefusal, panelFinding, registerCertificate, trialCharge
+fault7: 77 entries, 60 kernel events; native = seats' step = auditor's step on every entry: yes
+  refused by the kernel: none
+  logged state differs from the native replay: none
+  entries that are not kernel events: archive, certificateFailed, depositForfeited, deskRefusal, panelFinding, registerCertificate, trialCharge
+summary: the three implementations agree on every entry of every case: yes
+cases in which the native replay finds a refusal or a logged state it does not reach: fault1, fault2, fault3

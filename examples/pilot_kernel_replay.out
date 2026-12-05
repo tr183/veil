@@ -1,0 +1,57 @@
+case                                runs entries  runs with findings     findings by kind
+broker_kill9                         600    6600  0                      none
+duplicate                            300     900  0                      none
+fuzz                                 300   36185  0                      none
+lease                                800    2800  0                      none
+mut_deny_after_issue                  50     200  0                      none
+mut_ignore_cap                        50    1400  50                     {'broker accepted, kernel refused': 750}
+    e.g. mut_ignore_cap/0000: seq 13: serve ['serve', 0, 1] accepted by the broker, refused by the kernel
+mut_keep_sentinels                    50     150  0                      none
+mut_lose_holds_on_restart             50     550  50                     {'broker accepted, kernel refused': 50}
+    e.g. mut_lose_holds_on_restart/0000: seq 9: serve ['serve', 2, 1] accepted by the broker, refused by the kernel
+mut_no_dedupe                         50     250  0                      none
+mut_no_expiry_check                   50     150  0                      none
+mut_no_kill_on_expiry_no_sentinel     50     150  0                      none
+mut_no_lock                           50    1450  50                     {'ledger: over the allotment': 50}
+    e.g. mut_no_lock/0000: ledger: round 0 charged 160 over its allotment 50
+mut_no_reap                           50     150  0                      none
+mut_no_sandbox                        50     150  0                      none
+mut_no_sentinel                       50     550  0                      none
+mut_no_sig_check                      50     100  0                      none
+mut_no_used_check                     50     150  0                      none
+mut_refill_on_restart                 50     550  50                     {'ledger: remaining': 50, 'ledger: charge': 100}
+    e.g. mut_refill_on_restart/0000: ledger: the broker's remaining L = 900, the kernel's 820
+mut_refund_on_revoke                  50     200  50                     {'ledger: charge': 50}
+    e.g. mut_refund_on_revoke/0000: ledger: round 0 charged 0, the broker admitted 2 units (20)
+mut_reply_before_wal                  50     400  0                      none
+mut_trials_by_lease                   50     400  0                      none
+race                                 600   21200  0                      none
+receiver_kill                        600    1800  0                      none
+restart_both                         400    4400  0                      none
+retry                                300     900  0                      none
+violation                            600    1800  0                      none
+xhost                                 20     120  0                      none
+
+Events, all runs: (event, broker, kernel, the broker's reason for a refusal): count
+  exit, ACCEPT, ACCEPT                                             857
+  exit, REFUSE, -, exited                                         2440
+  exit, REFUSE, -, held                                            742
+  exit, REFUSE, -, removed                                         431
+  exit (removal), ACCEPT, ACCEPT                                   498
+  refer, ACCEPT, ACCEPT                                           2786
+  refer, REFUSE, -, trial cap                                     1463
+  resolve, ACCEPT, ACCEPT                                         1772
+  resolve, REFUSE, -, not held                                    2945
+  serve, ACCEPT, ACCEPT                                          13013
+  serve, ACCEPT, REFUSE                                            800
+  serve, REFUSE, -, exited                                        5770
+  serve, REFUSE, -, held                                          2223
+  serve, REFUSE, -, late timeout                                    50
+  serve, REFUSE, -, ledger                                        7252
+  serve, REFUSE, -, no deposit                                    1456
+  serve, REFUSE, -, party cap                                     3617
+  serve, REFUSE, -, removed                                       1000
+  serve, REFUSE, -, trial cap                                      306
+  serve, REFUSE, -, w=0                                            140
+
+5370 runs; 19726 events the broker accepted, 800 of them refused by the kernel; runs with findings: 0 of 4520 unmutated, 250 of 850 mutated
