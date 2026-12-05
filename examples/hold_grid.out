@@ -1,0 +1,13 @@
+K2: k = 2, kP = 2, P = 3, j = 1: max over [1/10, 1] <= c = 1329243/10000000 = 0.1329243000 (1105 cells, every one checked exactly)
+K3: k = 3, kP = 2, P = 3, j = 1: max over [1/10, 1] <= c = 770889/10000000 = 0.0770889000 (380 cells, every one checked exactly)
+K3J2: k = 3, kP = 2, P = 3, j = 2: max over [1/10, 1] <= c = 327761/2500000 = 0.1311044000 (433 cells, every one checked exactly)
+K3J3: k = 3, kP = 2, P = 3, j = 3: max over [1/10, 1] <= c = 863801/5000000 = 0.1727602000 (453 cells, every one checked exactly)
+K2J2: k = 2, kP = 2, P = 3, j = 2: max over [1/10, 1] <= c = 2107617/10000000 = 0.2107617000 (459 cells, every one checked exactly)
+K3P126: k = 3, kP = 3, P = 126, j = 1: max over [1/10, 1] <= c = 66161401/10000000000 = 0.0066161401 (2330 cells, every one checked exactly)
+K3J116: k = 3, kP = 2, P = 3, j = 116: max over [1/10, 1] <= c = 1734287/2500000 = 0.6937148000 (102 cells, every one checked exactly)
+K2: on [1/10, 1/2] and [3/5, 1], g <= c' = 13288177/100000000 < lo = 1329227637/10000000000 (59 and 4 cells): every maximizer is in [1/2, 3/5]
+K3: on [1/10, 1/2] and [3/5, 1], g <= c' = 3853003/50000000 < lo = 770788243/10000000000 (4 and 79 cells): every maximizer is in [1/2, 3/5]
+K2: g(508517/1000000) = 0.132922763765 >= lo = 1329227637/10000000000: True
+K3: g(296647/500000) = 0.077078824344 >= lo = 770788243/10000000000: True
+K3J117: g(449431/500000) = 0.694718051129 >= 6947180511/10^10: True
+126 plants: L/q = 150/G_P lies in [22671.8295, 22671.8978], so the allowance pays for at most 22,671 whole rounds (whole part 22,671 at either end)

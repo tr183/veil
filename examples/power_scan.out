@@ -1,0 +1,2 @@
+x0 = 1/50: every count 0..5,342 checked on the rounded bounds; power >= 0.8 first at 3,065; below 0.8 again at 52 counts, 3,090 to 3,194; none past 3,194 up to 5,342
+x0 = 3/200: every count 0..19,257 checked on the rounded bounds; power >= 0.8 first at 10,010; below 0.8 again at 176 counts, 10,017 to 10,321; none past 10,321 up to 19,257
