@@ -1,0 +1,113 @@
+/-
+veil: negative controls for `Veil.Threats`. STATEMENTS, 5 December 2026.
+Every proof here is `sorry`. The proof file `Veil/ThreatsControls.lean` repeats every definition and statement word for word.
+Its helper lemmas are not stated here. This file was made from the proof file by replacing each
+proof with `sorry`.
+Each control is a true statement, the negation of a nearby claim: a premise of a statement of the module dropped (every
+other premise kept), or its conclusion strengthened or changed to a form a reader might expect. Its docstring names the
+instance. Controls show which premises carry weight.
+-/
+import Veil.Threats
+
+open scoped BigOperators
+open Finset
+
+namespace Veil.ThreatsControls
+
+open Veil.Kernel (Params capCost)
+open Veil.Threats
+
+/-! ### Proposition 5.6 -/
+
+/-- Rates alone do not bound the assignment's failure by the same number: with `100` equally likely cases and two
+procedures each of rate `1/100`, the assignment of `worked_assignment` fails with chance `2/100 > 1/100`. -/
+theorem marginal_not_enough :
+    ¬ ∀ (P : Fin 100 → ℚ) (π : Fin 100 → Fin 2) (f : Fin 2 → Fin 100 → Bool),
+      (∀ k, rate P f k ≤ 1 / 100) → failChance P id π f ≤ 1 / 100 := by
+  sorry
+
+/-- `fail_le_strata` needs the selected procedure's chance of failure given each observed value: its rate on the whole
+population, put in its place, does not bound the assignment (the worked example: `Σ_v (1/100)(1/100) = 1/100`, while
+the assignment fails with chance `2/100`). -/
+theorem strata_need_conditional :
+    ¬ ∀ (P : Fin 100 → ℚ) (π : Fin 100 → Fin 2) (f : Fin 2 → Fin 100 → Bool), (∀ x, 0 ≤ P x) →
+      failChance P id π f ≤ ∑ v, obsChance P id v * rate P f (π v) := by
+  sorry
+
+/-- `rates_do_not_bound` needs `K·r ≤ 1`: with two procedures of rate `1`, no law of total weight `1` has an
+assignment failing with chance `2`, since the failure chance is at most the total weight. -/
+theorem rates_do_not_bound_needs_hKr :
+    ¬ ∀ (K : ℕ), 0 < K → ∀ r : ℚ, 0 ≤ r →
+      ∃ (N : ℕ) (P : Fin N → ℚ) (π : Fin N → Fin K) (f : Fin K → Fin N → Bool),
+        (∀ x, 0 ≤ P x) ∧ ∑ x, P x = 1 ∧ (∀ k, rate P f k = r) ∧ failChance P id π f = K * r := by
+  sorry
+
+/-! ### Proposition 13.10 -/
+
+/-- Feasibility is not service: in the worked example (three parties demanding `4`, `m = 1`, `c = 3`, `u p = 1`,
+allotment `12`) the cap `1` passes the kernel's check and is not owed. -/
+theorem feasible_not_owed :
+    ¬ ∀ (P : Params 3) (a : ℕ) (D : Fin 3 → ℕ) (θ : ℕ), capCost P θ D ≤ a → Owed P a D θ := by
+  sorry
+
+/-- `fits_below_of_monotone` needs the cost nondecreasing: with `K 1 = 5`, `K t = 0` otherwise, allotment `0` and one
+party demanding `2`, `θ_K = 2`, and the cap `1 ≤ θ_K` does not fit. -/
+theorem fits_below_needs_hK :
+    ¬ ∀ (K : ℕ → ℕ) (a : ℕ), K 0 ≤ a → ∀ (D : Fin 1 → ℕ) (θ : ℕ), θ ≤ owedCapOf K a D → K θ ≤ a := by
+  sorry
+
+/-- `owed_iff_of_monotone` needs the cost nondecreasing: with the same cost, the cap `0` is owed (it fits and `1`
+does not), and it serves the party `0` in place of the `2` that `θ_K` serves. -/
+theorem owed_iff_needs_hK :
+    ¬ ∀ (K : ℕ → ℕ) (a : ℕ) (D : Fin 1 → ℕ) (θ : ℕ),
+      OwedOf K a D θ ↔ K θ ≤ a ∧ ∀ p, min (D p) θ = min (D p) (owedCapOf K a D) := by
+  sorry
+
+/-! ### Proposition 13.11 -/
+
+/-- Under the step test no bound on the fall holds: for no `B` do all versions passing it by ordinary approval stay
+within `B` of `95`. -/
+theorem step_test_no_bound :
+    ¬ ∃ B : ℚ, ∀ (n : ℕ) (f : ℕ → ℚ), f 0 = 95 → StepTest (fun i => i = 0) 1 f n → 95 - B ≤ f n := by
+  sorry
+
+/-- `settlement_floor` needs `G ≥ 0`: with `G = -1`, version `0` alone, the settlement test holds vacuously and
+`f 0 ≥ f 0 + 1` fails. -/
+theorem settlement_floor_needs_hG :
+    ¬ ∀ (G : ℚ) (f : ℕ → ℚ) (n : ℕ), SettlementTest (fun i => i = 0) G f n →
+      ∀ i ≤ n, f (lastSettlement (fun i => i = 0) i) - G ≤ f i := by
+  sorry
+
+/-- `settlement_total` needs `G ≥ 0`: with `G = -1`, version `0` alone, `f 0 ≥ f 0 + 1` fails. -/
+theorem settlement_total_needs_hG :
+    ¬ ∀ (G : ℚ) (f : ℕ → ℚ) (n : ℕ), SettlementTest (fun i => i = 0) G f n →
+      f 0 - G - ∑ j ∈ (Finset.Icc 1 n).filter (fun i => i = 0), explicitFall (fun i => i = 0) f j ≤ f n := by
+  sorry
+
+/-! ### Proposition S5.5 -/
+
+/-- A higher rate among applicants does not give higher access: in the worked example's second group, the rate rises
+from `40/50` to `18/20` while access falls from `40/50` to `18/50`. -/
+theorem applicant_rate_not_access :
+    ¬ ∀ (N A₁ S₁ A₂ S₂ : ℕ), (S₁ : ℚ) / A₁ < (S₂ : ℚ) / A₂ → (S₁ : ℚ) / N ≤ (S₂ : ℚ) / N := by
+  sorry
+
+/-- `access_split` needs `A > 0`: with no applicant and one served (`S ≤ A` not assumed), `1/1 ≠ (0/1)·(1/0)`. -/
+theorem access_split_needs_hA :
+    ¬ ∀ (N A S : ℕ), 0 < N → (S : ℚ) / N = ((A : ℚ) / N) * ((S : ℚ) / A) := by
+  sorry
+
+/-- `access_lower` needs `r ≥ 0`: with `α = r = -1` and nobody served, `α·r = 1 > 0`. -/
+theorem access_lower_needs_hr0 :
+    ¬ ∀ (N A S : ℕ), 0 < N → 0 < A → ∀ (α r : ℚ), α ≤ (A : ℚ) / N → r ≤ (S : ℚ) / A → α * r ≤ (S : ℚ) / N := by
+  sorry
+
+/-! ### Section 4 -/
+
+/-- `equal_law_same_share` needs one law for both masses: with the useful mass on one observed value and the harmful
+mass on the other, the gate that passes the first serves all the useful mass and passes none of the harmful. -/
+theorem unequal_laws_separate :
+    ¬ ∀ (wU wH g : Fin 2 → ℚ), (∑ o, g o * wH o) * (∑ o, wU o) = (∑ o, g o * wU o) * (∑ o, wH o) := by
+  sorry
+
+end Veil.ThreatsControls
