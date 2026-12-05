@@ -1,0 +1,2 @@
+N = 40: least fund B = 54.7535380628 (exact rational, 131-digit numerator, 129-digit denominator); rule pays B on fewer than 2 failures, 0.603215 B on 2; dual y_0 = 1.364111, y_39 = 0.189107; certified
+N = 80: least fund B = 90.3092641653 (exact rational, 265-digit numerator, 263-digit denominator); rule pays B on fewer than 3 failures, 0.982526 B on 3; dual y_0 = 0.986823, y_79 = 11.363400; certified
