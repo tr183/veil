@@ -222,6 +222,7 @@ Section 5 as renumbered (Theorem 5.1, Corollary 5.2, Propositions 5.3 to 5.5, fo
 Propositions 5.2 to 5.4). The folder `pilot/` holds the pilot of the enforcement point that the paper's Appendix B
 reports: the two builds that ran, every run's flags and outcome, the complete logs of three traced runs, the scripts
 that computed the figures, and its own `SHA256SUMS` and README.
+Release 10.5 (README only): the table below follows the paper's last renames of 5 December 2026.
 
 The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings keep the earlier ones:
 
@@ -234,10 +235,11 @@ The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings
 | $\zeta$, the ratio of a geometric schedule (Section 8, Appendix B) | $\rho$ (`ρ`) |
 | $\bar\rho$ in Propositions 7.12 and 7.13 | $\rho$ |
 | $\mathrm{Bot}_m$ in Section 14 | $B_m$ |
-| $H_{\mathrm D}$ and $K$ in Proposition 14.2 | $HD$ and $U$ |
+| $H_{\mathrm D}$ and $H_{\mathrm O}$ in Proposition 14.2 | $HD$ and $U$ |
 | $H_{\mathrm{all}}$, $H_{\mathrm{none}}$ (serving all, refusing all; Section 10) | $A$, $R$ |
 | $D'$, the demand the others state | $M$ |
-| $\psi$, the multiplier of the hazard constraint (Appendix C) | $\lambda$ |
+| $\omega$, the multiplier of the hazard constraint (Appendix C) | $\lambda$ |
+| $\varsigma$, the proportional rule's scale (Section 6, Proposition 10.3) | $\lambda$ |
 
 Premises the proofs do not use. They are stated as the paper states them, and Lean's linter reports each as unused
 in its proof:
