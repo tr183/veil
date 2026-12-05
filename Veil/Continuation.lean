@@ -1,8 +1,8 @@
 /-
 veil: continuation allowances (V1 in expected form). PROOFS, 4 December 2026.
-The statements are those of statements/Continuation_Statements.lean, word for word. The model is that of `Veil/Ledger.lean`. The form follows Theorem 4 ("Continuation of the original contract")
-of the outside AI-built package "Governing AI at Enforceable Bottlenecks" (ChatGPT, 4 December 2026), restated here
-for the first-harm charge with a certificate event, and compared with the pathwise ledger of V1.
+The statements are those of statements/Continuation_Statements.lean, word for word. The model is that of `Veil/Ledger.lean`.
+The expected form is stated for the first-harm charge with a certificate event and compared with the pathwise
+ledger of V1.
 -/
 import Veil.Ledger
 

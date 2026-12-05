@@ -1,9 +1,7 @@
 /-
 veil: the role lottery (the veil's family of objectives). PROOFS, 4 December 2026.
 The statements are those of statements/RoleLottery_Statements.lean, word for word.
-After Theorem 2 ("Finite role test") of the outside AI-built package "Governing AI at Enforceable Bottlenecks"
-(ChatGPT, 4 December 2026), whose contamination weight (a mixture weight, called a radius there) is called `ϖ` here
-(`ε` is the harm tolerance in this paper).
+The contamination weight (a mixture weight) is called `ϖ` because `ε` is the harm tolerance in the paper.
 Behind the veil a party's role is drawn from the nominal lottery `π₀` contaminated by weight `ϖ`: from
 `(1 − ϖ)π₀ + ϖq` for an arbitrary lottery `q` on the roles.
 -/

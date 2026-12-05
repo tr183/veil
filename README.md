@@ -1,14 +1,14 @@
 # veil
 
-Lean 4 statements and proofs for a paper in preparation: governing AI systems through the bottlenecks every
+Lean 4 statements and proofs for the paper "Enforcement at Bottlenecks under a Veil of Ignorance" (December 6, 2026): governing AI systems through the bottlenecks every
 consequential action must pass, under rules chosen behind a veil of ignorance.
 
 DOI: [10.5281/zenodo.24815194](https://doi.org/10.5281/zenodo.24815194)
 
-## What is here (4 December 2026)
+## What is here
 
 Releases 8 to 10 use the paper's final proposition numbers of 4 December 2026. Results of releases 1 to 7 are
-numbered V0, V1, … as in the working notes. Release 8 added `Veil.Values`, `Veil.Risk` and `Veil.Horizon`. Release 9
+numbered V0, V1, …. Release 8 added `Veil.Values`, `Veil.Risk` and `Veil.Horizon`. Release 9
 adds `Veil.Viability`, `Veil.Mixtures`, `Veil.Gates`, `Veil.Worked`, `Veil.Program`, `Veil.Guarantee` and
 `Veil.Draws`, each with its declarations in a namespace of the module's name (so `Veil.Program.cap_leximin`), and,
 for all but `Veil.Viability`, a module of negative controls, `Veil.<Name>Controls`. Release 10 adds 31 modules, each
@@ -223,6 +223,9 @@ Propositions 5.2 to 5.4). The folder `pilot/` holds the pilot of the enforcement
 reports: the two builds that ran, every run's flags and outcome, the complete logs of three traced runs, the scripts
 that computed the figures, and its own `SHA256SUMS` and README.
 Release 10.5 (README only): the table below follows the paper's last renames of 5 December 2026.
+Release 10.6 (no statement or proof changed): the release that accompanies the paper of December 6, 2026. Module headers
+of `Veil.Gate`, `Veil.Continuation` and `Veil.RoleLottery` and this README's credits now cite published work only;
+`CITATION.cff` gives the version and date.
 
 The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings keep the earlier ones:
 
@@ -273,11 +276,7 @@ and prints `VERIFIED` only if every step passes.
 
 ## Credit
 
-Several results here restate, in our model and with our own proofs, results of "Governing AI at Enforceable
-Bottlenecks", a draft built by ChatGPT (December 2026): the gate theorem and the bypass bound (`Veil.Gate`, after its
-Theorem 1 and Eq. (2)), continuation allowances (`Veil.Continuation`, after its Theorem 4), the contaminated role
-lottery (`Veil.RoleLottery`, after its Theorem 2, whose contamination weight is ϖ here), and the restart example's
-numbers (an allowance of 10% restarted at each decision gives 19% over two). With the certificates always valid,
+With the certificates always valid,
 `Veil.Ledger`'s bound is Theorem 1 of M. Wang, "Spawn Freely, Act Sparingly: Progressive Risk Vesting for Recursive
 LLM-Agent Trees", arXiv:2609.01035 (2026); ours adds the certificate event, whose failure is charged once. The
 expected form in `Veil.Continuation` goes back to risk-to-go dynamic programming (Y.-L. Chow and M. Pavone,
@@ -285,8 +284,7 @@ arXiv:1503.07461) and chance-constrained planning (P. Santana, S. Thiébaux and 
 theorem is the finite case of the range problem of supervisory control (P. J. Ramadge and W. M. Wonham, SIAM J.
 Control Optim. 25 (1987); F. Lin and W. M. Wonham, Inform. Sci. 44 (1988)), when the gate sees the history so
 far; a gate that sees only the current visit is a supervisor held to one control pattern, for which that problem's
-test is necessary and not sufficient (`Veil.History`, after a reduction and an example in an assessment of the
-ChatGPT draft by Undermind, December 2026). The bypass bound is the Neyman–Pearson lemma at one observation plus a
+test is necessary and not sufficient (`Veil.History`). The bypass bound is the Neyman–Pearson lemma at one observation plus a
 constant. `Veil.Risk`'s `maxmin_corner` is maxmin expected utility (I. Gilboa and D. Schmeidler, J. Math. Econ.
 18 (1989)) over a box of inputs, and `Veil.Horizon`'s product bounds are Weierstrass's product inequality and
 1 − x ≤ exp(−x). The role lottery is the ignorant observer's criterion

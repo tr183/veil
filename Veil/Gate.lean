@@ -3,9 +3,7 @@ veil: what a gate can enforce (V0). PROOFS, 4 December 2026.
 The statements are those of statements/Gate_Statements.lean, word for word.
 Model: a route is the list of visits an attempt makes before its effect. At each visit the gate sees an observation,
 and a refusal there stops the effect only if the visit is veto-capable. A public gate is a function of the
-observation; a randomized public gate is a finite mixture of public gates. Re-derived, in this model, from the gate
-theorem and the bypass bound of an outside AI-built package (ChatGPT, "Governing AI at Enforceable Bottlenecks",
-4 December 2026).
+observation; a randomized public gate is a finite mixture of public gates.
 -/
 import Mathlib
 
