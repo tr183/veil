@@ -12,6 +12,8 @@ nothing allotted, threshold and limits zero, no party held or gone). Then, one e
     admit p x | refer p | resolve p | exit p    the other kernel events
     skip WORD …                                 an entry of the log that is not a kernel event
 
+Every number is a natural number written in plain ASCII digits: no sign, no digit separator (`1_0` is not read).
+
 For each entry after `init` the program prints one line: its index among the entries (from 0), its kind, the verdict
 (`ACCEPT`, `REFUSE`, or `SKIP`), and the state after it: `remaining spent allot` and the admitted exposures, comma
 separated. A refused event changes nothing and the replay goes on. A line it cannot read is reported as `BAD` and the
@@ -25,8 +27,21 @@ open Veil.KernelExec
 def fields (s : String) : List String :=
   (s.splitOn " ").filter (fun w => w ≠ "")
 
-/-- A natural number, or `none`. -/
-def nat? (s : String) : Option Nat := s.toNat?
+/-- A natural number written in plain ASCII digits, or `none`. `String.toNat?` alone also reads digit separators
+(`1_0` as `10`); a field with any character other than `0` to `9`, or an empty one, is refused. -/
+def nat? (s : String) : Option Nat :=
+  if !s.isEmpty && s.all Char.isDigit then s.toNat? else none
+
+-- Tests, run when the program is built: digit separators and other characters are refused.
+#guard nat? "10" == some 10
+#guard nat? "0" == some 0
+#guard nat? "1_0" == none
+#guard nat? "_10" == none
+#guard nat? "10_" == none
+#guard nat? "" == none
+#guard nat? "+1" == none
+#guard nat? "-1" == none
+#guard nat? "１" == none
 
 /-- A list of natural numbers, or `none` if one field is not one. -/
 def nats? : List String → Option (List Nat)

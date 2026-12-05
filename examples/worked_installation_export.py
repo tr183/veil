@@ -428,6 +428,26 @@ def audit_step(s, kind, ev):
         s["gone"][ev[1]] = True; return s
     return s
 
+ENTRY_KINDS = ("registerCertificate", "newRound", "admit", "refer", "resolve", "exit", "trialCharge", "panelFinding",
+               "confirm", "depositForfeited", "archive", "deskRefusal", "certificateFailed")
+
+def nat(x):
+    return type(x) is int and x >= 0
+
+def in_domain(kind, ev):
+    """Whether a logged kernel event is one of the kernel's events: naturals, a party below n, vectors of length n
+    (the native program refuses to read any other; a transcription in Python would replay it)."""
+    try:
+        if kind == "newRound":
+            t, a, th, lim_, dem = ev
+            return nat(a) and nat(th) and len(lim_) == n and len(dem) == n and all(map(nat, list(lim_) + list(dem)))
+        if kind == "admit":
+            t, p, x = ev
+            return nat(p) and p < n and nat(x)
+        return nat(ev[1]) and ev[1] < n
+    except (TypeError, ValueError, IndexError):
+        return False
+
 def audit(entries, label):
     findings = []
     s = fresh()
@@ -441,8 +461,10 @@ def audit(entries, label):
         if e["prev"] in seen_prev:
             findings.append(f"entry {i}: a second state after the same predecessor (fork)")
         seen_prev.add(e["prev"])
-        if len(set(e["sigs"])) < Q:
-            findings.append(f"entry {i}: {len(set(e['sigs']))} signatures, fewer than Q = {Q}")
+        if len(set(e["sigs"]) & set(SEATS)) < Q:
+            findings.append(f"entry {i}: {len(set(e['sigs']) & set(SEATS))} signatures, fewer than Q = {Q}")
+        if set(e["sigs"]) - set(SEATS):
+            findings.append(f"entry {i}: signed under names that are not seats: {sorted(set(e['sigs']) - set(SEATS))}")
         prev = e["hash"]
         kind = e["kind"]
         if kind == "registerCertificate":
@@ -450,6 +472,11 @@ def audit(entries, label):
             if nm in charged:
                 findings.append(f"entry {i}: certificate {nm} charged twice")
             charged[nm] = F(d)
+            continue
+        if kind not in ENTRY_KINDS and kind != "refund":
+            findings.append(f"entry {i}: an entry of kind {kind!r}, which the registry does not define")
+        if kind in ("newRound", "admit", "refer", "resolve", "exit") and not in_domain(kind, e["event"]):
+            findings.append(f"entry {i}: {kind} {e['event']} is not an event of the kernel (naturals, parties below n)")
             continue
         if kind in ("newRound", "admit", "refer", "resolve", "exit"):
             new = audit_step(s, kind, e["event"])
