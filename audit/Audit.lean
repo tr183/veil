@@ -99,6 +99,8 @@ import Veil.GuaranteeStopped
 import Veil.GuaranteeStoppedControls
 import Veil.LeversReferee
 import Veil.LeversRefereeControls
+import Veil.KernelLimits
+import Veil.KernelLimitsControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -118,5 +120,6 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.ChannelsControls, `Veil.Limits, `Veil.LimitsControls, `Veil.Tiers, `Veil.TiersControls, `Veil.Measured,
   `Veil.MeasuredControls, `Veil.Turnover, `Veil.TurnoverControls, `Veil.Boundary, `Veil.BoundaryControls,
   `Veil.Trials, `Veil.TrialsControls, `Veil.Routing, `Veil.RoutingControls, `Veil.GuaranteeStopped,
-  `Veil.GuaranteeStoppedControls, `Veil.LeversReferee, `Veil.LeversRefereeControls]
+  `Veil.GuaranteeStoppedControls, `Veil.LeversReferee, `Veil.LeversRefereeControls, `Veil.KernelLimits,
+  `Veil.KernelLimitsControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
