@@ -3,8 +3,8 @@
    truth r = 0.3  : 18 cases certify r >= 0.0103 with chance >= 0.8
    truth r = 0.1  : 101 cases certify r >= 0.0103 with chance >= 0.8
    truth r = 0.05 : 339 cases certify r >= 0.0103 with chance >= 0.8
-   truth r = 0.03 : 1,075 cases certify r >= 0.0103 with chance >= 0.8
-   truth r = 0.02 : 3,645 cases certify r >= 0.0103 with chance >= 0.8
+   truth r = 0.03 : 1,039 cases certify r >= 0.0103 with chance >= 0.8
+   truth r = 0.02 : 3,580 cases certify r >= 0.0103 with chance >= 0.8
 
 2. X2: window per planted honest case (psi = 0.0199)
    piH = 1.0 , Jbar =  2: 1,736 cases, window 101 rounds, 0.058 rounds per case

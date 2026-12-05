@@ -1,7 +1,9 @@
 """Extra counts for Appendix D. Run: python3 -I extra_counts.py
 1. X4: planted (or red-team) guilty cases of the least incriminating class needed to certify the removal chance r above
    what branch B1 of decisions.py needs (kappa >= M/(T mP), so r >= M/(T mP (1 - iota_2)) with pi_A in r), at delta_s = 1/6000,
-   power 0.8, exact binomial with the KL lower bound (valid for [0,1] means).
+   power 0.8, exact binomial with the KL lower bound (valid for [0,1] means). Every count is tried, so each count
+   printed is the least that suffices (the power is not monotone in n: at r = 1/50 it is below 0.8 again from 3,581
+   to 3,737). Lean-checked for r = 0.72, 1/10 and 1/50: Veil.Leftovers.worked_removal_five, worked_removal_cases.
 2. X2: the honest window bought per planted honest case: n_H = ceil(ln(1/delta_s)/(-ln(1 - epsW/Jbar))) cases certify
    a panel wrongful rate epsW/Jbar with none wrongful; the window is Jbar/(psi piH); their ratio.
 3. Under Proposition D.2 the break-even condition for removal is M <= T mP (1 - s) kappa', kappa' = (1 - rho^k) r.
@@ -55,7 +57,7 @@ for r in (0.72, 0.3, 0.1, 0.05, 0.03, 0.02):
         ymin = next((y for y in range(n + 1) if kl_lcb(y / n, n, DS) >= need_r), None)
         if ymin is not None and binom_sf(ymin, n, r) >= 0.8:
             break
-        n += 1 if n < 200 else max(1, n // 100)
+        n += 1
     print(f'   truth r = {r:<5}: {n:,} cases certify r >= {need_r:.4f} with chance >= 0.8')
 
 psi = 1 - (1 - f) ** 2
