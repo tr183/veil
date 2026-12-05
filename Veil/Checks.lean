@@ -1,9 +1,8 @@
 /-
 veil: what checks can certify when the adversary's share is structural. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Checks_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The proofs were first written by a blind reader that saw only the statements and
-their intended text, then checked here. `overshoot_example` was restated after the blind read to show that the
-instance meets every premise of `overshoot_le`.
+docstrings beginning `(helper)`. `overshoot_example` shows that the instance meets every premise of
+`overshoot_le`.
 Five groups: what planted items still certify when adversarial authorizers may treat plants as they like; a panel
 that finds at a threshold, under any dependence between its judges; lineages; overshoot when cost is known only after
 admission; approximate mimicry. Chances are real numbers; expectations are finite sums.

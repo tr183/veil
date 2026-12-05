@@ -1,8 +1,7 @@
 /-
 veil: what must be measured, and how (Appendix D). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Records_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Probability follows the package: one round given what the controller has observed is a finite set of outcomes with
 explicit weights (`Ω`, `P`); over time, histories of a process on a finite alphabet (newest outcome first), with
@@ -14,9 +13,8 @@ that cut what must be measured (inclusion, extremes, pooling, the zero-failure c
 decision's own rate) and their counts; the rounds of a pool that certify an event of the pool's round. Hoeffding's
 inequality (item 3) is stated in mathlib's measure-theoretic form, which mathlib proves; the rest uses finite weights.
 Not stated here: Proposition D.1 with Corollary 5.2 over the ledger (`Veil.Measured` states its second form), item 1's
-blind-round bound, item 4's test under its null, and Proposition D.3. The blind read changed one premise:
-`removal_without_premise` asks the expected number of blind rounds to be at most `T·s̄`, which the paper's premise
-gives, in place of a bound given the tree's whole history.
+blind-round bound, item 4's test under its null, and Proposition D.3. `removal_without_premise` asks the
+expected number of blind rounds to be at most `T·s̄`, which the paper's premise gives.
 -/
 import Veil.Round
 import Veil.Guarantee

@@ -1,15 +1,13 @@
 /-
 veil: three lines of defense (creation, thresholds, removal): Propositions 10.12 to 10.16. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/ThreeLines_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 It states the analytic cores of Propositions 10.12 to 10.16 and of the costs paragraph. The probabilistic steps are not
 stated, as in `Horizon_Statements.lean`: the step from histories to the survival recursion, the per-unit bound at entry,
 and Poisson thinning and superposition. The proof of each proposition names them.
-The blind read changed two statements: `pow_floor_not_summable` now also states the floor on the Poisson tail that the
-paper claims and its docstring names, and `successors_decaying` takes the paper's two-index shares
-`δ_S / (ℓ (ℓ + 1) i (i + 1))`.
+`pow_floor_not_summable` also states the floor on the Poisson tail that the paper claims and its docstring names,
+and `successors_decaying` takes the paper's two-index shares `δ_S / (ℓ (ℓ + 1) i (i + 1))`.
 -/
 import Mathlib
 

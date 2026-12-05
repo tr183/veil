@@ -1,8 +1,7 @@
 /-
 veil: a hazard floor on the tree of histories, and what is and is not a floor (Proposition 10.8(a), its proof, and the times the paper quotes). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Survival_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The process, histories (newest outcome first), `Reach`, `harmWithin` and `harmNext` are those of `Veil.Ledger`:
 `harmWithin P harm n h` is the chance, from history `h`, of a harm within the next `n` rounds, the first harm ending the

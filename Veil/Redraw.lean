@@ -1,8 +1,7 @@
 /-
 veil: bounds stated as equalities, and a bound that is per identity (Proposition 7.8(1); Proposition 7.15 and the exit rule). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Redraw_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Proposition 7.8(1) takes draws that pass "with chance at most `ῑ`" and concludes an escape chance equal to
 `1 − (1 − ῑ)^(r+1)`. Under an upper bound the conclusion is an upper bound; it is an equality exactly when every draw

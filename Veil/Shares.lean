@@ -1,8 +1,7 @@
 /-
 veil: shares of a stated demand and the uniform rule (Sections 3 and 12). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Shares_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Parties form a finite type `ι` with `n = Fintype.card ι` members; `topSum m e` is the most that `m` of them hold
 (`Veil.TopSum`), and a rule is safe for `m` and `K` when it keeps `topSum m` of the allocation within `K`. The cap

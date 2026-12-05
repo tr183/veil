@@ -4,9 +4,8 @@ Every proof here is `sorry`. The proof file `Veil/ThreeLines.lean` repeats every
 It states the analytic cores of Propositions 10.12 to 10.16 and of the costs paragraph. The probabilistic steps are not
 stated, as in `Horizon_Statements.lean`: the step from histories to the survival recursion, the per-unit bound at entry,
 and Poisson thinning and superposition. The proof of each proposition names them.
-The blind read changed two statements: `pow_floor_not_summable` now also states the floor on the Poisson tail that the
-paper claims and its docstring names, and `successors_decaying` takes the paper's two-index shares
-`δ_S / (ℓ (ℓ + 1) i (i + 1))`.
+`pow_floor_not_summable` also states the floor on the Poisson tail that the paper claims and its docstring names,
+and `successors_decaying` takes the paper's two-index shares `δ_S / (ℓ (ℓ + 1) i (i + 1))`.
 -/
 import Mathlib
 

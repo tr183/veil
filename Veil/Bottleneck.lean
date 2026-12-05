@@ -1,8 +1,8 @@
 /-
 veil: building the bottleneck. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Bottleneck_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The proofs were first written by a blind reader that saw only the statements and
-their intended text, then checked here: the word-for-word check, a build, the axiom audit and a replay.
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word
+check, a build, the axiom audit and a replay.
 Four groups. Quorums: a function held by N seats records an entry when at least Q seats approve; how many seats a
 coalition needs to make two conflicting entries pass, or to block every entry. Seats under several counts at once,
 and how many units must then hold seats. An outsider's catch-up time. The window for which a deposit stays locked

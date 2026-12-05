@@ -1,8 +1,7 @@
 /-
 veil: how much a count, a template or a gate lets through (Sections 10 and 11). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Channels_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Mathlib v4.36.0 has no Shannon entropy, so this module defines it for finite laws, in bits, from mathlib's
 `Real.negMulLog` (`x ↦ −x·log x`): `bits q = Σ_y −q y·log₂ q y`, and the information a message `Y` carries about a

@@ -1,8 +1,7 @@
 /-
 veil: configurations of different potency, ancestry from several lineages, and shared components (Section 6). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Ancestry_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The package already holds `Top_m` and its facts (`Veil.TopSum`), Propositions 6.1 to 6.3 (`Veil.Caps`, `Veil.TopSum`,
 `Veil.Checks`), work fixed to lineages, the weighted budget and the LP form at the `m`-th exposure (`Veil.Draws`), and
@@ -623,7 +622,7 @@ theorem blind_sort_head {ι : Type} [DecidableEq ι] (f : ι → ℝ) (S : Finse
 
 /-- (helper) Leximin from two facts, on a set `S` of `k` parties: if some party of `S` gets less under `e` than
 under `x`, and every party of `S` that gets more under `e` is at the top level of `x` on `S`, then the sorted values
-of `e` on `S` are lexicographically below those of `x`. (Copied from release 9's Draws blind proofs.) -/
+of `e` on `S` are lexicographically below those of `x`. -/
 theorem blind_lex_on {ι : Type} [DecidableEq ι] (e x : ι → ℝ) : ∀ (k : ℕ) (S : Finset ι), S.card = k →
     (∃ q ∈ S, e q < x q) → (∀ p ∈ S, x p < e p → ∀ r ∈ S, x r ≤ x p) →
     List.Lex (· < ·) ((S.val.map e).sort (· ≤ ·)) ((S.val.map x).sort (· ≤ ·)) := by

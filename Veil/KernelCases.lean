@@ -1,8 +1,7 @@
 /-
 veil: the verified admission kernel with holds by case (Section 13, items 1 to 4; Section 11, "The hold at referral"). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/KernelCases_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 `Veil.Kernel` keeps one Boolean `held p` for each party: a referral sets it and a resolution clears it. With two
 referrals outstanding against one party, resolving the first clears the bit while the second is still open, and that

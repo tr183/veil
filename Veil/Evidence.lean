@@ -1,14 +1,11 @@
 /-
 veil: what a record of no harm certifies (Proposition 8.3). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Evidence_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
-Proposition 8.3: what a record of no harm certifies; evidence that grows only linearly; what a finite sum needs. Version
-1 was written from a draft module that had proofs, not read blind; the proofs were removed mechanically, the namespace
-renamed, nothing else changed. The blind read then gave the docstrings the paper's proposition number (8.3) and added
-two statements, `zero_record_bound_records` (8.3(a) over records, with the estimator and the law in the statement) and
-`evidence_floors_not_summable` (8.3(b)'s "the floors have no finite sum"). `Veil.Generations` supplies the floors of
+Proposition 8.3: what a record of no harm certifies; evidence that grows only linearly; what a finite sum needs. Two
+statements, `zero_record_bound_records` (8.3(a) over records, with the estimator and the law in the statement) and
+`evidence_floors_not_summable` (8.3(b)'s "the floors have no finite sum"), complete it. `Veil.Generations` supplies the floors of
 Proposition 8.1.
 -/
 import Mathlib

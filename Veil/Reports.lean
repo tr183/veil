@@ -1,8 +1,7 @@
 /-
 veil: Section 9: the stake's window, reports, and the section's other mathematics. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Reports_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Proposition 9.5 (the stake's window) and Proposition 9.10 (reports), every part; and the unnumbered mathematical claims
 of Section 9 that no other module states: the worst corners of a stake's window and the numbers after Proposition 9.5, a
@@ -11,8 +10,7 @@ posting units lock and the entry example, the share of rounds an honest party is
 9.6, when a stake's gain reaches the certificate, no fixed lifetime, an exit route no check sees, one floor counted
 once, and the arithmetic after Proposition 9.10.
 Probability follows the package's convention: finite outcome spaces with explicit weights. `bernWeight p ω` is the
-weight of the outcome `ω` (which of `n` independent events occur) when event `i` occurs with chance `p i`. After the
-blind read one docstring title changed: `report_reward_raises_floor` says that a reward raises the window's lower end.
+weight of the outcome `ω` (which of `n` independent events occur) when event `i` occurs with chance `p i`.
 -/
 import Veil.Bottleneck
 

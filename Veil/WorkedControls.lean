@@ -1,8 +1,7 @@
 /-
 veil: negative controls for `Veil.Worked`. PROOFS, 4 December 2026.
 The statements are those of statements/WorkedControls_Statements.lean, word for word. Helper lemmas carry docstrings
-beginning `(helper)`. The statements were read blind, against their intended text and the paper and before any proof
-existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build, the axiom
+beginning `(helper)`. The proofs are checked here: the word-for-word check, a build, the axiom
 audit and a replay.
 Each control states, as a negation, that a nearby reading of a worked example is false: an input left out, a count off
 by one, or a different formula. Each is a true statement and must be provable; the nearby claim itself must not be.

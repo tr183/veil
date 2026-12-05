@@ -1,8 +1,7 @@
 /-
 veil: the guarantee assembled, and the counts behind removal (Sections 2, 5, 7, 9 and 10). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Guarantee_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The process, histories (newest first), `Reach`, `harmWithin`, `failWithin`, `harmNext` and `remaining` are those of
 `Veil.Ledger`; `firstHarm`, `expTotal` and `catchesAlong` are those of `Veil.Removal` (`firstHarm P.law` is

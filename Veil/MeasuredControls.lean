@@ -1,8 +1,7 @@
 /-
 veil: negative controls for `Veil.Measured`. PROOFS, 4 December 2026.
 The statements are those of statements/MeasuredControls_Statements.lean, word for word. Helper lemmas carry docstrings
-beginning `(helper)`. The statements were read blind, against their intended text and the paper and before any proof
-existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build, the axiom
+beginning `(helper)`. The proofs are checked here: the word-for-word check, a build, the axiom
 audit and a replay.
 Each control is a true statement, the negation of a nearby claim: a premise of a statement of the module dropped (every
 other premise kept), or its conclusion strengthened or changed to a form a reader might expect. Its docstring names the

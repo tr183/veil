@@ -1,8 +1,7 @@
 /-
 veil: the guarantee with removal, stopped at the certificate's failure, and the form η/(η + κ) (Section 10; Proposition 7.13). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/GuaranteeStopped_Statements.lean, word for word. Helper lemmas
-carry docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and
-before any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a
+carry docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a
 build, the axiom audit and a replay.
 The process, histories (newest first), `Reach`, `harmWithin`, `failWithin`, `harmNext` and `remaining` are those of
 `Veil.Ledger`; `raceHarmNext`, `raceCatchNext` and `catchesAlong` are those of `Veil.Removal`.

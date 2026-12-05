@@ -1,8 +1,7 @@
 /-
 veil: choosing routes, mixing gates, and counting visits (Section 4). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Gates_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The model is that of `Veil.Gate`: a route is a list of visits, each with an observation and a flag saying whether a
 refusal there can stop the effect; a public gate is a function of the observation; `passes`, `minimalGate`, `passProb`

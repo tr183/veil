@@ -1,8 +1,7 @@
 /-
 veil: generations, levels of capability and the one allowance (Section 8). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Levels_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Section 8 bounds the hazard of a round below by a floor per unit of work and asks how one allowance, never refilled,
 pays for every generation. The parts of Proposition 8.1 already in `Veil.Generations` (`work_floor_le`,
@@ -14,8 +13,8 @@ floor, the floor with lineages and lineages added at a constant rate, logarithmi
 needs, best-of-`n` and quantilizing samplers, the conditions for spreading the fall, fresh lives under removal, and the
 worked numbers. Proposition 8.3 is in `Veil.Evidence`; 8.4 and 8.7 are in `Veil.Levers`.
 `topSum` is that of `Veil.TopSum`. Chances are real numbers; independent rounds, draws and seats are finite product laws
-with explicit weights, as in `Veil.Ledger` and `Veil.Guarantee`. The blind read changed one statement:
-`worked_lineage_floor` checks the paper's corrected digits (`36.3`, `84.1`, `129.7`) and says "at most".
+with explicit weights, as in `Veil.Ledger` and `Veil.Guarantee`. `worked_lineage_floor` checks the paper's
+digits (`36.3`, `84.1`, `129.7`) and says "at most".
 -/
 import Veil.TopSum
 

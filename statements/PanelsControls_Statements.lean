@@ -191,7 +191,7 @@ theorem cap_needs_r_pos :
         Filter.Tendsto (fun t : ℕ => fewerWithin P refer J t []) Filter.atTop (nhds 0) := by
   sorry
 
-/-! ## Controls added after the blind read: one for each premise found needed that the controls above do not cover. Each states that the claim fails with that premise dropped and every other
+/-! ## Further controls: one for each premise needed that the controls above do not cover. Each states that the claim fails with that premise dropped and every other
 premise kept; the instance is named in its docstring. -/
 
 /-- **Control for `pass_le_gap`: `0 ≤ q'` is needed.** `q' = qbar = −1`, `θ = 0`, `θr = 1`, `a = 0`, `Δ = 1`: the

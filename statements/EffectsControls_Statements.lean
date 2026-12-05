@@ -171,7 +171,7 @@ theorem one_step_needs_same_state :
       passes (fun o => !harm o) r.visits = !harm r.acts := by
   sorry
 
-/-- **Control for `rebuilt_seat_le`: the chance must be nonnegative (added by the blind reader).** At `p = q = −1`, no
+/-- **Control for `rebuilt_seat_le`: the chance must be nonnegative.** At `p = q = −1`, no
 round since the rebuild and `W = 1`, every other premise holds (`q ≤ p`, `p ≤ 1`, `w ≤ W`), the left side is `0` and
 the right `1 − 2 = −1`. -/
 theorem rebuilt_needs_p_nonneg :

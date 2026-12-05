@@ -1,8 +1,7 @@
 /-
 veil: the round's program, completed (Section 10 and Appendix C). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Program_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The model is `Veil.Round`'s: parties form a finite type `ι` with `n = Fintype.card ι` members; `e p` is party `p`'s
 exposure in one round; with `c = γ·ῑ`, `u p` party `p`'s non-deliberate hazard per unit, and `m` the number of parties

@@ -1,8 +1,7 @@
 /-
 veil: wrongful findings over an honest party's life (Proposition 7.15(b), Section 7; branches, Section 15.4). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Lifetime_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The model is `Veil.Removal`'s tree: at each history (newest outcome first) a nonnegative `law` on the next round's
 outcome, which may depend on everything seen. An outcome records the trials the honest party faces in that round (`nt`,

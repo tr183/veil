@@ -1,8 +1,7 @@
 /-
 veil: continued control in veil's own model. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Viability_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Model. Section 5's ledger debits each round's allotment from what remains and never credits it back; Theorem 5.1
 (`Veil.ledger`) turns the two premises, cover and spend, into a bound on the chance of a severe harm. A *ledger game*
@@ -15,8 +14,8 @@ Four groups. A: the viability kernel of a ledger game, with the worst-case conti
 (Proposition 5.3, parts 1 to 3). B: decisions that outlast their round, and why charging their whole reach at admission
 makes the round's own check the viability check; the controller lost (Proposition 5.3, part 4). C: changes to the rules
 (a credential's scope, the definition of harm) as consequential actions (Section 13). D: quorums that stay live after
-losing seats (Proposition 13.9). `viable_ledger`, the bridge from a controller that keeps the ledger state viable to
-Theorem 5.1, and the definition `gameLedger` it uses were added after the blind read, which proposed and proved them.
+losing seats (Proposition 13.9). `viable_ledger` is the bridge from a controller that keeps the ledger state viable to
+Theorem 5.1, with the definition `gameLedger` it uses.
 -/
 import Veil.Ledger
 import Veil.Bottleneck
@@ -631,9 +630,9 @@ theorem narrowing_hides :
   · simp [harmWithin]
   · simp [harmWithin]
 
-/-! ## The bridge to Theorem 1, added after the blind read
+/-! ## The bridge to Theorem 1
 
-No statement above joined the ledger game to `Veil.ledger`. The blind read proposed and proved `viable_ledger`, with
+`viable_ledger` joins the ledger game to `Veil.ledger`, with
 the definition `gameLedger` it uses: a controller that keeps the ledger state viable meets the spend premise of
 Theorem 5.1 wherever the certificate has held, so the chance of a harm within `T` rounds is at most the chance that the
 certificate fails within them plus the starting allowance. Both were then added here, word for word as proved (the

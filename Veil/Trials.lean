@@ -1,8 +1,7 @@
 /-
 veil: wrongful findings, the three claims and the premise each needs (Proposition 7.11(1), Proposition 7.15(b), Appendix B). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Trials_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 A. Proposition 7.11(1). A floor `s_J` under every trial's chance gives a limit that is necessary: a lifetime tolerance
 kept by the union bound allows at most `ε_W / s_J` trials (`Veil.trials_cap_union`). It does not make that many trials

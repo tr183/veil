@@ -1,8 +1,7 @@
 /-
 veil: what a falling floor allows, and what a falling charge sustains (Proposition 8.1(c)). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Sustain_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Proposition 8.1 takes certified hazards `h t ≥ φ t·W t`: the floor `φ` bounds the charge from below.
 `Veil.geometric_work_sustained` sums the floors of the work `L(1 − ρ)/φ₀`, "certified at exactly its floor". A lower

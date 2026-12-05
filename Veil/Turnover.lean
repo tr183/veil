@@ -1,8 +1,7 @@
 /-
 veil: thresholds under correlated entries and under turnover (Proposition 10.15 (c) and (e)). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Turnover_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The chance of an entry in each round, taken alone, does not decide whether a threshold is ever crossed. Parts (c) and
 (e) of Proposition 10.15 are stated here in the package's conventions: rounds are a process of `Veil.Ledger` (a law on

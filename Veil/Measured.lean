@@ -1,8 +1,7 @@
 /-
 veil: the ledger on what the bottleneck observes, and what records certify (Section 5, Corollary 5.2; Appendix D, Propositions D.1, D.3 and D.4). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Measured_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Definitions are the package's: `Veil.Process`, `Reach`, `harmWithin`, `failWithin`, `harmNext`, `remaining`
 (`Veil.Ledger`) and `Veil.hazard m c u e = c·Top_m(e) + Σ_p u p·e p` (`Veil.Round`). One round given what the controller

@@ -1,8 +1,7 @@
 /-
 veil: what a recorded count counts (Proposition 13.3's merge; the quorum margin in units, Section 13 and Proposition 10.15). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Counts_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 A. The merge of Proposition 13.3 takes, for each grantor, the larger of two recorded counts. The larger count is the
 number of distinct grants only when the grantor's grants form one ordered sequence and each record is a beginning of it.

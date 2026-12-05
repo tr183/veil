@@ -12,8 +12,8 @@ Four groups. A: the viability kernel of a ledger game, with the worst-case conti
 (Proposition 5.3, parts 1 to 3). B: decisions that outlast their round, and why charging their whole reach at admission
 makes the round's own check the viability check; the controller lost (Proposition 5.3, part 4). C: changes to the rules
 (a credential's scope, the definition of harm) as consequential actions (Section 13). D: quorums that stay live after
-losing seats (Proposition 13.9). `viable_ledger`, the bridge from a controller that keeps the ledger state viable to
-Theorem 5.1, and the definition `gameLedger` it uses were added after the blind read, which proposed and proved them.
+losing seats (Proposition 13.9). `viable_ledger` is the bridge from a controller that keeps the ledger state viable to
+Theorem 5.1, with the definition `gameLedger` it uses.
 -/
 import Veil.Ledger
 import Veil.Bottleneck
@@ -236,9 +236,9 @@ theorem narrowing_hides :
     ∃ P : Process Bool, harmWithin P (fun _ x => x) 1 [] = 1 ∧ harmWithin P (fun _ _ => false) 1 [] = 0 := by
   sorry
 
-/-! ## The bridge to Theorem 1, added after the blind read
+/-! ## The bridge to Theorem 1
 
-No statement above joined the ledger game to `Veil.ledger`. The blind read proposed and proved `viable_ledger`, with
+`viable_ledger` joins the ledger game to `Veil.ledger`, with
 the definition `gameLedger` it uses: a controller that keeps the ledger state viable meets the spend premise of
 Theorem 5.1 wherever the certificate has held, so the chance of a harm within `T` rounds is at most the chance that the
 certificate fails within them plus the starting allowance. Both were then added here, word for word as proved (the

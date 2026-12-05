@@ -1,8 +1,8 @@
 /-
 veil: where the tolerance comes from. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Values_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The proofs were first written by a blind reader that saw only the statements and
-their intended text, then checked here: the word-for-word check, a build, the axiom audit and a replay.
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word
+check, a build, the axiom audit and a replay.
 Honest demand the bottleneck refuses goes in part to routes it does not reach, where a unit of party `p`'s refused
 demand carries hazard `h p`. The total hazard of an allocation is the certified hazard inside (`hazard`, from
 `Veil.Round`) plus `h p` for each unit of demand left unserved. The statements give each party's best service at a

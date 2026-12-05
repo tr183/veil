@@ -1,13 +1,11 @@
 /-
 veil: unnumbered mathematics of the regime (Section 10). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Regime_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The certified hazard is `Veil.hazard m c u e = c·Top_m(e) + Σ_p u p·e p` (`Veil.Round`). Not stated here: the block
 "Where the tolerance comes from" (Proposition 10.6, the least-hazard rule and its numbers), the numbered propositions, which are
-in other modules, and the least point of the confidence level's bound, which the blind read held back and this release
-leaves out.
+in other modules, and the least point of the confidence level's bound.
 -/
 import Veil.Round
 

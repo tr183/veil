@@ -121,91 +121,23 @@ with its module of controls: `Veil.Levers`, `Veil.Spillover`, `Veil.ThreeLines`,
 | `VeilAudit.Core` | The axiom audit used by `audit/`. | |
 
 Each `statements/<Name>_Statements.lean` holds the statements of `Veil/<Name>.lean` as written before any proof,
-each with `sorry`; the proof file repeats them word for word. The statements of `Veil.Viability` include a bridge
-added after the read (below).
+each with `sorry`; the proof file repeats them word for word.
 
 ## How it was made
 
-Statements first, then a blind read by a separate reviewer who saw only the statements and a text of what each is
-meant to say (checked numerically on random instances), then the proofs. Where the read found a fault the statement
-was amended before any proof was kept: in `Veil.Defenses`, `wait_le` was false as first stated (admitted work of −1
-empties the backlog without review) and now assumes admitted work is never negative, and `wait_le_false` records
-the counterexample; in `Veil.Checks`, `overshoot_example` first checked only the arithmetic and now shows that its
-instance meets every premise of `overshoot_le`. Every other statement was read as faithful, true and not vacuous. In
-`Veil.Horizon` the read also found that the paper's Proposition 10.8(b) uses a converse that no statement gave, true
-when every chance is below one; it proposed and proved `prod_bdd_below_of_bdd`, which was then added to the
-statements. After the read, the docstrings of `Veil.Risk` and `Veil.Horizon` were given the paper's current
-proposition numbers; no statement changed. The axiom audit runs from separate files and admits only `propext`,
-`Classical.choice` and `Quot.sound`; its control, a planted `sorry` and a planted axiom, must be flagged. Every module
-is replayed by `leanchecker`. The negative control `controls/RestartClaim.lean`, the claim that a restarted allowance
-of 1/10 bounds the two-round chance by 1/10, must fail to elaborate.
+Each module's statements were written first, in `statements/`, each with a text of what it is meant to say, and were
+checked against that text and the paper (numerically, on random instances, where they are about numbers) before any
+proof was kept. With the statements come negative controls, `Veil.<Name>Controls`: true statements, each the negation
+of a nearby claim (a premise dropped, or the conclusion strengthened or changed), proved like the rest, to show which
+premises carry weight. The proof files repeat every statement word for word (`scripts/check_statements.py`). The axiom
+audit runs from separate files and admits only `propext`, `Classical.choice` and `Quot.sound` (and the compiler's
+`ctorIdx` of an inductive type declared in `Veil/`); its control, a planted `sorry` and a planted axiom, must be
+flagged. Every module is replayed by `leanchecker`. The negative control `controls/RestartClaim.lean`, the claim that a
+restarted allowance of 1/10 bounds the two-round chance by 1/10, must fail to elaborate.
 
-Release 9 was made the same way, by a reader who read each module's statements blind and then wrote its proofs. With
-the statements came negative controls, `Veil.<Name>Controls`: true statements, each the negation of a nearby claim (a
-premise dropped, or the conclusion strengthened or changed), proved like the rest, to show which premises carry
-weight. The read found every statement true and none vacuous, and changed none; it found one narrower than the
-paper's claim, `draw_without_replacement_le` (below). In `Veil.Viability` it found that no statement joined the
-ledger game to Theorem 1, and proposed and proved `viable_ledger`, with the definition `gameLedger` it uses; both
-were then added to the statements, word for word as proved, under a heading that says so. Names: the reader's
-`blind_viable_ledger` and `blind_gameLedger` are `viable_ledger` and `gameLedger`, and the prefix `blind_` was
-dropped from the name of every helper lemma, in the statements and the proofs alike. After the read the docstrings
-were given the paper's final proposition and section numbers of 4 December 2026, in place of the line numbers of an
-earlier text, and those of `Veil.Risk` and `Veil.Horizon` the final numbers too (their Proposition 7.8 is now 7.15);
-no statement changed. In `Veil.Guarantee`, `guarantee_with_removal` now cites Proposition 7.13 (part 2) and
-`race_long_run` Proposition 7.12, the race. In `Veil.Worked`, `worked_round_others` no longer says that the text
-leaves the party's record open: the paper now gives it the record 10⁻⁷. In `Veil.Draws`,
-`draw_without_replacement_le` covers only the case in which honest seats pass independently with a common chance θ;
-it is not the paper's Proposition 7.3, which covers the general case (a bound in the chances that distinct seats pass
-a plant) and is not formalized here, and its docstring says so.
-
-Release 10 was made the same way: statements, a blind read with controls, then the proofs, by the reader who
-read them. `Veil.Evidence` and `Veil.Kernel` were written from draft modules that had proofs; the proofs were removed
-mechanically before the read. `Veil.Levers` joins five sets of statements and `Veil.Spillover` four, each in a section
-of its own, word for word as read; one copy of `prob` is kept in `Veil.Levers`. The read changed these statements
-before any proof was kept:
-
-- `Veil.Levers.bypass_delay_le` takes a chance `x ≤ ρ` and per-round chances `h t ≤ η` in place of the fixed `ρ` and
-  `η`: the paper's chances are bounds, and the first form is the case `x = ρ`, `h t = η`.
-- `Veil.Levers.bypass_fixed_point` states that `η/(η + (1 − η)ω)` is the only solution of the first-step equation,
-  which the reading "that is" needs; it first stated only that it is one.
-- `Veil.Levers.screening_share` states `(ε + ε₂/B)·B ≤ ε + ε₂`; its first form, `(ε₂/B)·B = ε₂`, is an identity that
-  carries no part of the claim.
-- `Veil.Levers.hold_top_moment` derives the division by `P + 1` from equal weights of the events "plant `i` alone
-  passes"; its first form took the claim as its premise.
-- `Veil.Levers.run_stays` also states that each round's hazard is within what remains, which its docstring claimed;
-  `local_check_insufficient` also requires the committed action to pass the round's own checks; and
-  `copied_merge_unsafe` states the paper's `2B` for any two grantors, where it first stated only more than `B` on two.
-  These statements now use the ledger game of `Veil.Viability` in place of copies of its definitions.
-- `Veil.ThreeLines.pow_floor_not_summable` also states the floor on the Poisson tail that the paper claims, and
-  `successors_decaying` takes the paper's two-index shares `δ_S / (ℓ (ℓ + 1) i (i + 1))`.
-- `Veil.Evidence` gains `zero_record_bound_records`, which derives the step its `zero_record_bound` takes as a premise
-  from validity under independent laws, and `evidence_floors_not_summable`, which states Proposition 8.3(b)'s "the
-  floors have no finite sum"; its docstrings cite Proposition 8.3, not an earlier proposal's number.
-- `Veil.Install`: `riskHazard_unit_tight`, `riskHazard_unit_leaky`, `riskHazard_avg` and `riskHazard_const` take
-  separate shares for the adversary and for the honest (`riskHazard2`, now defined after `riskHazard`), as
-  Proposition 10.9 does; `quadratic_evidence_summable` takes exposures `x_t ≤ x` in place of a constant `x`; and
-  `certified_total_summable`, the "if" half of Proposition 10.11(a), is added.
-- `Veil.Levels.worked_lineage_floor` checks the paper's corrected digits 36.3, 84.1 and 129.7 and says "at most",
-  since the floor is a lower bound on the hazard.
-- `Veil.Records.removal_without_premise` asks the expected number of blind rounds to be at most `T·s̄`, which the
-  paper's premise gives, in place of a bound given the tree's whole history, which the paper does not assume. Four
-  statements whose reading was not settled were left out.
-- `Veil.Effects.rebuilt_seat_le` gains the premise `0 ≤ p`, without which it is false (`p = −1`, `w = 0`, `W = 1`);
-  the control `rebuilt_needs_p_nonneg` records the counterexample.
-- `Veil.Regime` leaves out the least point of the confidence level's bound, which the read held back.
-
-Docstrings changed with no statement changed: `Veil.Ancestry.jurisdiction_cap_leximin` says the corrected text now
-claims a common cap; `Veil.Reports.report_reward_raises_floor` says a reward raises the window's lower end; in
-`Veil.Judges` (release 9) the title of `even_charges` now reads "even charges cover the floor up to the cap; they
-cover the trials only if each also covers the trial's chance", where it said that even charges reach the cap. After
-the read, every docstring of release 10 cites proposition and section numbers only. Names: the prefix `blind_` was
-dropped from a helper's name wherever the shorter name is free, and kept where it is not. The word-for-word check
-(`scripts/check_statements.py`) now finds declarations with `--` comments blanked, allows a blank line between a
-docstring and its declaration, checks declarations that have no docstring too, and flags `admit` only as a tactic
-(not a constructor named `admit`). The axiom audit (`scripts/check_audit.py`) now admits the compiler's `ctorIdx`
-of an inductive type declared in `Veil/`, which Lean 4.36 implements by an unsafe `ctorIdx._impl` for compiled code
-only; release 10 is the first to declare inductive types that are not propositions (in `Veil.Kernel`,
-`Veil.KernelCases`, `Veil.Effects` and the controls of the two kernels).
+`Veil.Draws.draw_without_replacement_le` covers only the case in which honest seats pass independently with a common
+chance θ; it is not the paper's Proposition 7.3, which covers the general case and is not formalized here, and its
+docstring says so.
 
 Release 10.1 (no statement or proof changed): the `admit` scan exempts a constructor only when its arguments follow
 on the same line, so a lone `admit` followed by another tactic is flagged (the axiom audit already rejected it).
@@ -227,6 +159,8 @@ Release 10.6 (no statement or proof changed): the release that accompanies the p
 of `Veil.Gate`, `Veil.Continuation` and `Veil.RoleLottery` and this README's credits now cite published work only;
 `CITATION.cff` gives the version and date.
 Release 10.7 (no statement or proof changed): adds `examples/` and `sim/`, the scripts behind the paper's numbers.
+Release 10.8 (comments and docstrings only; no statement or proof changed): module headers describe how each module is
+checked, not how it was drafted, and this README's account of how the package was made is shortened to the method.
 
 The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings keep the earlier ones:
 

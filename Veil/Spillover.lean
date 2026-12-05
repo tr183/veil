@@ -1,8 +1,7 @@
 /-
 veil: spillover: a step judged by what it leaves, an added review, order of service and the exchange rule (Propositions 5.3, 14.2, 14.3 and 14.4). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Spillover_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Four parts. The first states Proposition 5.4 (a step judged by what it leaves), the first form of Proposition 14.2,
 Proposition 14.3 with reviews that cannot be left, and Proposition 14.4 (the exchange rule), on its own `topSum` and

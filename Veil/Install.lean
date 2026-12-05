@@ -1,8 +1,7 @@
 /-
 veil: Propositions 10.9 to 10.11 and the installation text of Section 10. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Install_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 It imports Mathlib only: `topSum` repeats the definition of `Veil.topSum` (`Veil.TopSum`) and `riskHazard` that of
 `Veil.riskHazard` (`Veil.Risk`), so that the file stands alone; `botSum` and `riskHazard2` are new.

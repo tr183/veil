@@ -9,8 +9,8 @@ plan's worst case as an allowance; the reservation numbers. Section 13: what the
 calendar; no least reservation; rights that pass only downward; marks that follow routes; a captured layer; Proposition
 13.5 (what a change of control carries); seats rebuilt before they fail; the worked numbers of offers, succession and
 the bottleneck's counts. Section 14: a reporting channel's rate; the steps of the escape bound; Proposition 14.5 (check
-and effect in one step); the worked numbers of order of service and of the defenses. The blind read changed one
-statement: `rebuilt_seat_le` gains the premise `0 ≤ p`, without which it is false.
+and effect in one step); the worked numbers of order of service and of the defenses. `rebuilt_seat_le` has the
+premise `0 ≤ p`, without which it is false.
 -/
 import Veil.Viability
 import Veil.Gate

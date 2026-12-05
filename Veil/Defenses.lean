@@ -1,10 +1,8 @@
 /-
 veil: attacks through the defenses. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Defenses_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The proofs were first written by a blind reader that saw only the statements and
-their intended text. It found `wait_le` false as first stated (an admission of −1 empties the backlog without review)
-and proved it with admitted work never negative; the statement was amended accordingly before this file was made,
-and `wait_le_false` below records the counterexample to the first statement.
+docstrings beginning `(helper)`. `wait_le` assumes admitted work is never negative; without that premise it is false (an admission of −1 empties
+the backlog without review), and `wait_le_false` below records the counterexample.
 Five groups: review under a flood; planted cases for judges; a successor's inputs; outcomes that need several roles;
 gambles near the end of a party's work and the rules that remove them. Chances are real numbers; expectations are
 written out as finite sums; no probability theory is formalized.

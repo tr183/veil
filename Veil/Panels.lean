@@ -1,8 +1,7 @@
 /-
 veil: panels, plants and terms (Section 7). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Panels_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 What is here: Propositions 7.3 (draws without replacement, in the moments of distinct seats), 7.6 (a certificate holds
 at its load), 7.8 (drawing again) and 7.9 (terms); Proposition 7.15 as a statement about a process (part (b), and the

@@ -1,8 +1,7 @@
 /-
 veil: additions to the levers and to the zero record (Propositions 5.4, 7.10, 8.3 and 14.8). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/LeversReferee_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Each statement here adds to, and none replaces, a statement of `Veil.Levers` or `Veil.Evidence`: A. Proposition 5.5,
 part 3 (`Veil.Levers.local_check_insufficient`): the witness is also required to give the committed state an eligible

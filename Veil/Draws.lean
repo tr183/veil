@@ -1,8 +1,7 @@
 /-
 veil: drawing authorizers, lineages, and the LP form of Top_m (Sections 6 and 7). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Draws_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 `draw_without_replacement_le` bounds a panel drawn without replacement by independent draws in the case in which every
 honest seat passes independently with one common chance; the general case is the paper's Proposition 7.3, a bound in the

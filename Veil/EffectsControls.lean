@@ -1,8 +1,7 @@
 /-
 veil: negative controls for `Veil.Effects`. PROOFS, 4 December 2026.
 The statements are those of statements/EffectsControls_Statements.lean, word for word. Helper lemmas carry docstrings
-beginning `(helper)`. The statements were read blind, against their intended text and the paper and before any proof
-existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build, the axiom
+beginning `(helper)`. The proofs are checked here: the word-for-word check, a build, the axiom
 audit and a replay.
 Each control is a true statement, the negation of a nearby claim: a premise of a statement of the module dropped (every
 other premise kept), or its conclusion strengthened or changed to a form a reader might expect. Its docstring names the
@@ -245,7 +244,7 @@ theorem one_step_needs_same_state :
   have h1 := h id ⟨[⟨false, true⟩], true⟩ ⟨⟨false, true⟩, by simp, rfl⟩
   exact absurd h1 (by decide)
 
-/-- **Control for `rebuilt_seat_le`: the chance must be nonnegative (added by the blind reader).** At `p = q = −1`, no
+/-- **Control for `rebuilt_seat_le`: the chance must be nonnegative.** At `p = q = −1`, no
 round since the rebuild and `W = 1`, every other premise holds (`q ≤ p`, `p ≤ 1`, `w ≤ W`), the left side is `0` and
 the right `1 − 2 = −1`. -/
 theorem rebuilt_needs_p_nonneg :

@@ -1,8 +1,7 @@
 /-
 veil: a record carried at a certified ratio, on any trace space (Proposition 8.7, parts 1, 2 and 4). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Routing_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 A. Part 4 (a change confined by routing). `Veil.Levers.routed_bound` is the arithmetic
 `(1 - r) * hold + r * hnew ≤ (1 - r) * up + r * u0` from `hold ≤ up`, where `hold` is the chance of the harm among the

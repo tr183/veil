@@ -1,8 +1,7 @@
 /-
 veil: what checks certify when they are not independent (Section 7). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Mixtures_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Section 7 bounds the escape chance by `s + (1 − s)·ρ_A^k` and the honest refusal chance by `1 − (1 − f_A)^k`, and then
 argues that neither form is a special assumption about how checks fail together; it states what plants can and cannot

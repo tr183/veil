@@ -1,8 +1,7 @@
 /-
 veil: boundary cases of Propositions 9.2, 10.1 and 10.10 (b), (c), (d). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Boundary_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 A. Proposition 9.2. "`net` rises and then never rises again, so the best count is the first at which one more front
 stops raising it" has no such count when `ν β ≥ A`: every deposit then has negative net service, the net service rises

@@ -1,8 +1,7 @@
 /-
 veil: negative controls for `Veil.Panels`. PROOFS, 4 December 2026.
 The statements are those of statements/PanelsControls_Statements.lean, word for word. Helper lemmas carry docstrings
-beginning `(helper)`. The statements were read blind, against their intended text and the paper and before any proof
-existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build, the axiom
+beginning `(helper)`. The proofs are checked here: the word-for-word check, a build, the axiom
 audit and a replay.
 Each control is a true statement, the negation of a nearby claim: a premise of a statement of the module dropped (every
 other premise kept), or its conclusion strengthened or changed to a form a reader might expect. Its docstring names the
@@ -306,7 +305,7 @@ theorem cap_needs_r_pos :
   rw [h1, tendsto_const_nhds_iff] at this
   norm_num at this
 
-/-! ## Controls added after the blind read: one for each premise found needed that the controls above do not cover. Each states that the claim fails with that premise dropped and every other
+/-! ## Further controls: one for each premise needed that the controls above do not cover. Each states that the claim fails with that premise dropped and every other
 premise kept; the instance is named in its docstring. -/
 
 /-- **Control for `pass_le_gap`: `0 ≤ q'` is needed.** `q' = qbar = −1`, `θ = 0`, `θr = 1`, `a = 0`, `Δ = 1`: the

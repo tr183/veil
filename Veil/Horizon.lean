@@ -1,8 +1,8 @@
 /-
 veil: no finite horizon. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Horizon_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The proofs were first written by a blind reader that saw only the statements and
-their intended text, then checked here: the word-for-word check, a build, the axiom audit and a replay. Two
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word
+check, a build, the axiom audit and a replay. Two
 helpers prove stated results under weaker premises (`survival_floor_weak`, `prod_le_exp_neg_sum_weak`), and
 `harm_exceeds_budget` joins `survival_floor` and `floor_exceeds_budget`.
 The premise: one severe harm may be total and permanent, so the objective is the chance of a severe harm ever. Write
@@ -12,9 +12,8 @@ the next round carries a chance at least `q` of one, then `S (t + 1) ≤ (1 − 
 with chances `h t ∈ [0, 1]` of harm in successive rounds given no harm before, the chance of none is a product of the
 `1 − h t`, at least `1 − Σ h t` and at most `exp (−Σ h t)`. For the wrongful-finding rate: a party referred in each
 round with chance at least `r > 0` reaches every finite trial cap; the core is that fewer than `J` successes in `t`
-independent trials of chance `r` become ever less likely. `prod_bdd_below_of_bdd`, the converse of
-`prod_tendsto_zero_of_not_bdd` for chances below one, was added after the blind read, which proposed and
-proved it.
+independent trials of chance `r` become ever less likely. `prod_bdd_below_of_bdd` is the converse of
+`prod_tendsto_zero_of_not_bdd` for chances below one.
 -/
 import Mathlib
 

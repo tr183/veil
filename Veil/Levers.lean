@@ -1,8 +1,7 @@
 /-
 veil: the levers: propositions of Sections 5 to 14 that each turn one design choice into a bound. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Levers_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The parts state, in this order: Propositions 7.14, 13.7, 14.7 and 14.8 (the race premise, the delay before closure,
 offers and screening); Propositions 6.5, 7.4, 7.5 and 9.6 and claims of Section 10 (passes and freezes, unit factors,

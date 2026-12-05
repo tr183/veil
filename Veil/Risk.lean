@@ -1,8 +1,8 @@
 /-
 veil: risk aversion, refused work that runs elsewhere, and the wrongful-finding budget. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Risk_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The proofs were first written by a blind reader that saw only the statements and
-their intended text, then checked here: the word-for-word check, a build, the axiom audit and a replay. Three
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word
+check, a build, the axiom audit and a replay. Three
 helpers prove stated results under weaker premises (`maxmin_corner_weak`, `riskHazard_ge_weak`,
 `expected_charge_le_weak`), and `stakes_limit_not_uniform` shows the uniform reading of `stakes_limit` false.
 The premise: one severe harm may be total (a single system, misaligned or misused, may end the world). A chooser who

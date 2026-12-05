@@ -1,8 +1,7 @@
 /-
 veil: what the guarantee rests on (Section 11). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Limits_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Contents: removal selects the kinds of attempt checks catch least; the arithmetic of the lower bound on trials (the
 bound itself, Kaufmann, Cappé and Garivier 2016, Lemma 1, is cited and not stated); the potency cap; harm that happens

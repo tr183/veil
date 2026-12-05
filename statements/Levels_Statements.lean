@@ -11,8 +11,8 @@ floor, the floor with lineages and lineages added at a constant rate, logarithmi
 needs, best-of-`n` and quantilizing samplers, the conditions for spreading the fall, fresh lives under removal, and the
 worked numbers. Proposition 8.3 is in `Veil.Evidence`; 8.4 and 8.7 are in `Veil.Levers`.
 `topSum` is that of `Veil.TopSum`. Chances are real numbers; independent rounds, draws and seats are finite product laws
-with explicit weights, as in `Veil.Ledger` and `Veil.Guarantee`. The blind read changed one statement:
-`worked_lineage_floor` checks the paper's corrected digits (`36.3`, `84.1`, `129.7`) and says "at most".
+with explicit weights, as in `Veil.Ledger` and `Veil.Guarantee`. `worked_lineage_floor` checks the paper's
+digits (`36.3`, `84.1`, `129.7`) and says "at most".
 -/
 import Veil.TopSum
 

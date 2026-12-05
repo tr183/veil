@@ -1,8 +1,7 @@
 /-
 veil: Sections 5, 13 and 14: claims on effects, records, seats and service. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Effects_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Built against mathlib v4.36.0 and the modules `Veil.Ledger`, `Veil.Gate`, `Veil.TopSum`, `Veil.Bottleneck` and
 `Veil.Viability`.
@@ -12,8 +11,8 @@ plan's worst case as an allowance; the reservation numbers. Section 13: what the
 calendar; no least reservation; rights that pass only downward; marks that follow routes; a captured layer; Proposition
 13.5 (what a change of control carries); seats rebuilt before they fail; the worked numbers of offers, succession and
 the bottleneck's counts. Section 14: a reporting channel's rate; the steps of the escape bound; Proposition 14.5 (check
-and effect in one step); the worked numbers of order of service and of the defenses. The blind read changed one
-statement: `rebuilt_seat_le` gains the premise `0 ≤ p`, without which it is false.
+and effect in one step); the worked numbers of order of service and of the defenses. `rebuilt_seat_le` has the
+premise `0 ≤ p`, without which it is false.
 -/
 import Veil.Viability
 import Veil.Gate

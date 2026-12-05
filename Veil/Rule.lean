@@ -1,8 +1,7 @@
 /-
 veil: the least-hazard rule at ties, the confidence level, the box of inputs, and round by round against ever (Section 10). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Rule_Statements.lean, word for word. Helper lemmas carry
-docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
-any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
+docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The definitions used are those of the package: `Veil.riskHazard` (Proposition 10.7's worst-case total hazard),
 `Veil.hazard` (the round's certified inside hazard `c·Top_m(e) + Σ u_p e_p`), `Veil.Process`, `Reach`, `harmWithin`,
