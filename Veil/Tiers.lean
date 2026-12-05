@@ -1,12 +1,12 @@
 /-
-veil: the round's program with finite demand (Appendix C). PROOFS, 4 December 2026.
+veil: the round's program with finite demand (supplement Section S4). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Tiers_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 The model is `Veil.Round`'s: parties form a finite type `ι` with `n = Fintype.card ι` members, `e p` is party `p`'s
 exposure in one round, `D p` its demand, and the certified hazard `hazard m c u e = c·Top_m(e) + Σ_p u p·e p` must be
-within the allotment `a`. The objective is the role lottery of Appendix C, `ϖ·F(e) + α·Σ_p e p` with `α = (1 − ϖ)/n`,
-where the floor `F(e)` is the largest `φ` with `min (D p) φ ≤ e p` for every party. Proposition C.1 says that an optimal
+within the allotment `a`. The objective is the role lottery of supplement Section S4, `ϖ·F(e) + α·Σ_p e p` with `α = (1 − ϖ)/n`,
+where the floor `F(e)` is the largest `φ` with `min (D p) φ ≤ e p` for every party. Proposition S4.1 says that an optimal
 allocation serves the parties in three tiers set by thresholds on their records. The common level of the middle tier is
 stated as `ℓ = max φ v`, with `v` the `m`-th largest exposure, which is what the proof's subgradient argument uses: `ℓ`
 is not always the `m`-th largest exposure (the control `mth_below_floor`). The proof in the paper uses
@@ -632,7 +632,7 @@ theorem caseB (m : ℕ) (c a ϖ α φ v : ℝ) (u D e : ι → ℝ) (hc : 0 ≤ 
     field_simp
   linarith
 
-/-- **Proposition C.1 (three tiers by record).** Let `c > 0`, every `u p ≥ 0`, `0 < m ≤ n`, demands `D p ≥ 0`, a
+/-- **Proposition S4.1 (three tiers by record).** Let `c > 0`, every `u p ≥ 0`, `0 < m ≤ n`, demands `D p ≥ 0`, a
 weight `ϖ ∈ [0, 1)` and `α = (1 − ϖ)/n`, and let the allotment bind: serving every demand in full exceeds it,
 `a < hazard (D)`. Let `e` be feasible (`0 ≤ e ≤ D`, `hazard e ≤ a`), let `φ` be its floor (the largest level with
 `min (D p) φ ≤ e p` for every `p`), and let `e` maximize `ϖ·ψ + α·Σ_p e' p` over every feasible `e'` and every level
@@ -731,7 +731,7 @@ theorem three_tiers (m : ℕ) (c a ϖ α φ : ℝ) (u D e : ι → ℝ) (hc : 0 
     have h6 : e p < D p := lt_of_le_of_ne (heD p) hne'
     linarith [h3 p h6]
 
-/-- **A unit above the common level costs `c + u p` (Appendix C, after Proposition C.1).** If party `p` holds at
+/-- **A unit above the common level costs `c + u p` (supplement Section S4, after Proposition S4.1).** If party `p` holds at
 least the `m`-th largest exposure `v`, raising its exposure by `δ ≥ 0` raises `Top_m` by `δ`, so the certified
 hazard rises by `(c + u p)·δ`: the added units enter the adversary's `m` largest. -/
 theorem hazard_raise_top (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι) (hv : IsMth m e v) (hp : v ≤ e p)
@@ -765,7 +765,7 @@ theorem hazard_raise_top (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p 
   rw [le_antisymm hup hlo, hu]
   ring
 
-/-- **A unit up to the common level costs `u p` (Appendix C, after Proposition C.1).** If party `p` holds less than
+/-- **A unit up to the common level costs `u p` (supplement Section S4, after Proposition S4.1).** If party `p` holds less than
 the `m`-th largest exposure `v`, raising its exposure by `δ ≥ 0` to at most `v` leaves `Top_m` unchanged, so the
 certified hazard rises by `u p·δ` only. -/
 theorem hazard_raise_below (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι) (hv : IsMth m e v) (hp : e p < v)

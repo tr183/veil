@@ -1,5 +1,5 @@
 /-
-veil: what must be measured, and how (Appendix D). PROOFS, 4 December 2026.
+veil: what must be measured, and how (supplement Section S5). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Records_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
@@ -7,13 +7,13 @@ Probability follows the package: one round given what the controller has observe
 explicit weights (`Ω`, `P`); over time, histories of a process on a finite alphabet (newest outcome first), with
 `Veil.Removal`'s `raceReach`, `expTotal`, `firstHarm`, `catchesAlong`. The certified hazard is
 `Veil.hazard m c u e = c·Top_m(e) + Σ_p u p·e p` (`Veil.Round`).
-Contents: Proposition D.1 for one round; its worked numbers; Proposition D.2 on the tree and its comparison of levels;
+Contents: Proposition S5.1 for one round; its worked numbers; Proposition S5.2 on the tree and its comparison of levels;
 the inputs that move a decision (full service, the least number of authorizers, the removal chance needed); the devices
 that cut what must be measured (inclusion, extremes, pooling, the zero-failure case of the sequential test, the
 decision's own rate) and their counts; the rounds of a pool that certify an event of the pool's round. Hoeffding's
 inequality (item 3) is stated in mathlib's measure-theoretic form, which mathlib proves; the rest uses finite weights.
-Not stated here: Proposition D.1 with Corollary 5.2 over the ledger (`Veil.Measured` states its second form), item 1's
-blind-round bound, item 4's test under its null, and Proposition D.3. `removal_without_premise` asks the
+Not stated here: Proposition S5.1 with Corollary 5.2 over the ledger (`Veil.Measured` states its second form), item 1's
+blind-round bound, item 4's test under its null, and Proposition S5.3. `removal_without_premise` asks the
 expected number of blind rounds to be at most `T·s̄`, which the paper's premise gives.
 -/
 import Veil.Round
@@ -27,7 +27,7 @@ open Veil
 
 noncomputable section
 
-/-! ## Proposition D.1 (the ledger needs no premise on foresight) -/
+/-! ## Proposition S5.1 (the ledger needs no premise on foresight) -/
 
 section OneRound
 
@@ -119,7 +119,7 @@ theorem cover_core (m k : ℕ) (γ ρ sbar pS own : ℝ) (P : Ω → ℝ) (blind
   unfold hazard
   linarith
 
-/-- **Proposition D.1, one round.** Given what the controller has observed, the round's outcome `ω` (its state and
+/-- **Proposition S5.1, one round.** Given what the controller has observed, the round's outcome `ω` (its state and
 everything the adversary knows, whether the round is blind included) has weights `P` summing to one, and the round is
 blind with chance at most `s̄`. The adversary holds a set `A ω` of at most `m` parties and attempts through party `p`
 with chance `att ω p ∈ [0, 1]`, any function of what it knows. An attempt escapes with chance `esc ω p ∈ [0, 1]`; in a
@@ -173,7 +173,7 @@ theorem foresight_cover (m k : ℕ) (γ ρ sbar pS own : ℝ) (P : Ω → ℝ) (
 end OneRound
 
 
-/-- **Proposition D.1, worked.** In the worked example (`n = 100`, `m = 6`, `γ = 1/1000`, `s = 1/100`, `ρ_A = 77/500`,
+/-- **Proposition S5.1, worked.** In the worked example (`n = 100`, `m = 6`, `γ = 1/1000`, `s = 1/100`, `ρ_A = 77/500`,
 `k = 2`, `a = 9/100000`, the cap without records `θ = a/(γ·ῑ·m) = 375000/836971`): an adversary that knows a round is
 blind harms in it with chance `γ·m·θ = 2250/836971`, which is `2.7 × 10⁻³` and about thirty times the allotment; given
 the controller's information its chance of a harm per round is `s·γ·m·θ` (`2.7 × 10⁻⁵`) attacking only then and
@@ -188,7 +188,7 @@ theorem worked_foresight (ib θ a : ℝ) (hib : ib = 1 / 100 + (1 - 1 / 100) * (
   subst hθ
   refine ⟨?_, ?_, abs_le.mpr ⟨?_, ?_⟩, abs_le.mpr ⟨?_, ?_⟩, abs_le.mpr ⟨?_, ?_⟩, ?_, ?_, ?_⟩ <;> norm_num
 
-/-! ## Proposition D.2 (removal without the premise) -/
+/-! ## Proposition S5.2 (removal without the premise) -/
 
 section Removal
 
@@ -244,7 +244,7 @@ theorem rounds_le (law : List α → α → ℝ) (blind : List α → α → Boo
     push_cast
     linarith [hs h hh]
 
-/-- **Proposition D.2.** On the tree of a process whose law is nonnegative and sums to one, count the harms of the
+/-- **Proposition S5.2.** On the tree of a process whose law is nonnegative and sums to one, count the harms of the
 removal-backed units in a round by its state: `nb` in rounds that are blind, `nn` in the others, with `nb + nn ≥ 1` on
 every round that contains a harm. Suppose that the expected number of blind rounds among the first `T` is at most `T·s̄`
 (as it is when every round is blind with chance at most `s̄` given what the controller has observed, whatever else the
@@ -307,7 +307,7 @@ theorem removal_drafted (law : List α → α → ℝ) (harm blind : List α →
 
 end Removal
 
-/-- **Proposition D.2, the level.** With `c = γ·ῑ`, `ῑ = s̄ + (1 − s̄)·ρ_A^k`, the ledger-only level is `L/(T·D_0)` with
+/-- **Proposition S5.2, the level.** With `c = γ·ῑ`, `ῑ = s̄ + (1 − s̄)·ρ_A^k`, the ledger-only level is `L/(T·D_0)` with
 `D_0 = D_R + c·m_P`, and removal's level of Proposition 10.5 without the premise is
 `L/(T·(D_R + γ·s̄·m_P) + M·γ·ρ_A^k/κ')`. For `L, T, γ, ρ_A, κ' > 0` and positive denominators, the second is at least
 the first exactly when `M ≤ T·m_P·(1 − s̄)·κ'`. (The ranges `0 ≤ s̄ ≤ 1`, `M, m_P ≥ 0` of the text are not needed.) -/
@@ -685,7 +685,7 @@ theorem worked_panel_cases :
   · set_option exponentiation.threshold 50000 in norm_num
   · set_option exponentiation.threshold 50000 in norm_num
 
-/-! ## Events of a pool's round, (Proposition D.3 itself is not stated) -/
+/-! ## Events of a pool's round, (Proposition S5.3 itself is not stated) -/
 
 
 /-- **Events of a pool's round, worked.** To bound the chance of an event of a pool's round by `1/10` at `δ_s = 1/6000`

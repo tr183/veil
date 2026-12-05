@@ -67,7 +67,7 @@ theorem foresight_needs_m_le_card :
 
 /-- **Control for `removal_without_premise`: the blind term is needed (Proposition 7.13's bound alone fails).** One
 step: with chance `1/2` the round is blind and the unit harms (`nb = 1`), with chance `1/2` it is not and nothing
-happens; there are no removals (`M = 0`, `η' = 0`). The premises of Proposition D.2 hold with `m_P·γθ = 1` and
+happens; there are no removals (`M = 0`, `η' = 0`). The premises of Proposition S5.2 hold with `m_P·γθ = 1` and
 `s̄ = 1/2`, and the chance of a harm in one step is `1/2`, more than `M·η'/κ' = 0`. -/
 theorem term_needed :
     ¬ ∀ (law : List Bool → Bool → ℝ) (nb nn nc : List Bool → Bool → ℝ),

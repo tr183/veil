@@ -282,7 +282,7 @@ certified rate `ubar t`, where the rate is at least `min(u0, L/(L + E0 + K·S_t)
 `L = ln(1/δ_c)` (by Proposition 8.3(a), a lower bound on the least that a clean record of `E0 + K·S_t` units of
 evidence allows), accrues a certified total whose sum diverges whenever
 its total exposure does. So a certificate summable over an unbounded horizon needs evidence that is not `O(use)`:
-plants for the blind-round floor (Section 10, "The confidence level"), planted situations for records (Appendix D),
+plants for the blind-round floor (Section 10, "The confidence level"), planted situations for records (supplement Section S5),
 and, for the honest outside share, evidence other than the refusals it is charged on. -/
 theorem evidence_must_outgrow_use (e ubar : ℕ → ℝ) (u0 L E0 K : ℝ) (hu0 : 0 < u0) (hL : 0 < L) (hE0 : 0 ≤ E0)
     (hK : 0 < K) (he : ∀ t, 0 ≤ e t)

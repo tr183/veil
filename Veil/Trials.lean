@@ -1,5 +1,5 @@
 /-
-veil: wrongful findings, the three claims and the premise each needs (Proposition 7.11(1), Proposition 7.15(b), Appendix B). PROOFS, 4 December 2026.
+veil: wrongful findings, the three claims and the premise each needs (Proposition 7.11(1), Proposition 7.15(b), supplement Section S3). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Trials_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
@@ -7,7 +7,7 @@ A. Proposition 7.11(1). A floor `s_J` under every trial's chance gives a limit t
 kept by the union bound allows at most `ε_W / s_J` trials (`Veil.trials_cap_union`). It does not make that many trials
 safe. What covers `J` trials is an upper certificate `w` on each trial's chance with `J w ≤ ε_W`; with the paper's
 panels `w > s_J`, so `ε_W / s_J` is never reached.
-B. Appendix B, on findings. The lifetime floor `1 − (1 − s_J)^J` needs the floor `s_J` given every past with no wrongful
+B. supplement Section S3, on findings. The lifetime floor `1 − (1 − s_J)^J` needs the floor `s_J` given every past with no wrongful
 finding so far (independent trials are a case). A cause that persists gives every trial the chance `s_J` and the
 lifetime chance `s_J`.
 C. Proposition 7.15(b). The bound `w E[N_t]` holds for the trials counted under the rule in force. The count does not
@@ -117,7 +117,7 @@ theorem worked_panel_counts :
       ((9999 : ℝ) * (1 / 10 ^ 6 + (1 - 1 / 10 ^ 6) * (1 / 4 : ℝ) ^ 17) ≤ 1 / 100) := by
   norm_num
 
-/-! ## B. Appendix B "Findings": the lifetime floor and the premise it needs -/
+/-! ## B. supplement Section S3 "Findings": the lifetime floor and the premise it needs -/
 
 /-- (definition) No wrongful finding along the history `h` (newest outcome first): `wrong h' x` is false at every
 step. The same predicate as `Veil.Panels.clean` and `Veil.Turnover.Free`. -/
@@ -125,7 +125,7 @@ def noneSoFar {α : Type} (wrong : List α → α → Bool) : List α → Prop
   | [] => True
   | x :: h => noneSoFar wrong h ∧ wrong h x = false
 
-/-- **Appendix B "Findings", the lifetime floor.** Trials follow a process of `Veil.Ledger`. If, given every reachable
+/-- **supplement Section S3 "Findings", the lifetime floor.** Trials follow a process of `Veil.Ledger`. If, given every reachable
 history with no wrongful finding so far, the next trial finds wrongly with chance at least `s_J ∈ [0, 1]`, the chance
 of a wrongful finding within `J` trials is at least `1 − (1 − s_J)^J`. Independent trials satisfy the premise; a floor
 on each trial's chance taken alone does not (`persistent_cause`). -/
@@ -220,7 +220,7 @@ theorem onceProc_harm_false (s : ℝ) (hs0 : 0 ≤ s) (hs1 : s ≤ 1) :
     rw [Veil.harmWithin, Fintype.sum_bool, ih]
     simp [onceProc, onceLaw]
 
-/-- **Control for Appendix B "Findings": a cause that persists.** For `s_J ∈ (0, 1)` there is a process on `Bool`
+/-- **Control for supplement Section S3 "Findings": a cause that persists.** For `s_J ∈ (0, 1)` there is a process on `Bool`
 (`true`: the trial finds wrongly) in which every trial finds wrongly with chance exactly `s_J` (the expected number of
 wrongful findings in the first `t + 1` trials exceeds that in the first `t` by `s_J`), and the chance of a wrongful
 finding within `J` trials is `s_J` for every `J ≥ 1`, below `1 − (1 − s_J)^J` for every `J ≥ 2`: the cause is drawn
