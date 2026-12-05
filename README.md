@@ -120,6 +120,8 @@ with its module of controls: `Veil.Levers`, `Veil.Spillover`, `Veil.ThreeLines`,
 | `Veil.Panels4Controls` | Negative controls for `Veil.Panels4`: a premise of one of its statements dropped, or its conclusion strengthened or changed to a form a reader might expect, each refuted by a counterexample. | `skip_not_registered_share`, `registered_figure_understates`, `one_filling_not_sequence`, `joint_needs_common_outage`, `class_needs_intersection` |
 | `Veil.Stock3` | Stocks of harm, third module (Section 11; release 33), built on `Veil.Stock2`, whose weights, example, register and lemmas it uses and does not restate. Proposition 11.4(f) as restated, with a charge per admission for effects that land late: the finite check, a constant exposure from empty, a response that rises and then falls, folding an admission once its latest round passes, and the worked example of two stocks with effects up to three rounds late; and Proposition 11.8(3), sites and ages together. The weighted register of 11.4(f)'s last sentence is `Veil.Final.coupled_register_keeps_below` (release 28). | `delay_tracks`, `delay_attained`, `delay_gate_keeps_below`, `delay_gate_path`, `delay_refusal_forced`, `delay_tail`, `delay_check_finite`, `delay_check_ends`, `delayCharge_summable`, `delay_constant_admitted`, `delay_constant_iff`, `delay_no_sound_gate`, `delay_zero`, `slidingMax_unimodal`, `delay_fold_le`, `delay_fold_sound`, `fold_hasSum`, `fold_constant_iff`, `scalar_charge`, `scalar_is_register`, `scalar_rate`, `worked_delay_responses`, `worked_delay_rates`, `worked_delay_immediate`, `worked_delay_fold`, `worked_schedule_count`, `aged_bound`, `aged_attained`, `aged_one_site`, `aged_no_drift`, `aged_closed`, `worked_failover`, `worked_delay_binding`, `worked_delay_first_refusal`, `worked_delay_ungated` |
 | `Veil.Stock3Controls` | Negative controls for `Veil.Stock3`: a premise of one of its statements dropped, or its conclusion strengthened or changed to a form a reader might expect, each refuted by a counterexample. | `immediate_charge_not_bound`, `weighted_register_not_sharp`, `fold_not_sharp`, `pooled_mean_age_not_bound` |
+| `Veil.Streamline` | The paper's statements without the premises their proofs do not use (release 34): Propositions 7.1 (any `s < 1`), 7.14's converse (any `η`), 9.9 (without `p̄_c ≥ 0`), 10.8(a) (any `q ≤ 1`, on a sequence, on a tree of histories and on a probability space), 11.7 (`U ≥ 0` derived from the bound), 14.1 and 14.13 (without `c j ≥ 0`, any delay `T`), the step of 14.2(b) (`y` of any sign), 14.6 (any `p < 1`), 14.10 (any `r < 1`, `g`, `y`), S5.5(3) (any `r ≤ 1`) and S4.1 (without the premise that the allotment binds). No earlier statement is changed; each is derived from the earlier theorem where a derivation is short. | `least_authorizers_iff_no_hs0`, `never_found_ge_no_hη0`, `never_found_ge_every_eta`, `floor_rule_no_hpcb0`, `survival_floor_no_hq0`, `floor_survival_no_hq0`, `harm_floor_const_no_hq0`, `window_sharp_max_exists_of_bound`, `window_simple_eq_iff_of_bound`, `backlog_le_no_hT`, `wait_le_no_hc_hY1_hT`, `review_under_flood`, `pre_decides_before_no_hc_hY1_hT`, `topSum_sub_le_no_hy`, `plants_iff_no_hp0`, `share_counts_iff_no_hr0_hg_hy`, `rate_bounds_access_by_nothing_no_hr0`, `three_tiers_no_hbind` |
+| `Veil.StreamlineControls` | Negative controls for `Veil.Streamline`: each shows with a counterexample that a premise it keeps carries weight. | `survival_floor_needs_q_le_one`, `plants_iff_needs_p_pos_or_r_nonneg`, `wait_le_needs_ha` |
 | `Veil.Counts` | What a recorded count counts. The larger of two recorded counts is the number of grants only when each grantor's grants form one ordered sequence (two copies that each make one grant both record 1); counted by identifiers, grants are counted once under any merge. Reaching a threshold of z seats, with at most c seats a unit and R of room, needs at least (z − R)/c harmful units, and that many suffice only if they hold enough seats. | `prefix_union_card`, `copied_writer_undercounts`, `max_card_le_union`, `effects_le_shares`, `capture_needs_units`, `six_units_short`, `seventh_unit_seats` |
 | `Veil.CountsControls` | Negative controls for `Veil.Counts`: for each of its theorems, a nearby claim (a premise dropped, or the conclusion strengthened or changed to a form a reader might expect) is false, and each control proves that by a counterexample. | `prefix_union_card_needs_hseq`, `copied_writer_undercounts_needs_hxy`, `effects_le_shares_needs_hS`, `effects_le_shares_needs_hb`, `capture_needs_units_needs_hc`, `capture_needs_units_needs_hz`, `six_units_short_needs_hc` |
 | `Veil.Install` | Propositions 10.9 to 10.11, installation. The worst-case total hazard in closed form when shares of refused work run elsewhere, with separate shares for the adversary and for the honest; when coverage beats serving all and refusing all, partial coverage and its threshold, no floor on service; and the evidence a certified total needs: a summable exposure keeps the total finite, and evidence must outgrow use. | `topSum_add_const`, `topSum_neg`, `card_mul_topSum_ge`, `card_mul_botSum_le`, `botSum_eq_sup_theta`, `riskHazard_unit_tight`, `riskHazard_unit_leaky`, `least_unit_leaky`, `riskHazard_avg`, `riskHazard_const`, `least_sym`, `install_order`, `coverage_switch_iff`, `no_split`, `veto_beats_every_check`, `veto_equiv_iota`, `veto_worth_authorizers`, `partial_veto_floor`, `service_floor_ge`, `least_sym_floor`, `service_threshold`, `stakes_threshold_iff`, `lex_second_key_only_ties`, `summable_min`, `floor_needs_serve_channel`, `valid_bound_ge`, `clean_record_bound`, `abel_dini`, `summable_of_bounded_use`, `evidence_must_outgrow_use`, `certified_total_summable`, `quadratic_evidence_summable`, `abel_dini_needs_unbounded`, `riskHazard2_same`, `least_sym2`, `least_unit_leaky2`, `veto_threshold_exact`, `topSum_sub_le`, `serve_all_least_of_margin` |
@@ -297,6 +299,8 @@ records, the shares `1/8,000`, `1/24,000` and `1/48,000` (`appB_shares` restated
 and `appB_case`) and the replay indices moved; `Veil.Capstone.worked_xrun_appB` follows the new indices.
 `Veil.Guarantee3` uses `Veil.Final`'s binomial chance and its lemmas. `scripts/verify.sh` and `audit/Audit.lean` include
 the eight modules.
+Release 34: adds `Veil.Streamline` and its controls, the paper's statements without the premises their proofs do not
+use; `scripts/verify.sh` and `audit/Audit.lean` include them.
 
 The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings keep the earlier ones:
 
@@ -316,12 +320,17 @@ The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings
 | $\varsigma$, the proportional rule's scale (Section 6, Proposition 10.3) | $\lambda$ |
 
 Premises the proofs do not use. They are stated as the paper states them, and Lean's linter reports each as unused
-in its proof:
+in its proof (or, where marked "passed on", the proof only passes it to a lemma that does not use it). The linter
+reports about 185 such hypotheses in all; most are the range of a chance, a count or a demand that the paper fixes
+once for a section, and they are not listed here. The list names those that match a premise in the paper's words.
+The earlier statements keep their premises; where the paper drops a premise or marks it optional, `Veil.Streamline`
+(release 34) states and proves the variant without it, named in brackets below.
 
 - `Veil.Viability.preserves_iff`: `hout`, that the action has an admitted outcome.
 - `Veil.Viability.live_after_loss`: `hX` and `hC`, that the lost seats and the coalition are among the `N` seats.
 - `Veil.Mixtures.honest_refusal_jensen`: `hχ0`, that refusal chances are at least `0`.
-- `Veil.Program.cap_exists`: `hc`, `hu`, `hm0` and `hm` (`0 < c`, `0 ≤ u p`, `0 < m`, `m ≤ n`).
+- `Veil.Program.cap_exists`: `hc`, `hu`, `hm0` and `hm` (`0 < c`, `0 ≤ u p`, `0 < m`, `m ≤ n`); the uniqueness
+  part of Proposition 10.1 uses them.
 - `Veil.Program.cap_leximin`: `he0`, that the other allocation is nonnegative.
 - `Veil.Program.lottery_cap_unique`: `he0`, that the allocation is nonnegative.
 - `Veil.Program.cap_strategyproof`: `hθ`, that the truthful cap is within the allotment, and `hθ't`, that the
@@ -331,6 +340,34 @@ in its proof:
 - `Veil.Guarantee.threshold_panel_errors`: `hw1`, `w ≤ 1`.
 - `Veil.Draws.draw_without_replacement_le`: `hθ1` and `hk` (`θ ≤ 1`, `k ≤ N`).
 - `Veil.Draws.weighted_cap_leximin`: `he0`, that the other allocation is nonnegative.
+- `Veil.least_authorizers_iff`: `hs0`, `0 ≤ s` (Proposition 7.1; paper: optional) [`least_authorizers_iff_no_hs0`].
+- `Veil.PanelsII.never_found_ge`: `hη0`, `0 ≤ η` (Proposition 7.14; paper: dropped) [`never_found_ge_no_hη0`; with
+  `η ≤ 1` dropped too, as the paper now states it, `never_found_ge_every_eta`].
+- `Veil.floor_rule`: `hpcb0`, `0 ≤ p̄_c` (Proposition 9.9; paper: dropped), and `hGc0`, `0 ≤ Ḡ_c`
+  [`floor_rule_no_hpcb0`, without both].
+- `Veil.survival_floor` and `Veil.Turnover.floor_survival`: `hq0`, `0 ≤ q` (Proposition 10.8(a): the bound holds
+  for every `q`, the limit needs `q > 0`; paper: optional) [`survival_floor_no_hq0`, `floor_survival_no_hq0`, and
+  for `Veil.ThreeLinesII.harm_floor_const`'s bound `harm_floor_const_no_hq0`; `Veil.Survival.harm_floor` already
+  has no premise on `q`].
+- `Veil.backlog_le`: `hT`, `0 ≤ T`; `Veil.wait_le`: `hc` and `hT` (`0 ≤ c j`, `0 ≤ T`), passed on to
+  `Veil.wait_le_fixed`, which does not use them, nor `hY1` (Proposition 14.1; paper: `c j ≥ 0` dropped, `T ≥ 0`
+  optional) [`backlog_le_no_hT`, `wait_le_no_hc_hY1_hT`, both together as the paper now states Proposition 14.1
+  `review_under_flood`; `Veil.Panels3.pre_decides_before`, which inherits them (Proposition 14.13),
+  `pre_decides_before_no_hc_hY1_hT`].
+- `Veil.Spillover.topSum_sub_le`: `hy`, `0 ≤ y` (proof of Proposition 14.2(b); paper: dropped)
+  [`topSum_sub_le_no_hy`].
+- `Veil.plants_iff`: `hp0`, `0 < p` (Proposition 14.6; paper: optional) [`plants_iff_no_hp0`].
+- `Veil.Panels3.share_counts_iff`: `_hr0`, `_hg` and `_hy` (`0 ≤ r`, `0 ≤ g`, `0 ≤ y`; Proposition 14.10; paper:
+  optional) [`share_counts_iff_no_hr0_hg_hy`].
+- `Veil.MeasuredII.rate_bounds_access_by_nothing`: `hr0`, `0 < r` (Proposition S5.5(3); paper: dropped)
+  [`rate_bounds_access_by_nothing_no_hr0`].
+- `Veil.Tiers.three_tiers`: `hbind`, that the allotment binds; the other premises imply it. The paper's proof of
+  Proposition S4.1 uses it [`three_tiers_no_hbind`].
+- `Veil.Guarantee3.partSeq_valid`: `hδ1`, `δ < 1` (Proposition 10.17(2); release 33).
+
+Proposition 11.7 states `U ≥ 0` as a consequence of `U` bounding `Σ_s ω_s p_s`; `Veil.Final.window_sharp_max_exists`
+and `window_simple_eq_iff` assume `0 ≤ U`, and `window_sharp_max_exists_of_bound` and `window_simple_eq_iff_of_bound`
+derive it from the bound. Proposition 14.3's `T ≥ 0` (paper: optional) is assumed by none of the theorems it cites.
 
 ## Verify
 
