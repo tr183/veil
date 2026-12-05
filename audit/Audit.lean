@@ -117,6 +117,8 @@ import Veil.BottleneckII
 import Veil.BottleneckIIControls
 import Veil.LevelsII
 import Veil.LevelsIIControls
+import Veil.Guarantee2
+import Veil.Guarantee2Controls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -140,5 +142,5 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.KernelLimitsControls, `Veil.Stock, `Veil.StockControls, `Veil.Threats, `Veil.ThreatsControls,
   `Veil.LedgerForever, `Veil.LedgerForeverControls, `Veil.PanelsII, `Veil.PanelsIIControls, `Veil.MeasuredII,
   `Veil.MeasuredIIControls, `Veil.RoundII, `Veil.RoundIIControls, `Veil.BottleneckII, `Veil.BottleneckIIControls,
-  `Veil.LevelsII, `Veil.LevelsIIControls]
+  `Veil.LevelsII, `Veil.LevelsIIControls, `Veil.Guarantee2, `Veil.Guarantee2Controls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
