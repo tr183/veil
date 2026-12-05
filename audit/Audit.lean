@@ -109,6 +109,8 @@ import Veil.LedgerForever
 import Veil.LedgerForeverControls
 import Veil.PanelsII
 import Veil.PanelsIIControls
+import Veil.MeasuredII
+import Veil.MeasuredIIControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -130,5 +132,6 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.Trials, `Veil.TrialsControls, `Veil.Routing, `Veil.RoutingControls, `Veil.GuaranteeStopped,
   `Veil.GuaranteeStoppedControls, `Veil.LeversReferee, `Veil.LeversRefereeControls, `Veil.KernelLimits,
   `Veil.KernelLimitsControls, `Veil.Stock, `Veil.StockControls, `Veil.Threats, `Veil.ThreatsControls,
-  `Veil.LedgerForever, `Veil.LedgerForeverControls, `Veil.PanelsII, `Veil.PanelsIIControls]
+  `Veil.LedgerForever, `Veil.LedgerForeverControls, `Veil.PanelsII, `Veil.PanelsIIControls, `Veil.MeasuredII,
+  `Veil.MeasuredIIControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
