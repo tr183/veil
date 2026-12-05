@@ -15,7 +15,7 @@ honest seats' contribution not identified by the plant records (two installation
 renewal chance against every adaptive conduct at least the binomial chance at `h + q̄`, with the worked figures of
 Appendix B, round 5. The binomial machinery (`binCdf`, `binBelow`, `binAcc` and their lemmas) is `Veil.Final`'s
 (release 28), exported under this namespace since the integration of release 33. Part C: Proposition
-10.21(b) with `W` upper semicontinuous on the box and `H` convex and finite on `ℝⁿ` (W13's unreleased
+10.21(b) with `W` upper semicontinuous on the box and `H` convex and finite on `ℝⁿ` (release 26's
 `Veil.Frontier.welfare_frontier` takes `W` continuous; this module states the paper's weaker premise), and the
 paper's counterexample: concavity alone does not give a least plan.
 -/

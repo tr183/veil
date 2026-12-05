@@ -11,7 +11,7 @@ rise `window_rise_le` of Proposition 11.7 and the moved mix `pooled_moved_sharp`
 restated. Rounds as in `Veil.Stock2`: the step from `t` to `t + 1` admits `e t`; what of step `s`'s admission lands in
 step `j` (adds to the stock at `j + 1`) is `L s j`, zero outside the steps `s … s + Δ s`. So an admission of step `s`
 seen at round `u` is `u − 1 − s` steps old, and the paper's `C(u − s; Δ_s)` is `delayCharge … (Δ s) (u − 1 − s)` here.
-The weighted register of the last sentence of 11.4(f) is release W16's `Veil.Final.coupled_register_keeps_below`.
+The weighted register of the last sentence of 11.4(f) is release 28's `Veil.Final.coupled_register_keeps_below`.
 -/
 
 import Mathlib
