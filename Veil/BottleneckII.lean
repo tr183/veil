@@ -7,7 +7,7 @@ docstrings beginning `(helper)`. The statements file was made from this module b
 Part 1 is the kernel the paper's Section 13 describes in full: `Veil.KernelLimits`' limit for each party, checked by
 the linear-programming form of Top_m, together with `Veil.KernelCases`' holds by case. It keeps items 1 to 4, admits
 every plan `Veil.KernelLimits` admits, and accepts every trace `Veil.KernelCases` accepts. Part 2 replays Appendix B's
-log, all 74 entries, through `Veil.KernelLimits.step` by computation, and certifies the appendix's numbers. Parts 3 to 5
+log, all 78 entries, through `Veil.KernelLimits.step` by computation, and certifies the appendix's numbers. Parts 3 to 5
 state the probabilistic parts of Propositions 13.7, 14.4, 14.7 and 14.9 on general laws, and certify the worked numbers
 of Sections 13 and 14 that no earlier module states.
 -/
@@ -453,14 +453,20 @@ theorem appB_inputs :
     ((9 / 100000 : ℚ) * 10 ^ 15 = 90000000000) ∧ ((9 / 1000 : ℚ) / (9 / 100000) = 100) := by
   norm_num
 
-/-- **Appendix B's confidence allowances.** Half of `δ_stat = 1/2000` evenly to three bounds, `1/12,000` each; half to
-the parties, `δ_stat/(2p(p+1))` to the `p`-th to enter, `1/8,000` for the first down to `1/288,000` for the eighth; the
-eleven registrations charge `17/36,000`, and `1/36,000` is kept. -/
+/-- **Appendix B's confidence allowances.** Half of `δ_stat = 1/2000` to the bottleneck's certificates,
+`δ_stat/(2r(r+1))` to the `r`-th registered: `1/8,000` for the bound on `π₁`, `1/24,000` for `s̄` and `1/48,000` for
+`f_A`, with `1/16,000` kept for certificates registered later (the next would be charged `1/80,000`); half to the
+parties, `δ_stat/(2p(p+1))` to the `p`-th to enter, `1/8,000` for the first down to `1/288,000` for the eighth, with
+`1/36,000` kept. The eleven registrations charge `59/144,000`. -/
 theorem appB_shares :
-    ((1 / 2000 : ℚ) / 2 / 3 = 1 / 12000) ∧ ((1 / 2000 : ℚ) / (2 * 1 * 2) = 1 / 8000) ∧
+    ((1 / 2000 : ℚ) / (2 * 1 * 2) = 1 / 8000) ∧ ((1 / 2000 : ℚ) / (2 * 2 * 3) = 1 / 24000) ∧
+    ((1 / 2000 : ℚ) / (2 * 3 * 4) = 1 / 48000) ∧ ((1 / 2000 : ℚ) / (2 * 4 * 5) = 1 / 80000) ∧
     ((1 / 2000 : ℚ) / (2 * 8 * 9) = 1 / 288000) ∧
-    (3 * (1 / 12000 : ℚ) + ∑ p ∈ Finset.range 8, (1 / 2000 : ℚ) / (2 * ((p : ℚ) + 1) * ((p : ℚ) + 2)) = 17 / 36000) ∧
-    ((1 / 2000 : ℚ) - 17 / 36000 = 1 / 36000) := by
+    ((1 / 2000 : ℚ) / 2 - ∑ r ∈ Finset.range 3, (1 / 2000 : ℚ) / (2 * ((r : ℚ) + 1) * ((r : ℚ) + 2)) = 1 / 16000) ∧
+    ((1 / 2000 : ℚ) / 2 - ∑ p ∈ Finset.range 8, (1 / 2000 : ℚ) / (2 * ((p : ℚ) + 1) * ((p : ℚ) + 2)) = 1 / 36000) ∧
+    (∑ r ∈ Finset.range 3, (1 / 2000 : ℚ) / (2 * ((r : ℚ) + 1) * ((r : ℚ) + 2)) +
+      ∑ p ∈ Finset.range 8, (1 / 2000 : ℚ) / (2 * ((p : ℚ) + 1) * ((p : ℚ) + 2)) = 59 / 144000) ∧
+    ((1 / 2000 : ℚ) - 59 / 144000 = 1 / 16000 + 1 / 36000) := by
   simp only [Finset.sum_range_succ, Finset.sum_range_zero]
   norm_num
 
@@ -511,19 +517,25 @@ def demA : Fin 8 → ℕ := ![5000, 1500, 6000, 4000, 8000, 3500, 5000, 9000]
 def demB : Fin 8 → ℕ := ![5000, 1500, 0, 4000, 8000, 3500, 5000, 9000]
 
 /-- An entry of the registry: a certificate's registration with its share of `δ_stat`, a kernel event, the forfeit of
-a deposit, a refusal by the desk, or a certificate's failure. -/
+a deposit, a refusal by the desk, a certificate's failure, a trial's charge `num/den` of the party's `ε_W`, a panel's
+finding (step 1, a reversible restriction), its confirmation by a second method (step 2), or the archiving of a
+removed party's state. The last four are records of a case and no kernel event. -/
 inductive AppBEntry where
   | register (num den : ℕ)
   | kernel (e : KernelLimits.Event 8)
   | forfeit (p : Fin 8)
   | deskRefusal (p : Fin 8)
   | certFailed
+  | trialCharge (p : Fin 8) (num den : ℕ)
+  | panelFinding (p : Fin 8)
+  | confirm (p : Fin 8)
+  | archive (p : Fin 8)
 
 /-- **Appendix B's log**, entry by entry as `examples/worked_installation.py` writes it (counted from `0`). -/
 def appBLog : List AppBEntry := [
-  .register 1 12000,
-  .register 1 12000,
-  .register 1 12000,
+  .register 1 8000,
+  .register 1 24000,
+  .register 1 48000,
   .register 1 8000,
   .register 1 24000,
   .register 1 48000,
@@ -574,9 +586,13 @@ def appBLog : List AppBEntry := [
   .kernel (.admit 5 3500),
   .kernel (.admit 6 3900),
   .kernel (.admit 7 3900),
+  .trialCharge 2 1 200,
+  .panelFinding 2,
+  .confirm 2,
   .kernel (.resolve 2),
   .kernel (.exit 2),
   .forfeit 2,
+  .archive 2,
   .kernel (.newRound 90000000000 0 limB demB),
   .kernel (.admit 0 3900),
   .kernel (.admit 1 1500),
@@ -595,6 +611,18 @@ def appBLog : List AppBEntry := [
   .kernel (.admit 6 3900),
   .kernel (.admit 7 3900),
   .certFailed]
+
+/-- **The log's registrations are B.2's shares.** The shares of `δ_stat` the eleven `register` entries of `appBLog`
+charge are `1/8,000`, `1/24,000`, `1/48,000` for the bottleneck's certificates and `1/8,000` to `1/288,000` for the
+parties, and they sum to `59/144,000` (`appB_shares`). -/
+theorem appB_log_shares :
+    appBLog.filterMap (fun | .register num den => some (num, den) | _ => none) =
+      [(1, 8000), (1, 24000), (1, 48000), (1, 8000), (1, 24000), (1, 48000), (1, 80000), (1, 120000), (1, 168000),
+        (1, 224000), (1, 288000)] ∧
+    (appBLog.filterMap (fun | .register num den => some ((num : ℚ) / den) | _ => none)).sum = 59 / 144000 := by
+  refine ⟨by decide, ?_⟩
+  simp only [appBLog, List.filterMap_cons, List.filterMap_nil, List.sum_cons, List.sum_nil]
+  norm_num
 
 /-- The kernel events of a list of entries, in order. -/
 def kernelEvents (l : List AppBEntry) : List (KernelLimits.Event 8) :=
@@ -616,19 +644,19 @@ def roundOf : AppBEntry → Option (ℕ × ℕ × List ℕ × List ℕ)
   | .kernel (.newRound a θ e D) => some (a, θ, List.ofFn e, List.ofFn D)
   | _ => none
 
-/-- **The log has 74 entries; entry 45 opens round 2 and entry 65 round 4**, each with allotment `9 × 10¹⁰`, threshold
+/-- **The log has 78 entries; entry 45 opens round 2 and entry 69 round 4**, each with allotment `9 × 10¹⁰`, threshold
 `0`, the limits `(3900, 1500, 0, 3900, 3900, 3500, 3900, 3900)` and the demands
 `(5000, 1500, 0, 4000, 8000, 3500, 5000, 9000)`. -/
 theorem appB_entries :
-    appBLog.length = 74 ∧
+    appBLog.length = 78 ∧
     (appBLog[45]?).bind roundOf = some (90000000000, 0, [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900],
       [5000, 1500, 0, 4000, 8000, 3500, 5000, 9000]) ∧
-    (appBLog[65]?).bind roundOf = some (90000000000, 0, [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900],
+    (appBLog[69]?).bind roundOf = some (90000000000, 0, [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900],
       [5000, 1500, 0, 4000, 8000, 3500, 5000, 9000]) := by
   decide
 
 /-- **Table B.2, replayed.** The kernel `Veil.KernelLimits.step` accepts every kernel event of the log, and at the end
-of rounds 0 to 4 (after entries 27, 44, 55, 64 and 72) its state has the remaining allowance
+of rounds 0 to 4 (after entries 27, 44, 59, 68 and 76) its state has the remaining allowance
 `891/100,000`, `441/50,000`, `873/100,000`, `27/3,125` and `171/20,000` of `10¹⁵` (`8.91`, `8.82`, `8.73`, `8.64`,
 `8.55 × 10¹²`), the admitted calls of each tenant and the certified hazards `89,978,957,604`, `84,381,364,976` and
 `89,990,158,000` (rounds 2 to 4). At the end of the log (round 5 opens no round) nothing more is allotted. -/
@@ -637,13 +665,13 @@ theorem appB_replay :
       [3333, 1500, 3333, 3333, 3333, 3333, 3333, 3333], 89978957604) ∧
     (appBState 45).map summ = some (8820000000000, 180000000000, 90000000000,
       [3333, 1500, 1666, 3333, 3333, 3333, 3333, 3333], 84381364976) ∧
-    (appBState 56).map summ = some (8730000000000, 270000000000, 90000000000,
+    (appBState 60).map summ = some (8730000000000, 270000000000, 90000000000,
       [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900], 89990158000) ∧
-    (appBState 65).map summ = some (8640000000000, 360000000000, 90000000000,
+    (appBState 69).map summ = some (8640000000000, 360000000000, 90000000000,
       [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900], 89990158000) ∧
-    (appBState 73).map summ = some (8550000000000, 450000000000, 90000000000,
+    (appBState 77).map summ = some (8550000000000, 450000000000, 90000000000,
       [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900], 89990158000) ∧
-    (appBState 74).map summ = some (8550000000000, 450000000000, 90000000000,
+    (appBState 78).map summ = some (8550000000000, 450000000000, 90000000000,
       [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900], 89990158000) := by
   refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> decide +kernel
 
@@ -692,7 +720,7 @@ calls for T3 (`gone_blocks`). -/
 theorem appB_refusals :
     (appBState 38).map (fun s => ((KernelLimits.step PB s (.admit 2 100)).isNone,
       (KernelLimits.step PB s (.exit 2)).isNone)) = some (true, true) ∧
-    (appBState 57).map (fun s => ((KernelLimits.step PB s (.admit 2 500)).isNone, s.gone 2)) = some (true, true) := by
+    (appBState 61).map (fun s => ((KernelLimits.step PB s (.admit 2 500)).isNone, s.gone 2)) = some (true, true) := by
   decide
 
 /-- Round 3's limits raised by one call each (T3's left at `0`): the seeded fault 3. -/
@@ -701,19 +729,48 @@ def limB1 : Fin 8 → ℕ := ![3901, 1501, 0, 3901, 3901, 3501, 3901, 3901]
 /-- **The seeded faults that are events are refused by the kernel.** Fault 2: the log with an admission of `100` calls
 to the held T3 inserted after the referral is refused. Fault 3: round 3 opened with every nonzero limit raised by one
 call costs `90,015,643,188 > 9 × 10¹⁰` and is refused. Fault 1: the replay's remaining allowance after the opening of
-round 4 (entry 65) is `8.55 × 10¹²`, not the `8.91 × 10¹²` a ledger refilled at the restart would log. -/
+round 4 (entry 69) is `8.55 × 10¹²`, not the `8.91 × 10¹²` a ledger refilled at the restart would log. -/
 theorem appB_faults :
     (KernelLimits.run PB sB (kernelEvents (appBLog.take 38) ++ [.admit 2 100])).isNone = true ∧
     KernelLimits.lpCost PB 0 limB1 = 90015643188 ∧
-    (appBState 56).map (fun s => (KernelLimits.step PB s (.newRound 90000000000 0 limB1 demB)).isNone) = some true ∧
-    (appBState 66).map (·.remaining) = some 8550000000000 := by
+    (appBState 60).map (fun s => (KernelLimits.step PB s (.newRound 90000000000 0 limB1 demB)).isNone) = some true ∧
+    (appBState 70).map (·.remaining) = some 8550000000000 := by
   decide
 
 /-- **The restart of round 4.** S1, replaying the signed log through its kernel up to the lease for T7 (entries 0 to
-70), reaches `8.55 × 10¹²` remaining, the quorum's; S2, restarted from the configuration, holds `9 × 10¹²`. -/
+74), reaches `8.55 × 10¹²` remaining, the quorum's; S2, restarted from the configuration, holds `9 × 10¹²`. -/
 theorem appB_restart :
-    (appBState 71).map (·.remaining) = some 8550000000000 ∧ sB.remaining = 9000000000000 := by
+    (appBState 75).map (·.remaining) = some 8550000000000 ∧ sB.remaining = 9000000000000 := by
   decide
+
+/-- A case record of the log: kind (`0` a trial's charge, `1` a panel's finding, `2` a confirmation, `3` an archive),
+party, and the charge as numerator and denominator (`0, 0` where none). -/
+def caseRecord : AppBEntry → Option (ℕ × ℕ × ℕ × ℕ)
+  | .trialCharge p n d => some (0, p, n, d)
+  | .panelFinding p => some (1, p, 0, 0)
+  | .confirm p => some (2, p, 0, 0)
+  | .archive p => some (3, p, 0, 0)
+  | _ => none
+
+/-- Whether every forfeit of a list stands on a confirmation for the same party earlier in it, given the parties `c`
+already confirmed. -/
+def forfeitsConfirmed (c : List (Fin 8)) : List AppBEntry → Bool
+  | [] => true
+  | .confirm p :: l => forfeitsConfirmed (p :: c) l
+  | .forfeit p :: l => decide (p ∈ c) && forfeitsConfirmed c l
+  | _ :: l => forfeitsConfirmed c l
+
+/-- **T3's case in the log, and the seeded fault 7.** The log's case records are, in order, entries 53 (T3's trial
+charged `1/200 = ε_W/(1·2)` of its `ε_W = 1/100`), 54 (the panel's finding, step 1), 55 (the confirmation, step 2) and
+59 (T3's state archived). Every forfeit of the log stands on an earlier confirmation for the same party; the log with
+entry 55 removed (fault 7, a forfeit without confirmation) does not. -/
+theorem appB_case :
+    appBLog.filterMap caseRecord = [(0, 2, 1, 200), (1, 2, 0, 0), (2, 2, 0, 0), (3, 2, 0, 0)] ∧
+    (appBLog[53]?).bind caseRecord = some (0, 2, 1, 200) ∧ (appBLog[54]?).bind caseRecord = some (1, 2, 0, 0) ∧
+    (appBLog[55]?).bind caseRecord = some (2, 2, 0, 0) ∧ (appBLog[59]?).bind caseRecord = some (3, 2, 0, 0) ∧
+    ((1 / 100 : ℚ) / (1 * 2) = 1 / 200) ∧
+    forfeitsConfirmed [] appBLog = true ∧ forfeitsConfirmed [] (appBLog.eraseIdx 55) = false := by
+  refine ⟨by decide, by decide, by decide, by decide, by decide, by norm_num, by decide, by decide⟩
 
 /-- **Round 3's request outside the qualified strata.** One call in an unsupported stratum (`u_z = 1`) with weight
 `w` there is debited `(1 − w)(c + u_6) + w`, with `c + u_6 = 3,357,884 × 10⁻¹⁵`. At `w = 1` it is `1`, more than all of

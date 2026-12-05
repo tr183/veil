@@ -87,16 +87,16 @@ theorem xreplay_accepted (P : Params n) : ∀ (es : List (KernelLimits.Event n))
   sorry
 
 /-- **Appendix B's log, on the program's step.** On the kernel events of Appendix B's log, the program's run reaches,
-after entries 27, 44, 55, 64 and 72 and at the end, the states of `Veil.BottleneckII.appB_replay` (read by the
+after entries 27, 44, 59, 68 and 76 and at the end, the states of `Veil.BottleneckII.appB_replay` (read by the
 program), and it refuses the seeded faults 2 and 3 of `Veil.BottleneckII.appB_faults`. -/
 theorem worked_xrun_appB :
-    (∀ k ∈ [28, 45, 56, 65, 73, 74],
+    (∀ k ∈ [28, 45, 60, 69, 77, 78],
       xrun (toXParams BottleneckII.PB) (toXState BottleneckII.sB)
         ((BottleneckII.kernelEvents (BottleneckII.appBLog.take k)).map toXEvent) =
       (BottleneckII.appBState k).map toXState) ∧
     xrun (toXParams BottleneckII.PB) (toXState BottleneckII.sB)
       ((BottleneckII.kernelEvents (BottleneckII.appBLog.take 38) ++ [KernelLimits.Event.admit 2 100]).map toXEvent) = none ∧
-    (BottleneckII.appBState 56).map (fun s => xstep (toXParams BottleneckII.PB) (toXState s)
+    (BottleneckII.appBState 60).map (fun s => xstep (toXParams BottleneckII.PB) (toXState s)
       (toXEvent (.newRound 90000000000 0 BottleneckII.limB1 BottleneckII.demB))) = some none := by
   sorry
 
