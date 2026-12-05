@@ -53,7 +53,7 @@ MODULES="Veil.Gate Veil.Ledger Veil.Continuation Veil.TopSum Veil.RoleLottery Ve
   Veil.PanelsII Veil.PanelsIIControls Veil.MeasuredII Veil.MeasuredIIControls Veil.RoundII Veil.RoundIIControls
   Veil.BottleneckII Veil.BottleneckIIControls Veil.LevelsII Veil.LevelsIIControls Veil.Guarantee2
   Veil.Guarantee2Controls Veil.Panels3 Veil.Panels3Controls Veil.Stock2 Veil.Stock2Controls Veil.Menu2
-  Veil.Menu2Controls VeilCtl.Restart VeilAudit.Core"
+  Veil.Menu2Controls Veil.ThreeLinesII Veil.ThreeLinesIIControls VeilCtl.Restart VeilAudit.Core"
 NMOD=$(echo $MODULES | wc -w | tr -d ' ')
 V="$ROOT/.lake/verify"
 mkdir -p "$V"
