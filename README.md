@@ -214,6 +214,8 @@ Release 10.2 (docstrings only): six docstrings of `Veil.Reports` (`hold_stationa
 longer call the paper's statement under review: they say what the repaired paper assumes (a held party is not referred
 again while held where referrals arise only from new work; the classes' hazards add, as Proposition 14.4(1) assumes);
 `Veil.Counts.six_units_short` cites Proposition 13.6, not "Section 13.6".
+Release 10.3 (module docstrings only): `Veil.Redraw` and its statements file cite Appendix A, the paper's executive
+summary since it was moved there (5 December 2026); the Lean concordance is now Section S2 of the paper's supplement.
 
 Premises the proofs do not use. They are stated as the paper states them, and Lean's linter reports each as unused
 in its proof:

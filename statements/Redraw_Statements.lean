@@ -6,7 +6,7 @@ Proposition 7.8(1) takes draws that pass "with chance at most `ῑ`" and conclud
 passes with chance `ῑ`. `Veil.Panels` states the exact form and the bound apart (`redraw_escape_eq`, `redraw_escape_le`,
 `first_draw_le`); this module adds the characterization of equality and the control. `indepLaw` repeats the definition
 of `Veil.Panels.indepLaw`, so that this module stands alone.
-The second part is arithmetic for Appendix E's wording: a bound of `ε` on each identity's chance of a wrongful finding
+The second part is arithmetic for Appendix A's wording: a bound of `ε` on each identity's chance of a wrongful finding
 is not a bound of `ε` on a person who holds several identities in turn.
 -/
 import Mathlib
