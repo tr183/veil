@@ -1,0 +1,31 @@
+{
+ "bugs": {
+  "broker": [],
+  "receiver": []
+ },
+ "case": "trace_accepted",
+ "idx": 0,
+ "illustrative_values": true,
+ "ledger": {
+  "allot": 40,
+  "charge": 10,
+  "delta": 100,
+  "eps": 1000
+ },
+ "pool": "vp-trace_accepted-0000-a661a9",
+ "receiver": {
+  "grace_s": 0.3,
+  "mem_cap_mb": 256,
+  "poll_s": 0.05,
+  "ps_every_s": 0.1,
+  "sentinel_grace_s": 0.5
+ },
+ "rules": {
+  "cap_default": 4,
+  "cap_overrides": {},
+  "deposit": 10,
+  "lock_window": 2,
+  "trial_cap": 2
+ },
+ "sync": "full"
+}

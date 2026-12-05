@@ -1,0 +1,2492 @@
+{
+ "runs": [
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25556 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25556 alive 1.58 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0000-19fd1b",
+   "run": 0,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0000"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25563 alive 1.42 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25563 alive 1.56 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0001-61fe0e",
+   "run": 1,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.9
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0001"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25558 alive 1.45 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25558 alive 1.60 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0002-c4cfcf",
+   "run": 2,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0002"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25559 alive 1.39 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25559 alive 1.53 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0003-40f22d",
+   "run": 3,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.897
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15744
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0003"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25573 alive 1.46 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25573 alive 1.61 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0004-a6da2f",
+   "run": 4,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.89
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15568
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0004"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25560 alive 1.40 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25560 alive 1.53 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0005-6439af",
+   "run": 5,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.901
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0005"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25698 alive 1.46 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25698 alive 1.57 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0006-13507e",
+   "run": 6,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0006"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25702 alive 1.45 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25702 alive 1.59 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0007-559904",
+   "run": 7,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0007"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25708 alive 1.46 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25708 alive 1.60 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0008-c191db",
+   "run": 8,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15664
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0008"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25712 alive 1.49 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25712 alive 1.62 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0009-87e9d4",
+   "run": 9,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0009"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25715 alive 1.48 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25715 alive 1.62 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0010-f8fa77",
+   "run": 10,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0010"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25714 alive 1.42 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25714 alive 1.56 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0011-5a327e",
+   "run": 11,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0011"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25790 alive 1.44 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25790 alive 1.55 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0012-08dec6",
+   "run": 12,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0012"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25802 alive 1.48 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25802 alive 1.62 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0013-cd194a",
+   "run": 13,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.909
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0013"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25809 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25809 alive 1.61 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0014-a72836",
+   "run": 14,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.906
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0014"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25808 alive 1.45 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25808 alive 1.59 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0015-b2b019",
+   "run": 15,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0015"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25810 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25810 alive 1.56 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0016-5c6d97",
+   "run": 16,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.905
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0016"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25812 alive 1.46 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25812 alive 1.55 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0017-c79c0c",
+   "run": 17,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.905
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0017"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25890 alive 1.52 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25890 alive 1.63 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0018-d164fc",
+   "run": 18,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15104
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0018"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25907 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25907 alive 1.62 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0019-224e03",
+   "run": 19,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0019"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25908 alive 1.37 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25908 alive 1.51 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0020-9c9181",
+   "run": 20,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.906
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0020"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25909 alive 1.41 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25909 alive 1.55 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0021-d71801",
+   "run": 21,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.899
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15680
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0021"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25911 alive 1.37 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25911 alive 1.50 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0022-27b090",
+   "run": 22,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.899
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0022"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25912 alive 1.42 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25912 alive 1.57 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0023-b94e0a",
+   "run": 23,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.895
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15616
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0023"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 25994 alive 1.49 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 25994 alive 1.59 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0024-27bdda",
+   "run": 24,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0024"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26017 alive 1.42 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26017 alive 1.51 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0025-bf42e8",
+   "run": 25,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0025"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26016 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26016 alive 1.61 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0026-a765cc",
+   "run": 26,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.902
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15712
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0026"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26019 alive 1.41 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26019 alive 1.51 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0027-775955",
+   "run": 27,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.903
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0027"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26021 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26021 alive 1.56 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0028-8595a3",
+   "run": 28,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.903
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15648
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0028"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26020 alive 1.42 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26020 alive 1.56 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0029-aa3c20",
+   "run": 29,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.906
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0029"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26102 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26102 alive 1.58 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0030-1bea23",
+   "run": 30,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0030"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26107 alive 1.48 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26107 alive 1.57 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0031-91e8ec",
+   "run": 31,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15360
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0031"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26110 alive 1.42 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26110 alive 1.56 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0032-b23306",
+   "run": 32,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0032"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26120 alive 1.45 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26120 alive 1.60 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0033-fdedd1",
+   "run": 33,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0033"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26123 alive 1.43 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26123 alive 1.58 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0034-9bbf29",
+   "run": 34,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0034"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26124 alive 1.42 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26124 alive 1.57 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0035-30fe2c",
+   "run": 35,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0035"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26201 alive 1.50 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26201 alive 1.62 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0036-9e286f",
+   "run": 36,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0036"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26200 alive 1.51 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26200 alive 1.62 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0037-97c2e4",
+   "run": 37,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15088
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0037"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26204 alive 1.49 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26204 alive 1.63 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0038-2250f3",
+   "run": 38,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0038"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26210 alive 1.43 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26210 alive 1.57 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0039-145fba",
+   "run": 39,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0039"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26222 alive 1.48 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26222 alive 1.57 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0040-1ec61f",
+   "run": 40,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15648
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0040"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26223 alive 1.48 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26223 alive 1.57 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0041-3d0ba1",
+   "run": 41,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0041"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26300 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26300 alive 1.59 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0042-e94d85",
+   "run": 42,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.906
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0042"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26302 alive 1.43 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26302 alive 1.56 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0043-e351cc",
+   "run": 43,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.907
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0043"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26304 alive 1.45 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26304 alive 1.58 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0044-33c0b4",
+   "run": 44,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.891
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15696
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0044"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26303 alive 1.44 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26303 alive 1.56 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0045-fc4167",
+   "run": 45,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.9
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0045"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26320 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26320 alive 1.61 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0046-081b54",
+   "run": 46,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0046"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26319 alive 1.46 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26319 alive 1.60 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0047-79e1da",
+   "run": 47,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15648
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0047"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26384 alive 1.53 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26384 alive 1.62 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0048-3df571",
+   "run": 48,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.916
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0048"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_end": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: pid 26383 alive 1.53 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 26383 alive 1.63 s after its task ended",
+     "id": "rq-2",
+     "kind": "live_after_end"
+    }
+   ],
+   "how": "exit",
+   "outcome": "detach: ended exit",
+   "pool": "vp-mut_no_reap-0049-60a60e",
+   "run": 49,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.915
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "detach",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_reap/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "live_after_end": 100
+  },
+  "case": "mut_no_reap",
+  "examples": {
+   "live_after_end": [
+    {
+     "detail": "census after_end: pid 25556 alive 1.47 s after its task ended",
+     "id": "rq-2",
+     "world": "worlds/mut_no_reap/0000"
+    },
+    {
+     "detail": "census after_end: pid 25563 alive 1.42 s after its task ended",
+     "id": "rq-2",
+     "world": "worlds/mut_no_reap/0001"
+    },
+    {
+     "detail": "census after_end: pid 25558 alive 1.45 s after its task ended",
+     "id": "rq-2",
+     "world": "worlds/mut_no_reap/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "detach: ended exit": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 20.3,
+  "variants": {
+   "detach": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

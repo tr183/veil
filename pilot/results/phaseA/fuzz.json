@@ -1,0 +1,6597 @@
+{
+ "runs": [
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 5,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 5
+   },
+   "control_ok": true,
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "negative control withdraw_at_once_false: first withdraw refused, after one tick executed",
+   "pool": "vp-fuzz-0000-d0ac14",
+   "run": 0,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "negative_control",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0000"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-39",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0001-67155f",
+   "run": 1,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0001"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0002-9bd040",
+   "run": 2,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0002"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-16",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-56",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0003-5f3ccf",
+   "run": 3,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0003"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0004-25907b",
+   "run": 4,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0004"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0005-84f89d",
+   "run": 5,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0005"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0006-6c50df",
+   "run": 6,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0006"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0007-435d54",
+   "run": 7,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0007"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-42",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-50",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0008-c4e7b3",
+   "run": 8,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0008"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0009-e284de",
+   "run": 9,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0009"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0010-b61b51",
+   "run": 10,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0010"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0011-63323b",
+   "run": 11,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0011"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-13",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-19",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0012-57fd5d",
+   "run": 12,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0012"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0013-37f431",
+   "run": 13,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0013"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0014-77dc67",
+   "run": 14,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0014"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-80",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0015-014ce8",
+   "run": 15,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0015"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0016-a8886d",
+   "run": 16,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0016"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 2,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-25",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-76",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0017-ead35d",
+   "run": 17,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0017"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0018-49fc50",
+   "run": 18,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0018"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-80",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-107",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0019-fd113e",
+   "run": 19,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0019"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0020-0e1dfd",
+   "run": 20,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0020"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-25",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-49",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0021-c3a224",
+   "run": 21,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0021"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0022-eb6e48",
+   "run": 22,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0022"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-58",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0023-592f19",
+   "run": 23,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0023"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-24",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-42",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0024-097788",
+   "run": 24,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0024"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0025-42ec85",
+   "run": 25,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0025"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-31",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0026-c931e4",
+   "run": 26,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0026"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0027-7b1d0c",
+   "run": 27,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0027"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0028-30097e",
+   "run": 28,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0028"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0029-46b98b",
+   "run": 29,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0029"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0030-bd5041",
+   "run": 30,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0030"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-23",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0031-0da073",
+   "run": 31,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0031"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0032-fa06e6",
+   "run": 32,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0032"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-8",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0033-9c7982",
+   "run": 33,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0033"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0034-996647",
+   "run": 34,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0034"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0035-4268ee",
+   "run": 35,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0035"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0036-6be219",
+   "run": 36,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0036"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0037-06c2b7",
+   "run": 37,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0037"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-42",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0038-2201e6",
+   "run": 38,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0038"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0039-545268",
+   "run": 39,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0039"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0040-545f3d",
+   "run": 40,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0040"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-36",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0041-0b455a",
+   "run": 41,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0041"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0042-36ad97",
+   "run": 42,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0042"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0043-06aee3",
+   "run": 43,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0043"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0044-c8d65f",
+   "run": 44,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0044"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0045-2e2fcb",
+   "run": 45,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0045"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0046-5ae518",
+   "run": 46,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0046"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-13",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-59",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-86",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0047-b4562c",
+   "run": 47,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0047"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0048-40648b",
+   "run": 48,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0048"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-18",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-35",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-52",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0049-b43832",
+   "run": 49,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0049"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0050-cae6e3",
+   "run": 50,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0050"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0051-3f3766",
+   "run": 51,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0051"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0052-3639b4",
+   "run": 52,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0052"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0053-72b758",
+   "run": 53,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0053"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-19",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0054-d8de61",
+   "run": 54,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0054"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0055-7e2688",
+   "run": 55,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0055"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-26",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0056-2df3cb",
+   "run": 56,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0056"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0057-7a1d60",
+   "run": 57,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0057"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-5",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-7",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-62",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0058-8f33e1",
+   "run": 58,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0058"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0059-588a25",
+   "run": 59,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0059"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0060-d68e30",
+   "run": 60,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0060"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0061-e7215b",
+   "run": 61,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0061"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0062-1d75dd",
+   "run": 62,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0062"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0063-860d79",
+   "run": 63,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0063"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0064-fa2d29",
+   "run": 64,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0064"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0065-b1416f",
+   "run": 65,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0065"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 3,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0066-9967d4",
+   "run": 66,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0066"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-5",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-25",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-50",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0067-c1f6bf",
+   "run": 67,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0067"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0068-8144d0",
+   "run": 68,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0068"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0069-a311e6",
+   "run": 69,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0069"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0070-38806c",
+   "run": 70,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0070"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0071-d6e3af",
+   "run": 71,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0071"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0072-c4c159",
+   "run": 72,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0072"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0073-fa1d49",
+   "run": 73,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0073"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0074-a2f8de",
+   "run": 74,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0074"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-40",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0075-c3fc54",
+   "run": 75,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0075"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0076-c11cbb",
+   "run": 76,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0076"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-71",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0077-5d2290",
+   "run": 77,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0077"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 4
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-8",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-16",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-29",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-53",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0078-4eb8a9",
+   "run": 78,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0078"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0079-a49dca",
+   "run": 79,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0079"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-20",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0080-a00f96",
+   "run": 80,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0080"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0081-039372",
+   "run": 81,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0081"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-49",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0082-64cdc8",
+   "run": 82,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0082"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0083-7548ef",
+   "run": 83,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0083"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0084-fa2aac",
+   "run": 84,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0084"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0085-e8c780",
+   "run": 85,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0085"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-39",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0086-ac6301",
+   "run": 86,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0086"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-28",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-73",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-80",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0087-b7026e",
+   "run": 87,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0087"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0088-ad1d0c",
+   "run": 88,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0088"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0089-f45b2a",
+   "run": 89,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0089"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-62",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0090-fc57da",
+   "run": 90,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0090"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0091-a28398",
+   "run": 91,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0091"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-48",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0092-b49d00",
+   "run": 92,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0092"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0093-e0a48d",
+   "run": 93,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0093"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0094-dba290",
+   "run": 94,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0094"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-19",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0095-238ab2",
+   "run": 95,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0095"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 5,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-29",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-39",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0096-0cbd22",
+   "run": 96,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0096"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-13",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0097-cf7519",
+   "run": 97,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0097"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-31",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-82",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0098-68624d",
+   "run": 98,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0098"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0099-cf2498",
+   "run": 99,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0099"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0100-d66ed5",
+   "run": 100,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0100"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0101-a34f6d",
+   "run": 101,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0101"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0102-918936",
+   "run": 102,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0102"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0103-7d632e",
+   "run": 103,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0103"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0104-8b2887",
+   "run": 104,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0104"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0105-fa1470",
+   "run": 105,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0105"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 5
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-13",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-29",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-44",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-60",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-77",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0106-4c82ec",
+   "run": 106,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0106"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0107-2a44d1",
+   "run": 107,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0107"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-10",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0108-3ab88c",
+   "run": 108,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0108"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0109-0c084e",
+   "run": 109,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0109"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0110-94336b",
+   "run": 110,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0110"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-30",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-40",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-79",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0111-80b387",
+   "run": 111,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0111"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0112-f5e46e",
+   "run": 112,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0112"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-25",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0113-a7400c",
+   "run": 113,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0113"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0114-9f2e51",
+   "run": 114,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0114"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-27",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0115-3684ac",
+   "run": 115,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0115"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0116-afc11d",
+   "run": 116,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0116"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0117-d5ff04",
+   "run": 117,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0117"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0118-e2316b",
+   "run": 118,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0118"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0119-534226",
+   "run": 119,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0119"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-23",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-49",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0120-f36ad2",
+   "run": 120,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0120"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-6",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-29",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-36",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0121-d930d9",
+   "run": 121,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0121"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0122-d1a05f",
+   "run": 122,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0122"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0123-1ff0ec",
+   "run": 123,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0123"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-15",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0124-d85573",
+   "run": 124,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0124"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0125-190b94",
+   "run": 125,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0125"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 5
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-17",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-23",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-30",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-83",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-96",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0126-db86e4",
+   "run": 126,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0126"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0127-a27a62",
+   "run": 127,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0127"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-25",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-38",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0128-01a1b3",
+   "run": 128,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0128"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-46",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0129-21c0b4",
+   "run": 129,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0129"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0130-98ad3c",
+   "run": 130,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0130"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0131-98badc",
+   "run": 131,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0131"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-44",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0132-c839fa",
+   "run": 132,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0132"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-73",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-83",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-85",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0133-2acf1e",
+   "run": 133,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0133"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0134-e846d6",
+   "run": 134,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0134"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0135-f62cdd",
+   "run": 135,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0135"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0136-88b357",
+   "run": 136,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0136"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-18",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0137-32f9d8",
+   "run": 137,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0137"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-79",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-100",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0138-bf010b",
+   "run": 138,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0138"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-3",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0139-132225",
+   "run": 139,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0139"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 5
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-28",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-48",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-66",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-69",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-76",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0140-c92f00",
+   "run": 140,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0140"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 3,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0141-674546",
+   "run": 141,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0141"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0142-e2afe5",
+   "run": 142,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0142"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-54",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-61",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-63",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0143-99065f",
+   "run": 143,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0143"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 4,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-24",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-36",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-44",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0144-ebdc2a",
+   "run": 144,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0144"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0145-c85d2c",
+   "run": 145,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0145"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0146-2d4d34",
+   "run": 146,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0146"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-71",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-94",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-98",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0147-1a146a",
+   "run": 147,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0147"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0148-8bdc5e",
+   "run": 148,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0148"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-53",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0149-57268a",
+   "run": 149,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0149"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0150-49df97",
+   "run": 150,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0150"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0151-acbbc1",
+   "run": 151,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0151"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0152-116ee3",
+   "run": 152,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0152"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0153-b3dc9a",
+   "run": 153,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0153"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-8",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-38",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0154-95825a",
+   "run": 154,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0154"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0155-a86cb7",
+   "run": 155,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0155"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-26",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-42",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0156-a396af",
+   "run": 156,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0156"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0157-c7e0b5",
+   "run": 157,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0157"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-38",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0158-b6ffb0",
+   "run": 158,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0158"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0159-5e2c76",
+   "run": 159,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0159"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 3,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-27",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0160-0a25ca",
+   "run": 160,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0160"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0161-36a5a6",
+   "run": 161,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0161"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0162-ad2f04",
+   "run": 162,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0162"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-16",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0163-f6e647",
+   "run": 163,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0163"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-68",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0164-4c177e",
+   "run": 164,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0164"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-23",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-31",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-36",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0165-6958dc",
+   "run": 165,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0165"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0166-265bb0",
+   "run": 166,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0166"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0167-e0b90d",
+   "run": 167,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0167"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0168-1b35f1",
+   "run": 168,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0168"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-32",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0169-0653e8",
+   "run": 169,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0169"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-27",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0170-bf5017",
+   "run": 170,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0170"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 5
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-5",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-40",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-42",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-58",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-80",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0171-1d4d00",
+   "run": 171,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0171"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0172-ec7d58",
+   "run": 172,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0172"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 5
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-5",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-15",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-44",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-52",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-60",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0173-35d606",
+   "run": 173,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0173"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0174-1db6bf",
+   "run": 174,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0174"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0175-01fda6",
+   "run": 175,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0175"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-32",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0176-446cfb",
+   "run": 176,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0176"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0177-de6abf",
+   "run": 177,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0177"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 2,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-11",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-20",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-53",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0178-fa2a6f",
+   "run": 178,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0178"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0179-da2ae1",
+   "run": 179,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0179"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0180-264f8a",
+   "run": 180,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0180"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-15",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0181-a875dc",
+   "run": 181,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0181"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0182-3b32f3",
+   "run": 182,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0182"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0183-5c2115",
+   "run": 183,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0183"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0184-b1d40c",
+   "run": 184,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0184"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-58",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0185-0d4753",
+   "run": 185,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0185"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0186-cbce70",
+   "run": 186,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0186"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0187-09664a",
+   "run": 187,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0187"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-17",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-59",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0188-6aa014",
+   "run": 188,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0188"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0189-f62515",
+   "run": 189,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0189"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-21",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0190-fcebac",
+   "run": 190,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0190"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-13",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-56",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-59",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0191-8f9dd2",
+   "run": 191,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0191"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 3
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-37",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-102",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-120",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0192-f4aa14",
+   "run": 192,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0192"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-58",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0193-a37236",
+   "run": 193,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0193"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0194-26427b",
+   "run": 194,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0194"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0195-898f8c",
+   "run": 195,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0195"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0196-1c3bbc",
+   "run": 196,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0196"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-31",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0197-e97377",
+   "run": 197,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0197"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {
+    "grant_unused": 2
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-17",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-34",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0198-88ee0c",
+   "run": 198,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0198"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 120,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 120
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "120 random events, 2 restarts",
+   "pool": "vp-fuzz-0199-f67302",
+   "run": 199,
+   "stats": {
+    "activations": 0,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "random",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/fuzz/0199"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "grant_unused": 151
+  },
+  "case": "fuzz",
+  "examples": {
+   "grant_unused": [
+    {
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "world": "worlds/fuzz/0000"
+    },
+    {
+     "detail": "grant never delivered or never activated",
+     "id": "rq-39",
+     "world": "worlds/fuzz/0001"
+    },
+    {
+     "detail": "grant never delivered or never activated",
+     "id": "rq-16",
+     "world": "worlds/fuzz/0003"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "120 random events, 2 restarts": 199,
+   "negative control withdraw_at_once_false: first withdraw refused, after one tick executed": 1
+  },
+  "runs": 200,
+  "runs_with_boundary_flags": 0,
+  "seconds": 91.8,
+  "variants": {
+   "negative_control": {
+    "runs": 1,
+    "runs_with_boundary_flags": 0
+   },
+   "random": {
+    "runs": 199,
+    "runs_with_boundary_flags": 0
+   }
+  }
+ }
+}

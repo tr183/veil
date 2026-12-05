@@ -1,7 +1,7 @@
 /-
 veil: continued control in veil's own model. STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Viability.lean` repeats every definition and statement word for word.
-Model. Section 5's ledger debits each round's allotment from what remains and never credits it back; Theorem 1
+Model. Section 5's ledger debits each round's allotment from what remains and never credits it back; Theorem 5.1
 (`Veil.ledger`) turns the two premises, cover and spend, into a bound on the chance of a severe harm. A *ledger game*
 makes the controller's choice explicit. Its world state is whatever the rules make public: the decisions already issued
 with what they will still carry, holds, seats and quorums, deposits, fallback capacity. At each world state the
@@ -9,11 +9,11 @@ controller picks an action from a finite menu (the rules decide what is eligible
 least allotment that meets cover; spend asks that it not exceed what remains; any outcome the certificate admits may
 follow. A *ledger state* is a world state with what remains of the allowance.
 Four groups. A: the viability kernel of a ledger game, with the worst-case continuation allowance as its certificate
-(Proposition 5.2, parts 1 to 3). B: decisions that outlast their round, and why charging their whole reach at admission
-makes the round's own check the viability check; the controller lost (Proposition 5.2, part 4). C: changes to the rules
+(Proposition 5.3, parts 1 to 3). B: decisions that outlast their round, and why charging their whole reach at admission
+makes the round's own check the viability check; the controller lost (Proposition 5.3, part 4). C: changes to the rules
 (a credential's scope, the definition of harm) as consequential actions (Section 13). D: quorums that stay live after
 losing seats (Proposition 13.9). `viable_ledger`, the bridge from a controller that keeps the ledger state viable to
-Theorem 1, and the definition `gameLedger` it uses were added after the blind read, which proposed and proved them.
+Theorem 5.1, and the definition `gameLedger` it uses were added after the blind read, which proposed and proved them.
 -/
 import Veil.Ledger
 import Veil.Bottleneck
@@ -240,7 +240,7 @@ theorem narrowing_hides :
 
 No statement above joined the ledger game to `Veil.ledger`. The blind read proposed and proved `viable_ledger`, with
 the definition `gameLedger` it uses: a controller that keeps the ledger state viable meets the spend premise of
-Theorem 1 wherever the certificate has held, so the chance of a harm within `T` rounds is at most the chance that the
+Theorem 5.1 wherever the certificate has held, so the chance of a harm within `T` rounds is at most the chance that the
 certificate fails within them plus the starting allowance. Both were then added here, word for word as proved (the
 reader's names `blind_viable_ledger` and `blind_gameLedger` shortened, in the statements and the proofs alike). -/
 

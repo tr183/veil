@@ -1,0 +1,64 @@
+{
+ "broker": {
+  "account": [
+   "rq-3"
+  ],
+  "clock": 0,
+  "grants": {
+   "rq-3": {
+    "expires_at": 1796385145.266956,
+    "p": 0,
+    "round": 0,
+    "status": "issued",
+    "w": 1
+   }
+  },
+  "ledger": {
+   "L": 860,
+   "L0": 900,
+   "allot": {
+    "0": 40
+   },
+   "spent": {
+    "0": 10
+   }
+  },
+  "parties": {
+   "0": {
+    "escrow": 10,
+    "exited": false,
+    "forfeited": 0,
+    "last_served": 0,
+    "pending": 0,
+    "posted": 10,
+    "removed": false,
+    "returned": 0,
+    "trials": 0,
+    "used": {
+     "0": 1
+    }
+   },
+   "1": {
+    "escrow": 10,
+    "exited": false,
+    "forfeited": 0,
+    "last_served": null,
+    "pending": 0,
+    "posted": 10,
+    "removed": false,
+    "returned": 0,
+    "trials": 0,
+    "used": {}
+   }
+  },
+  "seq": 3
+ },
+ "receiver": {
+  "active": [],
+  "revoked": [],
+  "used": [
+   "rq-3"
+  ]
+ },
+ "t": 1796385126.705185
+}

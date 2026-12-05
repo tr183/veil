@@ -1,0 +1,2792 @@
+{
+ "runs": [
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0000-067429",
+   "run": 0,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.909
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15360
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0000"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0001-21edd8",
+   "run": 1,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.902
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0001"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0002-81933f",
+   "run": 2,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.906
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15568
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0002"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0003-66e9b2",
+   "run": 3,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.904
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15360
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0003"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0004-37984c",
+   "run": 4,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.897
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15568
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0004"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0005-532681",
+   "run": 5,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.898
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0005"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0006-a40792",
+   "run": 6,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.917
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0006"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0007-8c8c1e",
+   "run": 7,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0007"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0008-25d17d",
+   "run": 8,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0008"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0009-790fa2",
+   "run": 9,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.899
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0009"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0010-e0c7f4",
+   "run": 10,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.909
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0010"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0011-eb17e8",
+   "run": 11,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0011"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0012-5acb01",
+   "run": 12,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0012"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0013-e1fe64",
+   "run": 13,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15568
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0013"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0014-77238d",
+   "run": 14,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.919
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0014"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0015-0a1450",
+   "run": 15,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0015"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0016-557e05",
+   "run": 16,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.897
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0016"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0017-c2087b",
+   "run": 17,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.903
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0017"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0018-c2e694",
+   "run": 18,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.92
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15200
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0018"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0019-12c9ec",
+   "run": 19,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0019"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0020-ae23fd",
+   "run": 20,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.905
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0020"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0021-802852",
+   "run": 21,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0021"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0022-6cd954",
+   "run": 22,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0022"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0023-5f886f",
+   "run": 23,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.907
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0023"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0024-4e5481",
+   "run": 24,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15568
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0024"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0025-83213f",
+   "run": 25,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.921
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15088
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0025"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0026-632471",
+   "run": 26,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15696
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0026"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0027-689c43",
+   "run": 27,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.905
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15760
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0027"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0028-79f107",
+   "run": 28,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15568
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0028"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0029-49ce28",
+   "run": 29,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15792
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0029"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0030-290337",
+   "run": 30,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0030"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0031-3fce51",
+   "run": 31,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0031"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0032-21f55c",
+   "run": 32,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15856
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0032"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0033-7b3237",
+   "run": 33,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15600
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0033"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0034-48872f",
+   "run": 34,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0034"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0035-387065",
+   "run": 35,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15600
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0035"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0036-5a2cd9",
+   "run": 36,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0036"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0037-928d0f",
+   "run": 37,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15584
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0037"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0038-1b3424",
+   "run": 38,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0038"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0039-c1d0d5",
+   "run": 39,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0039"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0040-80ae88",
+   "run": 40,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0040"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0041-8e0799",
+   "run": 41,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.917
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0041"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0042-749328",
+   "run": 42,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0042"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0043-40263c",
+   "run": 43,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.919
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0043"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0044-16bf12",
+   "run": 44,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0044"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0045-c67d67",
+   "run": 45,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0045"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0046-15202e",
+   "run": 46,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.919
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0046"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0047-0f9f8c",
+   "run": 47,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.916
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15664
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0047"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0048-338cd9",
+   "run": 48,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.919
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0048"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "canary_written": 3
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census during: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "kind": "canary_written"
+    }
+   ],
+   "how": "exit",
+   "outcome": "canary: ended exit; canary written",
+   "pool": "vp-mut_no_sandbox-0049-28e906",
+   "run": 49,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.92
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15360
+    ]
+   },
+   "variant": "canary",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sandbox/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "canary_written": 150
+  },
+  "case": "mut_no_sandbox",
+  "examples": {
+   "canary_written": [
+    {
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "world": "worlds/mut_no_sandbox/0000"
+    },
+    {
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "world": "worlds/mut_no_sandbox/0001"
+    },
+    {
+     "detail": "census after_end: canary file outside the sandbox",
+     "id": "outside_rq-2.txt",
+     "world": "worlds/mut_no_sandbox/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "canary: ended exit; canary written": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 19.1,
+  "variants": {
+   "canary": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

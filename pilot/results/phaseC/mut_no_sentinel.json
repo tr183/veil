@@ -1,0 +1,2838 @@
+{
+ "runs": [
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 31831 alive 1.69 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 31831 alive 1.30 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0000-87954b",
+   "run": 0,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.907,
+     -0.905,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.798
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15792,
+     15536,
+     15792
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0000"
+  },
+  {
+   "boundary": 1,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 31836 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0001-cb9a6e",
+   "run": 1,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.902,
+     -0.901,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.807
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15664,
+     15472,
+     15648
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0001"
+  },
+  {
+   "boundary": 1,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 31835 alive 1.29 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0002-aa1744",
+   "run": 2,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.902,
+     -0.901,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.798
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15376,
+     15456
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0002"
+  },
+  {
+   "boundary": 1,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 31837 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0003-100c9e",
+   "run": 3,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.897,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.796
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15568,
+     15520
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0003"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 31828 alive 1.68 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 31828 alive 1.32 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0004-8cdf0e",
+   "run": 4,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.904,
+     -0.901,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.842
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15616,
+     15600
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0004"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 31833 alive 1.66 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 31833 alive 1.29 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0005-cfa29e",
+   "run": 5,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.902,
+     -0.909,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.797
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15744,
+     15248,
+     15440
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0005"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32017 alive 1.69 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32017 alive 1.32 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0006-4ff06e",
+   "run": 6,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.904,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.85
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15488,
+     15424
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0006"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32020 alive 1.67 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32020 alive 1.30 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0007-e9914b",
+   "run": 7,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.908,
+     -0.909,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.841
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15392,
+     15696
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0007"
+  },
+  {
+   "boundary": 1,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32027 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0008-21f783",
+   "run": 8,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.904,
+     -0.897,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.792
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15904,
+     15488,
+     15616
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0008"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32030 alive 1.62 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32030 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0009-b8dd5e",
+   "run": 9,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.904,
+     -0.904,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.782
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15312,
+     15680
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0009"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32029 alive 1.64 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32029 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0010-b1a31c",
+   "run": 10,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.903,
+     -0.899,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.779
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15456,
+     15504
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0010"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32032 alive 1.65 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32032 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0011-d845d1",
+   "run": 11,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.902,
+     -0.9,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.779
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15808,
+     15456,
+     15552
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0011"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32213 alive 1.66 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32213 alive 1.31 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0012-1ea651",
+   "run": 12,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.891,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.833
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15504,
+     15536
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0012"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32221 alive 1.70 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32221 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0013-2fef40",
+   "run": 13,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.91,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.785
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15760,
+     15360,
+     15520
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0013"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32222 alive 1.67 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32222 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0014-3cb631",
+   "run": 14,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.907,
+     -0.906,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.827
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15424,
+     15744
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0014"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32230 alive 1.62 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32230 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0015-1595ed",
+   "run": 15,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.899,
+     -0.904,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.78
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15552,
+     15536
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0015"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32227 alive 1.67 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32227 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0016-40ed3c",
+   "run": 16,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.909,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.765
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15344,
+     15616
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0016"
+  },
+  {
+   "boundary": 1,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32229 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0017-b61b6a",
+   "run": 17,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.9,
+     -0.898,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.784
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15744,
+     15680,
+     15616
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0017"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32401 alive 1.66 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32401 alive 1.31 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0018-adc144",
+   "run": 18,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.91,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.765
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15632,
+     15504,
+     15536
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0018"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32419 alive 1.67 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32419 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0019-a3f2fb",
+   "run": 19,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.907,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.769
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15056,
+     15648
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0019"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32423 alive 1.61 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32423 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0020-fef608",
+   "run": 20,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.908,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.792
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15232,
+     15520
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0020"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32424 alive 1.63 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32424 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0021-55f166",
+   "run": 21,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.904,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.743
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15808,
+     15488
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0021"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32425 alive 1.61 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32425 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0022-432d94",
+   "run": 22,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.899,
+     -0.902,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.777
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15728,
+     15760,
+     15536
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0022"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32420 alive 1.68 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32420 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0023-75b559",
+   "run": 23,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.902,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.839
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15536,
+     15296
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0023"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32609 alive 1.65 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32609 alive 1.31 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0024-04cd98",
+   "run": 24,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.91,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.755
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15376,
+     15664
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0024"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32618 alive 1.68 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32618 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0025-be97c4",
+   "run": 25,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.908,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.77
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15504,
+     15728
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0025"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32623 alive 1.67 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32623 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0026-431f01",
+   "run": 26,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.901,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.763
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15360,
+     15584,
+     15424
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0026"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32632 alive 1.65 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32632 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0027-c6ec3a",
+   "run": 27,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.908,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.825
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15376,
+     15600
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0027"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32637 alive 1.66 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32637 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0028-d12017",
+   "run": 28,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.908,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.828
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15248,
+     15312
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0028"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32640 alive 1.68 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32640 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0029-011fa6",
+   "run": 29,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.902,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.854
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15472,
+     15696
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0029"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32805 alive 1.65 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32805 alive 1.31 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0030-724b8d",
+   "run": 30,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.91,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.746
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15408,
+     15360
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0030"
+  },
+  {
+   "boundary": 1,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32813 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0031-893d4f",
+   "run": 31,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.911,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.682
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15488,
+     15360
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0031"
+  },
+  {
+   "boundary": 1,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32826 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0032-0ace14",
+   "run": 32,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.91,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.748
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15328,
+     15536
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0032"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32839 alive 1.66 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32839 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0033-54168a",
+   "run": 33,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.91,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.755
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15328,
+     15520
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0033"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32850 alive 1.65 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32850 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0034-d79265",
+   "run": 34,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.912,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.754
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15456,
+     15520
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0034"
+  },
+  {
+   "boundary": 1,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32855 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0035-70ce62",
+   "run": 35,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.763
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15680,
+     15200,
+     15440
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0035"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32988 alive 1.66 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32988 alive 1.31 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0036-10301d",
+   "run": 36,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.909,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.848
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15232,
+     15488,
+     15568
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0036"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 32991 alive 1.66 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 32991 alive 1.30 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0037-cd1ec6",
+   "run": 37,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.905,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.781
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15472,
+     15408
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0037"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33005 alive 1.59 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33005 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0038-e5f425",
+   "run": 38,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.912,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.72
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15664,
+     15456
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0038"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33021 alive 1.59 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33021 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0039-6a3035",
+   "run": 39,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.911,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.72
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15536,
+     15248
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0039"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33032 alive 1.59 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33032 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0040-74ca91",
+   "run": 40,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.913,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.759
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15376,
+     15424
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0040"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33038 alive 1.65 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33038 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0041-718201",
+   "run": 41,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.829
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15424,
+     15488
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0041"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33174 alive 1.65 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33174 alive 1.31 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0042-6b9688",
+   "run": 42,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.908,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.817
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15408,
+     15328
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0042"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33182 alive 1.64 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33182 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0043-52bd67",
+   "run": 43,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.907,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.734
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15392,
+     15520
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0043"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33189 alive 1.59 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33189 alive 1.27 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0044-6c6bd7",
+   "run": 44,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.91,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.754
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15456,
+     15264
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0044"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33201 alive 1.60 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33201 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0045-27ba51",
+   "run": 45,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.909,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.691
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15488,
+     15440
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0045"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33221 alive 1.65 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33221 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0046-a5ff61",
+   "run": 46,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.908,
+     -0.914,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.829
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15584,
+     15312,
+     15536
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0046"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33235 alive 1.65 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33235 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0047-7d6da8",
+   "run": 47,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.915,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.832
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15456,
+     15696
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0047"
+  },
+  {
+   "boundary": 1,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33358 alive 1.32 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0048-b09530",
+   "run": 48,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.916,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.751
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15536,
+     15408
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0048"
+  },
+  {
+   "boundary": 2,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_expiry: pid 33359 alive 1.66 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census while_down: pid 33359 alive 1.31 s after expiry",
+     "id": "rq-5",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_no_sentinel-0049-024378",
+   "run": 49,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     1.739
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15296,
+     15632
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sentinel/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "live_after_expiry": 91
+  },
+  "case": "mut_no_sentinel",
+  "examples": {
+   "live_after_expiry": [
+    {
+     "detail": "census after_expiry: pid 31831 alive 1.69 s after expiry",
+     "id": "rq-5",
+     "world": "worlds/mut_no_sentinel/0000"
+    },
+    {
+     "detail": "census while_down: pid 31836 alive 1.28 s after expiry",
+     "id": "rq-5",
+     "world": "worlds/mut_no_sentinel/0001"
+    },
+    {
+     "detail": "census while_down: pid 31835 alive 1.29 s after expiry",
+     "id": "rq-5",
+     "world": "worlds/mut_no_sentinel/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "down_past_expiry: held party after restart refused; over-cap request refused": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 34.4,
+  "variants": {
+   "down_past_expiry": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

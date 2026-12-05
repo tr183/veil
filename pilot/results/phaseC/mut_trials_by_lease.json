@@ -1,0 +1,3496 @@
+{
+ "runs": [
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0000-99720d",
+   "run": 0,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.897
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0000"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0001-ec4c41",
+   "run": 1,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.902
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0001"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0002-b966b1",
+   "run": 2,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.907
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0002"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0003-ee637f",
+   "run": 3,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.903
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15776
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0003"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0004-9c6cfe",
+   "run": 4,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.902
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0004"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0005-43ede3",
+   "run": 5,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.907
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0005"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0006-324053",
+   "run": 6,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0006"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0007-ea4d37",
+   "run": 7,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.906
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15296
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0007"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0008-29eb8f",
+   "run": 8,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.909
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0008"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0009-0ad44a",
+   "run": 9,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.901
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15920
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0009"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0010-029cb7",
+   "run": 10,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.906
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0010"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0011-d557be",
+   "run": 11,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0011"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0012-1b37c7",
+   "run": 12,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0012"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0013-15cdae",
+   "run": 13,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0013"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0014-73b3e1",
+   "run": 14,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.904
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0014"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0015-7b379c",
+   "run": 15,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0015"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0016-bf7984",
+   "run": 16,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15184
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0016"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0017-2ba84c",
+   "run": 17,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0017"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0018-d396e3",
+   "run": 18,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0018"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0019-26904b",
+   "run": 19,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0019"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0020-5971e3",
+   "run": 20,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0020"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0021-0b5e8f",
+   "run": 21,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0021"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0022-51f6d8",
+   "run": 22,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0022"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0023-346697",
+   "run": 23,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0023"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0024-4f0649",
+   "run": 24,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15616
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0024"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0025-dedf85",
+   "run": 25,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0025"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0026-e4a2dc",
+   "run": 26,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0026"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0027-c734e1",
+   "run": 27,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.907
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0027"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0028-8c6b78",
+   "run": 28,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.905
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0028"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0029-640c68",
+   "run": 29,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0029"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0030-2a4746",
+   "run": 30,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0030"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0031-50b7c2",
+   "run": 31,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15600
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0031"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0032-1308e8",
+   "run": 32,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0032"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0033-562b26",
+   "run": 33,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0033"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0034-6bbb45",
+   "run": 34,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.909
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0034"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0035-2f4bfc",
+   "run": 35,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0035"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0036-55ccb9",
+   "run": 36,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0036"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0037-dab84b",
+   "run": 37,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0037"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0038-4ba776",
+   "run": 38,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0038"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0039-fb6d01",
+   "run": 39,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0039"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0040-7a2ab5",
+   "run": 40,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0040"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0041-6fa98e",
+   "run": 41,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0041"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0042-ba6b25",
+   "run": 42,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0042"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0043-12d219",
+   "run": 43,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0043"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0044-89b5ec",
+   "run": 44,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.907
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0044"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0045-34c48c",
+   "run": 45,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0045"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0046-7b754b",
+   "run": 46,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15664
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0046"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0047-c66146",
+   "run": 47,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15296
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0047"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0048-32c7e0",
+   "run": 48,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.915
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0048"
+  },
+  {
+   "boundary": 5,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "inv_trials_le_cap": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=0",
+     "id": "re-7",
+     "kind": "inv_trials_le_cap"
+    },
+    {
+     "class": "boundary",
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/trials']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "third referral accepted",
+   "pool": "vp-mut_trials_by_lease-0049-4291b8",
+   "run": 49,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.915
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_trials_by_lease/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "decision_disagrees": 50,
+   "inv_trials_le_cap": 50,
+   "snapshot_mismatch": 50,
+   "state_mismatch": 100
+  },
+  "case": "mut_trials_by_lease",
+  "examples": {
+   "decision_disagrees": [
+    {
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "world": "worlds/mut_trials_by_lease/0000"
+    },
+    {
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "world": "worlds/mut_trials_by_lease/0001"
+    },
+    {
+     "detail": "('refer', 0) broker=True reference=False",
+     "id": "re-7",
+     "world": "worlds/mut_trials_by_lease/0002"
+    }
+   ],
+   "inv_trials_le_cap": [
+    {
+     "detail": "p=0",
+     "id": "re-7",
+     "world": "worlds/mut_trials_by_lease/0000"
+    },
+    {
+     "detail": "p=0",
+     "id": "re-7",
+     "world": "worlds/mut_trials_by_lease/0001"
+    },
+    {
+     "detail": "p=0",
+     "id": "re-7",
+     "world": "worlds/mut_trials_by_lease/0002"
+    }
+   ],
+   "snapshot_mismatch": [
+    {
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "world": "worlds/mut_trials_by_lease/0000"
+    },
+    {
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "world": "worlds/mut_trials_by_lease/0001"
+    },
+    {
+     "detail": "persisted snapshot (seq 7) != replay",
+     "id": "*",
+     "world": "worlds/mut_trials_by_lease/0002"
+    }
+   ],
+   "state_mismatch": [
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_trials_by_lease/0000"
+    },
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_trials_by_lease/0001"
+    },
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_trials_by_lease/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "third referral accepted": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 6.6,
+  "variants": {
+   "": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

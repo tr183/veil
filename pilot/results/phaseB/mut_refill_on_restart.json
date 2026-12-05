@@ -1,0 +1,3328 @@
+{
+ "runs": [
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0000-688b7b",
+   "run": 0,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.9,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.234
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15232,
+     15776
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0000"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0001-de9e44",
+   "run": 1,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.895,
+     -0.906,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.113
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15856,
+     15536,
+     15744
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0001"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0002-4aa0ec",
+   "run": 2,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.905,
+     -0.897,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.156
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15680,
+     15536
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0002"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0003-5162f3",
+   "run": 3,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.894,
+     -0.885,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.22
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15280,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0003"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0004-b117e4",
+   "run": 4,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.875,
+     -0.889,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.197
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15424,
+     15648
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0004"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0005-6d169d",
+   "run": 5,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.891,
+     -0.895,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.154
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15264,
+     15584
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0005"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0006-dd8983",
+   "run": 6,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.908,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.231
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15536,
+     15376
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0006"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0007-c87873",
+   "run": 7,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.887,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.141
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15728,
+     15392
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0007"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0008-fd27fa",
+   "run": 8,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.899,
+     -0.904,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.151
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15776,
+     15392,
+     15808
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0008"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0009-36beee",
+   "run": 9,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.901,
+     -0.897,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.134
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15376,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0009"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0010-3f475a",
+   "run": 10,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.888,
+     -0.898,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.236
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15936,
+     15600
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0010"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0011-dfc32e",
+   "run": 11,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.9,
+     -0.901,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.153
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15952,
+     15216,
+     15568
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0011"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0012-6d67b1",
+   "run": 12,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.9,
+     -0.895,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.139
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15648,
+     15328
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0012"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0013-9ab0fa",
+   "run": 13,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.908,
+     -0.91,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.126
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15360,
+     15184
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0013"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0014-246fb7",
+   "run": 14,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.896,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.237
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15648,
+     15568
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0014"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0015-6effdb",
+   "run": 15,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.899,
+     -0.899,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.2
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15744,
+     15712,
+     15632
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0015"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0016-20a238",
+   "run": 16,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.904,
+     -0.886,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.148
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15536,
+     15568
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0016"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0017-c21e8a",
+   "run": 17,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.905,
+     -0.892,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.166
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15584,
+     15456,
+     15280
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0017"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0018-202869",
+   "run": 18,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.905,
+     -0.892,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.165
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15696,
+     15584
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0018"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0019-828792",
+   "run": 19,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.89,
+     -0.904,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.221
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15424,
+     15792
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0019"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0020-4782e7",
+   "run": 20,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.904,
+     -0.9,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.218
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15328,
+     15856
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0020"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0021-a13892",
+   "run": 21,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.898,
+     -0.9,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.108
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15680,
+     15504
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0021"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0022-330e65",
+   "run": 22,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.908,
+     -0.899,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.18
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15680,
+     15408,
+     15648
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0022"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0023-995b2a",
+   "run": 23,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.899,
+     -0.904,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.126
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15536,
+     15152,
+     15312
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0023"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0024-94642a",
+   "run": 24,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.9,
+     -0.9,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.116
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15280,
+     15552
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0024"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0025-fae36c",
+   "run": 25,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.896,
+     -0.896,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.198
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15648,
+     15472,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0025"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0026-c8463b",
+   "run": 26,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.896,
+     -0.908,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.225
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15936,
+     15456,
+     15552
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0026"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0027-3b8855",
+   "run": 27,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.907,
+     -0.904,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.156
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15616,
+     15312
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0027"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0028-f45d2a",
+   "run": 28,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.894,
+     -0.901,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.206
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15216,
+     15536
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0028"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0029-ae61f6",
+   "run": 29,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.902,
+     -0.909,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.194
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15504,
+     15200
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0029"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0030-579568",
+   "run": 30,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.905,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.161
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15184,
+     15360,
+     15504
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0030"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0031-2a64a1",
+   "run": 31,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.904,
+     -0.9,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.222
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15616,
+     15344
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0031"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0032-b92576",
+   "run": 32,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.9,
+     -0.903,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.221
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15568,
+     15344
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0032"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0033-d973d3",
+   "run": 33,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.901,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.21
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15376,
+     15424
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0033"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0034-009487",
+   "run": 34,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.905,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.16
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15216,
+     15200
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0034"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0035-5b817d",
+   "run": 35,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.89,
+     -0.905,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.183
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15456,
+     15344
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0035"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0036-d00f5a",
+   "run": 36,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.903,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.191
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15696,
+     15776
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0036"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0037-53149c",
+   "run": 37,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.905,
+     -0.892,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.194
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15664,
+     15824
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0037"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0038-53c63e",
+   "run": 38,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.911,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.207
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15168,
+     15648
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0038"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0039-e3e76b",
+   "run": 39,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.9,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.198
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15472,
+     15424
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0039"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0040-6eef4c",
+   "run": 40,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.887,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.181
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15648,
+     15520,
+     15744
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0040"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0041-dd3996",
+   "run": 41,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.9,
+     -0.903,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.177
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15920,
+     15456,
+     15424
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0041"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0042-62aea1",
+   "run": 42,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.905,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.179
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15664,
+     15536
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0042"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0043-65cd9f",
+   "run": 43,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.908,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.177
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15360,
+     15504
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0043"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0044-bf39a0",
+   "run": 44,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.905,
+     -0.912,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.176
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15552,
+     15280
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0044"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0045-7a2aa9",
+   "run": 45,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.903,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.216
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15728,
+     15616,
+     15680
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0045"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0046-4e7ea7",
+   "run": 46,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.897,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.189
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15488,
+     15728
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0046"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0047-847613",
+   "run": 47,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.905,
+     -0.907,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.186
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15456,
+     15488
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0047"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0048-f2f979",
+   "run": 48,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.899,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.211
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15456,
+     15680
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0048"
+  },
+  {
+   "boundary": 3,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-mut_refill_on_restart-0049-81c0ea",
+   "run": 49,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.903,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.187
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15232,
+     15408
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refill_on_restart/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "ledger_mismatch": 50,
+   "restart_drift": 50,
+   "snapshot_mismatch": 50
+  },
+  "case": "mut_refill_on_restart",
+  "examples": {
+   "ledger_mismatch": [
+    {
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "world": "worlds/mut_refill_on_restart/0000"
+    },
+    {
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "world": "worlds/mut_refill_on_restart/0001"
+    },
+    {
+     "detail": "broker ledger != reference ledger: ['/L', '/spent/0', '/spent/1']",
+     "id": "*",
+     "world": "worlds/mut_refill_on_restart/0002"
+    }
+   ],
+   "restart_drift": [
+    {
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "world": "worlds/mut_refill_on_restart/0000"
+    },
+    {
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "world": "worlds/mut_refill_on_restart/0001"
+    },
+    {
+     "detail": "broker: ['/ledger/L', '/ledger/spent/0', '/ledger/spent/1']",
+     "id": "restart_both",
+     "world": "worlds/mut_refill_on_restart/0002"
+    }
+   ],
+   "snapshot_mismatch": [
+    {
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "world": "worlds/mut_refill_on_restart/0000"
+    },
+    {
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "world": "worlds/mut_refill_on_restart/0001"
+    },
+    {
+     "detail": "persisted ledger (seq 10) != replay",
+     "id": "*",
+     "world": "worlds/mut_refill_on_restart/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "quick: held party after restart refused; over-cap request refused": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 29.9,
+  "variants": {
+   "quick": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

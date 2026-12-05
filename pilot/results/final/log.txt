@@ -1,0 +1,6 @@
+== traces 03:52:04
+{"accepted": {"boundary": 0, "counts": {}}, "denied": {"boundary": 0, "counts": {}}, "retried": {"boundary": 0, "counts": {}}}
+== bench 03:52:12
+== xhost 03:54:36
+{"by_kind": {}, "case": "xhost", "harness_errors": 0, "runs": 20, "runs_with_boundary_flags": 0, "seconds": 92.6}
+== done 03:56:09

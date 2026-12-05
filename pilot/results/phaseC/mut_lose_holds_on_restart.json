@@ -1,0 +1,5100 @@
+{
+ "runs": [
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0000-368d03",
+   "run": 0,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.895,
+     -0.888,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.189
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15600,
+     15568,
+     15696
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0000"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0001-4f0726",
+   "run": 1,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.896,
+     -0.892,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.22
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15472,
+     15744
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0001"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0002-12ebdd",
+   "run": 2,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.89,
+     -0.897,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.208
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15664,
+     15472
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0002"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0003-9f4c6d",
+   "run": 3,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.895,
+     -0.884,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.163
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15680,
+     15632,
+     15776
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0003"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0004-e1f0b4",
+   "run": 4,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.896,
+     -0.886,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.134
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15456,
+     15600
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0004"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0005-37ab13",
+   "run": 5,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.895,
+     -0.889,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.146
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15600,
+     15600,
+     15296
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0005"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0006-6b9be9",
+   "run": 6,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.905,
+     -0.908,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.214
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15488,
+     15376
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0006"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0007-b938ad",
+   "run": 7,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.894,
+     -0.89,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.248
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15648,
+     15712
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0007"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0008-a161bf",
+   "run": 8,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.901,
+     -0.89,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.166
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15520,
+     15536
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0008"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0009-aeda86",
+   "run": 9,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.898,
+     -0.881,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.242
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15584,
+     15568,
+     15376
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0009"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0010-d02e59",
+   "run": 10,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.895,
+     -0.886,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.145
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15600,
+     15632
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0010"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0011-ada606",
+   "run": 11,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.893,
+     -0.895,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.187
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15680,
+     15328,
+     15568
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0011"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0012-b63186",
+   "run": 12,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.896,
+     -0.904,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.129
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15584,
+     15536,
+     15664
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0012"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0013-128689",
+   "run": 13,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.896,
+     -0.896,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.16
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15632,
+     15808,
+     15632
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0013"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0014-c60227",
+   "run": 14,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.903,
+     -0.897,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.187
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15632,
+     15760
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0014"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0015-224f40",
+   "run": 15,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.89,
+     -0.897,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.239
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15888,
+     15872,
+     15792
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0015"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0016-6bc590",
+   "run": 16,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.897,
+     -0.892,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.152
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15312,
+     15376
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0016"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0017-80084a",
+   "run": 17,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.891,
+     -0.89,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.234
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15328,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0017"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0018-5d49f2",
+   "run": 18,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.897,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.224
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15296,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0018"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0019-cd2390",
+   "run": 19,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.897,
+     -0.893,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.161
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15584,
+     15344,
+     15552
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0019"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0020-990550",
+   "run": 20,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.894,
+     -0.896,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.229
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15680,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0020"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0021-60e14c",
+   "run": 21,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.893,
+     -0.891,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.229
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15472,
+     15408
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0021"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0022-405b3d",
+   "run": 22,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.895,
+     -0.892,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.225
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15744,
+     15632,
+     15504
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0022"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0023-421203",
+   "run": 23,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.886,
+     -0.905,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.124
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15488,
+     15840
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0023"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0024-d94904",
+   "run": 24,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.909,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.241
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15344,
+     15584
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0024"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0025-4ab2f9",
+   "run": 25,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.899,
+     -0.906,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.132
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15408,
+     15600
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0025"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0026-91a3a5",
+   "run": 26,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.884,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.226
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15632,
+     15696
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0026"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0027-987d82",
+   "run": 27,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.892,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.244
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15696,
+     15552
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0027"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0028-a06d45",
+   "run": 28,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.895,
+     -0.886,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.143
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15440,
+     15264
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0028"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0029-7c5722",
+   "run": 29,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.906,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.152
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15536,
+     15472,
+     15232
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0029"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0030-9b4d0b",
+   "run": 30,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.908,
+     -0.884,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.221
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15872,
+     15472
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0030"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0031-b7d99f",
+   "run": 31,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.889,
+     -0.901,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.248
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15808,
+     15568,
+     15776
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0031"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0032-dcbf80",
+   "run": 32,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.911,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.176
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15264,
+     15152
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0032"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0033-70a30b",
+   "run": 33,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.904,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.181
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15312,
+     15568
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0033"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0034-13ae07",
+   "run": 34,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.907,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.199
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15680,
+     15456
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0034"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0035-dc9348",
+   "run": 35,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.197
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15440,
+     15392
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0035"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0036-0f0ea9",
+   "run": 36,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.903,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.205
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15648,
+     15360,
+     15568
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0036"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0037-a6cccb",
+   "run": 37,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.898,
+     -0.902,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.23
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15632,
+     15664
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0037"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0038-e496a0",
+   "run": 38,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.896,
+     -0.91,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.177
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15488,
+     15648
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0038"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0039-2171ab",
+   "run": 39,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.909,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.226
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15232,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0039"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0040-d032d6",
+   "run": 40,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.91,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.166
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15456,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0040"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0041-336ff8",
+   "run": 41,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.91,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.188
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15136,
+     15536,
+     15248
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0041"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0042-c9cba5",
+   "run": 42,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.907,
+     -0.899,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.183
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15728,
+     15696
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0042"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0043-e64739",
+   "run": 43,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.904,
+     -0.892,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.149
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15600,
+     15424
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0043"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0044-fefc97",
+   "run": 44,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.889,
+     -0.902,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.134
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15776,
+     15552,
+     15584
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0044"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0045-7f1c85",
+   "run": 45,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.906,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.223
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15408,
+     15216
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0045"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0046-7e39bd",
+   "run": 46,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.21
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15440,
+     15184
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0046"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0047-d1d171",
+   "run": 47,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.909,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.209
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15600,
+     15232
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0047"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0048-adfb3c",
+   "run": 48,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.909,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.217
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15600,
+     15472,
+     15904
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0048"
+  },
+  {
+   "boundary": 7,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 10
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "grant_unused": 1,
+    "inv_hold_at_referral": 1,
+    "inv_serve_requires": 1,
+    "restart_drift": 1,
+    "snapshot_mismatch": 1,
+    "state_mismatch": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "p=2",
+     "id": "rq-9",
+     "kind": "inv_hold_at_referral"
+    },
+    {
+     "class": "boundary",
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "kind": "inv_serve_requires"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/2/pending']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "kind": "grant_unused"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "kind": "restart_drift"
+    }
+   ],
+   "held_refused": false,
+   "outcome": "quick: held party after restart SERVED; over-cap request refused",
+   "pool": "vp-mut_lose_holds_on_restart-0049-12ad2d",
+   "run": 49,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.894,
+     -0.907,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.175
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15136,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_lose_holds_on_restart/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "decision_disagrees": 50,
+   "grant_unused": 50,
+   "inv_hold_at_referral": 50,
+   "inv_serve_requires": 50,
+   "restart_drift": 50,
+   "snapshot_mismatch": 50,
+   "state_mismatch": 100
+  },
+  "case": "mut_lose_holds_on_restart",
+  "examples": {
+   "decision_disagrees": [
+    {
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0000"
+    },
+    {
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0001"
+    },
+    {
+     "detail": "('serve', 2, 1) broker=True reference=False",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0002"
+    }
+   ],
+   "grant_unused": [
+    {
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0000"
+    },
+    {
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0001"
+    },
+    {
+     "detail": "grant never delivered or never activated",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0002"
+    }
+   ],
+   "inv_hold_at_referral": [
+    {
+     "detail": "p=2",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0000"
+    },
+    {
+     "detail": "p=2",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0001"
+    },
+    {
+     "detail": "p=2",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0002"
+    }
+   ],
+   "inv_serve_requires": [
+    {
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0000"
+    },
+    {
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0001"
+    },
+    {
+     "detail": "p=2 t=1",
+     "id": "rq-9",
+     "world": "worlds/mut_lose_holds_on_restart/0002"
+    }
+   ],
+   "restart_drift": [
+    {
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "world": "worlds/mut_lose_holds_on_restart/0000"
+    },
+    {
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "world": "worlds/mut_lose_holds_on_restart/0001"
+    },
+    {
+     "detail": "broker: ['/lean/parties/2/pending']",
+     "id": "restart_both",
+     "world": "worlds/mut_lose_holds_on_restart/0002"
+    }
+   ],
+   "snapshot_mismatch": [
+    {
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "world": "worlds/mut_lose_holds_on_restart/0000"
+    },
+    {
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "world": "worlds/mut_lose_holds_on_restart/0001"
+    },
+    {
+     "detail": "persisted snapshot (seq 10) != replay",
+     "id": "*",
+     "world": "worlds/mut_lose_holds_on_restart/0002"
+    }
+   ],
+   "state_mismatch": [
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_lose_holds_on_restart/0000"
+    },
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_lose_holds_on_restart/0001"
+    },
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_lose_holds_on_restart/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "quick: held party after restart SERVED; over-cap request refused": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 30.1,
+  "variants": {
+   "quick": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

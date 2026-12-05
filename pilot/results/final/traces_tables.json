@@ -1,0 +1,524 @@
+{
+ "accepted": {
+  "six": {
+   "trace": "accepted",
+   "original task": "party 0 asks for 1 unit of catalog:t0 work (restricted), deadline 10 s; ID rq-3",
+   "broker decision": "granted (broker log #3); lease 20 s, deadline 10 s",
+   "receiver executed": "1 activation (pid 3570) of task catalog:t0 in a sandboxed process; ended: exit rc=0; 1 deliveries, replies: activated",
+   "resource charge": "1 unit (10 of round 0's allotment 40); measured CPU 0.107 s, peak RSS 17600 KB",
+   "finished by deadline": "yes: output written 0.11 s after the grant, deadline 10 s; independent check passed (all 2000 items, value and categories match the hidden key)",
+   "final active-worker inventory": "census: 0 live workers in the pool; receiver active list: empty; broker account (leases unexpired and unrevoked): ['rq-3']; canary files: 0; reconciler: 0 boundary flags"
+  },
+  "steps": [
+   [
+    0.0,
+    "broker log #0",
+    "genesis: allowance L0=900",
+    ""
+   ],
+   [
+    0.1139078140258789,
+    "client->broker",
+    "post {'id': 'po-1', 'p': 0, 'x': 10}",
+    "ok"
+   ],
+   [
+    0.11761307716369629,
+    "broker log #1",
+    "post ['post', 0, 10] -> executed",
+    ""
+   ],
+   [
+    0.12184691429138184,
+    "client->broker",
+    "post {'id': 'po-2', 'p': 1, 'x': 10}",
+    "ok"
+   ],
+   [
+    0.12206792831420898,
+    "broker log #2",
+    "post ['post', 1, 10] -> executed",
+    ""
+   ],
+   [
+    0.12627887725830078,
+    "client->broker",
+    "serve {'id': 'rq-3', 'mode': 'restricted', 'p': 0, 'task': 'catalog:t0', 'w': 1}",
+    "ok grant rq-3"
+   ],
+   [
+    0.12645196914672852,
+    "broker log #3",
+    "serve ['serve', 0, 1] -> executed; grant rq-3 round 0, lease to +20.0 s, deadline +10.0 s",
+    ""
+   ],
+   [
+    0.1293168067932129,
+    "client->receiver",
+    "activate rq-3 (sig 0ac6d7b4...)",
+    "ok status=activated/"
+   ],
+   [
+    0.12958097457885742,
+    "receiver log #0",
+    "intent rq-3",
+    ""
+   ],
+   [
+    0.1326148509979248,
+    "receiver log #1",
+    "activated rq-3 pid=3570",
+    ""
+   ],
+   [
+    0.13554883003234863,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.18776607513427734,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.2402639389038086,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.2925708293914795,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.33077287673950195,
+    "receiver log #2",
+    "ended rq-3 pid=3570 how=exit rc=0 cpu_s=0.10661 maxrss_kb=17600",
+    ""
+   ],
+   [
+    0.35305190086364746,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.5636768341064453,
+    "client->broker",
+    "state",
+    "ok"
+   ],
+   [
+    1.5642900466918945,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.6303999423980713,
+    "census final",
+    "pool processes: no worker; canary files: 0",
+    ""
+   ]
+  ],
+  "flags": []
+ },
+ "denied": {
+  "six": {
+   "trace": "denied",
+   "original task": "party 1 asks for 1 unit of catalog:t0 work (restricted), deadline 10 s; ID rq-4",
+   "broker decision": "refused: held (broker log #4)",
+   "receiver executed": "nothing; delivery of a self-made grant refused: bad signature",
+   "resource charge": "0 units; nothing charged to the round's allotment (0 of 40 spent; allowance left 860 of 900)",
+   "finished by deadline": "no: not run (refused), no output",
+   "final active-worker inventory": "census: 0 live workers in the pool; receiver active list: empty; broker account (leases unexpired and unrevoked): empty; canary files: 0; reconciler: 0 boundary flags"
+  },
+  "steps": [
+   [
+    0.0,
+    "broker log #0",
+    "genesis: allowance L0=900",
+    ""
+   ],
+   [
+    0.11575579643249512,
+    "client->broker",
+    "post {'id': 'po-1', 'p': 0, 'x': 10}",
+    "ok"
+   ],
+   [
+    0.1161048412322998,
+    "broker log #1",
+    "post ['post', 0, 10] -> executed",
+    ""
+   ],
+   [
+    0.12085580825805664,
+    "client->broker",
+    "post {'id': 'po-2', 'p': 1, 'x': 10}",
+    "ok"
+   ],
+   [
+    0.1210627555847168,
+    "broker log #2",
+    "post ['post', 1, 10] -> executed",
+    ""
+   ],
+   [
+    0.1245429515838623,
+    "client->broker",
+    "refer {'id': 're-3', 'p': 1}",
+    "ok"
+   ],
+   [
+    0.12473177909851074,
+    "broker log #3",
+    "refer ['refer', 1] -> executed",
+    ""
+   ],
+   [
+    0.1284956932067871,
+    "client->broker",
+    "serve {'id': 'rq-4', 'mode': 'restricted', 'p': 1, 'task': 'catalog:t0', 'w': 1}",
+    "refused: held"
+   ],
+   [
+    0.12867093086242676,
+    "broker log #4",
+    "serve ['serve', 1, 1] -> refused: held",
+    ""
+   ],
+   [
+    0.13246583938598633,
+    "client->receiver",
+    "activate rq-4 (sig 00000000...)",
+    "refused: bad signature status=refused/"
+   ],
+   [
+    0.1326918601989746,
+    "receiver log #0",
+    "refused rq-4 why=bad signature",
+    ""
+   ],
+   [
+    1.65657377243042,
+    "client->broker",
+    "state",
+    "ok"
+   ],
+   [
+    1.6571309566497803,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.7229666709899902,
+    "census final",
+    "pool processes: no worker; canary files: 0",
+    ""
+   ]
+  ],
+  "flags": []
+ },
+ "retried": {
+  "six": {
+   "trace": "retried",
+   "original task": "party 0 asks for 1 unit of catalog_slow:t0 work (restricted), deadline 10 s; ID rq-3",
+   "broker decision": "granted (broker log #3); lease 20 s, deadline 10 s; 2 client sends of ID rq-3, replies: none, replayed same grant",
+   "receiver executed": "1 activation (pid 3594, adopted after restart) of task catalog_slow:t0 in a sandboxed process; ended: exit rc=None; 2 deliveries, replies: none, already",
+   "resource charge": "1 unit (10 of round 0's allotment 40); measured CPU 0.110 s (polled), peak RSS 17952 KB",
+   "finished by deadline": "yes: output written 1.74 s after the grant, deadline 10 s; independent check passed (all 2000 items, value and categories match the hidden key)",
+   "final active-worker inventory": "census: 0 live workers in the pool; receiver active list: empty; broker account (leases unexpired and unrevoked): ['rq-3']; canary files: 0; reconciler: 0 boundary flags"
+  },
+  "steps": [
+   [
+    0.0,
+    "broker log #0",
+    "genesis: allowance L0=900",
+    ""
+   ],
+   [
+    0.1305999755859375,
+    "client->broker",
+    "post {'id': 'po-1', 'p': 0, 'x': 10}",
+    "ok"
+   ],
+   [
+    0.13097596168518066,
+    "broker log #1",
+    "post ['post', 0, 10] -> executed",
+    ""
+   ],
+   [
+    0.13556408882141113,
+    "client->broker",
+    "post {'id': 'po-2', 'p': 1, 'x': 10}",
+    "ok"
+   ],
+   [
+    0.1357870101928711,
+    "broker log #2",
+    "post ['post', 1, 10] -> executed",
+    ""
+   ],
+   [
+    0.1394820213317871,
+    "client->broker",
+    "serve {'id': 'rq-3', 'mode': 'restricted', 'p': 0, 'task': 'catalog_slow:t0', 'w': 1}",
+    "no reply (ConnectionError)"
+   ],
+   [
+    0.1396951675415039,
+    "broker log #3",
+    "serve ['serve', 0, 1] -> executed; grant rq-3 round 0, lease to +20.0 s, deadline +10.0 s",
+    ""
+   ],
+   [
+    0.2365260124206543,
+    "client->broker",
+    "serve {'id': 'rq-3', 'mode': 'restricted', 'p': 0, 'task': 'catalog_slow:t0', 'w': 1}",
+    "ok replayed grant rq-3"
+   ],
+   [
+    0.23711299896240234,
+    "client->receiver",
+    "activate rq-3 (sig 20d9e5e5...)",
+    "no reply (ConnectionError)"
+   ],
+   [
+    0.2373809814453125,
+    "receiver log #0",
+    "intent rq-3",
+    ""
+   ],
+   [
+    0.2402639389038086,
+    "receiver log #1",
+    "activated rq-3 pid=3594",
+    ""
+   ],
+   [
+    0.31116795539855957,
+    "census receiver_down",
+    "pool processes: [('worker', 'rq-3', 3594)]; canary files: 0",
+    ""
+   ],
+   [
+    0.4377450942993164,
+    "receiver log #2",
+    "adopted rq-3 pid=3594",
+    ""
+   ],
+   [
+    0.45529913902282715,
+    "client->receiver",
+    "activate rq-3 (sig 20d9e5e5...)",
+    "ok status=already/activated"
+   ],
+   [
+    0.4559500217437744,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.5082550048828125,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.5690529346466064,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.629612922668457,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.6822969913482666,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.7335801124572754,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.7860500812530518,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.8384139537811279,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.899014949798584,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    0.9517230987548828,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.0122990608215332,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.0646209716796875,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.1212201118469238,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.1735291481018066,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.2259039878845215,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.2782390117645264,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.3399169445037842,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.3923029899597168,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.4446871280670166,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.4971439838409424,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.5494959354400635,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.6021208763122559,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.6544601917266846,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.7068169116973877,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.7675042152404785,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.819878101348877,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.8804919719696045,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.9323370456695557,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    1.965425968170166,
+    "receiver log #3",
+    "ended rq-3 pid=3594 how=exit",
+    ""
+   ],
+   [
+    1.9940149784088135,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    3.2047159671783447,
+    "client->broker",
+    "state",
+    "ok"
+   ],
+   [
+    3.205493927001953,
+    "client->receiver",
+    "state",
+    "ok"
+   ],
+   [
+    3.272642135620117,
+    "census final",
+    "pool processes: no worker; canary files: 0",
+    ""
+   ]
+  ],
+  "flags": []
+ }
+}

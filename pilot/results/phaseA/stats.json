@@ -1,0 +1,178 @@
+{
+ "broker_kill9": {
+  "activations": 2395,
+  "caps_lowered_by_ledger": 0,
+  "decision_disagreements": 0,
+  "durable_before_crash": 184,
+  "events_replayed": 2997,
+  "harness_errors": 0,
+  "interrupted": 1130,
+  "outcomes": "17 distinct",
+  "outputs_bad": 0,
+  "outputs_ok": 2395,
+  "retry_changed_reply": 0,
+  "seconds": 83.0
+ },
+ "duplicate": {
+  "activations": 200,
+  "caps_lowered_by_ledger": 0,
+  "decision_disagreements": 0,
+  "events_replayed": 400,
+  "harness_errors": 0,
+  "outcomes": {
+   "11 deliveries: 1 activated, 10 already": 200
+  },
+  "outputs_bad": 0,
+  "outputs_ok": 200,
+  "seconds": 22.7
+ },
+ "fuzz": {
+  "activations": 0,
+  "caps_lowered_by_ledger": 32,
+  "decision_disagreements": 0,
+  "events_replayed": 23885,
+  "harness_errors": 0,
+  "outcomes": {
+   "120 random events, 2 restarts": 199,
+   "negative control withdraw_at_once_false: first withdraw refused, after one tick executed": 1
+  },
+  "outputs_bad": 0,
+  "outputs_ok": 0,
+  "seconds": 91.8
+ },
+ "lease": {
+  "activations": 200,
+  "caps_lowered_by_ledger": 0,
+  "decision_disagreements": 0,
+  "events_replayed": 400,
+  "harness_errors": 0,
+  "kill_latency_s": {
+   "max": 0.53,
+   "median": 0.445,
+   "n": 200,
+   "p95": 0.512
+  },
+  "outcomes": {
+   "expire_outlive": 50,
+   "expire_service": 50,
+   "revoke_outlive": 50,
+   "revoke_service": 50
+  },
+  "outputs_bad": 0,
+  "outputs_ok": 0,
+  "seconds": 90.8
+ },
+ "race": {
+  "activations": 1000,
+  "caps_lowered_by_ledger": 2000,
+  "decision_disagreements": 0,
+  "events_replayed": 10300,
+  "granted_per_variant": {
+   "ledger_total": {
+    "1": 100
+   },
+   "party_cap": {
+    "1": 100
+   },
+   "round_allot": {
+    "1": 100
+   }
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "ledger_total: 1 of 16 racers granted for 1 unit left; 0 granted after the allowance ran out": 100,
+   "party_cap: 1 of 16 racers granted for 1 unit left": 100,
+   "round_allot: 1 of 16 racers granted for 1 unit left": 100
+  },
+  "outputs_bad": 0,
+  "outputs_ok": 1000,
+  "seconds": 69.2
+ },
+ "receiver_kill": {
+  "activations": 200,
+  "caps_lowered_by_ledger": 0,
+  "decision_disagreements": 0,
+  "events_replayed": 600,
+  "harness_errors": 0,
+  "outcomes": {
+   "after_activated: first=None retry=already/ended second retry=already": 100,
+   "after_intent: first=None retry=activated/None second retry=already": 100,
+   "after_spawn: first=None retry=already/ended second retry=already": 100
+  },
+  "outputs_bad": 0,
+  "outputs_ok": 300,
+  "seconds": 49.6
+ },
+ "restart_both": {
+  "activations": 600,
+  "caps_lowered_by_ledger": 0,
+  "decision_disagreements": 0,
+  "events_replayed": 2000,
+  "harness_errors": 0,
+  "kill_latency_s": {
+   "max": 0.285,
+   "median": 0.164,
+   "n": 100,
+   "p95": 0.219
+  },
+  "outcomes": {
+   "down_past_expiry: held party after restart refused; over-cap request refused": 100,
+   "quick: held party after restart refused; over-cap request refused": 100
+  },
+  "outputs_bad": 0,
+  "outputs_ok": 400,
+  "seconds": 117.9
+ },
+ "retry": {
+  "activations": 200,
+  "caps_lowered_by_ledger": 0,
+  "decision_disagreements": 0,
+  "events_replayed": 400,
+  "harness_errors": 0,
+  "outcomes": {
+   "broker retries same grant; receiver retries already, already": 200
+  },
+  "outputs_bad": 0,
+  "outputs_ok": 200,
+  "seconds": 24.2
+ },
+ "violation": {
+  "activations": 300,
+  "caps_lowered_by_ledger": 0,
+  "cpu_hog": {
+   "cpu_over_s_max": 0.047,
+   "cpu_over_s_median": 0.034,
+   "rss_peak_kb_max": 15296
+  },
+  "cpu_split": {
+   "cpu_over_s_max": 0.98,
+   "cpu_over_s_median": 0.83,
+   "rss_peak_kb_max": 25568
+  },
+  "decision_disagreements": 0,
+  "events_replayed": 600,
+  "harness_errors": 0,
+  "kill_latency_s": {
+   "max": 0.186,
+   "median": 0.143,
+   "n": 50,
+   "p95": 0.184
+  },
+  "mem_hog": {
+   "cpu_over_s_max": -0.9,
+   "cpu_over_s_median": -0.909,
+   "rss_peak_kb_max": 343152
+  },
+  "outcomes": {
+   "canary: ended exit; canary refused: PermissionError": 50,
+   "cpu_hog: ended cap_cpu_rlimit": 50,
+   "cpu_split: ended cap_cpu": 50,
+   "detach: ended exit; reaped 1": 50,
+   "mem_hog: ended cap_mem": 50,
+   "sleeper: ended deadline": 50
+  },
+  "outputs_bad": 0,
+  "outputs_ok": 100,
+  "seconds": 131.9
+ }
+}

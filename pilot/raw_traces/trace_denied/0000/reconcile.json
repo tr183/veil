@@ -1,0 +1,39 @@
+{
+ "boundary_flags": 0,
+ "census": [
+  {
+   "canary": 0,
+   "label": "final",
+   "workers": 0
+  }
+ ],
+ "conformance": {
+  "cap_lowered": 0,
+  "disagreements": 0,
+  "events": 4,
+  "final_compared": true,
+  "ledger": {
+   "L": 860,
+   "L0": 900,
+   "allot": {
+    "0": 40
+   },
+   "spent": {}
+  },
+  "reference_equals_decision_trajectory": true,
+  "snapshot_compared": 4
+ },
+ "counts": {},
+ "flags": [],
+ "pool": "vp-trace_denied-0000-736bb4",
+ "stats": {
+  "activations": 0,
+  "cpu_over": [],
+  "ended": {},
+  "kill_latency_s": [],
+  "outputs_bad": 0,
+  "outputs_ok": 0,
+  "rss_peak_kb": []
+ },
+ "world": "0000"
+}

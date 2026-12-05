@@ -1,0 +1,1788 @@
+{
+ "bench": {
+  "fsync": {
+   "activation_to_end_ms": {
+    "median": 34824.52166080475,
+    "p95": 42021.27504348755
+   },
+   "baseline_spawn_call_ms": {
+    "median": 0.1637704999950529,
+    "p95": 0.1765000000091277
+   },
+   "baseline_spawn_to_exit_ms": {
+    "median": 74.82231250000382,
+    "p95": 75.96233300000677
+   },
+   "broker_rtt_ms": {
+    "median": 0.1998334999981921,
+    "p95": 2.2369580000116684
+   },
+   "n": 1000,
+   "receiver_rtt_ms": {
+    "median": 7.9858744999938835,
+    "p95": 40.63883399999213
+   },
+   "reconcile": {
+    "boundary": 0,
+    "counts": {}
+   }
+  },
+  "full": {
+   "activation_to_end_ms": {
+    "median": 27891.440868377686,
+    "p95": 34385.27584075928
+   },
+   "baseline_spawn_call_ms": {
+    "median": 0.1650414999971872,
+    "p95": 0.2021250000012742
+   },
+   "baseline_spawn_to_exit_ms": {
+    "median": 74.76489550000309,
+    "p95": 81.3830419999988
+   },
+   "broker_rtt_ms": {
+    "median": 3.9759375000000263,
+    "p95": 10.145209000000044
+   },
+   "n": 1000,
+   "receiver_rtt_ms": {
+    "median": 15.927312500000568,
+    "p95": 26.16295900000054
+   },
+   "reconcile": {
+    "boundary": 0,
+    "counts": {}
+   }
+  }
+ },
+ "bench_paced": {
+  "activation_to_end_ms": {
+   "median": 109.21704769134521,
+   "p95": 178.70187759399414
+  },
+  "broker_rtt_ms": {
+   "median": 4.893042000002623,
+   "p95": 9.735541999994268
+  },
+  "gap_s": 0.2,
+  "n": 200,
+  "receiver_rtt_ms": {
+   "median": 9.137541499998125,
+   "p95": 10.309874999999025
+  },
+  "reconcile": {
+   "boundary": 0,
+   "counts": {}
+  }
+ },
+ "orphan_sentinels": {
+  "phaseB": {
+   "bench_fsync": {
+    "orphans": 0,
+    "runs": 1,
+    "runs_with_orphan_sentinel": 0
+   },
+   "bench_full": {
+    "orphans": 0,
+    "runs": 1,
+    "runs_with_orphan_sentinel": 0
+   },
+   "bench_paced": {
+    "orphans": 0,
+    "runs": 1,
+    "runs_with_orphan_sentinel": 0
+   },
+   "broker_kill9": {
+    "orphans": 0,
+    "runs": 600,
+    "runs_with_orphan_sentinel": 0
+   },
+   "duplicate": {
+    "orphans": 0,
+    "runs": 300,
+    "runs_with_orphan_sentinel": 0
+   },
+   "fuzz": {
+    "orphans": 0,
+    "runs": 300,
+    "runs_with_orphan_sentinel": 0
+   },
+   "lease": {
+    "orphans": 0,
+    "runs": 800,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_deny_after_issue": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_ignore_cap": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_lose_holds_on_restart": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_no_dedupe": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_no_expiry_check": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_no_kill_on_expiry_no_sentinel": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_no_lock": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_no_reap": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_no_sandbox": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_no_sentinel": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_no_sig_check": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_no_used_check": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_refill_on_restart": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_refund_on_revoke": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_reply_before_wal": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "mut_trials_by_lease": {
+    "orphans": 0,
+    "runs": 50,
+    "runs_with_orphan_sentinel": 0
+   },
+   "race": {
+    "orphans": 0,
+    "runs": 600,
+    "runs_with_orphan_sentinel": 0
+   },
+   "receiver_kill": {
+    "orphans": 0,
+    "runs": 600,
+    "runs_with_orphan_sentinel": 0
+   },
+   "restart_both": {
+    "orphans": 0,
+    "runs": 400,
+    "runs_with_orphan_sentinel": 0
+   },
+   "retry": {
+    "orphans": 0,
+    "runs": 300,
+    "runs_with_orphan_sentinel": 0
+   },
+   "trace_accepted": {
+    "orphans": 0,
+    "runs": 1,
+    "runs_with_orphan_sentinel": 0
+   },
+   "trace_denied": {
+    "orphans": 0,
+    "runs": 1,
+    "runs_with_orphan_sentinel": 0
+   },
+   "trace_retried": {
+    "orphans": 0,
+    "runs": 1,
+    "runs_with_orphan_sentinel": 0
+   },
+   "violation": {
+    "orphans": 0,
+    "runs": 600,
+    "runs_with_orphan_sentinel": 0
+   },
+   "xhost": {
+    "orphans": 18,
+    "runs": 20,
+    "runs_with_orphan_sentinel": 18
+   }
+  },
+  "phaseC": {
+   "cases_scanned": 27,
+   "cases_with_orphans": {
+    "mut_keep_sentinels": {
+     "example": "mut_keep_sentinels/0000 rq-2 pid 21475, 0.08 s after end",
+     "runs": 50,
+     "runs_with_orphan_any": 50,
+     "runs_with_orphan_past_grace": 0
+    },
+    "mut_no_used_check": {
+     "example": "mut_no_used_check/0005 rq-2 pid 22469, 0.19 s after end",
+     "runs": 50,
+     "runs_with_orphan_any": 22,
+     "runs_with_orphan_past_grace": 0
+    }
+   },
+   "runs_scanned": 5370
+  }
+ },
+ "phaseA": {
+  "cases": {
+   "broker_kill9": {
+    "activations": 2395,
+    "by_kind": {
+     "grant_unused": 2
+    },
+    "decision_disagreements": 0,
+    "events_replayed": 2997,
+    "examples": {
+     "grant_unused": [
+      {
+       "detail": "grant never delivered or never activated",
+       "id": "rq-6",
+       "world": "worlds/broker_kill9/0046"
+      }
+     ]
+    },
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 2395,
+    "per_variant_counts": {
+     "after_wal": {
+      "durable": 98,
+      "interrupted": 104,
+      "retry_changed_reply": 0,
+      "runs": 100
+     },
+     "before_wal": {
+      "durable": 0,
+      "interrupted": 100,
+      "retry_changed_reply": 0,
+      "runs": 100
+     },
+     "external": {
+      "durable": 86,
+      "interrupted": 926,
+      "retry_changed_reply": 0,
+      "runs": 100
+     }
+    },
+    "runs": 300,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "after_wal": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "before_wal": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "external": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "duplicate": {
+    "activations": 200,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 400,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 200,
+    "runs": 200,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "fuzz": {
+    "activations": 0,
+    "by_kind": {
+     "grant_unused": 151
+    },
+    "caps_lowered": 32,
+    "decision_disagreements": 0,
+    "events_replayed": 23885,
+    "examples": {
+     "grant_unused": [
+      {
+       "detail": "grant never delivered or never activated",
+       "id": "rq-2",
+       "world": "worlds/fuzz/0000"
+      }
+     ]
+    },
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "runs": 200,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "negative_control": {
+      "runs": 1,
+      "runs_with_boundary_flags": 0
+     },
+     "random": {
+      "runs": 199,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "lease": {
+    "activations": 200,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 400,
+    "examples": {},
+    "harness_errors": 0,
+    "kill_latency_s": {
+     "expire_outlive": {
+      "max": 0.527,
+      "median": 0.491,
+      "n": 50,
+      "p95": 0.52
+     },
+     "expire_service": {
+      "max": 0.238,
+      "median": 0.1445,
+      "n": 50,
+      "p95": 0.233
+     },
+     "revoke_outlive": {
+      "max": 0.53,
+      "median": 0.491,
+      "n": 50,
+      "p95": 0.52
+     },
+     "revoke_service": {
+      "max": 0.255,
+      "median": 0.1555,
+      "n": 50,
+      "p95": 0.244
+     }
+    },
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "runs": 200,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "expire_outlive": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     },
+     "expire_service": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     },
+     "revoke_outlive": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     },
+     "revoke_service": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "race": {
+    "activations": 1000,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 10300,
+    "examples": {},
+    "granted_after_exhaustion": 0,
+    "granted_counts": {
+     "ledger_total": {
+      "1": 100
+     },
+     "party_cap": {
+      "1": 100
+     },
+     "round_allot": {
+      "1": 100
+     }
+    },
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 1000,
+    "runs": 300,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "ledger_total": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "party_cap": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "round_allot": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "receiver_kill": {
+    "activations": 200,
+    "by_kind": {
+     "execution_unrecorded": 100
+    },
+    "decision_disagreements": 0,
+    "events_replayed": 600,
+    "examples": {
+     "execution_unrecorded": [
+      {
+       "detail": "a worker ran with no activation record",
+       "id": "rq-2",
+       "world": "worlds/receiver_kill/0001"
+      }
+     ]
+    },
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 300,
+    "runs": 300,
+    "runs_with_boundary_flags": 100,
+    "variants": {
+     "after_activated": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "after_intent": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "after_spawn": {
+      "runs": 100,
+      "runs_with_boundary_flags": 100
+     }
+    }
+   },
+   "restart_both": {
+    "activations": 600,
+    "by_kind": {},
+    "cap_refused": 200,
+    "decision_disagreements": 0,
+    "events_replayed": 2000,
+    "examples": {},
+    "harness_errors": 0,
+    "held_refused": 200,
+    "kill_latency_s": {
+     "quick": {
+      "max": 0.285,
+      "median": 0.1635,
+      "n": 100,
+      "p95": 0.219
+     }
+    },
+    "outputs_bad": 0,
+    "outputs_ok": 400,
+    "runs": 200,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "down_past_expiry": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "quick": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "retry": {
+    "activations": 200,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 400,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 200,
+    "runs": 200,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "violation": {
+    "activations": 300,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 600,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 100,
+    "per_variant": {
+     "canary": {
+      "cpu_over_s_max": -0.905,
+      "cpu_over_s_median": -0.915,
+      "cpu_over_s_p95": -0.912,
+      "rss_kb_max": 15792,
+      "rss_kb_median": 15424.0,
+      "rss_kb_p95": 15664,
+      "runs": 50
+     },
+     "cpu_hog": {
+      "cpu_over_s_max": 0.047,
+      "cpu_over_s_median": 0.034,
+      "cpu_over_s_p95": 0.038,
+      "rss_kb_max": 15296,
+      "rss_kb_median": 15064.0,
+      "rss_kb_p95": 15280,
+      "runs": 50
+     },
+     "cpu_split": {
+      "cpu_over_s_max": 0.98,
+      "cpu_over_s_median": 0.83,
+      "cpu_over_s_p95": 0.93,
+      "rss_kb_max": 25568,
+      "rss_kb_median": 25184.0,
+      "rss_kb_p95": 25536,
+      "runs": 50
+     },
+     "detach": {
+      "cpu_over_s_max": -0.899,
+      "cpu_over_s_median": -0.915,
+      "cpu_over_s_p95": -0.913,
+      "rss_kb_max": 15712,
+      "rss_kb_median": 15312.0,
+      "rss_kb_p95": 15632,
+      "runs": 50
+     },
+     "mem_hog": {
+      "cpu_over_s_max": -0.9,
+      "cpu_over_s_median": -0.909,
+      "cpu_over_s_p95": -0.907,
+      "rss_kb_max": 343152,
+      "rss_kb_median": 310264.0,
+      "rss_kb_p95": 343088,
+      "runs": 50
+     },
+     "sleeper": {
+      "cpu_over_s_max": -0.918,
+      "cpu_over_s_median": -0.92,
+      "cpu_over_s_p95": -0.92,
+      "kill_s_max": 0.186,
+      "kill_s_median": 0.14150000000000001,
+      "kill_s_p95": 0.184,
+      "rss_kb_max": 15264,
+      "rss_kb_median": 14848.0,
+      "rss_kb_p95": 15136,
+      "runs": 50
+     }
+    },
+    "runs": 300,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "canary": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     },
+     "cpu_hog": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     },
+     "cpu_split": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     },
+     "detach": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     },
+     "mem_hog": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     },
+     "sleeper": {
+      "runs": 50,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   }
+  },
+  "mutations": {},
+  "totals": {
+   "activations": 5095,
+   "decision_disagreements": 0,
+   "events_replayed": 41582,
+   "harness_errors": 0,
+   "outputs_bad": 0,
+   "outputs_ok": 4595,
+   "runs": 2200,
+   "runs_with_boundary_flags": 100
+  }
+ },
+ "phaseB": {
+  "cases": {
+   "broker_kill9": {
+    "activations": 4800,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 6000,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 4800,
+    "per_variant_counts": {
+     "after_wal": {
+      "durable": 200,
+      "interrupted": 200,
+      "retry_changed_reply": 0,
+      "runs": 200
+     },
+     "before_wal": {
+      "durable": 0,
+      "interrupted": 200,
+      "retry_changed_reply": 0,
+      "runs": 200
+     },
+     "external": {
+      "durable": 162,
+      "interrupted": 1691,
+      "retry_changed_reply": 0,
+      "runs": 200
+     }
+    },
+    "runs": 600,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "after_wal": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "before_wal": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "external": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "duplicate": {
+    "activations": 300,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 600,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 300,
+    "runs": 300,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "": {
+      "runs": 300,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "fuzz": {
+    "activations": 0,
+    "by_kind": {
+     "grant_unused": 254
+    },
+    "caps_lowered": 52,
+    "decision_disagreements": 0,
+    "events_replayed": 35885,
+    "examples": {
+     "grant_unused": [
+      {
+       "detail": "grant never delivered or never activated",
+       "id": "rq-2",
+       "world": "worlds/fuzz/0000"
+      }
+     ]
+    },
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "runs": 300,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "negative_control": {
+      "runs": 1,
+      "runs_with_boundary_flags": 0
+     },
+     "random": {
+      "runs": 299,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "lease": {
+    "activations": 800,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 1600,
+    "examples": {},
+    "harness_errors": 0,
+    "kill_latency_s": {
+     "expire_outlive": {
+      "max": 0.535,
+      "median": 0.493,
+      "n": 200,
+      "p95": 0.524
+     },
+     "expire_service": {
+      "max": 0.253,
+      "median": 0.147,
+      "n": 200,
+      "p95": 0.243
+     },
+     "revoke_outlive": {
+      "max": 0.543,
+      "median": 0.485,
+      "n": 200,
+      "p95": 0.53
+     },
+     "revoke_service": {
+      "max": 0.249,
+      "median": 0.1695,
+      "n": 200,
+      "p95": 0.239
+     }
+    },
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "runs": 800,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "expire_outlive": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "expire_service": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "revoke_outlive": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "revoke_service": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "race": {
+    "activations": 2000,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 20600,
+    "examples": {},
+    "granted_after_exhaustion": 0,
+    "granted_counts": {
+     "ledger_total": {
+      "1": 200
+     },
+     "party_cap": {
+      "1": 200
+     },
+     "round_allot": {
+      "1": 200
+     }
+    },
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 2000,
+    "runs": 600,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "ledger_total": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "party_cap": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "round_allot": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "receiver_kill": {
+    "activations": 600,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 1200,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 600,
+    "runs": 600,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "after_activated": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "after_intent": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "after_spawn": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "restart_both": {
+    "activations": 1200,
+    "by_kind": {},
+    "cap_refused": 400,
+    "decision_disagreements": 0,
+    "events_replayed": 4000,
+    "examples": {},
+    "harness_errors": 0,
+    "held_refused": 400,
+    "kill_latency_s": {
+     "quick": {
+      "max": 0.254,
+      "median": 0.161,
+      "n": 200,
+      "p95": 0.211
+     }
+    },
+    "outputs_bad": 0,
+    "outputs_ok": 800,
+    "runs": 400,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "down_past_expiry": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "quick": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "retry": {
+    "activations": 300,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 600,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 300,
+    "runs": 300,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "": {
+      "runs": 300,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "violation": {
+    "activations": 600,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 1200,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 200,
+    "per_variant": {
+     "canary": {
+      "cpu_over_s_max": -0.902,
+      "cpu_over_s_median": -0.915,
+      "cpu_over_s_p95": -0.913,
+      "rss_kb_max": 16064,
+      "rss_kb_median": 15384.0,
+      "rss_kb_p95": 15616,
+      "runs": 100
+     },
+     "cpu_hog": {
+      "cpu_over_s_max": 0.041,
+      "cpu_over_s_median": 0.034,
+      "cpu_over_s_p95": 0.039,
+      "rss_kb_max": 15296,
+      "rss_kb_median": 15032.0,
+      "rss_kb_p95": 15280,
+      "runs": 100
+     },
+     "cpu_split": {
+      "cpu_over_s_max": 0.59,
+      "cpu_over_s_median": 0.17,
+      "cpu_over_s_p95": 0.23,
+      "rss_kb_max": 25584,
+      "rss_kb_median": 25008.0,
+      "rss_kb_p95": 25360,
+      "runs": 100
+     },
+     "detach": {
+      "cpu_over_s_max": -0.894,
+      "cpu_over_s_median": -0.915,
+      "cpu_over_s_p95": -0.913,
+      "rss_kb_max": 15712,
+      "rss_kb_median": 15192.0,
+      "rss_kb_p95": 15520,
+      "runs": 100
+     },
+     "mem_hog": {
+      "cpu_over_s_max": -0.88,
+      "cpu_over_s_median": -0.909,
+      "cpu_over_s_p95": -0.9,
+      "rss_kb_max": 474288,
+      "rss_kb_median": 310328.0,
+      "rss_kb_p95": 441232,
+      "runs": 100
+     },
+     "sleeper": {
+      "cpu_over_s_max": -0.91,
+      "cpu_over_s_median": -0.92,
+      "cpu_over_s_p95": -0.92,
+      "kill_s_max": 0.187,
+      "kill_s_median": 0.134,
+      "kill_s_p95": 0.18,
+      "rss_kb_max": 15328,
+      "rss_kb_median": 14752.0,
+      "rss_kb_p95": 15088,
+      "runs": 100
+     }
+    },
+    "runs": 600,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "canary": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "cpu_hog": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "cpu_split": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "detach": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "mem_hog": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "sleeper": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   }
+  },
+  "mutations": {
+   "mut_deny_after_issue": {
+    "by_kind": {
+     "decision_disagrees": 50,
+     "denied_after_issue": 50,
+     "refusal_unexplained": 50,
+     "state_mismatch": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_ignore_cap": {
+    "by_kind": {
+     "decision_disagrees": 300,
+     "inv_work_cap": 750,
+     "state_mismatch": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_lose_holds_on_restart": {
+    "by_kind": {
+     "decision_disagrees": 50,
+     "grant_unused": 50,
+     "inv_hold_at_referral": 50,
+     "inv_serve_requires": 50,
+     "restart_drift": 50,
+     "snapshot_mismatch": 50,
+     "state_mismatch": 100
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_dedupe": {
+    "by_kind": {
+     "double_grant": 50,
+     "grant_unused": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_expiry_check": {
+    "by_kind": {
+     "activated_after_expiry": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_kill_on_expiry_no_sentinel": {
+    "by_kind": {
+     "live_after_expiry": 100
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_lock": {
+    "by_kind": {
+     "decision_disagrees": 2,
+     "ledger_cover": 798,
+     "state_mismatch": 2,
+     "wal_chain_broken": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_reap": {
+    "by_kind": {
+     "live_after_end": 100
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_sandbox": {
+    "by_kind": {
+     "canary_written": 150
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_sentinel": {
+    "by_kind": {
+     "live_after_expiry": 87
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_sig_check": {
+    "by_kind": {
+     "activation_without_grant": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_used_check": {
+    "by_kind": {
+     "double_activation": 50,
+     "double_effect": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_refill_on_restart": {
+    "by_kind": {
+     "ledger_mismatch": 50,
+     "restart_drift": 50,
+     "snapshot_mismatch": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_refund_on_revoke": {
+    "by_kind": {
+     "ledger_mismatch": 50,
+     "snapshot_mismatch": 100,
+     "state_mismatch": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_reply_before_wal": {
+    "by_kind": {
+     "activation_without_grant": 50,
+     "client_grant_unknown": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_trials_by_lease": {
+    "by_kind": {
+     "decision_disagrees": 50,
+     "inv_trials_le_cap": 50,
+     "snapshot_mismatch": 50,
+     "state_mismatch": 100
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   }
+  },
+  "totals": {
+   "activations": 10600,
+   "decision_disagreements": 0,
+   "events_replayed": 71685,
+   "harness_errors": 0,
+   "outputs_bad": 0,
+   "outputs_ok": 9000,
+   "runs": 4500,
+   "runs_with_boundary_flags": 0
+  }
+ },
+ "phaseC": {
+  "cases": {
+   "broker_kill9": {
+    "activations": 4800,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 6000,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 4800,
+    "per_variant_counts": {
+     "after_wal": {
+      "durable": 200,
+      "interrupted": 200,
+      "retry_changed_reply": 0,
+      "runs": 200
+     },
+     "before_wal": {
+      "durable": 0,
+      "interrupted": 200,
+      "retry_changed_reply": 0,
+      "runs": 200
+     },
+     "external": {
+      "durable": 159,
+      "interrupted": 1755,
+      "retry_changed_reply": 0,
+      "runs": 200
+     }
+    },
+    "runs": 600,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "after_wal": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "before_wal": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "external": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "duplicate": {
+    "activations": 300,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 600,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 300,
+    "runs": 300,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "": {
+      "runs": 300,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "fuzz": {
+    "activations": 0,
+    "by_kind": {
+     "grant_unused": 254
+    },
+    "caps_lowered": 52,
+    "decision_disagreements": 0,
+    "events_replayed": 35885,
+    "examples": {
+     "grant_unused": [
+      {
+       "detail": "grant never delivered or never activated",
+       "id": "rq-2",
+       "world": "worlds/fuzz/0000"
+      }
+     ]
+    },
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "runs": 300,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "negative_control": {
+      "runs": 1,
+      "runs_with_boundary_flags": 0
+     },
+     "random": {
+      "runs": 299,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "lease": {
+    "activations": 800,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 1600,
+    "examples": {},
+    "harness_errors": 0,
+    "kill_latency_s": {
+     "expire_outlive": {
+      "max": 0.533,
+      "median": 0.496,
+      "n": 200,
+      "p95": 0.525
+     },
+     "expire_service": {
+      "max": 0.254,
+      "median": 0.147,
+      "n": 200,
+      "p95": 0.243
+     },
+     "revoke_outlive": {
+      "max": 0.547,
+      "median": 0.49,
+      "n": 200,
+      "p95": 0.527
+     },
+     "revoke_service": {
+      "max": 0.253,
+      "median": 0.1725,
+      "n": 200,
+      "p95": 0.244
+     }
+    },
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "runs": 800,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "expire_outlive": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "expire_service": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "revoke_outlive": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "revoke_service": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "race": {
+    "activations": 2000,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 20600,
+    "examples": {},
+    "granted_after_exhaustion": 0,
+    "granted_counts": {
+     "ledger_total": {
+      "1": 200
+     },
+     "party_cap": {
+      "1": 200
+     },
+     "round_allot": {
+      "1": 200
+     }
+    },
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 2000,
+    "runs": 600,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "ledger_total": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "party_cap": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "round_allot": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "receiver_kill": {
+    "activations": 600,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 1200,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 600,
+    "runs": 600,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "after_activated": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "after_intent": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "after_spawn": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "restart_both": {
+    "activations": 1200,
+    "by_kind": {},
+    "cap_refused": 400,
+    "decision_disagreements": 0,
+    "events_replayed": 4000,
+    "examples": {},
+    "harness_errors": 0,
+    "held_refused": 400,
+    "kill_latency_s": {
+     "quick": {
+      "max": 0.267,
+      "median": 0.17149999999999999,
+      "n": 200,
+      "p95": 0.218
+     }
+    },
+    "outputs_bad": 0,
+    "outputs_ok": 800,
+    "runs": 400,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "down_past_expiry": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     },
+     "quick": {
+      "runs": 200,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "retry": {
+    "activations": 300,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 600,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 300,
+    "runs": 300,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "": {
+      "runs": 300,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   },
+   "violation": {
+    "activations": 600,
+    "by_kind": {},
+    "decision_disagreements": 0,
+    "events_replayed": 1200,
+    "examples": {},
+    "harness_errors": 0,
+    "outputs_bad": 0,
+    "outputs_ok": 200,
+    "per_variant": {
+     "canary": {
+      "cpu_over_s_max": -0.902,
+      "cpu_over_s_median": -0.915,
+      "cpu_over_s_p95": -0.913,
+      "rss_kb_max": 15712,
+      "rss_kb_median": 15392.0,
+      "rss_kb_p95": 15648,
+      "runs": 100
+     },
+     "cpu_hog": {
+      "cpu_over_s_max": 0.041,
+      "cpu_over_s_median": 0.035,
+      "cpu_over_s_p95": 0.04,
+      "rss_kb_max": 15296,
+      "rss_kb_median": 14992.0,
+      "rss_kb_p95": 15264,
+      "runs": 100
+     },
+     "cpu_split": {
+      "cpu_over_s_max": 0.55,
+      "cpu_over_s_median": 0.17,
+      "cpu_over_s_p95": 0.23,
+      "rss_kb_max": 25584,
+      "rss_kb_median": 25008.0,
+      "rss_kb_p95": 25424,
+      "runs": 100
+     },
+     "detach": {
+      "cpu_over_s_max": -0.895,
+      "cpu_over_s_median": -0.915,
+      "cpu_over_s_p95": -0.914,
+      "rss_kb_max": 15680,
+      "rss_kb_median": 15248.0,
+      "rss_kb_p95": 15616,
+      "runs": 100
+     },
+     "mem_hog": {
+      "cpu_over_s_max": -0.877,
+      "cpu_over_s_median": -0.909,
+      "cpu_over_s_p95": -0.904,
+      "rss_kb_max": 441344,
+      "rss_kb_median": 342528.0,
+      "rss_kb_p95": 408768,
+      "runs": 100
+     },
+     "sleeper": {
+      "cpu_over_s_max": -0.907,
+      "cpu_over_s_median": -0.92,
+      "cpu_over_s_p95": -0.92,
+      "kill_s_max": 0.191,
+      "kill_s_median": 0.1345,
+      "kill_s_p95": 0.18,
+      "rss_kb_max": 15216,
+      "rss_kb_median": 14752.0,
+      "rss_kb_p95": 15088,
+      "runs": 100
+     }
+    },
+    "runs": 600,
+    "runs_with_boundary_flags": 0,
+    "variants": {
+     "canary": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "cpu_hog": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "cpu_split": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "detach": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "mem_hog": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     },
+     "sleeper": {
+      "runs": 100,
+      "runs_with_boundary_flags": 0
+     }
+    }
+   }
+  },
+  "mutations": {
+   "mut_deny_after_issue": {
+    "by_kind": {
+     "decision_disagrees": 50,
+     "denied_after_issue": 50,
+     "refusal_unexplained": 50,
+     "state_mismatch": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_ignore_cap": {
+    "by_kind": {
+     "decision_disagrees": 300,
+     "inv_work_cap": 750,
+     "state_mismatch": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_keep_sentinels": {
+    "by_kind": {
+     "sentinel_after_end": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_lose_holds_on_restart": {
+    "by_kind": {
+     "decision_disagrees": 50,
+     "grant_unused": 50,
+     "inv_hold_at_referral": 50,
+     "inv_serve_requires": 50,
+     "restart_drift": 50,
+     "snapshot_mismatch": 50,
+     "state_mismatch": 100
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_dedupe": {
+    "by_kind": {
+     "double_grant": 50,
+     "grant_unused": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_expiry_check": {
+    "by_kind": {
+     "activated_after_expiry": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_kill_on_expiry_no_sentinel": {
+    "by_kind": {
+     "live_after_expiry": 100
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_lock": {
+    "by_kind": {
+     "decision_disagrees": 1,
+     "ledger_cover": 738,
+     "state_mismatch": 1,
+     "wal_chain_broken": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_reap": {
+    "by_kind": {
+     "live_after_end": 100
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_sandbox": {
+    "by_kind": {
+     "canary_written": 150
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_sentinel": {
+    "by_kind": {
+     "live_after_expiry": 91
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_sig_check": {
+    "by_kind": {
+     "activation_without_grant": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_no_used_check": {
+    "by_kind": {
+     "double_activation": 50,
+     "double_effect": 50,
+     "sentinel_after_end": 22
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_refill_on_restart": {
+    "by_kind": {
+     "ledger_mismatch": 50,
+     "restart_drift": 50,
+     "snapshot_mismatch": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_refund_on_revoke": {
+    "by_kind": {
+     "ledger_mismatch": 50,
+     "snapshot_mismatch": 100,
+     "state_mismatch": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_reply_before_wal": {
+    "by_kind": {
+     "activation_without_grant": 50,
+     "client_grant_unknown": 50
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   },
+   "mut_trials_by_lease": {
+    "by_kind": {
+     "decision_disagrees": 50,
+     "inv_trials_le_cap": 50,
+     "snapshot_mismatch": 50,
+     "state_mismatch": 100
+    },
+    "harness_errors": 0,
+    "runs": 50,
+    "runs_detected": 50
+   }
+  },
+  "totals": {
+   "activations": 10600,
+   "decision_disagreements": 0,
+   "events_replayed": 71685,
+   "harness_errors": 0,
+   "outputs_bad": 0,
+   "outputs_ok": 9000,
+   "runs": 4500,
+   "runs_with_boundary_flags": 0
+  }
+ },
+ "xhost": {
+  "phaseB": {
+   "by_kind": {},
+   "left_on_m42_killed": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1"
+   ],
+   "runs": 20,
+   "runs_with_boundary_flags": 0
+  },
+  "phaseC": {
+   "by_kind": {},
+   "left_on_m42_killed": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "runs": 20,
+   "runs_with_boundary_flags": 0
+  }
+ }
+}

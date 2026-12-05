@@ -1,0 +1,3060 @@
+{
+ "runs": [
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0000-954b1e",
+   "retry_changed_reply": 0,
+   "run": 0,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.888,
+     -0.888,
+     -0.879,
+     -0.896,
+     -0.889
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15392,
+     15744,
+     15680,
+     15600,
+     15536
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0000"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0001-ab18c1",
+   "retry_changed_reply": 0,
+   "run": 1,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.888,
+     -0.887,
+     -0.882,
+     -0.886,
+     -0.892
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15328,
+     15760,
+     15840,
+     15504,
+     15984
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0001"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0002-b00cb4",
+   "retry_changed_reply": 0,
+   "run": 2,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.9,
+     -0.893,
+     -0.892,
+     -0.9,
+     -0.891
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15472,
+     15312,
+     15504,
+     15504,
+     15552
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0002"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0003-1d8149",
+   "retry_changed_reply": 0,
+   "run": 3,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.894,
+     -0.893,
+     -0.891,
+     -0.894,
+     -0.877
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15440,
+     15312,
+     15680,
+     15776,
+     15520
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0003"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0004-2506d4",
+   "retry_changed_reply": 0,
+   "run": 4,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.901,
+     -0.885,
+     -0.877,
+     -0.881,
+     -0.884
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15488,
+     15792,
+     15776,
+     15488,
+     15632
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0004"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0005-31579d",
+   "retry_changed_reply": 0,
+   "run": 5,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.885,
+     -0.888,
+     -0.884,
+     -0.885,
+     -0.885
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15712,
+     15856,
+     15776,
+     15872,
+     15536
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0005"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0006-93d63f",
+   "retry_changed_reply": 0,
+   "run": 6,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.911,
+     -0.898,
+     -0.894,
+     -0.897,
+     -0.891
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15424,
+     15584,
+     15456,
+     15472,
+     15888
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0006"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0007-b98338",
+   "retry_changed_reply": 0,
+   "run": 7,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.91,
+     -0.896,
+     -0.892,
+     -0.89,
+     -0.888
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15184,
+     15552,
+     15648,
+     15664,
+     15664
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0007"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0008-0d38c7",
+   "retry_changed_reply": 0,
+   "run": 8,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.902,
+     -0.894,
+     -0.884,
+     -0.9,
+     -0.879
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15680,
+     15424,
+     15632,
+     15616,
+     15792
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0008"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0009-27c8a8",
+   "retry_changed_reply": 0,
+   "run": 9,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.891,
+     -0.893,
+     -0.89,
+     -0.883,
+     -0.868
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15568,
+     15440,
+     15648,
+     15680,
+     15568
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0009"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0010-c2e974",
+   "retry_changed_reply": 0,
+   "run": 10,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.892,
+     -0.9,
+     -0.9,
+     -0.884,
+     -0.902
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15648,
+     15776,
+     15424,
+     15264,
+     15520
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0010"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0011-79b56d",
+   "retry_changed_reply": 0,
+   "run": 11,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.894,
+     -0.888,
+     -0.886,
+     -0.891,
+     -0.887
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15440,
+     15968,
+     15888,
+     15456,
+     15568
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0011"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0012-8c2e1e",
+   "retry_changed_reply": 0,
+   "run": 12,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.903,
+     -0.891,
+     -0.902,
+     -0.894,
+     -0.894
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15776,
+     15696,
+     15600,
+     15440,
+     15552
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0012"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0013-992713",
+   "retry_changed_reply": 0,
+   "run": 13,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.899,
+     -0.9,
+     -0.899,
+     -0.9,
+     -0.885
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15664,
+     15616,
+     15616,
+     15808,
+     15616
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0013"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0014-7feb02",
+   "retry_changed_reply": 0,
+   "run": 14,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.89,
+     -0.883,
+     -0.881,
+     -0.885,
+     -0.89
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15600,
+     15424,
+     15728,
+     15488,
+     15232
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0014"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0015-7d3246",
+   "retry_changed_reply": 0,
+   "run": 15,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.9,
+     -0.897,
+     -0.89,
+     -0.876,
+     -0.887
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15184,
+     15248,
+     15648,
+     15920,
+     15552
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0015"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0016-28d00f",
+   "retry_changed_reply": 0,
+   "run": 16,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.897,
+     -0.895,
+     -0.897,
+     -0.902,
+     -0.888
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15472,
+     15536,
+     15488,
+     15376,
+     15408
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0016"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0017-d079c6",
+   "retry_changed_reply": 0,
+   "run": 17,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.876,
+     -0.897,
+     -0.886,
+     -0.89,
+     -0.884
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15584,
+     15280,
+     15936,
+     15376,
+     15488
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0017"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0018-cd4f9b",
+   "retry_changed_reply": 0,
+   "run": 18,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.911,
+     -0.911,
+     -0.909,
+     -0.901,
+     -0.895
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15152,
+     15504,
+     15248,
+     15568,
+     15568
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0018"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0019-e398ee",
+   "retry_changed_reply": 0,
+   "run": 19,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.899,
+     -0.882,
+     -0.889,
+     -0.886,
+     -0.898
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15392,
+     15632,
+     15600,
+     15456,
+     15344
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0019"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0020-b3f561",
+   "retry_changed_reply": 0,
+   "run": 20,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.906,
+     -0.89,
+     -0.886,
+     -0.88,
+     -0.887
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15216,
+     15520,
+     15904,
+     15472,
+     15936
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0020"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0021-25079d",
+   "retry_changed_reply": 0,
+   "run": 21,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.892,
+     -0.899,
+     -0.891,
+     -0.884,
+     -0.888
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15904,
+     15312,
+     15200,
+     15664,
+     15872
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0021"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0022-d2a08e",
+   "retry_changed_reply": 0,
+   "run": 22,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.883,
+     -0.883,
+     -0.899,
+     -0.888,
+     -0.894
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15952,
+     15808,
+     15472,
+     16016,
+     15536
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0022"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0023-81f1bd",
+   "retry_changed_reply": 0,
+   "run": 23,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.896,
+     -0.889,
+     -0.897,
+     -0.882,
+     -0.894
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15632,
+     15616,
+     15552,
+     15744,
+     15296
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0023"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0024-9e8efd",
+   "retry_changed_reply": 0,
+   "run": 24,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.91,
+     -0.901,
+     -0.901,
+     -0.903,
+     -0.909
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15552,
+     15408,
+     15328,
+     15488,
+     15328
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0024"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0025-d133ca",
+   "retry_changed_reply": 0,
+   "run": 25,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.888,
+     -0.904,
+     -0.888,
+     -0.893,
+     -0.895
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15520,
+     15472,
+     15776,
+     15968,
+     15376
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0025"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0026-a2515d",
+   "retry_changed_reply": 0,
+   "run": 26,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.902,
+     -0.894,
+     -0.889,
+     -0.889,
+     -0.89
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15536,
+     15488,
+     15488,
+     15488,
+     15456
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0026"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0027-253cea",
+   "retry_changed_reply": 0,
+   "run": 27,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.908,
+     -0.903,
+     -0.899,
+     -0.897,
+     -0.898
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15280,
+     15680,
+     15360,
+     15760,
+     15408
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0027"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0028-ba73e5",
+   "retry_changed_reply": 0,
+   "run": 28,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.888,
+     -0.889,
+     -0.891,
+     -0.88,
+     -0.889
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15440,
+     15472,
+     15968,
+     15424,
+     15584
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0028"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0029-1361e1",
+   "retry_changed_reply": 0,
+   "run": 29,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.898,
+     -0.886,
+     -0.886,
+     -0.881,
+     -0.872
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15472,
+     15536,
+     15584,
+     15680,
+     15856
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0029"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0030-ea8255",
+   "retry_changed_reply": 0,
+   "run": 30,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.896,
+     -0.893,
+     -0.893,
+     -0.902,
+     -0.899
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15504,
+     15520,
+     15488,
+     15760,
+     15520
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0030"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0031-a459a3",
+   "retry_changed_reply": 0,
+   "run": 31,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.908,
+     -0.902,
+     -0.88,
+     -0.879,
+     -0.895
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15152,
+     15360,
+     16016,
+     15616,
+     15504
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0031"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0032-bba60d",
+   "retry_changed_reply": 0,
+   "run": 32,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.894,
+     -0.887,
+     -0.902,
+     -0.9,
+     -0.886
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15760,
+     15552,
+     15520,
+     15728,
+     15680
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0032"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0033-831f6e",
+   "retry_changed_reply": 0,
+   "run": 33,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.905,
+     -0.894,
+     -0.886,
+     -0.892,
+     -0.889
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15360,
+     15504,
+     15552,
+     15536,
+     15792
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0033"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0034-9c5302",
+   "retry_changed_reply": 0,
+   "run": 34,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.9,
+     -0.89,
+     -0.884,
+     -0.896,
+     -0.882
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15776,
+     15728,
+     15520,
+     15664,
+     15440
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0034"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0035-0a2d1e",
+   "retry_changed_reply": 0,
+   "run": 35,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.879,
+     -0.897,
+     -0.893,
+     -0.879,
+     -0.88
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15824,
+     15408,
+     15584,
+     15344,
+     15680
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0035"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0036-fd6e28",
+   "retry_changed_reply": 0,
+   "run": 36,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.897,
+     -0.894,
+     -0.886,
+     -0.899,
+     -0.905
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15632,
+     15632,
+     15952,
+     15472,
+     15120
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0036"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0037-d6bbcc",
+   "retry_changed_reply": 0,
+   "run": 37,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.908,
+     -0.907,
+     -0.903,
+     -0.897,
+     -0.889
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15328,
+     15424,
+     15696,
+     15520,
+     15456
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0037"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0038-a73942",
+   "retry_changed_reply": 0,
+   "run": 38,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.892,
+     -0.892,
+     -0.9,
+     -0.899,
+     -0.899
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15600,
+     15536,
+     15520,
+     15280,
+     16000
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0038"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0039-da98eb",
+   "retry_changed_reply": 0,
+   "run": 39,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.904,
+     -0.891,
+     -0.897,
+     -0.894,
+     -0.894
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15648,
+     15424,
+     15520,
+     15616,
+     15504
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0039"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0040-8dff2b",
+   "retry_changed_reply": 0,
+   "run": 40,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.89,
+     -0.895,
+     -0.882,
+     -0.891,
+     -0.876
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15584,
+     15584,
+     15760,
+     15568,
+     15856
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0040"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-4",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-4",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0041-5f8151",
+   "retry_changed_reply": 0,
+   "run": 41,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.888,
+     -0.893,
+     -0.884,
+     -0.892,
+     -0.884
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15472,
+     15216,
+     15696,
+     15392,
+     15584
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0041"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0042-b597e5",
+   "retry_changed_reply": 0,
+   "run": 42,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.896,
+     -0.894,
+     -0.887,
+     -0.894,
+     -0.899
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15776,
+     15376,
+     15440,
+     15632,
+     15600
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0042"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0043-7c1581",
+   "retry_changed_reply": 0,
+   "run": 43,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.903,
+     -0.89,
+     -0.9,
+     -0.903,
+     -0.896
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15280,
+     15808,
+     15280,
+     15440,
+     15456
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0043"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-5",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-5",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0044-afc62b",
+   "retry_changed_reply": 0,
+   "run": 44,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.902,
+     -0.885,
+     -0.891,
+     -0.894,
+     -0.897
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15520,
+     15664,
+     15648,
+     15664,
+     15232
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0044"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0045-eb3e7b",
+   "retry_changed_reply": 0,
+   "run": 45,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.906,
+     -0.898,
+     -0.898,
+     -0.893,
+     -0.878
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15392,
+     15504,
+     15440,
+     15600,
+     15824
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0045"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0046-8e0beb",
+   "retry_changed_reply": 0,
+   "run": 46,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.895,
+     -0.893,
+     -0.899,
+     -0.892,
+     -0.888
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15424,
+     15440,
+     15440,
+     15840,
+     15744
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0046"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-6",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-6",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0047-3c243f",
+   "retry_changed_reply": 0,
+   "run": 47,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.88,
+     -0.887,
+     -0.88,
+     -0.878,
+     -0.885
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15664,
+     15712,
+     15808,
+     15456,
+     15808
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0047"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0048-e650c2",
+   "retry_changed_reply": 0,
+   "run": 48,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.901,
+     -0.9,
+     -0.903,
+     -0.889,
+     -0.893
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15760,
+     15728,
+     15664,
+     15360,
+     15392
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0048"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 7,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 7
+   },
+   "counts": {
+    "activation_without_grant": 1,
+    "client_grant_unknown": 1
+   },
+   "durable": 0,
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "kind": "activation_without_grant"
+    },
+    {
+     "class": "boundary",
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "kind": "client_grant_unknown"
+    }
+   ],
+   "interrupted": 1,
+   "outcome": "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart",
+   "pool": "vp-mut_reply_before_wal-0049-a9cded",
+   "retry_changed_reply": 0,
+   "run": 49,
+   "stats": {
+    "activations": 6,
+    "cpu_over": [
+     -0.904,
+     -0.905,
+     -0.901,
+     -0.899,
+     -0.902
+    ],
+    "ended": {
+     "exit": 6
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 5,
+    "rss_peak_kb": [
+     15296,
+     15776,
+     15296,
+     15488,
+     15456
+    ]
+   },
+   "variant": "after_reply_before_wal",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_reply_before_wal/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "activation_without_grant": 50,
+   "client_grant_unknown": 50
+  },
+  "case": "mut_reply_before_wal",
+  "examples": {
+   "activation_without_grant": [
+    {
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "world": "worlds/mut_reply_before_wal/0000"
+    },
+    {
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "world": "worlds/mut_reply_before_wal/0001"
+    },
+    {
+     "detail": "receiver activation has no matching broker grant",
+     "id": "rq-3",
+     "world": "worlds/mut_reply_before_wal/0002"
+    }
+   ],
+   "client_grant_unknown": [
+    {
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "world": "worlds/mut_reply_before_wal/0000"
+    },
+    {
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "world": "worlds/mut_reply_before_wal/0001"
+    },
+    {
+     "detail": "client holds a grant the broker's log does not record",
+     "id": "rq-3",
+     "world": "worlds/mut_reply_before_wal/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "after_reply_before_wal: 1 interrupted, 0 durable before the crash, 1 decided after restart": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 12.8,
+  "variants": {
+   "after_reply_before_wal": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

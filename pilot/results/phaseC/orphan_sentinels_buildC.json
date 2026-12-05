@@ -1,0 +1,18 @@
+{
+ "cases_scanned": 27,
+ "runs_scanned": 5370,
+ "cases_with_orphans": {
+  "mut_keep_sentinels": {
+   "runs": 50,
+   "runs_with_orphan_any": 50,
+   "runs_with_orphan_past_grace": 0,
+   "example": "mut_keep_sentinels/0000 rq-2 pid 21475, 0.08 s after end"
+  },
+  "mut_no_used_check": {
+   "runs": 50,
+   "runs_with_orphan_any": 22,
+   "runs_with_orphan_past_grace": 0,
+   "example": "mut_no_used_check/0005 rq-2 pid 22469, 0.19 s after end"
+  }
+ }
+}

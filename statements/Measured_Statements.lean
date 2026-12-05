@@ -1,11 +1,11 @@
 /-
-veil: the ledger on what the bottleneck observes, and what records certify (Section 5, Corollary 5.1; Appendix D, Propositions D.1, D.3 and D.4). STATEMENTS, 4 December 2026.
+veil: the ledger on what the bottleneck observes, and what records certify (Section 5, Corollary 5.2; Appendix D, Propositions D.1, D.3 and D.4). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Measured.lean` repeats every definition and statement word for word.
 Definitions are the package's: `Veil.Process`, `Reach`, `harmWithin`, `failWithin`, `harmNext`, `remaining`
 (`Veil.Ledger`) and `Veil.hazard m c u e = c·Top_m(e) + Σ_p u p·e p` (`Veil.Round`). One round given what the controller
 has observed is a finite set of outcomes with weights; over time, the tree of a process on a finite alphabet of WORLD
 outcomes (newest first), of which the bottleneck sees the image under `obs`.
-Relation to `Veil.Effects`: `Veil.Effects.ledger_observed` states Corollary 5.1's FIRST form, in which what the
+Relation to `Veil.Effects`: `Veil.Effects.ledger_observed` states Corollary 5.2's FIRST form, in which what the
 bottleneck sees includes the harm and certificate flags; it stays true. `ledger_joint_cover` below is the SECOND form,
 in which neither flag need be seen. `mass` here is `Veil.Effects.pathWeight`, and `wealth` repeats
 `Veil.Records.wealth`; this module imports neither, so the definitions are repeated.
@@ -21,7 +21,7 @@ open Veil
 
 noncomputable section
 
-/-! ## Corollary 5.1, second form: cover of the joint event, given what the bottleneck observes -/
+/-! ## Corollary 5.2, second form: cover of the joint event, given what the bottleneck observes -/
 
 section Observed
 
@@ -44,7 +44,7 @@ def jointHarm {β : Type} [DecidableEq β] (P : Process α) (obs : α → β) (h
   ∑ f : Fin t → α, if (List.ofFn f).map obs = o then
     mass P (List.ofFn f) * (if G (List.ofFn f) then harmNext P harm (List.ofFn f) else 0) else 0
 
-/-- **Corollary 5.1, second form (the ledger on what the bottleneck observes).** The world is a process on a finite
+/-- **Corollary 5.2, second form (the ledger on what the bottleneck observes).** The world is a process on a finite
 alphabet; the bottleneck sees of each outcome only its image under `obs`, and neither the certificate event `G` nor,
 unless `obs` shows it, the harm. Let the allotment `a o` be a function of the observed history `o`. Suppose that for
 every observed history, the chance, given it, that the certificates hold and the next round brings a harm is at most
@@ -61,7 +61,7 @@ theorem ledger_joint_cover {β : Type} [DecidableEq β] (P : Process α) (obs : 
   sorry
 
 /-- **Cover given the observations does not give cover given the observations and the certificate flag (Section 5, after
-Corollary 5.1).** Two equally likely states of the world that the bottleneck cannot tell apart; the certificates hold in
+Corollary 5.2).** Two equally likely states of the world that the bottleneck cannot tell apart; the certificates hold in
 one of them, and a harm follows exactly there. The chance of the harm is `1/2`, its chance together with the
 certificates holding is `1/2`, and its chance given that they hold is `1`. -/
 theorem observed_cover_not_augmented :
@@ -117,7 +117,7 @@ section ObservedLedger
 
 variable {α ι : Type} [Fintype α] [Fintype ι] [DecidableEq ι]
 
-/-- **Proposition D.1 with Corollary 5.1's second form.** On the world's histories, with exposures `e o` and records
+/-- **Proposition D.1 with Corollary 5.2's second form.** On the world's histories, with exposures `e o` and records
 `u o` functions of the observed history `o`: if at every observed history the chance, given it, of a harm through the
 bottleneck while the certificates hold is at most the certified hazard `γ·ῑ·Top_m(e o) + Σ_p u o p·e o p`,
 `ῑ = s̄ + (1 − s̄)·ρ_k` (the conclusion of `foresight_cover_joint`), the allotment covers that hazard, and it is within

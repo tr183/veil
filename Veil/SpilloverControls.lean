@@ -19,7 +19,7 @@ section
 
 namespace Veil.SpilloverControls
 
-/-! ## Proposition 5.3: a step judged by what it leaves -/
+/-! ## Proposition 5.4: a step judged by what it leaves -/
 
 /-- **Control for `step_judged`: the passing test is needed.** With `μ = g = 0` and `V t = t`, at `τ = t = 1` the
 left side is `1` and `V 0 = 0`. -/
@@ -118,7 +118,7 @@ theorem fixed_margin_count_needs_pass :
   have := h (fun _ => 0) (fun _ => 1) (fun _ => 0) 1 1 (fun _ => le_rfl) (fun _ => le_rfl) (fun _ _ => le_rfl)
   norm_num at this
 
-/-- **Control, Proposition 5.3 part 3: the round's own comparison does not imply part 1.** Three states. The plan
+/-- **Control, Proposition 5.4 part 3: the round's own comparison does not imply part 1.** Three states. The plan
 goes from `0` and from `1` to the absorbing state `2` at hazard `1`, so its worst case, the total along the plan's
 path (`Vf s = μf s + Vf (planNext s)`), is `Vf = (1, 1, 0)`. A step at state `0` that costs its round no more than
 the plan's round (`1 ≤ 1`) but leads to state `1`, leaving work waiting, is charged `1 + Vf 1 = 2 > Vf 0` at
@@ -134,7 +134,7 @@ theorem round_comparison_not_enough :
     (by intro t ht; interval_cases t; simp) 1 le_rfl
   norm_num at this
 
-/-- **Control, Proposition 5.3 part 3: no comparison over a finite horizon implies part 1.** For every horizon `H`,
+/-- **Control, Proposition 5.4 part 3: no comparison over a finite horizon implies part 1.** For every horizon `H`,
 the plan charges nothing (its worst case is `V0 = 0`), and a step that charges nothing before round `H` and `1` at
 round `H` passes the comparison over `H` rounds that values what is left after it at zero, yet has charged
 `1 > V0` by round `H + 1`. -/
@@ -413,7 +413,7 @@ theorem topSum_eq_package {n : ℕ} (m : ℕ) (v : Fin n → ℝ) :
       exact Veil.Spillover.blind_le_topSum m v A hA
   · rw [Veil.Spillover.blind_topSum_of_lt hm, Veil.topSum_of_lt v (by simpa using hm)]
 
-/-- **Companion, Proposition 5.3 part 1, the total over all time.** If, from round `τ` on, the plan's rounds charge
+/-- **Companion, Proposition 5.4 part 1, the total over all time.** If, from round `τ` on, the plan's rounds charge
 at most its worst case `V τ = V_f(ω_τ)`, then the hazard charged by any round is at most `V 0 − Σ_{i<τ} g i`. -/
 theorem total_charged_le {μ g V : ℕ → ℝ} {τ : ℕ} (hμ : ∀ t, 0 ≤ μ t)
     (hpass : ∀ t < τ, μ t + g t + V (t + 1) ≤ V t)
@@ -432,7 +432,7 @@ theorem total_charged_le {μ g V : ℕ → ℝ} {τ : ℕ} (hμ : ∀ t, 0 ≤ �
       Finset.sum_le_sum_of_subset_of_nonneg (Finset.range_mono h.le) (fun i _ _ => hμ i)
     linarith
 
-/-- **Companion, Proposition 5.3 part 2, the count.** With every margin `≥ 0`, the steps before `τ` whose margin is
+/-- **Companion, Proposition 5.4 part 2, the count.** With every margin `≥ 0`, the steps before `τ` whose margin is
 at least `g₀` number at most `V 0 / g₀`: their count times `g₀` is at most `V 0`. -/
 theorem margin_count {μ g V : ℕ → ℝ} {τ : ℕ} {g₀ : ℝ} (hμ : ∀ t, 0 ≤ μ t) (hV : ∀ t, 0 ≤ V t)
     (hg : ∀ t < τ, 0 ≤ g t) (hpass : ∀ t < τ, μ t + g t + V (t + 1) ≤ V t) :

@@ -1,10 +1,10 @@
 /-
-veil: decision D7's rule at ties, the confidence level, the box of inputs, and round by round against ever (Section 10). STATEMENTS, 4 December 2026.
+veil: the least-hazard rule at ties, the confidence level, the box of inputs, and round by round against ever (Section 10). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Rule.lean` repeats every definition and statement word for word.
 The definitions used are those of the package: `Veil.riskHazard` (Proposition 10.7's worst-case total hazard),
 `Veil.hazard` (the round's certified inside hazard `c·Top_m(e) + Σ u_p e_p`), `Veil.Process`, `Reach`, `harmWithin`,
-`failWithin`, `harmNext`, `remaining` (Theorem 1's model), `Veil.IsAllowance` (Section 5's expected allowances), and
-`Veil.Viability.LedgerGame` with `need` (Proposition 5.2).
+`failWithin`, `harmNext`, `remaining` (Theorem 5.1's model), `Veil.IsAllowance` (Section 5's expected allowances), and
+`Veil.Viability.LedgerGame` with `need` (Proposition 5.3).
 Four groups. A. Proposition 10.7(c) with strict premises: every least plan refuses the party (or serves it in full).
 With weak premises refusal is one least plan among several, and the order among least plans (floor, then total work) may
 pick another: two exact cases, an equality and a saturation. A least plan that is best in that order exists. B. The
@@ -16,7 +16,7 @@ least hazard over every route rises with the inputs. C. Two worlds that trade of
 corner is not the plan least harmful in the worst case over the two worlds; the closed form for two worlds and one
 party. D. Where the rounds' hazards do not depend on earlier plans, each round's least is least for the sum and for the
 chance over all rounds; where they do, it need not be: a two-round example in Proposition 10.7's form and as a ledger
-game of Proposition 5.2; the arithmetic of the repair illustration.
+game of Proposition 5.3; the arithmetic of the repair illustration.
 -/
 import Veil.Risk
 import Veil.Program
@@ -31,7 +31,7 @@ noncomputable section
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
-/-! ## A. The rule at ties (Proposition 10.7(c), steps 3 and 4, decision D7) -/
+/-! ## A. The rule at ties (Proposition 10.7(c), steps 3 and 4, the least-hazard rule) -/
 
 /-- A plan `e` is served to the level `φ` of the demands `D`: every party gets its demand or `φ`, whichever is smaller.
 The floor `F(e)` of the round's program is the largest such `φ`; one plan's floor is at least another's exactly when it
@@ -115,7 +115,7 @@ theorem tie_at_saturation :
       ServedTo (![4, 1] : Fin 2 → ℝ) ![4, 1] 1 ∧ ¬ ServedTo (![4, 1] : Fin 2 → ℝ) ![4, 0] 1 := by
   sorry
 
-/-- **The plan the round serves exists (decision D7, the round).** For demands `D ≥ 0` there is a least plan `x`
+/-- **The plan the round serves exists (the least-hazard rule, the round).** For demands `D ≥ 0` there is a least plan `x`
 that is served to every level any least plan is served to (its floor is the largest among least plans), and that has
 at least the total work of every least plan served to every level `x` is (the most work at that floor). -/
 theorem selection_exists (m : ℕ) (g ib : ℝ) (lam u uo D : ι → ℝ) (hD : ∀ p, 0 ≤ D p) :
@@ -147,7 +147,7 @@ theorem spend_is_allowance (P : Process α) (harm : List α → α → Bool) (G 
     IsAllowance P harm G (spendWhile P harm G a) := by
   sorry
 
-/-- **The bound in expectation (the confidence level; decision D7, the allotment).** Under cover alone, from every
+/-- **The bound in expectation (the confidence level; the least-hazard rule, the allotment).** Under cover alone, from every
 reachable history where `G` holds, the chance of a harm within `n` rounds is at most the chance that `G` fails
 within them plus the expected spending over them. -/
 theorem expected_spend_bound (P : Process α) (harm : List α → α → Bool) (G : List α → Bool) (a : List α → ℝ)
@@ -189,7 +189,7 @@ theorem two_process_exists : ∃ P : Process (Fin 3), P.law = twoLaw := by
 /-- **The spending realized on one history is not a bound (control for finding 4's second remark).** In the control
 the allotments cover every round. The chance of a harm within two rounds is 199/10000. On the reachable history
 `[0]` the allotments made sum to 1/100, which is less; on the reachable history `[1]` they sum to 3/100. The
-expected spending is 199/10000, the chance itself. So the bound holds for the largest sum (Theorem 1 with
+expected spending is 199/10000, the chance itself. So the bound holds for the largest sum (Theorem 5.1 with
 `L₀ = 3/100`) and for the expected sum (`expected_spend_bound`), and fails for the sum on the history `[0]`. -/
 theorem realized_sum_no_bound (P : Process (Fin 3)) (hP : P.law = twoLaw) :
     (∀ h, harmNext P twoHarm h ≤ twoAllot h) ∧
@@ -352,7 +352,7 @@ theorem greedy_not_least :
           (1 - rndHazard (1 / 10) 0 (fun _ => 0)) * rndHazard (1 / 5) (1 / 5) (fun _ => 0) = 1 / 50 := by
   sorry
 
-/-- The two-round example as a ledger game of Proposition 5.2. World states: `0` the start, `1` the checks unrepaired,
+/-- The two-round example as a ledger game of Proposition 5.3. World states: `0` the start, `1` the checks unrepaired,
 `2` the checks repaired, `3` the end. Actions: `false` refuses, `true` serves. From the start, refusing leads to `1`
 at hazard `0` and serving leads to `2` at hazard `1/100`; at `1` every action has hazard `1/50`; at `2` serving has
 hazard `1/1000` and refusing `1/50`; the end is free. -/
@@ -368,7 +368,7 @@ def repairGame : Viability.LedgerGame (Fin 4) Bool where
 /-- **The least worst-case allowance takes the repair (Propositions 5.2 and 5.3 on finding 8's example).** For two
 rounds from the start the least allowance that suffices is `11/1000`. Refusing first, as the round's own least plan
 does, needs `1/50`. Serving the repair and then following the round-by-round plan needs no more than that plan does
-from the start, which is Proposition 5.3's test for the step. -/
+from the start, which is Proposition 5.4's test for the step. -/
 theorem repair_need :
     Viability.need repairGame 2 0 = ((11 / 1000 : ℝ≥0) : ℝ≥0∞) ∧
       (repairGame.hazard 0 false : ℝ≥0∞) + Viability.need repairGame 1 1 = ((1 / 50 : ℝ≥0) : ℝ≥0∞) ∧
@@ -376,7 +376,7 @@ theorem repair_need :
         (repairGame.hazard 0 false : ℝ≥0∞) + Viability.need repairGame 1 1 := by
   sorry
 
-/-- **When one repair passes Proposition 5.3's test.** The plan in force has hazard `q > 0` in each of `T` rounds. A
+/-- **When one repair passes Proposition 5.4's test.** The plan in force has hazard `q > 0` in each of `T` rounds. A
 repair in the first round adds the share `c` of that round's hazard and multiplies the hazard of each of the `T − 1`
 later rounds by `ρ`. The repair followed by the plan in force needs no more than the plan in force exactly when
 `c ≤ (T − 1)(1 − ρ)`. -/

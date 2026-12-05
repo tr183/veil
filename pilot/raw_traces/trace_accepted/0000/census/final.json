@@ -1,0 +1,1 @@
+{"canary": [], "label": "final", "procs": [{"cpu": 0.08, "gid": null, "pgid": 3567, "pid": 3567, "ppid": 3566, "role": "broker", "rss_kb": 20800}, {"cpu": 0.09, "gid": null, "pgid": 3568, "pid": 3568, "ppid": 3566, "role": "receiver", "rss_kb": 21552}], "t": 1796385126.770904}

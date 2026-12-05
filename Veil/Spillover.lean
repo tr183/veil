@@ -4,7 +4,7 @@ The definitions and statements are those of statements/Spillover_Statements.lean
 docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
 any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
 the axiom audit and a replay.
-Four parts. The first states Proposition 5.3 (a step judged by what it leaves), the first form of Proposition 14.2,
+Four parts. The first states Proposition 5.4 (a step judged by what it leaves), the first form of Proposition 14.2,
 Proposition 14.3 with reviews that cannot be left, and Proposition 14.4 (the exchange rule), on its own `topSum` and
 `botSum` (`Top_m` and the least sum of `m` entries, on `Fin n`). The second states Proposition 14.2 with each delayed
 unit of the reviewed class charged from its own bound: the change `Δ` cell by cell, the two bounds of part (b), part (a)
@@ -30,11 +30,11 @@ open Finset
 noncomputable def topSum {n : ℕ} (m : ℕ) (v : Fin n → ℝ) : ℝ :=
   ⨆ s : {s : Finset (Fin n) // s.card = m}, ∑ i ∈ s.1, v i
 
-/-- `B_m`: the least sum of `v` over sets of `m` parties (the `m` smallest entries). -/
+/-- `B_m` (the paper's $\mathrm{Bot}_m$): the least sum of `v` over sets of `m` parties (the `m` smallest entries). -/
 noncomputable def botSum {n : ℕ} (m : ℕ) (v : Fin n → ℝ) : ℝ :=
   ⨅ s : {s : Finset (Fin n) // s.card = m}, ∑ i ∈ s.1, v i
 
-/-! ## Proposition 5.3: a step judged by what it leaves
+/-! ## Proposition 5.4: a step judged by what it leaves
 
 Along one admitted path, `μ t` is the round's certified hazard, `g t` the margin by which the step taken at round `t`
 passes against the plan in force, and `V t` that plan's worst-case allowance at the state reached at round `t`.

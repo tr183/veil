@@ -1,0 +1,7981 @@
+{
+ "runs": [
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0000-cecef4",
+   "run": 0,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.875,
+     -0.891,
+     -0.896,
+     -0.89,
+     -0.889,
+     -0.894,
+     -0.879,
+     -0.892,
+     -0.891,
+     -0.893,
+     -0.888
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15648,
+     15728,
+     15504,
+     15632,
+     15488,
+     15584,
+     15440,
+     15856,
+     15584,
+     15440,
+     15472
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0000"
+  },
+  {
+   "boundary": 11,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 10,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 6,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 6 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0001-f045ac",
+   "run": 1,
+   "stats": {
+    "activations": 10,
+    "cpu_over": [
+     -0.875,
+     -0.89,
+     -0.897,
+     -0.895,
+     -0.898,
+     -0.896,
+     -0.887,
+     -0.884,
+     -0.896,
+     -0.889
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15616,
+     15584,
+     15632,
+     15632,
+     15504,
+     15504,
+     15648,
+     15792,
+     15664,
+     15648
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0001"
+  },
+  {
+   "boundary": 17,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 16,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 9,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 9 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0002-6c1e94",
+   "run": 2,
+   "stats": {
+    "activations": 13,
+    "cpu_over": [
+     -0.879,
+     -0.888,
+     -0.882,
+     -0.877,
+     -0.893,
+     -0.898,
+     -0.896,
+     -0.898,
+     -0.873,
+     -0.888,
+     -0.876,
+     -0.879,
+     -0.898
+    ],
+    "ended": {
+     "exit": 13
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 13,
+    "rss_peak_kb": [
+     15760,
+     15376,
+     15600,
+     15632,
+     15488,
+     15552,
+     15728,
+     15568,
+     15392,
+     15584,
+     15744,
+     15824,
+     15728
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0002"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 7,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0003-e3c02c",
+   "run": 3,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.88,
+     -0.889,
+     -0.875,
+     -0.898,
+     -0.89,
+     -0.892,
+     -0.888,
+     -0.89,
+     -0.886,
+     -0.868,
+     -0.891
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15712,
+     15680,
+     15616,
+     15520,
+     15520,
+     15584,
+     15552,
+     15616,
+     15712,
+     15552,
+     15936
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0003"
+  },
+  {
+   "boundary": 17,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 16,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 9,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 9 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0004-cf008b",
+   "run": 4,
+   "stats": {
+    "activations": 13,
+    "cpu_over": [
+     -0.879,
+     -0.887,
+     -0.894,
+     -0.896,
+     -0.897,
+     -0.892,
+     -0.899,
+     -0.88,
+     -0.881,
+     -0.89,
+     -0.894,
+     -0.896,
+     -0.879
+    ],
+    "ended": {
+     "exit": 13
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 13,
+    "rss_peak_kb": [
+     15632,
+     15456,
+     15392,
+     15632,
+     15744,
+     15728,
+     15424,
+     15680,
+     15808,
+     15792,
+     15392,
+     15920,
+     15504
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0004"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 7,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0005-5808df",
+   "run": 5,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.876,
+     -0.884,
+     -0.89,
+     -0.882,
+     -0.891,
+     -0.892,
+     -0.9,
+     -0.894,
+     -0.89,
+     -0.889,
+     -0.886
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15488,
+     15632,
+     15664,
+     15616,
+     15392,
+     15616,
+     15440,
+     15344,
+     15696,
+     15296,
+     15632
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0005"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0006-e14d6f",
+   "run": 6,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.877,
+     -0.895,
+     -0.899,
+     -0.905,
+     -0.905,
+     -0.9,
+     -0.894,
+     -0.884,
+     -0.897,
+     -0.896,
+     -0.891
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     16032,
+     15616,
+     15568,
+     15488,
+     15552,
+     15472,
+     15600,
+     15696,
+     15728,
+     16016,
+     15664
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0006"
+  },
+  {
+   "boundary": 25,
+   "conformance": {
+    "cap_lowered": 3,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 24,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 13,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 13 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0007-0eedc9",
+   "run": 7,
+   "stats": {
+    "activations": 17,
+    "cpu_over": [
+     -0.898,
+     -0.899,
+     -0.907,
+     -0.895,
+     -0.887,
+     -0.892,
+     -0.868,
+     -0.9,
+     -0.887,
+     -0.883,
+     -0.882,
+     -0.898,
+     -0.89,
+     -0.879,
+     -0.873,
+     -0.89,
+     -0.885
+    ],
+    "ended": {
+     "exit": 17
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 17,
+    "rss_peak_kb": [
+     15680,
+     15408,
+     15504,
+     15824,
+     15536,
+     15440,
+     15520,
+     15488,
+     15920,
+     15824,
+     15248,
+     15664,
+     15712,
+     15632,
+     15808,
+     15520,
+     15472
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0007"
+  },
+  {
+   "boundary": 17,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 16,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 9,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 9 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0008-ba8e3b",
+   "run": 8,
+   "stats": {
+    "activations": 13,
+    "cpu_over": [
+     -0.905,
+     -0.902,
+     -0.894,
+     -0.9,
+     -0.901,
+     -0.89,
+     -0.889,
+     -0.896,
+     -0.897,
+     -0.908,
+     -0.883,
+     -0.894,
+     -0.886
+    ],
+    "ended": {
+     "exit": 13
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 13,
+    "rss_peak_kb": [
+     15744,
+     15472,
+     15584,
+     15360,
+     15568,
+     15440,
+     15744,
+     15760,
+     15824,
+     15424,
+     15728,
+     15728,
+     15712
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0008"
+  },
+  {
+   "boundary": 23,
+   "conformance": {
+    "cap_lowered": 3,
+    "disagreements": 1,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "ledger_cover": 20,
+    "state_mismatch": 1,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=True reference=False",
+     "id": "rq-13",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 11,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 11 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0009-8718ab",
+   "run": 9,
+   "stats": {
+    "activations": 15,
+    "cpu_over": [
+     -0.897,
+     -0.895,
+     -0.902,
+     -0.892,
+     -0.885,
+     -0.896,
+     -0.904,
+     -0.89,
+     -0.895,
+     -0.899,
+     -0.896,
+     -0.896,
+     -0.897,
+     -0.87,
+     -0.887
+    ],
+    "ended": {
+     "exit": 15
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 15,
+    "rss_peak_kb": [
+     15760,
+     15504,
+     15664,
+     15696,
+     15584,
+     15504,
+     15296,
+     15664,
+     15408,
+     15376,
+     15808,
+     15632,
+     15648,
+     15632,
+     15680
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0009"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0010-a6d80b",
+   "run": 10,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.889,
+     -0.882,
+     -0.894,
+     -0.895,
+     -0.888,
+     -0.901,
+     -0.885,
+     -0.896,
+     -0.895,
+     -0.893,
+     -0.899
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15584,
+     15696,
+     15728,
+     15344,
+     15792,
+     15504,
+     15696,
+     15392,
+     15808,
+     15712,
+     15648
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0010"
+  },
+  {
+   "boundary": 19,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 18,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 10,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 10 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0011-b11061",
+   "run": 11,
+   "stats": {
+    "activations": 14,
+    "cpu_over": [
+     -0.887,
+     -0.884,
+     -0.885,
+     -0.888,
+     -0.893,
+     -0.893,
+     -0.899,
+     -0.888,
+     -0.901,
+     -0.894,
+     -0.9,
+     -0.888,
+     -0.896,
+     -0.896
+    ],
+    "ended": {
+     "exit": 14
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 14,
+    "rss_peak_kb": [
+     15808,
+     15728,
+     16032,
+     15840,
+     15408,
+     15616,
+     15504,
+     15584,
+     15520,
+     15712,
+     15648,
+     15936,
+     15616,
+     15552
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0011"
+  },
+  {
+   "boundary": 15,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 14,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 8,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 8 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0012-55ab67",
+   "run": 12,
+   "stats": {
+    "activations": 12,
+    "cpu_over": [
+     -0.87,
+     -0.899,
+     -0.899,
+     -0.877,
+     -0.889,
+     -0.897,
+     -0.897,
+     -0.882,
+     -0.895,
+     -0.892,
+     -0.893,
+     -0.891
+    ],
+    "ended": {
+     "exit": 12
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 12,
+    "rss_peak_kb": [
+     15776,
+     15408,
+     15472,
+     15632,
+     15584,
+     15552,
+     15760,
+     15824,
+     15600,
+     15552,
+     15840,
+     15600
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0012"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0013-7bee22",
+   "run": 13,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.874,
+     -0.899,
+     -0.9,
+     -0.897,
+     -0.886,
+     -0.892,
+     -0.895,
+     -0.901,
+     -0.902,
+     -0.871,
+     -0.895
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15632,
+     15312,
+     15696,
+     15440,
+     15520,
+     15536,
+     15648,
+     15872,
+     15456,
+     15696,
+     15552
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0013"
+  },
+  {
+   "boundary": 25,
+   "conformance": {
+    "cap_lowered": 3,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 24,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 13,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 13 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0014-97eb4c",
+   "run": 14,
+   "stats": {
+    "activations": 17,
+    "cpu_over": [
+     -0.884,
+     -0.894,
+     -0.905,
+     -0.896,
+     -0.89,
+     -0.899,
+     -0.891,
+     -0.896,
+     -0.887,
+     -0.888,
+     -0.898,
+     -0.887,
+     -0.89,
+     -0.892,
+     -0.901,
+     -0.898,
+     -0.893
+    ],
+    "ended": {
+     "exit": 17
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 17,
+    "rss_peak_kb": [
+     15328,
+     15648,
+     15584,
+     15616,
+     15696,
+     15440,
+     15888,
+     15424,
+     15600,
+     15680,
+     15680,
+     15888,
+     15616,
+     15776,
+     15648,
+     15648,
+     15760
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0014"
+  },
+  {
+   "boundary": 27,
+   "conformance": {
+    "cap_lowered": 2,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 26,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 14,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 14 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0015-97bb0c",
+   "run": 15,
+   "stats": {
+    "activations": 18,
+    "cpu_over": [
+     -0.88,
+     -0.887,
+     -0.896,
+     -0.899,
+     -0.889,
+     -0.888,
+     -0.888,
+     -0.9,
+     -0.895,
+     -0.9,
+     -0.882,
+     -0.893,
+     -0.888,
+     -0.89,
+     -0.894,
+     -0.897,
+     -0.889,
+     -0.889
+    ],
+    "ended": {
+     "exit": 18
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 18,
+    "rss_peak_kb": [
+     15072,
+     15552,
+     15408,
+     15424,
+     15712,
+     15888,
+     15904,
+     15536,
+     15536,
+     15264,
+     15456,
+     15632,
+     15728,
+     15840,
+     15456,
+     15792,
+     15776,
+     15360
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0015"
+  },
+  {
+   "boundary": 21,
+   "conformance": {
+    "cap_lowered": 4,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 20,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 11,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 11 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0016-ae4872",
+   "run": 16,
+   "stats": {
+    "activations": 15,
+    "cpu_over": [
+     -0.898,
+     -0.895,
+     -0.889,
+     -0.892,
+     -0.889,
+     -0.903,
+     -0.9,
+     -0.897,
+     -0.893,
+     -0.9,
+     -0.902,
+     -0.889,
+     -0.893,
+     -0.893,
+     -0.898
+    ],
+    "ended": {
+     "exit": 15
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 15,
+    "rss_peak_kb": [
+     15456,
+     15552,
+     15696,
+     15648,
+     15616,
+     15632,
+     15600,
+     15824,
+     15776,
+     15472,
+     15520,
+     15552,
+     15712,
+     15632,
+     15536
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0016"
+  },
+  {
+   "boundary": 15,
+   "conformance": {
+    "cap_lowered": 5,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 14,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 8,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 8 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0017-cac239",
+   "run": 17,
+   "stats": {
+    "activations": 12,
+    "cpu_over": [
+     -0.9,
+     -0.88,
+     -0.9,
+     -0.893,
+     -0.892,
+     -0.897,
+     -0.896,
+     -0.894,
+     -0.898,
+     -0.89,
+     -0.886,
+     -0.896
+    ],
+    "ended": {
+     "exit": 12
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 12,
+    "rss_peak_kb": [
+     15312,
+     15680,
+     15344,
+     15712,
+     15776,
+     15616,
+     15792,
+     15392,
+     15840,
+     15728,
+     15776,
+     15648
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0017"
+  },
+  {
+   "boundary": 11,
+   "conformance": {
+    "cap_lowered": 8,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 10,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 6,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 6 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0018-67d31a",
+   "run": 18,
+   "stats": {
+    "activations": 10,
+    "cpu_over": [
+     -0.876,
+     -0.888,
+     -0.893,
+     -0.897,
+     -0.894,
+     -0.903,
+     -0.889,
+     -0.901,
+     -0.896,
+     -0.891
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15776,
+     15712,
+     15600,
+     15888,
+     15504,
+     15376,
+     15616,
+     15584,
+     15824,
+     15952
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0018"
+  },
+  {
+   "boundary": 19,
+   "conformance": {
+    "cap_lowered": 4,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 18,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 10,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 10 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0019-65f9e5",
+   "run": 19,
+   "stats": {
+    "activations": 14,
+    "cpu_over": [
+     -0.9,
+     -0.894,
+     -0.899,
+     -0.897,
+     -0.888,
+     -0.889,
+     -0.889,
+     -0.897,
+     -0.898,
+     -0.893,
+     -0.889,
+     -0.889,
+     -0.881,
+     -0.908
+    ],
+    "ended": {
+     "exit": 14
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 14,
+    "rss_peak_kb": [
+     15280,
+     15424,
+     15456,
+     15792,
+     15616,
+     15888,
+     15680,
+     15472,
+     15312,
+     15568,
+     15648,
+     15760,
+     15696,
+     15392
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0019"
+  },
+  {
+   "boundary": 17,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 16,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 9,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 9 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0020-942763",
+   "run": 20,
+   "stats": {
+    "activations": 13,
+    "cpu_over": [
+     -0.893,
+     -0.9,
+     -0.904,
+     -0.892,
+     -0.892,
+     -0.888,
+     -0.899,
+     -0.891,
+     -0.889,
+     -0.883,
+     -0.889,
+     -0.888,
+     -0.878
+    ],
+    "ended": {
+     "exit": 13
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 13,
+    "rss_peak_kb": [
+     15792,
+     15328,
+     15504,
+     15632,
+     15568,
+     15760,
+     15360,
+     15600,
+     15648,
+     15744,
+     15744,
+     15760,
+     15536
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0020"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0021-f3ef19",
+   "run": 21,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.885,
+     -0.896,
+     -0.897,
+     -0.894,
+     -0.896,
+     -0.891,
+     -0.896,
+     -0.896,
+     -0.898,
+     -0.907,
+     -0.881
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15840,
+     15696,
+     15680,
+     15552,
+     15584,
+     15728,
+     15936,
+     15120,
+     15440,
+     15424,
+     15776
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0021"
+  },
+  {
+   "boundary": 27,
+   "conformance": {
+    "cap_lowered": 3,
+    "disagreements": 1,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "ledger_cover": 24,
+    "state_mismatch": 1,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 7, 1) broker=True reference=False",
+     "id": "rq-20",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 13,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 13 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0022-f7146e",
+   "run": 22,
+   "stats": {
+    "activations": 17,
+    "cpu_over": [
+     -0.899,
+     -0.9,
+     -0.893,
+     -0.894,
+     -0.89,
+     -0.895,
+     -0.903,
+     -0.901,
+     -0.895,
+     -0.899,
+     -0.881,
+     -0.896,
+     -0.872,
+     -0.899,
+     -0.896,
+     -0.881,
+     -0.889
+    ],
+    "ended": {
+     "exit": 17
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 17,
+    "rss_peak_kb": [
+     15536,
+     15792,
+     15824,
+     15408,
+     15760,
+     15888,
+     15280,
+     15792,
+     15456,
+     15728,
+     15728,
+     15632,
+     15792,
+     15168,
+     15776,
+     15696,
+     15536
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0022"
+  },
+  {
+   "boundary": 25,
+   "conformance": {
+    "cap_lowered": 3,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 24,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 13,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 13 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0023-8a133e",
+   "run": 23,
+   "stats": {
+    "activations": 17,
+    "cpu_over": [
+     -0.895,
+     -0.897,
+     -0.89,
+     -0.894,
+     -0.896,
+     -0.889,
+     -0.894,
+     -0.904,
+     -0.894,
+     -0.886,
+     -0.879,
+     -0.89,
+     -0.893,
+     -0.896,
+     -0.898,
+     -0.894,
+     -0.879
+    ],
+    "ended": {
+     "exit": 17
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 17,
+    "rss_peak_kb": [
+     15424,
+     15664,
+     15632,
+     15936,
+     15504,
+     15728,
+     15488,
+     15632,
+     15616,
+     15824,
+     15648,
+     15504,
+     15536,
+     15456,
+     15504,
+     15728,
+     15872
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0023"
+  },
+  {
+   "boundary": 17,
+   "conformance": {
+    "cap_lowered": 5,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 16,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 9,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 9 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0024-2a7229",
+   "run": 24,
+   "stats": {
+    "activations": 13,
+    "cpu_over": [
+     -0.91,
+     -0.905,
+     -0.907,
+     -0.906,
+     -0.897,
+     -0.892,
+     -0.893,
+     -0.895,
+     -0.89,
+     -0.885,
+     -0.877,
+     -0.89,
+     -0.899
+    ],
+    "ended": {
+     "exit": 13
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 13,
+    "rss_peak_kb": [
+     15456,
+     15456,
+     15488,
+     15360,
+     15728,
+     15280,
+     15584,
+     15712,
+     15632,
+     15840,
+     15824,
+     15552,
+     15296
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0024"
+  },
+  {
+   "boundary": 19,
+   "conformance": {
+    "cap_lowered": 5,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 18,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 10,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 10 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0025-f5a04d",
+   "run": 25,
+   "stats": {
+    "activations": 14,
+    "cpu_over": [
+     -0.908,
+     -0.906,
+     -0.907,
+     -0.904,
+     -0.896,
+     -0.89,
+     -0.889,
+     -0.897,
+     -0.894,
+     -0.89,
+     -0.898,
+     -0.896,
+     -0.897,
+     -0.888
+    ],
+    "ended": {
+     "exit": 14
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 14,
+    "rss_peak_kb": [
+     15536,
+     15440,
+     15456,
+     15072,
+     15712,
+     15744,
+     15936,
+     15632,
+     15552,
+     15552,
+     15744,
+     15728,
+     15504,
+     15728
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0025"
+  },
+  {
+   "boundary": 15,
+   "conformance": {
+    "cap_lowered": 5,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 14,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 8,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 8 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0026-d0cc9d",
+   "run": 26,
+   "stats": {
+    "activations": 12,
+    "cpu_over": [
+     -0.884,
+     -0.877,
+     -0.898,
+     -0.901,
+     -0.883,
+     -0.886,
+     -0.886,
+     -0.898,
+     -0.897,
+     -0.89,
+     -0.901,
+     -0.901
+    ],
+    "ended": {
+     "exit": 12
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 12,
+    "rss_peak_kb": [
+     15728,
+     15712,
+     15616,
+     15504,
+     15568,
+     15664,
+     15376,
+     15424,
+     15296,
+     15632,
+     15680,
+     15440
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0026"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0027-613ed0",
+   "run": 27,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.887,
+     -0.878,
+     -0.9,
+     -0.9,
+     -0.894,
+     -0.892,
+     -0.894,
+     -0.893,
+     -0.876,
+     -0.888,
+     -0.894
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15504,
+     15728,
+     15552,
+     15568,
+     15504,
+     15872,
+     15424,
+     15680,
+     15712,
+     15504,
+     15472
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0027"
+  },
+  {
+   "boundary": 17,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 16,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 9,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 9 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0028-841608",
+   "run": 28,
+   "stats": {
+    "activations": 13,
+    "cpu_over": [
+     -0.897,
+     -0.895,
+     -0.899,
+     -0.898,
+     -0.875,
+     -0.891,
+     -0.899,
+     -0.891,
+     -0.891,
+     -0.897,
+     -0.888,
+     -0.876,
+     -0.881
+    ],
+    "ended": {
+     "exit": 13
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 13,
+    "rss_peak_kb": [
+     15552,
+     15568,
+     15504,
+     15472,
+     15920,
+     15408,
+     15568,
+     15584,
+     15664,
+     15552,
+     15760,
+     15808,
+     15600
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0028"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0029-366c84",
+   "run": 29,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.893,
+     -0.889,
+     -0.897,
+     -0.888,
+     -0.891,
+     -0.886,
+     -0.893,
+     -0.886,
+     -0.883,
+     -0.893,
+     -0.884
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15568,
+     15568,
+     15408,
+     15728,
+     15472,
+     15952,
+     15616,
+     15872,
+     15552,
+     15808,
+     15872
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0029"
+  },
+  {
+   "boundary": 15,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 14,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 8,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 8 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0030-49eed3",
+   "run": 30,
+   "stats": {
+    "activations": 12,
+    "cpu_over": [
+     -0.88,
+     -0.892,
+     -0.896,
+     -0.901,
+     -0.899,
+     -0.9,
+     -0.89,
+     -0.896,
+     -0.892,
+     -0.887,
+     -0.897,
+     -0.887
+    ],
+    "ended": {
+     "exit": 12
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 12,
+    "rss_peak_kb": [
+     15696,
+     15776,
+     15360,
+     15312,
+     15872,
+     15664,
+     15680,
+     15584,
+     15648,
+     15760,
+     15568,
+     15840
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0030"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0031-b47d82",
+   "run": 31,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.876,
+     -0.887,
+     -0.893,
+     -0.904,
+     -0.905,
+     -0.9,
+     -0.884,
+     -0.903,
+     -0.885,
+     -0.88,
+     -0.882
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15568,
+     15648,
+     15600,
+     15584,
+     15456,
+     15312,
+     15584,
+     15584,
+     15600,
+     15792,
+     15792
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0031"
+  },
+  {
+   "boundary": 11,
+   "conformance": {
+    "cap_lowered": 7,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 10,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 6,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 6 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0032-6cea28",
+   "run": 32,
+   "stats": {
+    "activations": 10,
+    "cpu_over": [
+     -0.891,
+     -0.896,
+     -0.896,
+     -0.884,
+     -0.867,
+     -0.892,
+     -0.889,
+     -0.899,
+     -0.899,
+     -0.883
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15744,
+     15696,
+     15760,
+     15648,
+     16048,
+     15632,
+     15616,
+     15408,
+     15664,
+     15920
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0032"
+  },
+  {
+   "boundary": 11,
+   "conformance": {
+    "cap_lowered": 7,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 10,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 6,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 6 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0033-3c681b",
+   "run": 33,
+   "stats": {
+    "activations": 10,
+    "cpu_over": [
+     -0.892,
+     -0.895,
+     -0.895,
+     -0.89,
+     -0.899,
+     -0.894,
+     -0.894,
+     -0.894,
+     -0.878,
+     -0.886
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15312,
+     15360,
+     15568,
+     15424,
+     15648,
+     15584,
+     15904,
+     15712,
+     15616,
+     15904
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0033"
+  },
+  {
+   "boundary": 25,
+   "conformance": {
+    "cap_lowered": 2,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 24,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 13,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 13 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0034-2559fe",
+   "run": 34,
+   "stats": {
+    "activations": 17,
+    "cpu_over": [
+     -0.891,
+     -0.896,
+     -0.901,
+     -0.895,
+     -0.896,
+     -0.882,
+     -0.898,
+     -0.886,
+     -0.9,
+     -0.891,
+     -0.882,
+     -0.89,
+     -0.888,
+     -0.892,
+     -0.895,
+     -0.89,
+     -0.894
+    ],
+    "ended": {
+     "exit": 17
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 17,
+    "rss_peak_kb": [
+     15392,
+     15408,
+     15680,
+     15856,
+     15392,
+     15968,
+     15712,
+     15744,
+     15440,
+     15552,
+     15616,
+     15680,
+     15744,
+     15616,
+     15456,
+     15808,
+     15744
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0034"
+  },
+  {
+   "boundary": 23,
+   "conformance": {
+    "cap_lowered": 4,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 22,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 12,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 12 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0035-44caa1",
+   "run": 35,
+   "stats": {
+    "activations": 16,
+    "cpu_over": [
+     -0.905,
+     -0.896,
+     -0.885,
+     -0.894,
+     -0.877,
+     -0.888,
+     -0.894,
+     -0.889,
+     -0.882,
+     -0.895,
+     -0.892,
+     -0.888,
+     -0.87,
+     -0.893,
+     -0.884,
+     -0.885
+    ],
+    "ended": {
+     "exit": 16
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 16,
+    "rss_peak_kb": [
+     15296,
+     15424,
+     15712,
+     15456,
+     15776,
+     15600,
+     15552,
+     15488,
+     15488,
+     15616,
+     15472,
+     15872,
+     15936,
+     15280,
+     15760,
+     15552
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0035"
+  },
+  {
+   "boundary": 15,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 14,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 8,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 8 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0036-a834ad",
+   "run": 36,
+   "stats": {
+    "activations": 12,
+    "cpu_over": [
+     -0.887,
+     -0.907,
+     -0.907,
+     -0.883,
+     -0.886,
+     -0.897,
+     -0.89,
+     -0.903,
+     -0.894,
+     -0.885,
+     -0.883,
+     -0.891
+    ],
+    "ended": {
+     "exit": 12
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 12,
+    "rss_peak_kb": [
+     15392,
+     15616,
+     15488,
+     15904,
+     15840,
+     15456,
+     15632,
+     15392,
+     15520,
+     15360,
+     15424,
+     15840
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0036"
+  },
+  {
+   "boundary": 15,
+   "conformance": {
+    "cap_lowered": 7,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 14,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 8,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 8 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0037-011347",
+   "run": 37,
+   "stats": {
+    "activations": 12,
+    "cpu_over": [
+     -0.91,
+     -0.894,
+     -0.896,
+     -0.9,
+     -0.886,
+     -0.894,
+     -0.897,
+     -0.898,
+     -0.895,
+     -0.894,
+     -0.884,
+     -0.892
+    ],
+    "ended": {
+     "exit": 12
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 12,
+    "rss_peak_kb": [
+     15328,
+     15712,
+     15760,
+     15440,
+     15536,
+     15376,
+     15536,
+     15472,
+     15696,
+     15408,
+     15792,
+     15632
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0037"
+  },
+  {
+   "boundary": 15,
+   "conformance": {
+    "cap_lowered": 6,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 14,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 8,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 8 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0038-1d496b",
+   "run": 38,
+   "stats": {
+    "activations": 12,
+    "cpu_over": [
+     -0.881,
+     -0.894,
+     -0.877,
+     -0.894,
+     -0.895,
+     -0.896,
+     -0.897,
+     -0.893,
+     -0.895,
+     -0.885,
+     -0.887,
+     -0.874
+    ],
+    "ended": {
+     "exit": 12
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 12,
+    "rss_peak_kb": [
+     15584,
+     15584,
+     15504,
+     15472,
+     15456,
+     15696,
+     15488,
+     15296,
+     15520,
+     15728,
+     15616,
+     15824
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0038"
+  },
+  {
+   "boundary": 17,
+   "conformance": {
+    "cap_lowered": 5,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 16,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 9,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 9 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0039-8d245c",
+   "run": 39,
+   "stats": {
+    "activations": 13,
+    "cpu_over": [
+     -0.894,
+     -0.895,
+     -0.889,
+     -0.899,
+     -0.895,
+     -0.896,
+     -0.897,
+     -0.896,
+     -0.896,
+     -0.893,
+     -0.897,
+     -0.884,
+     -0.897
+    ],
+    "ended": {
+     "exit": 13
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 13,
+    "rss_peak_kb": [
+     15664,
+     15456,
+     15616,
+     15568,
+     15536,
+     15600,
+     15840,
+     15584,
+     15488,
+     15856,
+     15504,
+     15456,
+     15680
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0039"
+  },
+  {
+   "boundary": 17,
+   "conformance": {
+    "cap_lowered": 7,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 16,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 9,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 9 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0040-3e4c36",
+   "run": 40,
+   "stats": {
+    "activations": 13,
+    "cpu_over": [
+     -0.902,
+     -0.895,
+     -0.884,
+     -0.894,
+     -0.891,
+     -0.892,
+     -0.89,
+     -0.893,
+     -0.876,
+     -0.89,
+     -0.89,
+     -0.872,
+     -0.888
+    ],
+    "ended": {
+     "exit": 13
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 13,
+    "rss_peak_kb": [
+     15392,
+     15472,
+     15696,
+     15936,
+     15888,
+     15696,
+     15488,
+     15280,
+     15632,
+     15520,
+     15616,
+     15872,
+     15760
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0040"
+  },
+  {
+   "boundary": 9,
+   "conformance": {
+    "cap_lowered": 8,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 8,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 5,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 5 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0041-0d60ef",
+   "run": 41,
+   "stats": {
+    "activations": 9,
+    "cpu_over": [
+     -0.896,
+     -0.889,
+     -0.898,
+     -0.89,
+     -0.896,
+     -0.896,
+     -0.892,
+     -0.885,
+     -0.885
+    ],
+    "ended": {
+     "exit": 9
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15696,
+     15776,
+     15776,
+     15760,
+     15712,
+     15760,
+     15632,
+     15664,
+     15808
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0041"
+  },
+  {
+   "boundary": 11,
+   "conformance": {
+    "cap_lowered": 7,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 10,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 6,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 6 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0042-e224f3",
+   "run": 42,
+   "stats": {
+    "activations": 10,
+    "cpu_over": [
+     -0.876,
+     -0.906,
+     -0.903,
+     -0.903,
+     -0.895,
+     -0.9,
+     -0.898,
+     -0.904,
+     -0.891,
+     -0.901
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15488,
+     15616,
+     16048,
+     15648,
+     15584,
+     15392,
+     15824,
+     15312,
+     15504,
+     15424
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0042"
+  },
+  {
+   "boundary": 19,
+   "conformance": {
+    "cap_lowered": 5,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 18,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 10,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 10 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0043-9569bd",
+   "run": 43,
+   "stats": {
+    "activations": 14,
+    "cpu_over": [
+     -0.908,
+     -0.908,
+     -0.901,
+     -0.874,
+     -0.896,
+     -0.892,
+     -0.896,
+     -0.898,
+     -0.893,
+     -0.894,
+     -0.883,
+     -0.896,
+     -0.902,
+     -0.892
+    ],
+    "ended": {
+     "exit": 14
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 14,
+    "rss_peak_kb": [
+     15600,
+     15568,
+     15584,
+     15776,
+     16016,
+     15520,
+     15808,
+     15632,
+     15744,
+     15728,
+     15632,
+     15520,
+     15536,
+     15856
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0043"
+  },
+  {
+   "boundary": 13,
+   "conformance": {
+    "cap_lowered": 7,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 12,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 7,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 7 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0044-2ab007",
+   "run": 44,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.902,
+     -0.893,
+     -0.887,
+     -0.903,
+     -0.883,
+     -0.885,
+     -0.892,
+     -0.899,
+     -0.9,
+     -0.894,
+     -0.89
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15600,
+     15440,
+     15536,
+     15344,
+     15472,
+     15712,
+     15712,
+     15616,
+     15312,
+     15296,
+     15600
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0044"
+  },
+  {
+   "boundary": 29,
+   "conformance": {
+    "cap_lowered": 1,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 28,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 15,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 15 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0045-27dbdf",
+   "run": 45,
+   "stats": {
+    "activations": 19,
+    "cpu_over": [
+     -0.9,
+     -0.888,
+     -0.88,
+     -0.893,
+     -0.887,
+     -0.893,
+     -0.893,
+     -0.891,
+     -0.893,
+     -0.893,
+     -0.89,
+     -0.896,
+     -0.883,
+     -0.902,
+     -0.895,
+     -0.88,
+     -0.902,
+     -0.887,
+     -0.903
+    ],
+    "ended": {
+     "exit": 19
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 19,
+    "rss_peak_kb": [
+     15520,
+     15888,
+     15664,
+     15584,
+     15440,
+     15648,
+     15616,
+     15584,
+     15424,
+     15472,
+     15792,
+     15632,
+     15712,
+     15296,
+     15584,
+     15488,
+     15536,
+     15536,
+     15776
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0045"
+  },
+  {
+   "boundary": 25,
+   "conformance": {
+    "cap_lowered": 3,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 24,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-16",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 13,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 13 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0046-24bfe7",
+   "run": 46,
+   "stats": {
+    "activations": 17,
+    "cpu_over": [
+     -0.902,
+     -0.89,
+     -0.896,
+     -0.896,
+     -0.888,
+     -0.902,
+     -0.894,
+     -0.896,
+     -0.891,
+     -0.883,
+     -0.871,
+     -0.901,
+     -0.885,
+     -0.874,
+     -0.896,
+     -0.888,
+     -0.902
+    ],
+    "ended": {
+     "exit": 17
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 17,
+    "rss_peak_kb": [
+     15440,
+     15648,
+     15360,
+     15584,
+     15680,
+     15696,
+     15680,
+     15760,
+     15584,
+     15680,
+     15568,
+     15392,
+     15696,
+     15632,
+     15680,
+     15328,
+     15632
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0046"
+  },
+  {
+   "boundary": 19,
+   "conformance": {
+    "cap_lowered": 4,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 18,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-25",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-23",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-19",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 10,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 10 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0047-434656",
+   "run": 47,
+   "stats": {
+    "activations": 14,
+    "cpu_over": [
+     -0.898,
+     -0.88,
+     -0.88,
+     -0.898,
+     -0.888,
+     -0.894,
+     -0.892,
+     -0.881,
+     -0.889,
+     -0.882,
+     -0.864,
+     -0.896,
+     -0.892,
+     -0.895
+    ],
+    "ended": {
+     "exit": 14
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 14,
+    "rss_peak_kb": [
+     15392,
+     15792,
+     15584,
+     15536,
+     15504,
+     15712,
+     15456,
+     15376,
+     15696,
+     15648,
+     16064,
+     15520,
+     15600,
+     15536
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0047"
+  },
+  {
+   "boundary": 15,
+   "conformance": {
+    "cap_lowered": 7,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true
+   },
+   "counts": {
+    "ledger_cover": 14,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-21",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-15",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 8,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 8 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0048-0313ed",
+   "run": 48,
+   "stats": {
+    "activations": 12,
+    "cpu_over": [
+     -0.867,
+     -0.876,
+     -0.887,
+     -0.883,
+     -0.898,
+     -0.892,
+     -0.901,
+     -0.886,
+     -0.894,
+     -0.891,
+     -0.895,
+     -0.888
+    ],
+    "ended": {
+     "exit": 12
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 12,
+    "rss_peak_kb": [
+     15568,
+     15584,
+     15328,
+     15408,
+     15584,
+     15360,
+     15424,
+     15904,
+     15248,
+     15600,
+     15392,
+     15504
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0048"
+  },
+  {
+   "boundary": 19,
+   "conformance": {
+    "cap_lowered": 5,
+    "disagreements": 0,
+    "events": 28,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 28
+   },
+   "counts": {
+    "ledger_cover": 18,
+    "wal_chain_broken": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "at seq 13",
+     "id": "broker",
+     "kind": "wal_chain_broken"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-26",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-18",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-24",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-28",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-17",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-20",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-14",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    },
+    {
+     "class": "boundary",
+     "detail": "",
+     "id": "round 0",
+     "kind": "ledger_cover"
+    }
+   ],
+   "granted": 10,
+   "granted_after_exhaustion": 0,
+   "outcome": "round_allot: 10 of 16 racers granted for 1 unit left",
+   "pool": "vp-mut_no_lock-0049-b3fae5",
+   "run": 49,
+   "stats": {
+    "activations": 14,
+    "cpu_over": [
+     -0.865,
+     -0.881,
+     -0.883,
+     -0.895,
+     -0.897,
+     -0.886,
+     -0.893,
+     -0.896,
+     -0.901,
+     -0.892,
+     -0.896,
+     -0.88,
+     -0.896,
+     -0.888
+    ],
+    "ended": {
+     "exit": 14
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 14,
+    "rss_peak_kb": [
+     15776,
+     15600,
+     15632,
+     15696,
+     15536,
+     15904,
+     15392,
+     15232,
+     15472,
+     15376,
+     15616,
+     15504,
+     15648,
+     15584
+    ]
+   },
+   "variant": "round_allot",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_lock/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "decision_disagrees": 2,
+   "ledger_cover": 798,
+   "state_mismatch": 2,
+   "wal_chain_broken": 50
+  },
+  "case": "mut_no_lock",
+  "examples": {
+   "decision_disagrees": [
+    {
+     "detail": "('serve', 0, 1) broker=True reference=False",
+     "id": "rq-13",
+     "world": "worlds/mut_no_lock/0009"
+    },
+    {
+     "detail": "('serve', 7, 1) broker=True reference=False",
+     "id": "rq-20",
+     "world": "worlds/mut_no_lock/0022"
+    }
+   ],
+   "ledger_cover": [
+    {
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-22",
+     "world": "worlds/mut_no_lock/0000"
+    },
+    {
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-27",
+     "world": "worlds/mut_no_lock/0001"
+    },
+    {
+     "detail": "round 0 spent beyond allotment",
+     "id": "rq-13",
+     "world": "worlds/mut_no_lock/0002"
+    }
+   ],
+   "state_mismatch": [
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_no_lock/0009"
+    },
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_no_lock/0022"
+    }
+   ],
+   "wal_chain_broken": [
+    {
+     "detail": "at seq 13",
+     "id": "broker",
+     "world": "worlds/mut_no_lock/0000"
+    },
+    {
+     "detail": "at seq 13",
+     "id": "broker",
+     "world": "worlds/mut_no_lock/0001"
+    },
+    {
+     "detail": "at seq 13",
+     "id": "broker",
+     "world": "worlds/mut_no_lock/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "round_allot: 10 of 16 racers granted for 1 unit left": 6,
+   "round_allot: 11 of 16 racers granted for 1 unit left": 2,
+   "round_allot: 12 of 16 racers granted for 1 unit left": 1,
+   "round_allot: 13 of 16 racers granted for 1 unit left": 6,
+   "round_allot: 14 of 16 racers granted for 1 unit left": 1,
+   "round_allot: 15 of 16 racers granted for 1 unit left": 1,
+   "round_allot: 5 of 16 racers granted for 1 unit left": 1,
+   "round_allot: 6 of 16 racers granted for 1 unit left": 5,
+   "round_allot: 7 of 16 racers granted for 1 unit left": 11,
+   "round_allot: 8 of 16 racers granted for 1 unit left": 8,
+   "round_allot: 9 of 16 racers granted for 1 unit left": 8
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 23.1,
+  "variants": {
+   "round_allot": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

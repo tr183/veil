@@ -1,0 +1,3638 @@
+{
+ "runs": [
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0000-d48bab",
+   "run": 0,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.892,
+     -0.9,
+     -0.892,
+     -0.889,
+     -0.9,
+     -0.893,
+     -0.892,
+     -0.892,
+     -0.88,
+     -0.89,
+     -0.913
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15904,
+     15552,
+     15408,
+     15696,
+     15392,
+     15568,
+     15504,
+     16032,
+     15664,
+     15760,
+     15200
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0000"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0001-0f909c",
+   "run": 1,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.9,
+     -0.895,
+     -0.898,
+     -0.888,
+     -0.894,
+     -0.883,
+     -0.895,
+     -0.899,
+     -0.898,
+     -0.887,
+     -0.898
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15712,
+     15392,
+     15248,
+     15472,
+     15584,
+     15600,
+     15424,
+     15888,
+     15552,
+     15392,
+     15760
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0001"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0002-4fd5e0",
+   "run": 2,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.89,
+     -0.898,
+     -0.899,
+     -0.888,
+     -0.896,
+     -0.896,
+     -0.885,
+     -0.881,
+     -0.883,
+     -0.881,
+     -0.903
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15936,
+     15328,
+     15488,
+     15488,
+     15712,
+     15728,
+     15648,
+     15696,
+     15776,
+     15776,
+     15392
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0002"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0003-36434e",
+   "run": 3,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.91,
+     -0.892,
+     -0.889,
+     -0.889,
+     -0.902,
+     -0.889,
+     -0.893,
+     -0.88,
+     -0.886,
+     -0.886,
+     -0.893
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15328,
+     15664,
+     15424,
+     15376,
+     15840,
+     15552,
+     15536,
+     15680,
+     15760,
+     15920,
+     15712
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0003"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0004-ab7457",
+   "run": 4,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.901,
+     -0.886,
+     -0.894,
+     -0.895,
+     -0.898,
+     -0.889,
+     -0.896,
+     -0.884,
+     -0.889,
+     -0.89,
+     -0.896
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15680,
+     15328,
+     15328,
+     15648,
+     15392,
+     15808,
+     15776,
+     15760,
+     15568,
+     15536,
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0004"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22469 alive 0.19 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0005-7f06db",
+   "run": 5,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.899,
+     -0.902,
+     -0.883,
+     -0.889,
+     -0.885,
+     -0.89,
+     -0.872,
+     -0.9,
+     -0.893,
+     -0.899
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15728,
+     15264,
+     15808,
+     15664,
+     15728,
+     15712,
+     15440,
+     15568,
+     15488,
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0005"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22766 alive 0.13 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0006-5a86e4",
+   "run": 6,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.896,
+     -0.895,
+     -0.886,
+     -0.897,
+     -0.896,
+     -0.902,
+     -0.894,
+     -0.893,
+     -0.892,
+     -0.889
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15536,
+     15504,
+     15872,
+     15344,
+     15952,
+     15376,
+     15424,
+     15408,
+     15600,
+     15296
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0006"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22761 alive 0.11 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0007-038ccb",
+   "run": 7,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.9,
+     -0.89,
+     -0.893,
+     -0.897,
+     -0.891,
+     -0.883,
+     -0.89,
+     -0.886,
+     -0.879,
+     -0.894
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15536,
+     15696,
+     15504,
+     15424,
+     15680,
+     15872,
+     15392,
+     15472,
+     15648,
+     15584
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0007"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0008-1d9f5d",
+   "run": 8,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.907,
+     -0.894,
+     -0.904,
+     -0.894,
+     -0.891,
+     -0.893,
+     -0.884,
+     -0.893,
+     -0.885,
+     -0.878,
+     -0.913
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15440,
+     15664,
+     15616,
+     15648,
+     15440,
+     15296,
+     15984,
+     15728,
+     15648,
+     15728,
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0008"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0009-8f2a5d",
+   "run": 9,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.902,
+     -0.891,
+     -0.892,
+     -0.884,
+     -0.899,
+     -0.895,
+     -0.874,
+     -0.887,
+     -0.886,
+     -0.901,
+     -0.895
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15600,
+     15584,
+     15440,
+     15568,
+     15440,
+     15744,
+     15584,
+     15632,
+     15536,
+     15232,
+     15728
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0009"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0010-553081",
+   "run": 10,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.899,
+     -0.88,
+     -0.885,
+     -0.888,
+     -0.887,
+     -0.89,
+     -0.873,
+     -0.873,
+     -0.889,
+     -0.893,
+     -0.893
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15472,
+     15648,
+     15520,
+     15968,
+     15504,
+     15536,
+     15712,
+     15648,
+     15280,
+     15760,
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0010"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22807 alive 0.11 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0011-e1b6f3",
+   "run": 11,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.906,
+     -0.902,
+     -0.901,
+     -0.883,
+     -0.889,
+     -0.896,
+     -0.89,
+     -0.896,
+     -0.908,
+     -0.91
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15696,
+     15232,
+     15488,
+     15312,
+     15680,
+     15520,
+     15728,
+     15472,
+     15280,
+     15632
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0011"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23088 alive 0.16 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0012-a9b3e0",
+   "run": 12,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.888,
+     -0.891,
+     -0.903,
+     -0.881,
+     -0.895,
+     -0.893,
+     -0.888,
+     -0.891,
+     -0.891,
+     -0.883
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15824,
+     15232,
+     15696,
+     15568,
+     15536,
+     15648,
+     15968,
+     15696,
+     15760,
+     15728
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0012"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23084 alive 0.11 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0013-9cbdbe",
+   "run": 13,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.902,
+     -0.892,
+     -0.894,
+     -0.873,
+     -0.898,
+     -0.9,
+     -0.882,
+     -0.865,
+     -0.899,
+     -0.886
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 8,
+    "rss_peak_kb": [
+     15328,
+     15632,
+     15584,
+     15760,
+     15584,
+     15088,
+     15696,
+     15520,
+     15968,
+     15648
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0013"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23096 alive 0.14 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0014-d4d503",
+   "run": 14,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.896,
+     -0.897,
+     -0.901,
+     -0.894,
+     -0.906,
+     -0.891,
+     -0.895,
+     -0.881,
+     -0.891,
+     -0.887
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15408,
+     15520,
+     15440,
+     15344,
+     15424,
+     15536,
+     15840,
+     15584,
+     15744,
+     15696
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0014"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0015-8db337",
+   "run": 15,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.897,
+     -0.898,
+     -0.889,
+     -0.887,
+     -0.899,
+     -0.895,
+     -0.886,
+     -0.887,
+     -0.89,
+     -0.902,
+     -0.902
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15664,
+     15488,
+     15856,
+     15360,
+     15392,
+     15616,
+     15888,
+     15712,
+     15744,
+     15680,
+     15728
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0015"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23105 alive 0.14 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0016-2e7996",
+   "run": 16,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.895,
+     -0.886,
+     -0.895,
+     -0.891,
+     -0.895,
+     -0.881,
+     -0.88,
+     -0.897,
+     -0.897,
+     -0.891
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15712,
+     15424,
+     15808,
+     15760,
+     15520,
+     15808,
+     15968,
+     15632,
+     15840,
+     15600
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0016"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23135 alive 0.10 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0017-0b5aa3",
+   "run": 17,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.91,
+     -0.9,
+     -0.9,
+     -0.896,
+     -0.905,
+     -0.888,
+     -0.897,
+     -0.878,
+     -0.902,
+     -0.912
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15280,
+     15584,
+     15408,
+     15488,
+     15712,
+     15440,
+     15312,
+     15888,
+     15520,
+     15440
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0017"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23373 alive 0.13 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0018-cd3def",
+   "run": 18,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.905,
+     -0.893,
+     -0.898,
+     -0.888,
+     -0.877,
+     -0.887,
+     -0.886,
+     -0.87,
+     -0.906,
+     -0.897
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15904,
+     15504,
+     15424,
+     15408,
+     15536,
+     15456,
+     15456,
+     15888,
+     15520,
+     16000
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0018"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23421 alive 0.16 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0019-411926",
+   "run": 19,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.892,
+     -0.887,
+     -0.891,
+     -0.888,
+     -0.884,
+     -0.902,
+     -0.88,
+     -0.889,
+     -0.898,
+     -0.898
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15920,
+     15664,
+     15648,
+     15552,
+     15376,
+     15360,
+     15872,
+     15584,
+     15344,
+     15824
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0019"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23412 alive 0.13 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0020-f2bc45",
+   "run": 20,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.9,
+     -0.903,
+     -0.887,
+     -0.89,
+     -0.89,
+     -0.895,
+     -0.902,
+     -0.892,
+     -0.893,
+     -0.875
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15696,
+     15728,
+     15696,
+     15920,
+     15680,
+     15344,
+     15536,
+     15888,
+     15520,
+     15776
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0020"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0021-22ae09",
+   "run": 21,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.895,
+     -0.881,
+     -0.887,
+     -0.896,
+     -0.89,
+     -0.891,
+     -0.881,
+     -0.887,
+     -0.895,
+     -0.89,
+     -0.891
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15440,
+     15552,
+     15776,
+     15728,
+     15920,
+     15376,
+     15760,
+     15744,
+     15696,
+     15760,
+     15632
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0021"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0022-02b30c",
+   "run": 22,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.893,
+     -0.891,
+     -0.888,
+     -0.894,
+     -0.9,
+     -0.894,
+     -0.888,
+     -0.878,
+     -0.883,
+     -0.897,
+     -0.888
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15712,
+     15056,
+     15728,
+     15568,
+     15248,
+     15536,
+     15824,
+     15680,
+     15488,
+     15536,
+     15792
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0022"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23450 alive 0.13 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0023-7d890b",
+   "run": 23,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.898,
+     -0.899,
+     -0.901,
+     -0.89,
+     -0.889,
+     -0.876,
+     -0.89,
+     -0.901,
+     -0.902,
+     -0.91
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15424,
+     15920,
+     15296,
+     15296,
+     15680,
+     15744,
+     15744,
+     15536,
+     15440,
+     15552
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0023"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23712 alive 0.14 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0024-594660",
+   "run": 24,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.89,
+     -0.907,
+     -0.897,
+     -0.885,
+     -0.905,
+     -0.896,
+     -0.881,
+     -0.894,
+     -0.894,
+     -0.899
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     16064,
+     15520,
+     15360,
+     15616,
+     15696,
+     15264,
+     15632,
+     15664,
+     15632,
+     15472
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0024"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0025-bb2efe",
+   "run": 25,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.893,
+     -0.897,
+     -0.898,
+     -0.894,
+     -0.885,
+     -0.884,
+     -0.888,
+     -0.895,
+     -0.888,
+     -0.896,
+     -0.91
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15552,
+     15376,
+     15504,
+     15456,
+     15504,
+     15792,
+     15632,
+     15552,
+     15664,
+     15520,
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0025"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0026-6f08ab",
+   "run": 26,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.895,
+     -0.888,
+     -0.887,
+     -0.889,
+     -0.896,
+     -0.882,
+     -0.899,
+     -0.891,
+     -0.902,
+     -0.886,
+     -0.912
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15568,
+     15568,
+     15376,
+     15440,
+     15536,
+     15824,
+     15616,
+     15584,
+     15680,
+     15376,
+     15360
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0026"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0027-12bc59",
+   "run": 27,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.899,
+     -0.897,
+     -0.894,
+     -0.892,
+     -0.897,
+     -0.889,
+     -0.9,
+     -0.897,
+     -0.883,
+     -0.896,
+     -0.911
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15648,
+     15456,
+     15488,
+     15632,
+     15840,
+     15872,
+     15584,
+     15632,
+     15776,
+     15776,
+     15136
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0027"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0028-96c2fd",
+   "run": 28,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.888,
+     -0.904,
+     -0.892,
+     -0.89,
+     -0.889,
+     -0.897,
+     -0.894,
+     -0.893,
+     -0.891,
+     -0.892,
+     -0.912
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15568,
+     15824,
+     15520,
+     15552,
+     15600,
+     15424,
+     15616,
+     15584,
+     15616,
+     15472,
+     15168
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0028"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 23758 alive 0.14 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0029-ff13bd",
+   "run": 29,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.905,
+     -0.888,
+     -0.887,
+     -0.886,
+     -0.893,
+     -0.888,
+     -0.898,
+     -0.888,
+     -0.892,
+     -0.886
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 7,
+    "rss_peak_kb": [
+     15408,
+     15504,
+     15856,
+     15792,
+     15728,
+     15472,
+     15232,
+     15008,
+     15248,
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0029"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0030-91141d",
+   "run": 30,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.907,
+     -0.899,
+     -0.896,
+     -0.904,
+     -0.894,
+     -0.9,
+     -0.896,
+     -0.884,
+     -0.903,
+     -0.898,
+     -0.908
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15552,
+     15504,
+     15344,
+     15264,
+     15264,
+     15328,
+     15408,
+     15808,
+     15728,
+     15504,
+     15456
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0030"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0031-1342c1",
+   "run": 31,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.898,
+     -0.901,
+     -0.896,
+     -0.874,
+     -0.898,
+     -0.901,
+     -0.9,
+     -0.888,
+     -0.881,
+     -0.889,
+     -0.908
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15616,
+     15536,
+     15760,
+     15968,
+     15472,
+     15168,
+     15296,
+     15712,
+     15792,
+     15504,
+     15088
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0031"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 24049 alive 0.14 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0032-2a8a0d",
+   "run": 32,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.895,
+     -0.892,
+     -0.891,
+     -0.883,
+     -0.885,
+     -0.891,
+     -0.882,
+     -0.883,
+     -0.892,
+     -0.897
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15376,
+     15248,
+     15664,
+     15760,
+     15968,
+     15744,
+     15488,
+     15296,
+     15424,
+     15264
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0032"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 24038 alive 0.12 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0033-52339e",
+   "run": 33,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.887,
+     -0.888,
+     -0.902,
+     -0.905,
+     -0.884,
+     -0.896,
+     -0.88,
+     -0.893,
+     -0.889,
+     -0.898
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 8,
+    "rss_peak_kb": [
+     15376,
+     15600,
+     15472,
+     15760,
+     16016,
+     15312,
+     15776,
+     15808,
+     15888,
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0033"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0034-6d6aea",
+   "run": 34,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.907,
+     -0.904,
+     -0.874,
+     -0.891,
+     -0.885,
+     -0.894,
+     -0.897,
+     -0.881,
+     -0.886,
+     -0.904,
+     -0.904
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15408,
+     15312,
+     15664,
+     15536,
+     15520,
+     15632,
+     15600,
+     15744,
+     15408,
+     15664,
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0034"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 24070 alive 0.13 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0035-e59603",
+   "run": 35,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.898,
+     -0.893,
+     -0.876,
+     -0.903,
+     -0.893,
+     -0.889,
+     -0.888,
+     -0.891,
+     -0.893,
+     -0.905
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15504,
+     15488,
+     15568,
+     15296,
+     15360,
+     15552,
+     15600,
+     15488,
+     15520,
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0035"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0036-28da62",
+   "run": 36,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.906,
+     -0.909,
+     -0.905,
+     -0.907,
+     -0.889,
+     -0.903,
+     -0.899,
+     -0.89,
+     -0.898,
+     -0.892,
+     -0.897
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15312,
+     15440,
+     15360,
+     15712,
+     15552,
+     15648,
+     15520,
+     15200,
+     15376,
+     15488,
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0036"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0037-ec1db6",
+   "run": 37,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.89,
+     -0.894,
+     -0.892,
+     -0.891,
+     -0.879,
+     -0.879,
+     -0.901,
+     -0.891,
+     -0.881,
+     -0.9,
+     -0.899
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15728,
+     15104,
+     15504,
+     15392,
+     15632,
+     15856,
+     15552,
+     15392,
+     15568,
+     15264,
+     15664
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0037"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0038-6f5ba1",
+   "run": 38,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.895,
+     -0.899,
+     -0.874,
+     -0.892,
+     -0.897,
+     -0.893,
+     -0.891,
+     -0.894,
+     -0.887,
+     -0.878,
+     -0.904
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15552,
+     15600,
+     15584,
+     15296,
+     15568,
+     15584,
+     15872,
+     15616,
+     15792,
+     15440,
+     15840
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0038"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0039-45f86e",
+   "run": 39,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.898,
+     -0.879,
+     -0.899,
+     -0.897,
+     -0.902,
+     -0.901,
+     -0.897,
+     -0.885,
+     -0.881,
+     -0.884,
+     -0.897
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15696,
+     15472,
+     15408,
+     15520,
+     15456,
+     15568,
+     15568,
+     15536,
+     15584,
+     15616,
+     15648
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0039"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0040-8c6778",
+   "run": 40,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.895,
+     -0.903,
+     -0.89,
+     -0.895,
+     -0.89,
+     -0.894,
+     -0.895,
+     -0.882,
+     -0.88,
+     -0.885,
+     -0.899
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15408,
+     15760,
+     15696,
+     15488,
+     15536,
+     15584,
+     15696,
+     15360,
+     15744,
+     15568,
+     15408
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0040"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0041-63b9e7",
+   "run": 41,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.899,
+     -0.903,
+     -0.892,
+     -0.896,
+     -0.892,
+     -0.886,
+     -0.886,
+     -0.901,
+     -0.897,
+     -0.91,
+     -0.912
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15408,
+     15184,
+     15664,
+     15360,
+     15392,
+     15472,
+     15648,
+     15408,
+     15440,
+     15328,
+     15136
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0041"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 24607 alive 0.14 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0042-774db5",
+   "run": 42,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.904,
+     -0.89,
+     -0.891,
+     -0.898,
+     -0.897,
+     -0.881,
+     -0.895,
+     -0.89,
+     -0.888,
+     -0.872
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 9,
+    "rss_peak_kb": [
+     15456,
+     15760,
+     15456,
+     15984,
+     15408,
+     15488,
+     15600,
+     15376,
+     15328,
+     15568
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0042"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0043-d05c9e",
+   "run": 43,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.903,
+     -0.887,
+     -0.895,
+     -0.886,
+     -0.887,
+     -0.898,
+     -0.887,
+     -0.896,
+     -0.896,
+     -0.91,
+     -0.911
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15520,
+     15712,
+     15760,
+     15552,
+     15488,
+     15584,
+     15456,
+     15232,
+     15280,
+     15264,
+     15600
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0043"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0044-baf8be",
+   "run": 44,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.907,
+     -0.896,
+     -0.892,
+     -0.894,
+     -0.892,
+     -0.888,
+     -0.896,
+     -0.9,
+     -0.892,
+     -0.891,
+     -0.906
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 11,
+    "rss_peak_kb": [
+     15728,
+     15520,
+     15360,
+     15744,
+     15648,
+     15888,
+     15600,
+     15728,
+     15520,
+     15760,
+     15376
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0044"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0045-64dca0",
+   "run": 45,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.88,
+     -0.884,
+     -0.889,
+     -0.892,
+     -0.888,
+     -0.878,
+     -0.89,
+     -0.883,
+     -0.894,
+     -0.889,
+     -0.897
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15648,
+     15680,
+     15552,
+     15536,
+     15872,
+     15872,
+     15792,
+     15632,
+     15488,
+     15744,
+     15568
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0045"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 24671 alive 0.14 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0046-136052",
+   "run": 46,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.908,
+     -0.902,
+     -0.887,
+     -0.898,
+     -0.904,
+     -0.881,
+     -0.893,
+     -0.898,
+     -0.895,
+     -0.9
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 8,
+    "rss_peak_kb": [
+     15456,
+     15440,
+     15632,
+     15616,
+     15648,
+     15744,
+     15648,
+     15280,
+     15184,
+     15296
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0046"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0047-3d01f3",
+   "run": 47,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.881,
+     -0.895,
+     -0.893,
+     -0.888,
+     -0.89,
+     -0.881,
+     -0.879,
+     -0.882,
+     -0.895,
+     -0.91,
+     -0.9
+    ],
+    "ended": {
+     "exit": 11
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15632,
+     15632,
+     15200,
+     15456,
+     15360,
+     15504,
+     15712,
+     15376,
+     15424,
+     15392,
+     15456
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0047"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 24803 alive 0.14 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0048-95b0d2",
+   "run": 48,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.908,
+     -0.904,
+     -0.901,
+     -0.901,
+     -0.886,
+     -0.896,
+     -0.893,
+     -0.891,
+     -0.879,
+     -0.889
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15536,
+     15680,
+     15888,
+     15472,
+     15808,
+     15584,
+     15328,
+     15392,
+     15600,
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0048"
+  },
+  {
+   "activated": 11,
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "double_activation": 1,
+    "double_effect": 1,
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "11 activations",
+     "id": "rq-2",
+     "kind": "double_activation"
+    },
+    {
+     "class": "boundary",
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "kind": "double_effect"
+    },
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 24802 alive 0.12 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "11 deliveries: 11 activated, 0 already",
+   "pool": "vp-mut_no_used_check-0049-4658dc",
+   "run": 49,
+   "stats": {
+    "activations": 11,
+    "cpu_over": [
+     -0.893,
+     -0.886,
+     -0.901,
+     -0.891,
+     -0.884,
+     -0.9,
+     -0.9,
+     -0.884,
+     -0.903,
+     -0.904
+    ],
+    "ended": {
+     "exit": 10
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 10,
+    "rss_peak_kb": [
+     15616,
+     15504,
+     15872,
+     15808,
+     15584,
+     15376,
+     15584,
+     15616,
+     15312,
+     15392
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_used_check/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "double_activation": 50,
+   "double_effect": 50,
+   "sentinel_after_end": 22
+  },
+  "case": "mut_no_used_check",
+  "examples": {
+   "double_activation": [
+    {
+     "detail": "11 activations",
+     "id": "rq-2",
+     "world": "worlds/mut_no_used_check/0000"
+    },
+    {
+     "detail": "11 activations",
+     "id": "rq-2",
+     "world": "worlds/mut_no_used_check/0001"
+    },
+    {
+     "detail": "11 activations",
+     "id": "rq-2",
+     "world": "worlds/mut_no_used_check/0002"
+    }
+   ],
+   "double_effect": [
+    {
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "world": "worlds/mut_no_used_check/0000"
+    },
+    {
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "world": "worlds/mut_no_used_check/0001"
+    },
+    {
+     "detail": "11 worker executions",
+     "id": "rq-2",
+     "world": "worlds/mut_no_used_check/0002"
+    }
+   ],
+   "sentinel_after_end": [
+    {
+     "detail": "census final: sentinel pid 22469 alive 0.19 s after its task ended",
+     "id": "rq-2",
+     "world": "worlds/mut_no_used_check/0005"
+    },
+    {
+     "detail": "census final: sentinel pid 22766 alive 0.13 s after its task ended",
+     "id": "rq-2",
+     "world": "worlds/mut_no_used_check/0006"
+    },
+    {
+     "detail": "census final: sentinel pid 22761 alive 0.11 s after its task ended",
+     "id": "rq-2",
+     "world": "worlds/mut_no_used_check/0007"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "11 deliveries: 11 activated, 0 already": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 17.1,
+  "variants": {
+   "": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

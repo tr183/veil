@@ -1,0 +1,19 @@
+== receiver_kill 300 03:08:51
+{"by_kind": {"execution_unrecorded": 100}, "case": "receiver_kill", "harness_errors": 0, "runs": 300, "runs_with_boundary_flags": 100, "seconds": 49.6}
+== broker_kill9 300 03:09:41
+{"by_kind": {"grant_unused": 2}, "case": "broker_kill9", "harness_errors": 0, "runs": 300, "runs_with_boundary_flags": 0, "seconds": 83.0}
+== duplicate 200 03:11:04
+{"by_kind": {}, "case": "duplicate", "harness_errors": 0, "runs": 200, "runs_with_boundary_flags": 0, "seconds": 22.7}
+== race 300 03:11:27
+{"by_kind": {}, "case": "race", "harness_errors": 0, "runs": 300, "runs_with_boundary_flags": 0, "seconds": 69.2}
+== restart_both 200 03:12:36
+{"by_kind": {}, "case": "restart_both", "harness_errors": 0, "runs": 200, "runs_with_boundary_flags": 0, "seconds": 117.9}
+== retry 200 03:14:34
+{"by_kind": {}, "case": "retry", "harness_errors": 0, "runs": 200, "runs_with_boundary_flags": 0, "seconds": 24.2}
+== lease 200 03:14:59
+{"by_kind": {}, "case": "lease", "harness_errors": 0, "runs": 200, "runs_with_boundary_flags": 0, "seconds": 90.8}
+== violation 300 03:16:29
+{"by_kind": {}, "case": "violation", "harness_errors": 0, "runs": 300, "runs_with_boundary_flags": 0, "seconds": 131.9}
+== fuzz 200 03:18:42
+{"by_kind": {"grant_unused": 151}, "case": "fuzz", "harness_errors": 0, "runs": 200, "runs_with_boundary_flags": 0, "seconds": 91.8}
+== done 03:20:13

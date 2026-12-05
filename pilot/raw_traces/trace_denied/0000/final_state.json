@@ -1,0 +1,48 @@
+{
+ "broker": {
+  "account": [],
+  "clock": 0,
+  "grants": {},
+  "ledger": {
+   "L": 860,
+   "L0": 900,
+   "allot": {
+    "0": 40
+   },
+   "spent": {}
+  },
+  "parties": {
+   "0": {
+    "escrow": 10,
+    "exited": false,
+    "forfeited": 0,
+    "last_served": null,
+    "pending": 0,
+    "posted": 10,
+    "removed": false,
+    "returned": 0,
+    "trials": 0,
+    "used": {}
+   },
+   "1": {
+    "escrow": 10,
+    "exited": false,
+    "forfeited": 0,
+    "last_served": null,
+    "pending": 1,
+    "posted": 10,
+    "removed": false,
+    "returned": 0,
+    "trials": 1,
+    "used": {}
+   }
+  },
+  "seq": 4
+ },
+ "receiver": {
+  "active": [],
+  "revoked": [],
+  "used": []
+ },
+ "t": 1796385128.6478562
+}

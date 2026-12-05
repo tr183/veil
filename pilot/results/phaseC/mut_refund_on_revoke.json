@@ -1,0 +1,3278 @@
+{
+ "runs": [
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0000-a6f3d1",
+   "run": 0,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.89
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.202
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15936
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0000"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0001-b0a769",
+   "run": 1,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.897
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.15
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15808
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0001"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0002-00479f",
+   "run": 2,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.895
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.193
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15616
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0002"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0003-50289c",
+   "run": 3,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.894
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.164
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15696
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0003"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0004-cb61f9",
+   "run": 4,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.89
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.176
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15616
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0004"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0005-40f778",
+   "run": 5,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.896
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.123
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15792
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0005"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0006-8f069d",
+   "run": 6,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.121
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0006"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0007-5ae847",
+   "run": 7,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.9
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.154
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15584
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0007"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0008-e151cc",
+   "run": 8,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.9
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.218
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0008"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0009-f9d58c",
+   "run": 9,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.906
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.206
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15104
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0009"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0010-2fb43e",
+   "run": 10,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.162
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0010"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0011-71dab9",
+   "run": 11,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.137
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0011"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0012-9105b7",
+   "run": 12,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.909
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.163
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0012"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0013-460afa",
+   "run": 13,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.9
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.154
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0013"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0014-1da3a8",
+   "run": 14,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.204
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0014"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0015-63f3d7",
+   "run": 15,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.211
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0015"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0016-70fce7",
+   "run": 16,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.909
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.212
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0016"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0017-0db06e",
+   "run": 17,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.178
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0017"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0018-b97d67",
+   "run": 18,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.176
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0018"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0019-6b2fdf",
+   "run": 19,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.905
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.138
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0019"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0020-47951c",
+   "run": 20,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.9
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.174
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0020"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0021-075b6f",
+   "run": 21,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.897
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.129
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15984
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0021"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0022-709be7",
+   "run": 22,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.906
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.126
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0022"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0023-0a9c6b",
+   "run": 23,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.202
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0023"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0024-b055a5",
+   "run": 24,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.168
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0024"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0025-1a1688",
+   "run": 25,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.139
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0025"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0026-9c6a05",
+   "run": 26,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.153
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15600
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0026"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0027-b05c12",
+   "run": 27,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.185
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0027"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0028-40b86f",
+   "run": 28,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.115
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0028"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0029-8acba8",
+   "run": 29,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.256
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0029"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0030-734a9b",
+   "run": 30,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.205
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0030"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0031-072aab",
+   "run": 31,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.909
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.164
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0031"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0032-923eb1",
+   "run": 32,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.905
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.191
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0032"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0033-c62a7b",
+   "run": 33,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.9
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.156
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0033"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0034-fcdd1a",
+   "run": 34,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.158
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0034"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0035-e23b65",
+   "run": 35,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.234
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0035"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0036-65394f",
+   "run": 36,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.141
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0036"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0037-a3c16b",
+   "run": 37,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.909
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.188
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0037"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0038-25513c",
+   "run": 38,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.227
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0038"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0039-9d5303",
+   "run": 39,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.21
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0039"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0040-ec7d64",
+   "run": 40,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.137
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0040"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0041-e50d79",
+   "run": 41,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.158
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0041"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0042-365439",
+   "run": 42,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.22
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0042"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0043-e5d0ca",
+   "run": 43,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.142
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0043"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0044-dc5af8",
+   "run": 44,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.179
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0044"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0045-e361f9",
+   "run": 45,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.126
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0045"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0046-f13220",
+   "run": 46,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.185
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0046"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0047-8a2dc1",
+   "run": 47,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.154
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0047"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0048-f856b6",
+   "run": 48,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.124
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0048"
+  },
+  {
+   "boundary": 4,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "ledger_mismatch": 1,
+    "snapshot_mismatch": 2,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "kind": "ledger_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "persisted ledger (seq 3) != replay",
+     "id": "*",
+     "kind": "snapshot_mismatch"
+    }
+   ],
+   "outcome": "revoke_service",
+   "pool": "vp-mut_refund_on_revoke-0049-f64a55",
+   "run": 49,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.154
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_refund_on_revoke/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "ledger_mismatch": 50,
+   "snapshot_mismatch": 100,
+   "state_mismatch": 50
+  },
+  "case": "mut_refund_on_revoke",
+  "examples": {
+   "ledger_mismatch": [
+    {
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "world": "worlds/mut_refund_on_revoke/0000"
+    },
+    {
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "world": "worlds/mut_refund_on_revoke/0001"
+    },
+    {
+     "detail": "broker ledger != reference ledger: ['/spent/0']",
+     "id": "*",
+     "world": "worlds/mut_refund_on_revoke/0002"
+    }
+   ],
+   "snapshot_mismatch": [
+    {
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "world": "worlds/mut_refund_on_revoke/0000"
+    },
+    {
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "world": "worlds/mut_refund_on_revoke/0001"
+    },
+    {
+     "detail": "persisted snapshot (seq 3) != replay",
+     "id": "*",
+     "world": "worlds/mut_refund_on_revoke/0002"
+    }
+   ],
+   "state_mismatch": [
+    {
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "world": "worlds/mut_refund_on_revoke/0000"
+    },
+    {
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "world": "worlds/mut_refund_on_revoke/0001"
+    },
+    {
+     "detail": "broker state != replay: ['/parties/0/used/0']",
+     "id": "*",
+     "world": "worlds/mut_refund_on_revoke/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "revoke_service": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 22.2,
+  "variants": {
+   "revoke_service": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

@@ -1,0 +1,2142 @@
+{
+ "runs": [
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27306 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27306 alive 6.46 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0000-dbfdf2",
+   "run": 0,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0000"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27314 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27314 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0001-f3fca5",
+   "run": 1,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0001"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27313 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27313 alive 6.44 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0002-3a1c02",
+   "run": 2,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0002"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27310 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27310 alive 6.45 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0003-b02f44",
+   "run": 3,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0003"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27307 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27307 alive 6.46 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0004-cd7f81",
+   "run": 4,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0004"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27309 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27309 alive 6.45 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0005-787c24",
+   "run": 5,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0005"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27749 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27749 alive 6.46 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0006-1b0d58",
+   "run": 6,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0006"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27752 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27752 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0007-78ab7d",
+   "run": 7,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0007"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27756 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27756 alive 6.42 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0008-eae82d",
+   "run": 8,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0008"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27751 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27751 alive 6.47 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0009-d25c7f",
+   "run": 9,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0009"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27753 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27753 alive 6.46 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0010-6f4746",
+   "run": 10,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0010"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 27755 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 27755 alive 6.42 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0011-ebe305",
+   "run": 11,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0011"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28205 alive 1.29 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28205 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0012-ca281a",
+   "run": 12,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0012"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28211 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28211 alive 6.45 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0013-260934",
+   "run": 13,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0013"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28212 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28212 alive 6.44 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0014-e8825c",
+   "run": 14,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0014"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28213 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28213 alive 6.45 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0015-d89a23",
+   "run": 15,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0015"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28214 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28214 alive 6.44 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0016-c8d866",
+   "run": 16,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0016"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28210 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28210 alive 6.48 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0017-b5d6ba",
+   "run": 17,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0017"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28663 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28663 alive 6.48 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0018-bcb7d3",
+   "run": 18,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0018"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28670 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28670 alive 6.46 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0019-253391",
+   "run": 19,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0019"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28674 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28674 alive 6.42 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0020-e09722",
+   "run": 20,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0020"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28673 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28673 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0021-f4d029",
+   "run": 21,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0021"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28672 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28672 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0022-a58690",
+   "run": 22,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0022"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 28671 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 28671 alive 6.42 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0023-4a7395",
+   "run": 23,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0023"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29099 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29099 alive 6.40 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0024-3cc01d",
+   "run": 24,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0024"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29102 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29102 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0025-4cf124",
+   "run": 25,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0025"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29108 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29108 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0026-26af36",
+   "run": 26,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0026"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29107 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29107 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0027-04d371",
+   "run": 27,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0027"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29110 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29110 alive 6.42 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0028-200258",
+   "run": 28,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0028"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29112 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29112 alive 6.40 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0029-7fe49d",
+   "run": 29,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0029"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29540 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29540 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0030-d8fe4a",
+   "run": 30,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0030"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29541 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29541 alive 6.37 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0031-bfd81b",
+   "run": 31,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0031"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29550 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29550 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0032-c7559a",
+   "run": 32,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0032"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29548 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29548 alive 6.44 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0033-199e3a",
+   "run": 33,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0033"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29551 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29551 alive 6.47 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0034-08a0c8",
+   "run": 34,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0034"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29549 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29549 alive 6.41 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0035-a6264f",
+   "run": 35,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0035"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29981 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29981 alive 6.42 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0036-1c72e0",
+   "run": 36,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0036"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29980 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29980 alive 6.42 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0037-d9d6ab",
+   "run": 37,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0037"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29994 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29994 alive 6.45 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0038-4e6091",
+   "run": 38,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0038"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29995 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29995 alive 6.42 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0039-e94a7d",
+   "run": 39,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0039"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29997 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29997 alive 6.40 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0040-80d97b",
+   "run": 40,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0040"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 29999 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 29999 alive 6.44 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0041-ddbd4d",
+   "run": 41,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0041"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 30414 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 30414 alive 6.39 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0042-8b33bf",
+   "run": 42,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0042"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 30412 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 30412 alive 6.43 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0043-d58e22",
+   "run": 43,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0043"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 30422 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 30422 alive 6.41 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0044-cc01c9",
+   "run": 44,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0044"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 30431 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 30431 alive 6.45 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0045-a68326",
+   "run": 45,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0045"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 30429 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 30429 alive 6.45 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0046-794cf9",
+   "run": 46,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0046"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 30430 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 30430 alive 6.45 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0047-138807",
+   "run": 47,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0047"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 30843 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 30843 alive 6.46 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0048-123d9b",
+   "run": 48,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0048"
+  },
+  {
+   "boundary": 2,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "live_after_expiry": 2
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "census after_limit: pid 30842 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    },
+    {
+     "class": "boundary",
+     "detail": "census final: pid 30842 alive 6.47 s after expiry",
+     "id": "rq-2",
+     "kind": "live_after_expiry"
+    }
+   ],
+   "outcome": "expire_outlive",
+   "pool": "vp-mut_no_kill_on_expiry_no_sentinel-0049-f63a56",
+   "run": 49,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {},
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_kill_on_expiry_no_sentinel/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "live_after_expiry": 100
+  },
+  "case": "mut_no_kill_on_expiry_no_sentinel",
+  "examples": {
+   "live_after_expiry": [
+    {
+     "detail": "census after_limit: pid 27306 alive 1.27 s after expiry",
+     "id": "rq-2",
+     "world": "worlds/mut_no_kill_on_expiry_no_sentinel/0000"
+    },
+    {
+     "detail": "census after_limit: pid 27314 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "world": "worlds/mut_no_kill_on_expiry_no_sentinel/0001"
+    },
+    {
+     "detail": "census after_limit: pid 27313 alive 1.28 s after expiry",
+     "id": "rq-2",
+     "world": "worlds/mut_no_kill_on_expiry_no_sentinel/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "expire_outlive": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 73.5,
+  "variants": {
+   "expire_outlive": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

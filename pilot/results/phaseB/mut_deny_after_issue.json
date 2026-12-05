@@ -1,0 +1,3246 @@
+{
+ "runs": [
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0000-ad172c",
+   "run": 0,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.901
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0000"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0001-e55e90",
+   "run": 1,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.902
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15872
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0001"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0002-faef08",
+   "run": 2,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.894
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15808
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0002"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0003-f68e60",
+   "run": 3,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0003"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0004-db549c",
+   "run": 4,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.898
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15792
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0004"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0005-0266d3",
+   "run": 5,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.907
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0005"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0006-abbef7",
+   "run": 6,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15600
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0006"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0007-e77068",
+   "run": 7,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0007"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0008-1476fa",
+   "run": 8,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0008"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0009-301f16",
+   "run": 9,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15168
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0009"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0010-a78de5",
+   "run": 10,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0010"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0011-54b4a0",
+   "run": 11,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0011"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0012-698ccc",
+   "run": 12,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0012"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0013-9e9738",
+   "run": 13,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0013"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0014-44cf88",
+   "run": 14,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0014"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0015-550745",
+   "run": 15,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0015"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0016-036950",
+   "run": 16,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0016"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0017-37c8ab",
+   "run": 17,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0017"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0018-c9c863",
+   "run": 18,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0018"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0019-40efdb",
+   "run": 19,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15648
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0019"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0020-421c51",
+   "run": 20,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15568
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0020"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0021-b7e6c3",
+   "run": 21,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.908
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15584
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0021"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0022-c35e65",
+   "run": 22,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0022"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0023-643acd",
+   "run": 23,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0023"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0024-e38625",
+   "run": 24,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0024"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0025-8e2785",
+   "run": 25,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0025"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0026-e9ce6d",
+   "run": 26,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0026"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0027-0ce274",
+   "run": 27,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0027"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0028-72f7fb",
+   "run": 28,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0028"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0029-2baa1e",
+   "run": 29,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0029"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0030-54f2f1",
+   "run": 30,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0030"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0031-b83a04",
+   "run": 31,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0031"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0032-b3cbdd",
+   "run": 32,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.91
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0032"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0033-a4ed96",
+   "run": 33,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0033"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0034-bc3dfd",
+   "run": 34,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15664
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0034"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0035-37c53c",
+   "run": 35,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0035"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0036-606e02",
+   "run": 36,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15616
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0036"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0037-815695",
+   "run": 37,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0037"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0038-969480",
+   "run": 38,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0038"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0039-ce33f7",
+   "run": 39,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0039"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0040-203ea5",
+   "run": 40,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0040"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0041-7432f9",
+   "run": 41,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15200
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0041"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0042-24aa90",
+   "run": 42,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.915
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0042"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0043-74f5b7",
+   "run": 43,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.911
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0043"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0044-9a1d55",
+   "run": 44,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.914
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0044"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0045-ce6d07",
+   "run": 45,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.912
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0045"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0046-e62a85",
+   "run": 46,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0046"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0047-407a68",
+   "run": 47,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.913
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0047"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0048-f6a292",
+   "run": 48,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.917
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15056
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0048"
+  },
+  {
+   "boundary": 3,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 1,
+    "events": 3,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": false,
+    "snapshot_compared": 3
+   },
+   "counts": {
+    "decision_disagrees": 1,
+    "denied_after_issue": 1,
+    "refusal_unexplained": 1,
+    "state_mismatch": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "kind": "refusal_unexplained"
+    },
+    {
+     "class": "boundary",
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "kind": "decision_disagrees"
+    },
+    {
+     "class": "boundary",
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "kind": "state_mismatch"
+    },
+    {
+     "class": "boundary",
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "kind": "denied_after_issue"
+    }
+   ],
+   "outcome": "broker retries same grant; receiver retries already, already",
+   "pool": "vp-mut_deny_after_issue-0049-2eeee7",
+   "run": 49,
+   "same_grant": true,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -0.918
+    ],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_deny_after_issue/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "decision_disagrees": 50,
+   "denied_after_issue": 50,
+   "refusal_unexplained": 50,
+   "state_mismatch": 50
+  },
+  "case": "mut_deny_after_issue",
+  "examples": {
+   "decision_disagrees": [
+    {
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "world": "worlds/mut_deny_after_issue/0000"
+    },
+    {
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "world": "worlds/mut_deny_after_issue/0001"
+    },
+    {
+     "detail": "('serve', 0, 1) broker=False reference=True",
+     "id": "rq-2",
+     "world": "worlds/mut_deny_after_issue/0002"
+    }
+   ],
+   "denied_after_issue": [
+    {
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "world": "worlds/mut_deny_after_issue/0000"
+    },
+    {
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "world": "worlds/mut_deny_after_issue/0001"
+    },
+    {
+     "detail": "denial recorded after a grant was issued",
+     "id": "rq-2",
+     "world": "worlds/mut_deny_after_issue/0002"
+    }
+   ],
+   "refusal_unexplained": [
+    {
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "world": "worlds/mut_deny_after_issue/0000"
+    },
+    {
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "world": "worlds/mut_deny_after_issue/0001"
+    },
+    {
+     "detail": "serve ('serve', 0, 1) refused with room (serve_when_due)",
+     "id": "rq-2",
+     "world": "worlds/mut_deny_after_issue/0002"
+    }
+   ],
+   "state_mismatch": [
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_deny_after_issue/0000"
+    },
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_deny_after_issue/0001"
+    },
+    {
+     "detail": "reference run differs from the broker's decision trajectory",
+     "id": "*",
+     "world": "worlds/mut_deny_after_issue/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "broker retries same grant; receiver retries already, already": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 6.4,
+  "variants": {
+   "": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

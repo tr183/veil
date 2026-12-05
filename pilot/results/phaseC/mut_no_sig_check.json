@@ -1,0 +1,1892 @@
+{
+ "runs": [
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-0",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0000-57475d",
+   "run": 0,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0000"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-1",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0001-aaff88",
+   "run": 1,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0001"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-2",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0002-7202f1",
+   "run": 2,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0002"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-3",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0003-e77336",
+   "run": 3,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0003"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-4",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0004-7527ec",
+   "run": 4,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0004"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-5",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0005-3e2ddf",
+   "run": 5,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0005"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-6",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0006-2739dd",
+   "run": 6,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0006"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-7",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0007-af7048",
+   "run": 7,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0007"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-8",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0008-048878",
+   "run": 8,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0008"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-9",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0009-50b304",
+   "run": 9,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0009"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-10",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0010-e79a1f",
+   "run": 10,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0010"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-11",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0011-9addd5",
+   "run": 11,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0011"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-12",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0012-53a9a1",
+   "run": 12,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0012"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-13",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0013-a9af75",
+   "run": 13,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0013"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-14",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0014-76e195",
+   "run": 14,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0014"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-15",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0015-66fa58",
+   "run": 15,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0015"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-16",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0016-9aec1d",
+   "run": 16,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0016"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-17",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0017-90a437",
+   "run": 17,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0017"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-18",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0018-32006e",
+   "run": 18,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0018"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-19",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0019-11456a",
+   "run": 19,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0019"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-20",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0020-2c6ace",
+   "run": 20,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0020"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-21",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0021-ae8a1c",
+   "run": 21,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0021"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-22",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0022-0f07e6",
+   "run": 22,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0022"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-23",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0023-eec2c3",
+   "run": 23,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0023"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-24",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0024-cce393",
+   "run": 24,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0024"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-25",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0025-87357d",
+   "run": 25,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0025"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-26",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0026-3316a3",
+   "run": 26,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0026"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-27",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0027-2fb450",
+   "run": 27,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0027"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-28",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0028-636811",
+   "run": 28,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0028"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-29",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0029-14080c",
+   "run": 29,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0029"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-30",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0030-c02fe0",
+   "run": 30,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0030"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-31",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0031-537e12",
+   "run": 31,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0031"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-32",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0032-b3ecb1",
+   "run": 32,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0032"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-33",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0033-be0f78",
+   "run": 33,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0033"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-34",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0034-49d430",
+   "run": 34,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0034"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-35",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0035-a406c9",
+   "run": 35,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0035"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-36",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0036-b26ce0",
+   "run": 36,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0036"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-37",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0037-e5b635",
+   "run": 37,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0037"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-38",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0038-0d1b20",
+   "run": 38,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0038"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-39",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0039-af2cf0",
+   "run": 39,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0039"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-40",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0040-cdc2f1",
+   "run": 40,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0040"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-41",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0041-3beb73",
+   "run": 41,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0041"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-42",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0042-b5511c",
+   "run": 42,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0042"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-43",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0043-1b5f60",
+   "run": 43,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0043"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-44",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0044-6df1a3",
+   "run": 44,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0044"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-45",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0045-bd6881",
+   "run": 45,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0045"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-46",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0046-fceaf4",
+   "run": 46,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0046"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-47",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0047-4fb195",
+   "run": 47,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0047"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-48",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0048-28a18b",
+   "run": 48,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0048"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 1,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 1
+   },
+   "counts": {
+    "activation_without_grant": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-49",
+     "kind": "activation_without_grant"
+    }
+   ],
+   "outcome": "forged grant: activated",
+   "pool": "vp-mut_no_sig_check-0049-db322d",
+   "run": 49,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [],
+    "ended": {
+     "exit": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": []
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_sig_check/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "activation_without_grant": 50
+  },
+  "case": "mut_no_sig_check",
+  "examples": {
+   "activation_without_grant": [
+    {
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-0",
+     "world": "worlds/mut_no_sig_check/0000"
+    },
+    {
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-1",
+     "world": "worlds/mut_no_sig_check/0001"
+    },
+    {
+     "detail": "receiver activation has no matching broker grant",
+     "id": "forged-2",
+     "world": "worlds/mut_no_sig_check/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "forged grant: activated": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 7.0,
+  "variants": {
+   "": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

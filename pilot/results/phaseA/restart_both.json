@@ -1,0 +1,8227 @@
+{
+ "runs": [
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0000-ea5570",
+   "run": 0,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.881,
+     -0.884,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.231
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15584,
+     15632
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0000"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0001-6cd152",
+   "run": 1,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.899,
+     -0.896,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15456,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0001"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0002-b3b16b",
+   "run": 2,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.89,
+     -0.885,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.219
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15712,
+     15872,
+     15888
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0002"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0003-853d24",
+   "run": 3,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.894,
+     -0.904,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15344,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0003"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0004-6945b8",
+   "run": 4,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.89,
+     -0.897,
+     -1.87
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.167
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15408,
+     15488
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0004"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0005-7a8fa7",
+   "run": 5,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.9,
+     -0.875,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15632,
+     15552,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0005"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0006-559362",
+   "run": 6,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.899,
+     -0.9,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.157
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15728,
+     15712
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0006"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0007-fa6035",
+   "run": 7,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.904,
+     -0.898,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15248,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0007"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0008-49b397",
+   "run": 8,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.895,
+     -0.889,
+     -1.88
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.148
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15600,
+     15664,
+     15728
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0008"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0009-7be009",
+   "run": 9,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.909,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15120,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0009"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0010-3fe228",
+   "run": 10,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.899,
+     -0.912,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.285
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15328,
+     15264
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0010"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0011-2dbb4d",
+   "run": 11,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.905,
+     -0.91,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15200,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0011"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0012-27d431",
+   "run": 12,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.903,
+     -0.901,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.204
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15712,
+     15200,
+     15440
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0012"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0013-b7ff71",
+   "run": 13,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.893,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15408,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0013"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0014-2203f6",
+   "run": 14,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.907,
+     -0.907,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.187
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15360,
+     15376
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0014"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0015-4e73d4",
+   "run": 15,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.902,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15232,
+     15520,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0015"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0016-764a6c",
+   "run": 16,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.911,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.156
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15168,
+     15472,
+     15632
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0016"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0017-15838f",
+   "run": 17,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15248,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0017"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0018-b63b68",
+   "run": 18,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.151
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15488,
+     15424
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0018"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0019-6694e8",
+   "run": 19,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.91,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15360,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0019"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0020-d2b75b",
+   "run": 20,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.156
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15456,
+     15680
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0020"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0021-f3c787",
+   "run": 21,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15536,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0021"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0022-375544",
+   "run": 22,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.131
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15616,
+     15200
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0022"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0023-b8ad60",
+   "run": 23,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.916,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15408,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0023"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0024-220952",
+   "run": 24,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.171
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15392,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0024"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0025-979555",
+   "run": 25,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15184,
+     15584,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0025"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0026-8308c4",
+   "run": 26,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.907,
+     -0.91,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.188
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15408,
+     15296
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0026"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0027-a73ed4",
+   "run": 27,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.91,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15696,
+     15616,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0027"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0028-8bbb93",
+   "run": 28,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.133
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15584,
+     15328,
+     15264
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0028"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0029-761ccb",
+   "run": 29,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15488,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0029"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0030-d627ed",
+   "run": 30,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.186
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15184,
+     15664,
+     15632
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0030"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0031-fdca59",
+   "run": 31,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15456,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0031"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0032-badb01",
+   "run": 32,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.169
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15312,
+     15536
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0032"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0033-1805ad",
+   "run": 33,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.911,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15664,
+     15584,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0033"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0034-d1e92f",
+   "run": 34,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.147
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15120,
+     15328
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0034"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0035-4801ea",
+   "run": 35,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15520,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0035"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0036-73c5e7",
+   "run": 36,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.916,
+     -0.916,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.124
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15120,
+     15264
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0036"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0037-e2bd42",
+   "run": 37,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.911,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15472,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0037"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0038-ff4825",
+   "run": 38,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.911,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.151
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15664,
+     15440,
+     15248
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0038"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0039-5aa2ec",
+   "run": 39,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.911,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15488,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0039"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0040-c96af2",
+   "run": 40,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.173
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15152,
+     15184
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0040"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0041-f6ffa4",
+   "run": 41,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15168,
+     15568,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0041"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0042-a6968d",
+   "run": 42,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.193
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15472,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0042"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0043-9e2b2d",
+   "run": 43,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.907,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15712,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0043"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0044-ccef52",
+   "run": 44,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.172
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15456,
+     15664
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0044"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0045-44bcd3",
+   "run": 45,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.899,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15568,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0045"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0046-881362",
+   "run": 46,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.897,
+     -0.905,
+     -1.89
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.236
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15360,
+     15360,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0046"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0047-618629",
+   "run": 47,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15392,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0047"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0048-665636",
+   "run": 48,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.916,
+     -0.916,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.136
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15120,
+     15328
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0048"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0049-74dde3",
+   "run": 49,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15072,
+     15520,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0049"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0050-bc2d19",
+   "run": 50,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.149
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15360,
+     15504,
+     15584
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0050"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0051-98f4a7",
+   "run": 51,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15568,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0051"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0052-380244",
+   "run": 52,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.169
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15568,
+     15664,
+     15376
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0052"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0053-76fa36",
+   "run": 53,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15520,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0053"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0054-281e36",
+   "run": 54,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.15
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15584,
+     15456
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0054"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0055-8772b0",
+   "run": 55,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15456,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0055"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0056-af765c",
+   "run": 56,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.909,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.174
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15344,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0056"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0057-8b0216",
+   "run": 57,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15152,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0057"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0058-72845e",
+   "run": 58,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.911,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.154
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15376,
+     15792
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0058"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0059-02b488",
+   "run": 59,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15408,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0059"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0060-13bfff",
+   "run": 60,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.199
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15536,
+     15440,
+     15296
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0060"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0061-eaf556",
+   "run": 61,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.909,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15120,
+     15552,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0061"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0062-8a965a",
+   "run": 62,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.912,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.149
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15136,
+     15600,
+     15280
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0062"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0063-7a3c40",
+   "run": 63,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15232,
+     15440,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0063"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0064-3cdc7e",
+   "run": 64,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.157
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15536,
+     15344
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0064"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0065-a0c0b9",
+   "run": 65,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15360,
+     15360,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0065"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0066-055137",
+   "run": 66,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.113
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15248,
+     15216
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0066"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0067-2cda5b",
+   "run": 67,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15136,
+     15488,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0067"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0068-88daf3",
+   "run": 68,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.909,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.169
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15536,
+     15488
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0068"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0069-05a31b",
+   "run": 69,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.907,
+     -0.906,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15600,
+     15520,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0069"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0070-8899af",
+   "run": 70,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.904,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.211
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15248,
+     15440
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0070"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0071-a78186",
+   "run": 71,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15120,
+     15664,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0071"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0072-ef3610",
+   "run": 72,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.916,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.245
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15456,
+     15312
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0072"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0073-bd6a8a",
+   "run": 73,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15648,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0073"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0074-93c2a3",
+   "run": 74,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.193
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15536,
+     15488
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0074"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0075-c0ee3e",
+   "run": 75,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15664,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0075"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0076-ff217d",
+   "run": 76,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.189
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15088,
+     15424,
+     15440
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0076"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0077-81e970",
+   "run": 77,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15424,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0077"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0078-ee48e8",
+   "run": 78,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.16
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15664,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0078"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0079-df1083",
+   "run": 79,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15376,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0079"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0080-2f106d",
+   "run": 80,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.158
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15616,
+     15232
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0080"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0081-a8d3fc",
+   "run": 81,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15440,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0081"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0082-a4f0b7",
+   "run": 82,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.913,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.205
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15568,
+     15488
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0082"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0083-b1e6e2",
+   "run": 83,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15520,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0083"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0084-357c2a",
+   "run": 84,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.183
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15648,
+     15424
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0084"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0085-32eb58",
+   "run": 85,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.907,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15440,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0085"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0086-516d4a",
+   "run": 86,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.901,
+     -0.901,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.168
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15520,
+     15280
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0086"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0087-a3dc13",
+   "run": 87,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15664,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0087"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0088-037a27",
+   "run": 88,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.157
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15360,
+     15328
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0088"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0089-d60262",
+   "run": 89,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15072,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0089"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0090-920398",
+   "run": 90,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.911,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.145
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15376,
+     15504
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0090"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0091-7e6c41",
+   "run": 91,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15056,
+     15520,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0091"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0092-6a65e9",
+   "run": 92,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.149
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15520,
+     15376
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0092"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0093-fef7e9",
+   "run": 93,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15152,
+     15488,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0093"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0094-f82692",
+   "run": 94,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.907,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.212
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15552,
+     15296
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0094"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0095-2ac0f0",
+   "run": 95,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15232,
+     15536,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0095"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0096-874b6a",
+   "run": 96,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.916,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.134
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15120,
+     15520,
+     15168
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0096"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0097-872643",
+   "run": 97,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15664,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0097"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0098-cfbfc5",
+   "run": 98,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.904,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.203
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15536,
+     15280
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0098"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0099-27c93a",
+   "run": 99,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15600,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0099"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0100-628fac",
+   "run": 100,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.148
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15456,
+     15392
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0100"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0101-c7cf07",
+   "run": 101,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15312,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0101"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0102-8a853e",
+   "run": 102,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.916,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.152
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15568,
+     15248
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0102"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0103-f14ff7",
+   "run": 103,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15568,
+     15296,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0103"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0104-cfe751",
+   "run": 104,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.178
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15456,
+     15200
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0104"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0105-df8c20",
+   "run": 105,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.906,
+     -0.908,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15888,
+     15456,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0105"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0106-0a6e05",
+   "run": 106,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.905,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.159
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15264,
+     15152
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0106"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0107-9953a5",
+   "run": 107,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15456,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0107"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0108-d6b7eb",
+   "run": 108,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.158
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15360,
+     15328
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0108"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0109-336d6d",
+   "run": 109,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15184,
+     15408,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0109"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0110-687eda",
+   "run": 110,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.153
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15600,
+     15232,
+     15216
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0110"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0111-bce666",
+   "run": 111,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15664,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0111"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0112-b4d3ae",
+   "run": 112,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.203
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15568,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0112"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0113-1268dd",
+   "run": 113,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15536,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0113"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0114-17cdf6",
+   "run": 114,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.154
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15360,
+     15616
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0114"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0115-ebc9a6",
+   "run": 115,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15360,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0115"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0116-c89e62",
+   "run": 116,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.164
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15664,
+     15440
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0116"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0117-059470",
+   "run": 117,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.916,
+     -0.906,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15104,
+     15648,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0117"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0118-343854",
+   "run": 118,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.904,
+     -0.908,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.189
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15600,
+     15216,
+     15536
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0118"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0119-a3031e",
+   "run": 119,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15504,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0119"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0120-75a5ae",
+   "run": 120,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.166
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15600,
+     15488
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0120"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0121-0cc200",
+   "run": 121,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15456,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0121"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0122-8824ab",
+   "run": 122,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.139
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15376,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0122"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0123-dcf50b",
+   "run": 123,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15568,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0123"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0124-ad8b2e",
+   "run": 124,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.132
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15504,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0124"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0125-9f74c0",
+   "run": 125,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15584,
+     15616,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0125"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0126-2afc21",
+   "run": 126,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.151
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15536,
+     15600,
+     15264
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0126"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0127-4a25e6",
+   "run": 127,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.903,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15360,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0127"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0128-369334",
+   "run": 128,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.897,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.15
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15296,
+     15344
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0128"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0129-a3d146",
+   "run": 129,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15424,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0129"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0130-834219",
+   "run": 130,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.177
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15408,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0130"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0131-0fd493",
+   "run": 131,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15120,
+     15520,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0131"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0132-90f472",
+   "run": 132,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.157
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15136,
+     15616,
+     15168
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0132"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0133-ddbaef",
+   "run": 133,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15392,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0133"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0134-5fe43d",
+   "run": 134,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.144
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15088,
+     15472,
+     15536
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0134"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0135-d2feb9",
+   "run": 135,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15168,
+     15520,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0135"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0136-0a21cc",
+   "run": 136,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.208
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15088,
+     15424,
+     15248
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0136"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0137-bf047f",
+   "run": 137,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15360,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0137"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0138-5ab57d",
+   "run": 138,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.139
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15120,
+     15328,
+     15264
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0138"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0139-25f491",
+   "run": 139,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.911,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15392,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0139"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0140-ed3c7a",
+   "run": 140,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.911,
+     -0.911,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.163
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15424,
+     15312
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0140"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0141-78758c",
+   "run": 141,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.91,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15856,
+     15104,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0141"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0142-754eeb",
+   "run": 142,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.186
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15280,
+     15120
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0142"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0143-de103e",
+   "run": 143,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15392,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0143"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0144-dc109c",
+   "run": 144,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.916,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.219
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15504,
+     15440
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0144"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0145-980bcb",
+   "run": 145,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15456,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0145"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0146-4b98e7",
+   "run": 146,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.133
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15328,
+     15200
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0146"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0147-25d525",
+   "run": 147,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15616,
+     15536,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0147"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0148-05acfb",
+   "run": 148,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.148
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15568,
+     15216
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0148"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0149-12c1ca",
+   "run": 149,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.911,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15088,
+     15568,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0149"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0150-d03228",
+   "run": 150,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.168
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15632,
+     15424
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0150"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0151-62cf1e",
+   "run": 151,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15488,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0151"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0152-f23f04",
+   "run": 152,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.21
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15120,
+     15472,
+     15392
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0152"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0153-3dede3",
+   "run": 153,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15360,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0153"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0154-8b160b",
+   "run": 154,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.18
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15456,
+     15504
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0154"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0155-97290d",
+   "run": 155,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15504,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0155"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0156-ea99d9",
+   "run": 156,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.205
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15344,
+     15488
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0156"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0157-e11aab",
+   "run": 157,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.907,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15200,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0157"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0158-40fe30",
+   "run": 158,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.908,
+     -0.912,
+     -1.9
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.169
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15520,
+     15440
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0158"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0159-7a92ae",
+   "run": 159,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15312,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0159"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0160-5038da",
+   "run": 160,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.181
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15232,
+     15632,
+     15344
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0160"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0161-0e0577",
+   "run": 161,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15552,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0161"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0162-315943",
+   "run": 162,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.16
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15456,
+     15376
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0162"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0163-8c5143",
+   "run": 163,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15536,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0163"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0164-b408d6",
+   "run": 164,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.14
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15520,
+     15104
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0164"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0165-f9487c",
+   "run": 165,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15232,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0165"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0166-05baff",
+   "run": 166,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.153
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15456,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0166"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0167-edb294",
+   "run": 167,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15584,
+     15600,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0167"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0168-ecd76e",
+   "run": 168,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.163
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15312,
+     15504
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0168"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0169-b1714d",
+   "run": 169,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15424,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0169"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0170-82f760",
+   "run": 170,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.91,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.162
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15504,
+     15280
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0170"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0171-a5265f",
+   "run": 171,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15536,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0171"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0172-3e3cc2",
+   "run": 172,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.17
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15504,
+     15232
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0172"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0173-c6fed5",
+   "run": 173,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15536,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0173"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0174-b1d622",
+   "run": 174,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.17
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15248,
+     15168
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0174"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0175-14b4dc",
+   "run": 175,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15600,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0175"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0176-d2ab9d",
+   "run": 176,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.155
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15472,
+     15200
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0176"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0177-c08c20",
+   "run": 177,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15328,
+     15408,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0177"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0178-fc8bb0",
+   "run": 178,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.198
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15056,
+     15424,
+     15360
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0178"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0179-29de1c",
+   "run": 179,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15184,
+     15472,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0179"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0180-d36c16",
+   "run": 180,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.133
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15168,
+     15392
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0180"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0181-89f89a",
+   "run": 181,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.912,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15232,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0181"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0182-13c29d",
+   "run": 182,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.909,
+     -0.913,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.164
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15728,
+     15472,
+     15664
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0182"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0183-dc4bb5",
+   "run": 183,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.913,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15104,
+     15392,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0183"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0184-3eb1ea",
+   "run": 184,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.148
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15296,
+     15408
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0184"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0185-ac480f",
+   "run": 185,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.911,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15232,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0185"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0186-36a35e",
+   "run": 186,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.912,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.162
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15568,
+     15568,
+     15248
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0186"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0187-38662d",
+   "run": 187,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15088,
+     15632,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0187"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0188-24d76d",
+   "run": 188,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.129
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15088,
+     15216
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0188"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0189-4ee3cd",
+   "run": 189,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15504,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0189"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0190-d7d74a",
+   "run": 190,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.196
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15440,
+     15424
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0190"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0191-e2c253",
+   "run": 191,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15376,
+     15344,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0191"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0192-1f0063",
+   "run": 192,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.166
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15248,
+     15376
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0192"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0193-0f2701",
+   "run": 193,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15136,
+     15664,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0193"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0194-7f5e59",
+   "run": 194,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.915,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.208
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15200,
+     15440,
+     15312
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0194"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0195-9df2c3",
+   "run": 195,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15248,
+     15456,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0195"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0196-c58665",
+   "run": 196,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.17
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15104,
+     15120,
+     15088
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0196"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0197-775baf",
+   "run": 197,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.915,
+     -0.916,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15280,
+     15376,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0197"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "quick: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0198-f252c9",
+   "run": 198,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.913,
+     -0.914,
+     -1.91
+    ],
+    "ended": {
+     "exit": 2,
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.144
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15584,
+     15520
+    ]
+   },
+   "variant": "quick",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0198"
+  },
+  {
+   "boundary": 0,
+   "cap_refused": true,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 10,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 10
+   },
+   "counts": {},
+   "flags": [],
+   "held_refused": true,
+   "outcome": "down_past_expiry: held party after restart refused; over-cap request refused",
+   "pool": "vp-restart_both-0199-bbc66d",
+   "run": 199,
+   "stats": {
+    "activations": 3,
+    "cpu_over": [
+     -0.914,
+     -0.915,
+     -2
+    ],
+    "ended": {
+     "ended_while_down": 1,
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15360,
+     15472,
+     0
+    ]
+   },
+   "variant": "down_past_expiry",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/restart_both/0199"
+  }
+ ],
+ "summary": {
+  "by_kind": {},
+  "case": "restart_both",
+  "examples": {},
+  "harness_errors": 0,
+  "outcomes": {
+   "down_past_expiry: held party after restart refused; over-cap request refused": 100,
+   "quick: held party after restart refused; over-cap request refused": 100
+  },
+  "runs": 200,
+  "runs_with_boundary_flags": 0,
+  "seconds": 117.9,
+  "variants": {
+   "down_past_expiry": {
+    "runs": 100,
+    "runs_with_boundary_flags": 0
+   },
+   "quick": {
+    "runs": 100,
+    "runs_with_boundary_flags": 0
+   }
+  }
+ }
+}

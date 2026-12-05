@@ -16,17 +16,17 @@ namespace Veil
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
-/-- **D7, the total hazard of an allocation.** The certified hazard inside, `hazard m c u e`, plus `h p` for each unit
+/-- **The least-hazard rule, the total hazard of an allocation.** The certified hazard inside, `hazard m c u e`, plus `h p` for each unit
 of party `p`'s demand `D p` left unserved. -/
 noncomputable def totalHazard (m : ℕ) (c : ℝ) (u h D e : ι → ℝ) : ℝ :=
   hazard m c u e + ∑ p, h p * (D p - e p)
 
-/-- **D7, a party's tier at the level `ν`.** Not served if its own hazard `u` is at least the outside's `h`; served in
+/-- **The least-hazard rule, a party's tier at the level `ν`.** Not served if its own hazard `u` is at least the outside's `h`; served in
 full (`D`) if `u + c < h`; otherwise served to `min D ν`. -/
 noncomputable def tier (c ν u h D : ℝ) : ℝ :=
   if h ≤ u then 0 else if u + c < h then D else min D ν
 
-/-- **D7, a party's part of the separated problem at the level `ν`.** `c·max (x − ν) 0 + (u − h)·x`. -/
+/-- **The least-hazard rule, a party's part of the separated problem at the level `ν`.** `c·max (x − ν) 0 + (u − h)·x`. -/
 noncomputable def partCost (c ν u h x : ℝ) : ℝ :=
   c * max (x - ν) 0 + (u - h) * x
 

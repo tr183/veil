@@ -1,0 +1,51 @@
+== receiver_kill 600 03:21:35
+{"by_kind": {}, "case": "receiver_kill", "harness_errors": 0, "runs": 600, "runs_with_boundary_flags": 0, "seconds": 100.1}
+== broker_kill9 600 03:23:15
+{"by_kind": {}, "case": "broker_kill9", "harness_errors": 0, "runs": 600, "runs_with_boundary_flags": 0, "seconds": 162.0}
+== duplicate 300 03:25:58
+{"by_kind": {}, "case": "duplicate", "harness_errors": 0, "runs": 300, "runs_with_boundary_flags": 0, "seconds": 33.7}
+== race 600 03:26:31
+{"by_kind": {}, "case": "race", "harness_errors": 0, "runs": 600, "runs_with_boundary_flags": 0, "seconds": 136.6}
+== restart_both 400 03:28:48
+{"by_kind": {}, "case": "restart_both", "harness_errors": 0, "runs": 400, "runs_with_boundary_flags": 0, "seconds": 233.6}
+== retry 300 03:32:42
+{"by_kind": {}, "case": "retry", "harness_errors": 0, "runs": 300, "runs_with_boundary_flags": 0, "seconds": 35.9}
+== lease 800 03:33:18
+{"by_kind": {}, "case": "lease", "harness_errors": 0, "runs": 800, "runs_with_boundary_flags": 0, "seconds": 363.3}
+== violation 600 03:39:21
+{"by_kind": {}, "case": "violation", "harness_errors": 0, "runs": 600, "runs_with_boundary_flags": 0, "seconds": 259.1}
+== fuzz 300 03:43:40
+{"by_kind": {"grant_unused": 254}, "case": "fuzz", "harness_errors": 0, "runs": 300, "runs_with_boundary_flags": 0, "seconds": 138.1}
+== mut_reply_before_wal 50 03:45:59
+{"by_kind": {"activation_without_grant": 50, "client_grant_unknown": 50}, "case": "mut_reply_before_wal", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 12.7}
+== mut_no_dedupe 50 03:46:11
+{"by_kind": {"double_grant": 50, "grant_unused": 50}, "case": "mut_no_dedupe", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 7.2}
+== mut_refill_on_restart 50 03:46:19
+{"by_kind": {"ledger_mismatch": 50, "restart_drift": 50, "snapshot_mismatch": 50}, "case": "mut_refill_on_restart", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 29.9}
+== mut_lose_holds_on_restart 50 03:46:49
+{"by_kind": {"decision_disagrees": 50, "grant_unused": 50, "inv_hold_at_referral": 50, "inv_serve_requires": 50, "restart_drift": 50, "snapshot_mismatch": 50, "state_mismatch": 100}, "case": "mut_lose_holds_on_restart", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 30.1}
+== mut_ignore_cap 50 03:47:19
+{"by_kind": {"decision_disagrees": 300, "inv_work_cap": 750, "state_mismatch": 50}, "case": "mut_ignore_cap", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 29.4}
+== mut_refund_on_revoke 50 03:47:49
+{"by_kind": {"ledger_mismatch": 50, "snapshot_mismatch": 100, "state_mismatch": 50}, "case": "mut_refund_on_revoke", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 22.0}
+== mut_deny_after_issue 50 03:48:11
+{"by_kind": {"decision_disagrees": 50, "denied_after_issue": 50, "refusal_unexplained": 50, "state_mismatch": 50}, "case": "mut_deny_after_issue", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 6.4}
+== mut_no_lock 50 03:48:17
+{"by_kind": {"decision_disagrees": 2, "ledger_cover": 798, "state_mismatch": 2, "wal_chain_broken": 50}, "case": "mut_no_lock", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 23.1}
+== mut_trials_by_lease 50 03:48:40
+{"by_kind": {"decision_disagrees": 50, "inv_trials_le_cap": 50, "snapshot_mismatch": 50, "state_mismatch": 100}, "case": "mut_trials_by_lease", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 6.5}
+== mut_no_used_check 50 03:48:47
+{"by_kind": {"double_activation": 50, "double_effect": 50}, "case": "mut_no_used_check", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 17.1}
+== mut_no_expiry_check 50 03:49:04
+{"by_kind": {"activated_after_expiry": 50}, "case": "mut_no_expiry_check", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 11.0}
+== mut_no_reap 50 03:49:15
+{"by_kind": {"live_after_end": 100}, "case": "mut_no_reap", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 20.5}
+== mut_no_sandbox 50 03:49:36
+{"by_kind": {"canary_written": 150}, "case": "mut_no_sandbox", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 19.4}
+== mut_no_kill_on_expiry+no_sentinel 50 03:49:55
+{"by_kind": {"live_after_expiry": 100}, "case": "mut_no_kill_on_expiry_no_sentinel", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 73.4}
+== mut_no_sig_check 50 03:51:09
+{"by_kind": {"activation_without_grant": 50}, "case": "mut_no_sig_check", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 7.0}
+== mut_no_sentinel 50 03:51:16
+{"by_kind": {"live_after_expiry": 87}, "case": "mut_no_sentinel", "harness_errors": 0, "runs": 50, "runs_with_boundary_flags": 50, "seconds": 34.2}
+== done 03:51:50

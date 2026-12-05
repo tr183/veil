@@ -451,7 +451,7 @@ theorem request_only_fails (tr : Trigger) (hreq : ∀ t, tr t false = false) (R 
   rw [hreq] at ht
   exact Bool.false_ne_true ht
 
-/-! ## B. Recoverable states (Proposition 5.4), on the ledger game of Proposition 5.2 -/
+/-! ## B. Recoverable states (Proposition 5.5), on the ledger game of Proposition 5.3 -/
 
 variable {W A : Type}
 
@@ -465,11 +465,11 @@ inductive RunOf (G : LedgerGame W A) (pol : W → ℝ≥0 → A) : W → ℝ≥0
       RunOf G pol w' (ℓ - G.hazard w (pol w ℓ)) rest →
       RunOf G pol w ℓ ((w', ℓ - G.hazard w (pol w ℓ)) :: rest)
 
-/-- **A recoverable set keeps every finite run (Proposition 5.4, part 1, its last sentence).** Let the policy, at every
+/-- **A recoverable set keeps every finite run (Proposition 5.5, part 1, its last sentence).** Let the policy, at every
 ledger state of `S`, pick an action on the menu whose hazard is within what remains and whose admitted next states, with
 the hazard debited, all lie in `S`. Then along every finite run from a state of `S`, every state visited, the first
 included, lies in `S`, and the hazard of the action the policy picks there is within what then remains (spend). This is
-the runtime-assurance argument (a recoverable set and an action certified for it) in the ledger game; Proposition 5.4,
+the runtime-assurance argument (a recoverable set and an action certified for it) in the ledger game; Proposition 5.5,
 part 2, adds that the recoverable states are the largest such set. -/
 theorem run_stays (G : LedgerGame W A) (S : W → ℝ≥0 → Prop) (pol : W → ℝ≥0 → A)
     (hpol : ∀ w ℓ, S w ℓ → pol w ℓ ∈ G.acts w ∧ G.hazard w (pol w ℓ) ≤ ℓ ∧
@@ -498,10 +498,10 @@ def restrict (G : LedgerGame W A) (C : W → Prop) (mid : W → A → W → Fins
   next := G.next
   hazard := G.hazard
 
-/-- **Recoverable states (Proposition 5.4, parts 1 and 2).** At a state that meets `C`, a ledger state is viable in the
+/-- **Recoverable states (Proposition 5.5, parts 1 and 2).** At a state that meets `C`, a ledger state is viable in the
 restricted game (recoverable) exactly when it lies in some set that sustains itself in the restricted game and meets `C`
 throughout. With `C` always true and no intermediate states this is the definition of `Viable`; in general it says that
-the viability kernel of Proposition 5.2, computed on the restricted menu, is the largest recoverable set for the ledger
+the viability kernel of Proposition 5.3, computed on the restricted menu, is the largest recoverable set for the ledger
 and the condition together. -/
 theorem viable_restrict_iff (G : LedgerGame W A) (C : W → Prop) (mid : W → A → W → Finset W) (w : W) (ℓ : ℝ≥0)
     (hw : C w) :
@@ -518,7 +518,7 @@ theorem viable_restrict_iff (G : LedgerGame W A) (C : W → Prop) (mid : W → A
   · rintro ⟨S, hS, -, hSw⟩
     exact ⟨S, hS, hSw⟩
 
-/-- **A step judged on its round alone can lose recovery (Proposition 5.4, part 3).** There is a game with three public
+/-- **A step judged on its round alone can lose recovery (Proposition 5.5, part 3).** There is a game with three public
 states, ready, committed and lost, and two actions, hold and commit, in which commit at ready passes the round's own
 checks (it stays on the restricted menu, since its next state, committed, is not lost, and its hazard `0` is within the
 allowance `0`) while every action at committed leads to lost: with `C` = "not lost", ready is viable in the restricted

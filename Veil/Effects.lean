@@ -6,7 +6,7 @@ any proof existed, by the reader who then wrote these proofs; they were checked 
 the axiom audit and a replay.
 Built against mathlib v4.36.0 and the modules `Veil.Ledger`, `Veil.Gate`, `Veil.TopSum`, `Veil.Bottleneck` and
 `Veil.Viability`.
-Contents. Section 5: Corollary 5.1 on the bottleneck's information (its first form; `Veil.Measured` states the second);
+Contents. Section 5: Corollary 5.2 on the bottleneck's information (its first form; `Veil.Measured` states the second);
 cover averaged over what the bottleneck cannot see; the charge for removal's lives; switching between stable rules; the
 plan's worst case as an allowance; the reservation numbers. Section 13: what the record omits; requalification on a
 calendar; no least reservation; rights that pass only downward; marks that follow routes; a captured layer; Proposition
@@ -195,7 +195,7 @@ theorem ledger_step_num (hb gb : Prop) [Decidable hb] [Decidable gb] (Wy Fh Ff r
     · rw [if_neg h2]
       linarith
 
-/-- (helper) Theorem 1 summed over the world's histories behind each observed history: at every observed history
+/-- (helper) Theorem 5.1 summed over the world's histories behind each observed history: at every observed history
 where the certificates hold, the chance of that history and a harm within `n` rounds is at most the chance of that
 history and a failure within them, plus what remains of the allowance times the chance of that history. -/
 theorem ledger_observed_fiber {α β : Type} [Fintype α] [Fintype β] (P : Process α) (obs : α → β)
@@ -318,7 +318,7 @@ theorem ledger_observed_fiber {α β : Type} [Fintype α] [Fintype β] (P : Proc
       rw [Finset.sum_add_distrib, Finset.sum_add_distrib, ← Finset.mul_sum, ← eH, ← eN, ← eF, ← eW] at hsum
       linarith
 
-/-- **Corollary 5.1 (the ledger on the bottleneck's information).** The world runs the process `P` on finitely many
+/-- **Corollary 5.2 (the ledger on the bottleneck's information).** The world runs the process `P` on finitely many
 outcomes, and the bottleneck sees `obs x` of each outcome `x`, finitely many values that include whether the round
 brought a severe harm and whether the certificates still hold; so harm (`harmY`) and the certificate event (`GY`)
 are functions of what it sees. Let the allotments `a` be functions of the observed history. Suppose that at every
@@ -342,7 +342,7 @@ theorem ledger_observed {α β : Type} [Fintype α] [Fintype β] (P : Process α
   rw [e1, e1, e1, e2, e3, one_mul, one_mul, mul_one] at h
   exact h
 
-/-- **Cover read through the bottleneck's eyes (Section 5, after Corollary 5.1).** Let the states that the bottleneck
+/-- **Cover read through the bottleneck's eyes (Section 5, after Corollary 5.2).** Let the states that the bottleneck
 cannot tell apart, given what it has seen, have chances `w k ≥ 0`, and in state `k` let premise (H) hold: the chance
 of a harm through the bottleneck is at most `γ·Top_m(e)·ι k + Σ_p u k p·e p`, with the exposures `e`, the bottleneck's
 own choice, the same in every state. Then the chance of a harm given what it has seen is at most `γ·Top_m(e)` times
@@ -534,9 +534,9 @@ theorem plan_allowance_eq {W A : Type} (G : LedgerGame W A) (af : W → A) (hne 
   rw [ENNReal.tsum_eq_iSup_nat]
   exact iSup_mono fun n => plan_partial_le G af hne n w p hp
 
-/-- **The plan's worst case is a worst-case allowance (Section 5, before Proposition 5.3).** If the plan's action is
+/-- **The plan's worst case is a worst-case allowance (Section 5, before Proposition 5.4).** If the plan's action is
 eligible at every state and admits at least one next state, `V_f` is a worst-case allowance in the sense of
-Proposition 5.2 (`Veil.Viability.IsWorstAllowance`), and it equals `sup_n V_n` of the game in which the plan
+Proposition 5.3 (`Veil.Viability.IsWorstAllowance`), and it equals `sup_n V_n` of the game in which the plan
 chooses, the least such allowance for the choices the plan makes. -/
 theorem plan_allowance_worst {W A : Type} (G : LedgerGame W A) (af : W → A) (haf : ∀ w, af w ∈ G.acts w)
     (hne : ∀ w, (G.next w (af w)).Nonempty) :
@@ -544,7 +544,7 @@ theorem plan_allowance_worst {W A : Type} (G : LedgerGame W A) (af : W → A) (h
   exact ⟨fun w _ => ⟨af w, haf w, hne w, fun w' hw' => plan_cons_le G af hne w w' hw'⟩,
     fun w => plan_allowance_eq G af hne w⟩
 
-/-- **Finite where the plan keeps the ledger viable (Section 5, before Proposition 5.3).** If the plan's action
+/-- **Finite where the plan keeps the ledger viable (Section 5, before Proposition 5.4).** If the plan's action
 admits at least one next state everywhere, following the plan keeps `(w, ℓ)` viable exactly when `V_f(w) ≤ ℓ`. -/
 theorem plan_viable_iff {W A : Type} (G : LedgerGame W A) (af : W → A) (hne : ∀ w, (G.next w (af w)).Nonempty)
     (w : W) (ℓ : ℝ≥0) : Viable (planGame G af) w ℓ ↔ planAllowance G af w ≤ (ℓ : ℝ≥0∞) := by

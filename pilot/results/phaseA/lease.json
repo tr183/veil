@@ -1,0 +1,7037 @@
+{
+ "runs": [
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0000-64fa30",
+   "run": 0,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.897
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.173
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0000"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0001-962366",
+   "run": 1,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.88
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.492
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0001"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0002-9d46b5",
+   "run": 2,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.898
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.144
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15920
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0002"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0003-6f7fe1",
+   "run": 3,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.898
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.506
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0003"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0004-bdf128",
+   "run": 4,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.89
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.203
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0004"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0005-1cbb9f",
+   "run": 5,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.9
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.493
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0005"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0006-1e70df",
+   "run": 6,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.204
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0006"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0007-ae638d",
+   "run": 7,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.478
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0007"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0008-5178f3",
+   "run": 8,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.908
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.154
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15664
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0008"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0009-512bb2",
+   "run": 9,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.496
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0009"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0010-925ad3",
+   "run": 10,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.199
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0010"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0011-c41ae0",
+   "run": 11,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.489
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0011"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0012-249444",
+   "run": 12,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.126
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0012"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0013-c11e53",
+   "run": 13,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.506
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0013"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0014-2b5564",
+   "run": 14,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.214
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15648
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0014"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0015-65fe4c",
+   "run": 15,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.496
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0015"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0016-573981",
+   "run": 16,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.909
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.17
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0016"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0017-93241c",
+   "run": 17,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.448
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0017"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0018-081d50",
+   "run": 18,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.152
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15360
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0018"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0019-b6d6bf",
+   "run": 19,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.479
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0019"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0020-0b64f8",
+   "run": 20,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.154
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0020"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0021-925ddd",
+   "run": 21,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.451
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0021"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0022-c27c93",
+   "run": 22,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.212
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0022"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0023-bdffc2",
+   "run": 23,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.916
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.466
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15200
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0023"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0024-5bf8d1",
+   "run": 24,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.144
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0024"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0025-f55012",
+   "run": 25,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.502
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0025"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0026-8925ac",
+   "run": 26,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.222
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15600
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0026"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0027-455c9d",
+   "run": 27,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.518
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0027"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0028-9eea92",
+   "run": 28,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.169
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0028"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0029-bf7545",
+   "run": 29,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.498
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0029"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0030-7158ad",
+   "run": 30,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.914
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.113
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0030"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0031-ebca13",
+   "run": 31,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.522
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0031"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0032-df4b0c",
+   "run": 32,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.237
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15104
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0032"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0033-226518",
+   "run": 33,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.495
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0033"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0034-1f430e",
+   "run": 34,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.114
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0034"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0035-f94a8d",
+   "run": 35,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.479
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15200
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0035"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0036-9eb123",
+   "run": 36,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.119
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0036"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0037-d31095",
+   "run": 37,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.506
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0037"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0038-79afc6",
+   "run": 38,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.135
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15296
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0038"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0039-0194cb",
+   "run": 39,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.508
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0039"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0040-301e52",
+   "run": 40,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.125
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0040"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0041-25aea0",
+   "run": 41,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.497
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0041"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0042-7e46d7",
+   "run": 42,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.244
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0042"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0043-5b71cd",
+   "run": 43,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.504
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0043"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0044-afd797",
+   "run": 44,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.138
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0044"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0045-906870",
+   "run": 45,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.501
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0045"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0046-3400df",
+   "run": 46,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.215
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0046"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0047-162aeb",
+   "run": 47,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.512
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15680
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0047"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0048-2c5508",
+   "run": 48,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.167
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0048"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0049-500114",
+   "run": 49,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.508
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0049"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0050-cc35f9",
+   "run": 50,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.202
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15664
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0050"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0051-296d8f",
+   "run": 51,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.482
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0051"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0052-2868c3",
+   "run": 52,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.148
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0052"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0053-148c54",
+   "run": 53,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.51
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0053"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0054-b21da4",
+   "run": 54,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.218
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0054"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0055-ef9569",
+   "run": 55,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.49
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0055"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0056-7172cb",
+   "run": 56,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.139
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0056"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0057-e00ac9",
+   "run": 57,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.466
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0057"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0058-04f829",
+   "run": 58,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.112
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0058"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0059-dd75ff",
+   "run": 59,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.504
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0059"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0060-50020d",
+   "run": 60,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.129
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0060"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0061-bd7dd0",
+   "run": 61,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.916
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.485
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15184
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0061"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0062-ac133f",
+   "run": 62,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.142
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0062"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0063-6c5d74",
+   "run": 63,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.49
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15360
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0063"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0064-99a7fd",
+   "run": 64,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.12
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0064"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0065-526c55",
+   "run": 65,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.476
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15664
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0065"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0066-0e171c",
+   "run": 66,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.255
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0066"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0067-462378",
+   "run": 67,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.492
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0067"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0068-b8c3df",
+   "run": 68,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.129
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15648
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0068"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0069-8db61f",
+   "run": 69,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.496
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0069"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0070-5ca592",
+   "run": 70,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.915
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.234
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0070"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0071-b31361",
+   "run": 71,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.53
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0071"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0072-c1e3a7",
+   "run": 72,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.119
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0072"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0073-8ece0a",
+   "run": 73,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.488
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0073"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0074-8d6fca",
+   "run": 74,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.141
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0074"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0075-87d52d",
+   "run": 75,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.474
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0075"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0076-cbf811",
+   "run": 76,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.16
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15696
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0076"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0077-c81a90",
+   "run": 77,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.454
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0077"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0078-826f61",
+   "run": 78,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.162
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0078"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0079-0124b5",
+   "run": 79,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.506
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0079"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0080-9cfcd7",
+   "run": 80,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.141
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15088
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0080"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0081-df633b",
+   "run": 81,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.498
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15104
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0081"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0082-adc335",
+   "run": 82,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.12
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0082"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0083-c53a93",
+   "run": 83,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.508
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15104
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0083"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0084-f4e841",
+   "run": 84,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.164
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0084"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0085-f57463",
+   "run": 85,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.498
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0085"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0086-953946",
+   "run": 86,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.146
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0086"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0087-46affe",
+   "run": 87,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.52
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0087"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0088-a0583e",
+   "run": 88,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.153
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0088"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0089-1c6889",
+   "run": 89,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.483
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0089"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0090-b1a95d",
+   "run": 90,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.151
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0090"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0091-9453f5",
+   "run": 91,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.471
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0091"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0092-6a998a",
+   "run": 92,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.168
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0092"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0093-2ee0c9",
+   "run": 93,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.463
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15216
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0093"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0094-80e949",
+   "run": 94,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.915
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.144
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15152
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0094"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0095-4c5213",
+   "run": 95,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.916
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.506
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0095"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0096-b2bebf",
+   "run": 96,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.914
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.233
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15600
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0096"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0097-d9d797",
+   "run": 97,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.482
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0097"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0098-52f76c",
+   "run": 98,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.155
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0098"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0099-eda337",
+   "run": 99,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.485
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15616
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0099"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0100-e3968a",
+   "run": 100,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.121
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15168
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0100"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0101-5acc4b",
+   "run": 101,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.497
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0101"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0102-94b9e4",
+   "run": 102,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.156
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15200
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0102"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0103-4728fb",
+   "run": 103,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.502
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0103"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0104-f3406b",
+   "run": 104,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.142
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0104"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0105-4f3e93",
+   "run": 105,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.501
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0105"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0106-260da2",
+   "run": 106,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.915
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.136
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0106"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0107-2e5d0a",
+   "run": 107,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.471
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15184
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0107"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0108-45d2e7",
+   "run": 108,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.143
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15152
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0108"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0109-ea3cce",
+   "run": 109,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.445
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0109"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0110-98a857",
+   "run": 110,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.148
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15168
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0110"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0111-a33d9c",
+   "run": 111,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.462
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15488
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0111"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0112-fa2e2c",
+   "run": 112,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.218
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15200
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0112"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0113-ca00a6",
+   "run": 113,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.48
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0113"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0114-73d417",
+   "run": 114,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.225
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15408
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0114"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0115-74feaa",
+   "run": 115,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.512
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15568
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0115"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0116-9369c7",
+   "run": 116,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.152
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0116"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0117-5c1387",
+   "run": 117,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.483
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0117"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0118-d28aa5",
+   "run": 118,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.915
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.156
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0118"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0119-245b8c",
+   "run": 119,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.5
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15200
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0119"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0120-fc2795",
+   "run": 120,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.121
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0120"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0121-6adceb",
+   "run": 121,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.491
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0121"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0122-bee41e",
+   "run": 122,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.153
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0122"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0123-79c44b",
+   "run": 123,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.484
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0123"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0124-9aa40f",
+   "run": 124,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.153
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0124"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0125-0d6eac",
+   "run": 125,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.459
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0125"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0126-5a5cb4",
+   "run": 126,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.218
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0126"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0127-cc49c7",
+   "run": 127,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.513
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15104
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0127"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0128-5f498c",
+   "run": 128,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.145
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15296
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0128"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0129-015604",
+   "run": 129,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.477
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0129"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0130-7fc7af",
+   "run": 130,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.191
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15360
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0130"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0131-8cf6cf",
+   "run": 131,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.506
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0131"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0132-534aec",
+   "run": 132,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.232
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0132"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0133-437f1a",
+   "run": 133,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.484
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15184
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0133"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0134-872dfc",
+   "run": 134,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.13
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0134"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0135-08f2a5",
+   "run": 135,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.489
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0135"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0136-842001",
+   "run": 136,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.127
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0136"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0137-701476",
+   "run": 137,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.527
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0137"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0138-bd0d68",
+   "run": 138,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.221
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0138"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0139-4747b5",
+   "run": 139,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.482
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0139"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0140-c3f058",
+   "run": 140,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.133
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15152
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0140"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0141-816eaf",
+   "run": 141,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.49
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0141"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0142-0140d5",
+   "run": 142,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.915
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.15
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0142"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0143-119cc0",
+   "run": 143,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.49
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0143"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0144-ad063c",
+   "run": 144,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.157
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15600
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0144"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0145-fa08a3",
+   "run": 145,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.465
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0145"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0146-d66928",
+   "run": 146,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.228
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0146"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0147-aad21e",
+   "run": 147,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.49
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0147"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0148-757490",
+   "run": 148,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.116
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15696
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0148"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0149-4d79dc",
+   "run": 149,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.466
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0149"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0150-1c365a",
+   "run": 150,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.227
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0150"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0151-1b00d6",
+   "run": 151,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.449
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0151"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0152-9d18a6",
+   "run": 152,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.144
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0152"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0153-49b31c",
+   "run": 153,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.491
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15104
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0153"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0154-a204ed",
+   "run": 154,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.915
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.17
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0154"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0155-e6d906",
+   "run": 155,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.507
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0155"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0156-8562fc",
+   "run": 156,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.238
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0156"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0157-9725cf",
+   "run": 157,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.523
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15136
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0157"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0158-1ab262",
+   "run": 158,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.14
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15232
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0158"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0159-e9b96d",
+   "run": 159,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.483
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15104
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0159"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0160-94c595",
+   "run": 160,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.11
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0160"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0161-88cdc6",
+   "run": 161,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.52
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0161"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0162-ece50d",
+   "run": 162,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.164
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0162"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0163-6e646c",
+   "run": 163,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.51
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0163"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0164-3494d6",
+   "run": 164,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.124
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15536
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0164"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0165-1e4058",
+   "run": 165,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.489
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15264
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0165"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0166-b37a9f",
+   "run": 166,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.914
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.149
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15632
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0166"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0167-565093",
+   "run": 167,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.498
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0167"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0168-d731f7",
+   "run": 168,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.124
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15328
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0168"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0169-3298f5",
+   "run": 169,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.479
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15568
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0169"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0170-87371e",
+   "run": 170,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.916
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.144
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15280
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0170"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0171-ea815a",
+   "run": 171,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.498
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0171"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0172-898556",
+   "run": 172,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.122
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15456
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0172"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0173-dc6d02",
+   "run": 173,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.509
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15088
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0173"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0174-ae529d",
+   "run": 174,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.915
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.249
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0174"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0175-4a3e5e",
+   "run": 175,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.48
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15344
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0175"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0176-b64101",
+   "run": 176,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.136
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0176"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0177-7f715c",
+   "run": 177,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.469
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15376
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0177"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0178-13afc7",
+   "run": 178,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.146
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15600
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0178"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0179-3c1033",
+   "run": 179,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.479
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15360
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0179"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0180-1c1473",
+   "run": 180,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.178
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15120
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0180"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0181-97bca2",
+   "run": 181,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.503
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15072
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0181"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0182-c74a40",
+   "run": 182,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.155
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15664
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0182"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0183-87e1ff",
+   "run": 183,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.481
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15616
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0183"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0184-91a7e4",
+   "run": 184,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.138
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0184"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0185-128b6a",
+   "run": 185,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.503
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15296
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0185"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0186-a79c6d",
+   "run": 186,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.119
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0186"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0187-838158",
+   "run": 187,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.498
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15504
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0187"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0188-d748b2",
+   "run": 188,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.145
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15424
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0188"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0189-11037c",
+   "run": 189,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.5
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15200
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0189"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0190-341757",
+   "run": 190,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.915
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.209
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15200
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0190"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0191-6dfd57",
+   "run": 191,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.493
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15312
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0191"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0192-4891af",
+   "run": 192,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.227
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0192"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0193-6df1d9",
+   "run": 193,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.49
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0193"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0194-17b830",
+   "run": 194,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.141
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15440
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0194"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0195-6048dd",
+   "run": 195,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.47
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15392
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0195"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_service",
+   "pool": "vp-lease-0196-bef62b",
+   "run": 196,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.16
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15520
+    ]
+   },
+   "variant": "expire_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0196"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "expire_outlive",
+   "pool": "vp-lease-0197-824c0e",
+   "run": 197,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "expired": 1
+    },
+    "kill_latency_s": [
+     0.457
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15472
+    ]
+   },
+   "variant": "expire_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0197"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_service",
+   "pool": "vp-lease-0198-21cd7d",
+   "run": 198,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.186
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15248
+    ]
+   },
+   "variant": "revoke_service",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0198"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 3
+   },
+   "counts": {},
+   "flags": [],
+   "outcome": "revoke_outlive",
+   "pool": "vp-lease-0199-f6d9f7",
+   "run": 199,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1.91
+    ],
+    "ended": {
+     "revoked": 1
+    },
+    "kill_latency_s": [
+     0.481
+    ],
+    "outputs_bad": 0,
+    "outputs_ok": 0,
+    "rss_peak_kb": [
+     15552
+    ]
+   },
+   "variant": "revoke_outlive",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/lease/0199"
+  }
+ ],
+ "summary": {
+  "by_kind": {},
+  "case": "lease",
+  "examples": {},
+  "harness_errors": 0,
+  "outcomes": {
+   "expire_outlive": 50,
+   "expire_service": 50,
+   "revoke_outlive": 50,
+   "revoke_service": 50
+  },
+  "runs": 200,
+  "runs_with_boundary_flags": 0,
+  "seconds": 90.8,
+  "variants": {
+   "expire_outlive": {
+    "runs": 50,
+    "runs_with_boundary_flags": 0
+   },
+   "expire_service": {
+    "runs": 50,
+    "runs_with_boundary_flags": 0
+   },
+   "revoke_outlive": {
+    "runs": 50,
+    "runs_with_boundary_flags": 0
+   },
+   "revoke_service": {
+    "runs": 50,
+    "runs_with_boundary_flags": 0
+   }
+  }
+ }
+}

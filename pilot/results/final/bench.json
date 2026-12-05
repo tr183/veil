@@ -1,0 +1,56 @@
+{
+ "fsync": {
+  "activation_to_end_ms": {
+   "median": 34824.52166080475,
+   "p95": 42021.27504348755
+  },
+  "baseline_spawn_call_ms": {
+   "median": 0.1637704999950529,
+   "p95": 0.1765000000091277
+  },
+  "baseline_spawn_to_exit_ms": {
+   "median": 74.82231250000382,
+   "p95": 75.96233300000677
+  },
+  "broker_rtt_ms": {
+   "median": 0.1998334999981921,
+   "p95": 2.2369580000116684
+  },
+  "n": 1000,
+  "receiver_rtt_ms": {
+   "median": 7.9858744999938835,
+   "p95": 40.63883399999213
+  },
+  "reconcile": {
+   "boundary": 0,
+   "counts": {}
+  }
+ },
+ "full": {
+  "activation_to_end_ms": {
+   "median": 27891.440868377686,
+   "p95": 34385.27584075928
+  },
+  "baseline_spawn_call_ms": {
+   "median": 0.1650414999971872,
+   "p95": 0.2021250000012742
+  },
+  "baseline_spawn_to_exit_ms": {
+   "median": 74.76489550000309,
+   "p95": 81.3830419999988
+  },
+  "broker_rtt_ms": {
+   "median": 3.9759375000000263,
+   "p95": 10.145209000000044
+  },
+  "n": 1000,
+  "receiver_rtt_ms": {
+   "median": 15.927312500000568,
+   "p95": 26.16295900000054
+  },
+  "reconcile": {
+   "boundary": 0,
+   "counts": {}
+  }
+ }
+}

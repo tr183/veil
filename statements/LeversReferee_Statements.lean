@@ -2,7 +2,7 @@
 veil: additions to the levers and to the zero record (Propositions 5.4, 7.10, 8.3 and 14.8). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/LeversReferee.lean` repeats every definition and statement word for
 word.
-Each statement here adds to, and none replaces, a statement of `Veil.Levers` or `Veil.Evidence`: A. Proposition 5.4,
+Each statement here adds to, and none replaces, a statement of `Veil.Levers` or `Veil.Evidence`: A. Proposition 5.5,
 part 3 (`Veil.Levers.local_check_insufficient`): the witness is also required to give the committed state an eligible
 action at no hazard, and a next state, the lost one, under every action; and every way of going on from the committed
 state is shown to pass through the lost state. B. Proposition 7.10(c) (`Veil.Levers.hold_top_moment`): the premise "the
@@ -27,7 +27,7 @@ open Finset
 
 open Veil.Viability (LedgerGame Sustains Viable)
 
-/-! ## A. A step judged on its round alone (Proposition 5.4, part 3) -/
+/-! ## A. A step judged on its round alone (Proposition 5.5, part 3) -/
 
 variable {W A : Type}
 
@@ -39,7 +39,7 @@ def restrict (G : LedgerGame W A) (C : W → Prop) (mid : W → A → W → Fins
   next := G.next
   hazard := G.hazard
 
-/-- **A step judged on its round alone can lose recovery, with the loss forced (Proposition 5.4, part 3).** There is
+/-- **A step judged on its round alone can lose recovery, with the loss forced (Proposition 5.5, part 3).** There is
 a game with three public states, ready (`0`), committed (`1`) and lost (`2`), and two actions, hold (`false`) and
 commit (`true`), in which:
 * commit at ready is eligible and passes the round's own check: it is on the menu restricted to `C` = "not lost", its

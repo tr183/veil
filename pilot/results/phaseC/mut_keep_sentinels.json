@@ -1,0 +1,2142 @@
+{
+ "runs": [
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21475 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0000-2faf2c",
+   "run": 0,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0000"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21465 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0001-fffa87",
+   "run": 1,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0001"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21471 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0002-75e0b4",
+   "run": 2,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0002"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21462 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0003-34fdf4",
+   "run": 3,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0003"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21474 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0004-18458b",
+   "run": 4,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0004"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21470 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0005-5e1b39",
+   "run": 5,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0005"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21555 alive 0.07 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0006-bac0a5",
+   "run": 6,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0006"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21559 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0007-8ccba1",
+   "run": 7,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0007"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21568 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0008-249503",
+   "run": 8,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0008"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21570 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0009-4e304b",
+   "run": 9,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0009"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21574 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0010-5a7631",
+   "run": 10,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0010"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21579 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0011-be6500",
+   "run": 11,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0011"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21640 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0012-6e8c2b",
+   "run": 12,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0012"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21656 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0013-7ed685",
+   "run": 13,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0013"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21655 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0014-f8af4e",
+   "run": 14,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0014"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21670 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0015-d2e392",
+   "run": 15,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0015"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21666 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0016-8d4d59",
+   "run": 16,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0016"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21671 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0017-fb5027",
+   "run": 17,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0017"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21732 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0018-041566",
+   "run": 18,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0018"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21733 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0019-1aa0b5",
+   "run": 19,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0019"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21743 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0020-b0f306",
+   "run": 20,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0020"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21747 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0021-3926ed",
+   "run": 21,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0021"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21753 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0022-017f0b",
+   "run": 22,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0022"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21761 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0023-fbdebc",
+   "run": 23,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0023"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21812 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0024-5f88a5",
+   "run": 24,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0024"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21823 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0025-8af880",
+   "run": 25,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0025"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21826 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0026-28e53e",
+   "run": 26,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0026"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21831 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0027-dacfbc",
+   "run": 27,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0027"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21835 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0028-a0657b",
+   "run": 28,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0028"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21846 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0029-b77fd2",
+   "run": 29,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0029"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21886 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0030-8a881a",
+   "run": 30,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0030"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21900 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0031-90a437",
+   "run": 31,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0031"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21907 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0032-e6f959",
+   "run": 32,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0032"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21915 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0033-7d984a",
+   "run": 33,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0033"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21921 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0034-8f5228",
+   "run": 34,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0034"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21934 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0035-ddf926",
+   "run": 35,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0035"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21977 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0036-c82a2c",
+   "run": 36,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0036"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21981 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0037-ec4f3c",
+   "run": 37,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0037"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21988 alive 0.07 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0038-f82510",
+   "run": 38,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0038"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 21998 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0039-2afe54",
+   "run": 39,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0039"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22007 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0040-4b78d2",
+   "run": 40,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0040"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22022 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0041-1bdb66",
+   "run": 41,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0041"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22060 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0042-cd38ff",
+   "run": 42,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0042"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22064 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0043-e8cfa9",
+   "run": 43,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0043"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22069 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0044-040bac",
+   "run": 44,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0044"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22083 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0045-bdc29f",
+   "run": 45,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0045"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22092 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0046-064241",
+   "run": 46,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0046"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22104 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0047-ceb909",
+   "run": 47,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0047"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22135 alive 0.07 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0048-bb7282",
+   "run": 48,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0048"
+  },
+  {
+   "boundary": 0,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 2,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 2
+   },
+   "counts": {
+    "sentinel_after_end": 1
+   },
+   "flags": [
+    {
+     "class": "liveness",
+     "detail": "census final: sentinel pid 22148 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "kind": "sentinel_after_end"
+    }
+   ],
+   "outcome": "after_activated: first=None retry=already/ended second retry=already",
+   "pool": "vp-mut_keep_sentinels-0049-4b5374",
+   "run": 49,
+   "stats": {
+    "activations": 1,
+    "cpu_over": [
+     -1
+    ],
+    "ended": {
+     "ended_while_down": 1
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 1,
+    "rss_peak_kb": [
+     0
+    ]
+   },
+   "variant": "after_activated",
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_keep_sentinels/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "sentinel_after_end": 50
+  },
+  "case": "mut_keep_sentinels",
+  "examples": {
+   "sentinel_after_end": [
+    {
+     "detail": "census final: sentinel pid 21475 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "world": "worlds/mut_keep_sentinels/0000"
+    },
+    {
+     "detail": "census final: sentinel pid 21465 alive 0.08 s after its task ended",
+     "id": "rq-2",
+     "world": "worlds/mut_keep_sentinels/0001"
+    },
+    {
+     "detail": "census final: sentinel pid 21471 alive 0.09 s after its task ended",
+     "id": "rq-2",
+     "world": "worlds/mut_keep_sentinels/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "after_activated: first=None retry=already/ended second retry=already": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 0,
+  "seconds": 9.2,
+  "variants": {
+   "after_activated": {
+    "runs": 50,
+    "runs_with_boundary_flags": 0
+   }
+  }
+ }
+}

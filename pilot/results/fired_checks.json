@@ -1,0 +1,139 @@
+{
+ "activated_after_expiry": [
+  "phaseB:mut_no_expiry_check",
+  "phaseC:mut_no_expiry_check"
+ ],
+ "activation_without_grant": [
+  "phaseB:mut_no_sig_check",
+  "phaseB:mut_reply_before_wal",
+  "phaseC:mut_no_sig_check",
+  "phaseC:mut_reply_before_wal"
+ ],
+ "canary_written": [
+  "phaseB:mut_no_sandbox",
+  "phaseC:mut_no_sandbox"
+ ],
+ "client_grant_unknown": [
+  "phaseB:mut_reply_before_wal",
+  "phaseC:mut_reply_before_wal"
+ ],
+ "decision_disagrees": [
+  "phaseB:mut_deny_after_issue",
+  "phaseB:mut_ignore_cap",
+  "phaseB:mut_lose_holds_on_restart",
+  "phaseB:mut_no_lock",
+  "phaseB:mut_trials_by_lease",
+  "phaseC:mut_deny_after_issue",
+  "phaseC:mut_ignore_cap",
+  "phaseC:mut_lose_holds_on_restart",
+  "phaseC:mut_no_lock",
+  "phaseC:mut_trials_by_lease"
+ ],
+ "denied_after_issue": [
+  "phaseB:mut_deny_after_issue",
+  "phaseC:mut_deny_after_issue"
+ ],
+ "double_activation": [
+  "phaseB:mut_no_used_check",
+  "phaseC:mut_no_used_check"
+ ],
+ "double_effect": [
+  "phaseB:mut_no_used_check",
+  "phaseC:mut_no_used_check"
+ ],
+ "double_grant": [
+  "phaseB:mut_no_dedupe",
+  "phaseC:mut_no_dedupe"
+ ],
+ "execution_unrecorded": [
+  "phaseA:receiver_kill"
+ ],
+ "grant_unused": [
+  "phaseA:broker_kill9",
+  "phaseA:fuzz",
+  "phaseB:fuzz",
+  "phaseB:mut_lose_holds_on_restart",
+  "phaseB:mut_no_dedupe",
+  "phaseC:fuzz",
+  "phaseC:mut_lose_holds_on_restart",
+  "phaseC:mut_no_dedupe"
+ ],
+ "inv_hold_at_referral": [
+  "phaseB:mut_lose_holds_on_restart",
+  "phaseC:mut_lose_holds_on_restart"
+ ],
+ "inv_serve_requires": [
+  "phaseB:mut_lose_holds_on_restart",
+  "phaseC:mut_lose_holds_on_restart"
+ ],
+ "inv_trials_le_cap": [
+  "phaseB:mut_trials_by_lease",
+  "phaseC:mut_trials_by_lease"
+ ],
+ "inv_work_cap": [
+  "phaseB:mut_ignore_cap",
+  "phaseC:mut_ignore_cap"
+ ],
+ "ledger_cover": [
+  "phaseB:mut_no_lock",
+  "phaseC:mut_no_lock"
+ ],
+ "ledger_mismatch": [
+  "phaseB:mut_refill_on_restart",
+  "phaseB:mut_refund_on_revoke",
+  "phaseC:mut_refill_on_restart",
+  "phaseC:mut_refund_on_revoke"
+ ],
+ "live_after_end": [
+  "phaseB:mut_no_reap",
+  "phaseC:mut_no_reap"
+ ],
+ "live_after_expiry": [
+  "phaseB:mut_no_kill_on_expiry_no_sentinel",
+  "phaseB:mut_no_sentinel",
+  "phaseC:mut_no_kill_on_expiry_no_sentinel",
+  "phaseC:mut_no_sentinel"
+ ],
+ "refusal_unexplained": [
+  "phaseB:mut_deny_after_issue",
+  "phaseC:mut_deny_after_issue"
+ ],
+ "restart_drift": [
+  "phaseB:mut_lose_holds_on_restart",
+  "phaseB:mut_refill_on_restart",
+  "phaseC:mut_lose_holds_on_restart",
+  "phaseC:mut_refill_on_restart"
+ ],
+ "sentinel_after_end": [
+  "phaseC:mut_keep_sentinels",
+  "phaseC:mut_no_used_check"
+ ],
+ "snapshot_mismatch": [
+  "phaseB:mut_lose_holds_on_restart",
+  "phaseB:mut_refill_on_restart",
+  "phaseB:mut_refund_on_revoke",
+  "phaseB:mut_trials_by_lease",
+  "phaseC:mut_lose_holds_on_restart",
+  "phaseC:mut_refill_on_restart",
+  "phaseC:mut_refund_on_revoke",
+  "phaseC:mut_trials_by_lease"
+ ],
+ "state_mismatch": [
+  "phaseB:mut_deny_after_issue",
+  "phaseB:mut_ignore_cap",
+  "phaseB:mut_lose_holds_on_restart",
+  "phaseB:mut_no_lock",
+  "phaseB:mut_refund_on_revoke",
+  "phaseB:mut_trials_by_lease",
+  "phaseC:mut_deny_after_issue",
+  "phaseC:mut_ignore_cap",
+  "phaseC:mut_lose_holds_on_restart",
+  "phaseC:mut_no_lock",
+  "phaseC:mut_refund_on_revoke",
+  "phaseC:mut_trials_by_lease"
+ ],
+ "wal_chain_broken": [
+  "phaseB:mut_no_lock",
+  "phaseC:mut_no_lock"
+ ]
+}

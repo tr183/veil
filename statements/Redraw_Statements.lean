@@ -1,5 +1,5 @@
 /-
-veil: bounds stated as equalities, and a bound that is per identity (Proposition 7.8(1); Proposition 7.15 and decision D6). STATEMENTS, 4 December 2026.
+veil: bounds stated as equalities, and a bound that is per identity (Proposition 7.8(1); Proposition 7.15 and the exit rule). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Redraw.lean` repeats every definition and statement word for word.
 Proposition 7.8(1) takes draws that pass "with chance at most `ῑ`" and concludes an escape chance equal to
 `1 − (1 − ῑ)^(r+1)`. Under an upper bound the conclusion is an upper bound; it is an equality exactly when every draw
@@ -36,7 +36,7 @@ theorem redraw_failing_draws :
       (1 : ℝ) - (1 - 1 / 10) ^ 2 = 19 / 100 := by
   sorry
 
-/-! ## A bound per identity is not a bound per person (Proposition 7.15; decision D6) -/
+/-! ## A bound per identity is not a bound per person (Proposition 7.15; the exit rule) -/
 
 /-- **Identities held in turn.** If each of `j ≥ 2` identities is found against wrongly with chance `ε ∈ (0, 1)`,
 independently, the person who holds them in turn is found against with chance `1 − (1 − ε)^j`, which is above `ε` and at

@@ -1,0 +1,2610 @@
+{
+ "runs": [
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0000-1750f4",
+   "run": 0,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.905,
+     -0.894
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15696,
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0000"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0001-a43efc",
+   "run": 1,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.903,
+     -0.892
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15632,
+     15696
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0001"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0002-99c47a",
+   "run": 2,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.909,
+     -0.896
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15120,
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0002"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0003-d6dde6",
+   "run": 3,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.9,
+     -0.888
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15648,
+     15280
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0003"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0004-6cc0b3",
+   "run": 4,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.902,
+     -0.89
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15264
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0004"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0005-463162",
+   "run": 5,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.905,
+     -0.899
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15552
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0005"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0006-6ace6d",
+   "run": 6,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.909,
+     -0.892
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15792
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0006"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0007-f4d675",
+   "run": 7,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.9,
+     -0.89
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15344,
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0007"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0008-741d8d",
+   "run": 8,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.905,
+     -0.902
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15696,
+     15248
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0008"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0009-cca0eb",
+   "run": 9,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.895,
+     -0.892
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0009"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0010-c6298d",
+   "run": 10,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.898,
+     -0.894
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15616
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0010"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0011-9f58f9",
+   "run": 11,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.888,
+     -0.891
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15744
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0011"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0012-9f3ee7",
+   "run": 12,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.912,
+     -0.913
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15648,
+     15296
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0012"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0013-92b25a",
+   "run": 13,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.909,
+     -0.895
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15360
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0013"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0014-0cc241",
+   "run": 14,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.897,
+     -0.897
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15456,
+     15760
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0014"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0015-b11ac1",
+   "run": 15,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.894,
+     -0.889
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15712,
+     15600
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0015"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0016-576ef1",
+   "run": 16,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.899,
+     -0.905
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15280
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0016"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0017-76f61b",
+   "run": 17,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.898,
+     -0.898
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15696
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0017"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0018-e287e6",
+   "run": 18,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.904,
+     -0.908
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15424,
+     15296
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0018"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0019-61188f",
+   "run": 19,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.909,
+     -0.907
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15232
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0019"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0020-d75c6e",
+   "run": 20,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.912,
+     -0.901
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0020"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0021-38353f",
+   "run": 21,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.907,
+     -0.89
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15728,
+     15840
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0021"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0022-c5014c",
+   "run": 22,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.894,
+     -0.89
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0022"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0023-4d2fa6",
+   "run": 23,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.894,
+     -0.902
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15392
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0023"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0024-8ac0d9",
+   "run": 24,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.91,
+     -0.911
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15264,
+     15632
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0024"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0025-ca34e9",
+   "run": 25,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.913,
+     -0.911
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0025"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0026-b71cc6",
+   "run": 26,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.912,
+     -0.908
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15504,
+     15152
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0026"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0027-3fc157",
+   "run": 27,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.897,
+     -0.89
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15664,
+     15376
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0027"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0028-979ae1",
+   "run": 28,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.898,
+     -0.894
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15376
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0028"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0029-2b0413",
+   "run": 29,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.904,
+     -0.898
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15840
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0029"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0030-e55ba9",
+   "run": 30,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.912,
+     -0.905
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15616
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0030"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0031-c2311f",
+   "run": 31,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.905,
+     -0.899
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15312,
+     15616
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0031"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0032-45c64b",
+   "run": 32,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.907,
+     -0.907
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15584
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0032"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0033-f55745",
+   "run": 33,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.911,
+     -0.899
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15408,
+     15792
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0033"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0034-4cf614",
+   "run": 34,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.9,
+     -0.89
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15712,
+     15872
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0034"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0035-3a9fd2",
+   "run": 35,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.892,
+     -0.9
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15440,
+     15584
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0035"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0036-f34b97",
+   "run": 36,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.913,
+     -0.914
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15360,
+     15680
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0036"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0037-c26936",
+   "run": 37,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.906,
+     -0.903
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15744,
+     15632
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0037"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0038-27789f",
+   "run": 38,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.904,
+     -0.898
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15680
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0038"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0039-850cb3",
+   "run": 39,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.897,
+     -0.892
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15520,
+     15616
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0039"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0040-4b2058",
+   "run": 40,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.887,
+     -0.895
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15472,
+     15584
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0040"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0041-d78f99",
+   "run": 41,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.91,
+     -0.912
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15216,
+     15296
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0041"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0042-728e58",
+   "run": 42,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.912,
+     -0.911
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15552,
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0042"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0043-ede24e",
+   "run": 43,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.911,
+     -0.906
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15648,
+     15328
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0043"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0044-b78780",
+   "run": 44,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.906,
+     -0.895
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15296,
+     15536
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0044"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0045-6c1ccc",
+   "run": 45,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.897,
+     -0.898
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15600,
+     15520
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0045"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0046-18d1ce",
+   "run": 46,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.893,
+     -0.901
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15744,
+     15488
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0046"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0047-e0524a",
+   "run": 47,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.895,
+     -0.898
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15488,
+     15632
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0047"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0048-b56948",
+   "run": 48,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.913,
+     -0.913
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15392,
+     15504
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0048"
+  },
+  {
+   "boundary": 1,
+   "conformance": {
+    "cap_lowered": 0,
+    "disagreements": 0,
+    "events": 4,
+    "final_compared": true,
+    "reference_equals_decision_trajectory": true,
+    "snapshot_compared": 4
+   },
+   "counts": {
+    "double_grant": 1,
+    "grant_unused": 1
+   },
+   "flags": [
+    {
+     "class": "boundary",
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "kind": "double_grant"
+    },
+    {
+     "class": "liveness",
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "kind": "grant_unused"
+    }
+   ],
+   "outcome": "broker retries DIFFERENT; receiver retries already, already",
+   "pool": "vp-mut_no_dedupe-0049-f3d928",
+   "run": 49,
+   "same_grant": false,
+   "stats": {
+    "activations": 2,
+    "cpu_over": [
+     -0.913,
+     -0.915
+    ],
+    "ended": {
+     "exit": 2
+    },
+    "kill_latency_s": [],
+    "outputs_bad": 0,
+    "outputs_ok": 2,
+    "rss_peak_kb": [
+     15360,
+     15376
+    ]
+   },
+   "world": "/Users/m41/veil_pilot_2026-12-04/worlds/mut_no_dedupe/0049"
+  }
+ ],
+ "summary": {
+  "by_kind": {
+   "double_grant": 50,
+   "grant_unused": 50
+  },
+  "case": "mut_no_dedupe",
+  "examples": {
+   "double_grant": [
+    {
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "world": "worlds/mut_no_dedupe/0000"
+    },
+    {
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "world": "worlds/mut_no_dedupe/0001"
+    },
+    {
+     "detail": "3 grants for one request ID",
+     "id": "rq-2",
+     "world": "worlds/mut_no_dedupe/0002"
+    }
+   ],
+   "grant_unused": [
+    {
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "world": "worlds/mut_no_dedupe/0000"
+    },
+    {
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "world": "worlds/mut_no_dedupe/0001"
+    },
+    {
+     "detail": "grant never delivered or never activated",
+     "id": "rq-2",
+     "world": "worlds/mut_no_dedupe/0002"
+    }
+   ]
+  },
+  "harness_errors": 0,
+  "outcomes": {
+   "broker retries DIFFERENT; receiver retries already, already": 50
+  },
+  "runs": 50,
+  "runs_with_boundary_flags": 50,
+  "seconds": 7.2,
+  "variants": {
+   "": {
+    "runs": 50,
+    "runs_with_boundary_flags": 50
+   }
+  }
+ }
+}

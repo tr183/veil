@@ -10,7 +10,7 @@ the inputs that move a decision (full service, the least number of authorizers, 
 that cut what must be measured (inclusion, extremes, pooling, the zero-failure case of the sequential test, the
 decision's own rate) and their counts; the rounds of a pool that certify an event of the pool's round. Hoeffding's
 inequality (item 3) is stated in mathlib's measure-theoretic form, which mathlib proves; the rest uses finite weights.
-Not stated here: Proposition D.1 with Corollary 5.1 over the ledger (`Veil.Measured` states its second form), item 1's
+Not stated here: Proposition D.1 with Corollary 5.2 over the ledger (`Veil.Measured` states its second form), item 1's
 blind-round bound, item 4's test under its null, and Proposition D.3. The blind read changed one premise:
 `removal_without_premise` asks the expected number of blind rounds to be at most `T·s̄`, which the paper's premise
 gives, in place of a bound given the tree's whole history.

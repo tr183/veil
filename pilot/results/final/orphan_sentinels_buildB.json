@@ -1,0 +1,162 @@
+{
+ "bench_fsync": {
+  "runs": 1,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "bench_full": {
+  "runs": 1,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "bench_paced": {
+  "runs": 1,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "broker_kill9": {
+  "runs": 600,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "duplicate": {
+  "runs": 300,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "fuzz": {
+  "runs": 300,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "lease": {
+  "runs": 800,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_deny_after_issue": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_ignore_cap": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_lose_holds_on_restart": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_no_dedupe": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_no_expiry_check": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_no_kill_on_expiry_no_sentinel": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_no_lock": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_no_reap": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_no_sandbox": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_no_sentinel": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_no_sig_check": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_no_used_check": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_refill_on_restart": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_refund_on_revoke": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_reply_before_wal": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "mut_trials_by_lease": {
+  "runs": 50,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "race": {
+  "runs": 600,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "receiver_kill": {
+  "runs": 600,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "restart_both": {
+  "runs": 400,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "retry": {
+  "runs": 300,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "trace_accepted": {
+  "runs": 1,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "trace_denied": {
+  "runs": 1,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "trace_retried": {
+  "runs": 1,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "violation": {
+  "runs": 600,
+  "runs_with_orphan_sentinel": 0,
+  "orphans": 0
+ },
+ "xhost": {
+  "runs": 20,
+  "runs_with_orphan_sentinel": 18,
+  "orphans": 18
+ }
+}

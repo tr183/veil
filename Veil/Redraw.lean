@@ -1,5 +1,5 @@
 /-
-veil: bounds stated as equalities, and a bound that is per identity (Proposition 7.8(1); Proposition 7.15 and decision D6). PROOFS, 4 December 2026.
+veil: bounds stated as equalities, and a bound that is per identity (Proposition 7.8(1); Proposition 7.15 and the exit rule). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Redraw_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements were read blind, against their intended text and the paper and before
 any proof existed, by the reader who then wrote these proofs; they were checked here: the word-for-word check, a build,
@@ -90,7 +90,7 @@ theorem redraw_failing_draws :
   rw [escape_eq]
   simp
 
-/-! ## A bound per identity is not a bound per person (Proposition 7.15; decision D6) -/
+/-! ## A bound per identity is not a bound per person (Proposition 7.15; the exit rule) -/
 
 /-- **Identities held in turn.** If each of `j ≥ 2` identities is found against wrongly with chance `ε ∈ (0, 1)`,
 independently, the person who holds them in turn is found against with chance `1 − (1 − ε)^j`, which is above `ε` and at

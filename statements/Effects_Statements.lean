@@ -3,7 +3,7 @@ veil: Sections 5, 13 and 14: claims on effects, records, seats and service. STAT
 Every proof here is `sorry`. The proof file `Veil/Effects.lean` repeats every definition and statement word for word.
 Built against mathlib v4.36.0 and the modules `Veil.Ledger`, `Veil.Gate`, `Veil.TopSum`, `Veil.Bottleneck` and
 `Veil.Viability`.
-Contents. Section 5: Corollary 5.1 on the bottleneck's information (its first form; `Veil.Measured` states the second);
+Contents. Section 5: Corollary 5.2 on the bottleneck's information (its first form; `Veil.Measured` states the second);
 cover averaged over what the bottleneck cannot see; the charge for removal's lives; switching between stable rules; the
 plan's worst case as an allowance; the reservation numbers. Section 13: what the record omits; requalification on a
 calendar; no least reservation; rights that pass only downward; marks that follow routes; a captured layer; Proposition
@@ -40,7 +40,7 @@ def fiberSum {α β : Type} [Fintype α] (obs : α → β) : (List α → ℝ) �
   | f, [] => f []
   | f, y :: hy => fiberSum obs (fun hx => ∑ x ∈ Finset.univ.filter (fun x => obs x = y), f (x :: hx)) hy
 
-/-- **Corollary 5.1 (the ledger on the bottleneck's information).** The world runs the process `P` on finitely many
+/-- **Corollary 5.2 (the ledger on the bottleneck's information).** The world runs the process `P` on finitely many
 outcomes, and the bottleneck sees `obs x` of each outcome `x`, finitely many values that include whether the round
 brought a severe harm and whether the certificates still hold; so harm (`harmY`) and the certificate event (`GY`)
 are functions of what it sees. Let the allotments `a` be functions of the observed history. Suppose that at every
@@ -59,7 +59,7 @@ theorem ledger_observed {α β : Type} [Fintype α] [Fintype β] (P : Process α
       failWithin P (fun h => GY (h.map obs)) T [] + L₀ := by
   sorry
 
-/-- **Cover read through the bottleneck's eyes (Section 5, after Corollary 5.1).** Let the states that the bottleneck
+/-- **Cover read through the bottleneck's eyes (Section 5, after Corollary 5.2).** Let the states that the bottleneck
 cannot tell apart, given what it has seen, have chances `w k ≥ 0`, and in state `k` let premise (H) hold: the chance
 of a harm through the bottleneck is at most `γ·Top_m(e)·ι k + Σ_p u k p·e p`, with the exposures `e`, the bottleneck's
 own choice, the same in every state. Then the chance of a harm given what it has seen is at most `γ·Top_m(e)` times
@@ -117,16 +117,16 @@ rounds from `w` on, along the paths that following the plan admits. -/
 def planAllowance {W A : Type} (G : LedgerGame W A) (af : W → A) (w : W) : ℝ≥0∞ :=
   ⨆ (p : ℕ → W) (_ : PlanPath G af w p), ∑' t, (G.hazard (p t) (af (p t)) : ℝ≥0∞)
 
-/-- **The plan's worst case is a worst-case allowance (Section 5, before Proposition 5.3).** If the plan's action is
+/-- **The plan's worst case is a worst-case allowance (Section 5, before Proposition 5.4).** If the plan's action is
 eligible at every state and admits at least one next state, `V_f` is a worst-case allowance in the sense of
-Proposition 5.2 (`Veil.Viability.IsWorstAllowance`), and it equals `sup_n V_n` of the game in which the plan
+Proposition 5.3 (`Veil.Viability.IsWorstAllowance`), and it equals `sup_n V_n` of the game in which the plan
 chooses, the least such allowance for the choices the plan makes. -/
 theorem plan_allowance_worst {W A : Type} (G : LedgerGame W A) (af : W → A) (haf : ∀ w, af w ∈ G.acts w)
     (hne : ∀ w, (G.next w (af w)).Nonempty) :
     IsWorstAllowance G (planAllowance G af) ∧ ∀ w, planAllowance G af w = ⨆ n, need (planGame G af) n w := by
   sorry
 
-/-- **Finite where the plan keeps the ledger viable (Section 5, before Proposition 5.3).** If the plan's action
+/-- **Finite where the plan keeps the ledger viable (Section 5, before Proposition 5.4).** If the plan's action
 admits at least one next state everywhere, following the plan keeps `(w, ℓ)` viable exactly when `V_f(w) ≤ ℓ`. -/
 theorem plan_viable_iff {W A : Type} (G : LedgerGame W A) (af : W → A) (hne : ∀ w, (G.next w (af w)).Nonempty)
     (w : W) (ℓ : ℝ≥0) : Viable (planGame G af) w ℓ ↔ planAllowance G af w ≤ (ℓ : ℝ≥0∞) := by

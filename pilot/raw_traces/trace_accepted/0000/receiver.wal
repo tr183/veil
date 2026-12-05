@@ -1,0 +1,3 @@
+{"gid":"rq-3","grant":{"deadline_at":1796385135.266956,"expires_at":1796385145.266956,"gid":"rq-3","issued_at":1796385125.266956,"mode":"restricted","p":0,"pool":"vp-trace_accepted-0000-a661a9","rid":"rq-3","round":0,"sig":"0ac6d7b482c20efca11ea8e1c4697eb8b8aabb6aadda4d080803fce0e2902b54","task":"catalog:t0","w":1},"h":"d88d8f0f21b3b754","k":"intent","prev":"0000000000000000","seq":0,"ts":1796385125.270085}
+{"gid":"rq-3","h":"a193c6db8cf1a0dd","k":"activated","pgid":3570,"pid":3570,"prev":"d88d8f0f21b3b754","seq":1,"ts":1796385125.273119}
+{"cpu_s":0.10661,"cpu_seen":0.04,"gid":"rq-3","h":"71d07ece45b93336","how":"exit","k":"ended","maxrss_kb":17600,"pid":3570,"prev":"a193c6db8cf1a0dd","rc":0,"rss_seen_kb":9232,"seq":2,"ts":1796385125.471277}
