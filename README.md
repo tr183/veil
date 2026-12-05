@@ -167,6 +167,8 @@ Release 11: adds `Veil.KernelLimits` and its controls, the kernel with a limit f
 of the paper's Section 10 in the kernel's units (Section 13); `scripts/verify.sh` and `audit/Audit.lean` include them.
 Release 11.1 (docstrings only; no statement or proof changed): the paper's Appendices B to E moved to its supplement
 as Sections S3 to S6 (Propositions C.k are now S4.k, D.k are now S5.k); docstrings and this README cite the new numbers.
+Release 11.2 (no statement or proof changed): adds `menu/`, the workbook that crosses the supplement's safeguards with
+failure modes (`menu/README.md`).
 
 The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings keep the earlier ones:
 
