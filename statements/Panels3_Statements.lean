@@ -173,6 +173,15 @@ theorem p719_betU_anti (Y : List α → α → ℝ) (lam : List α → ℝ) (δ 
     betU Y lam δ h₂ ≤ betU Y lam δ h := by
   sorry
 
+/-- (helper) An event each of whose occurrences follows a crossing of `c` by `M` at some nonempty prefix has, from a
+history with no crossing yet, at most the chance of a crossing. -/
+theorem p719_harm_le_cross [Fintype α] (P : Veil.Process α) (M : List α → ℝ) (c : ℝ)
+    (harm : List α → α → Bool)
+    (himp : ∀ h y, harm h y = true → ∃ h', h' <:+ (y :: h) ∧ h' ≠ [] ∧ c ≤ M h') :
+    ∀ n h, (∀ h', h' <:+ h → h' ≠ [] → M h' < c) →
+      Veil.harmWithin P harm n h ≤ Veil.harmWithin P (fun h y => decide (c ≤ M (y :: h))) n h := by
+  sorry
+
 /-- **Proposition 7.19(b).** Under the premises of `p719_bet_ville`, with `0 < δ`, the bound `U_n` falls below `π⁰` at
 some plant within any horizon with chance at most `δ`: `U_n ≥ π⁰` for every `n` except with chance at most `δ`. -/
 theorem p719_cert_valid [Fintype α] (P : Veil.Process α) (Y : List α → α → ℝ) (lam : List α → ℝ) (p0 δ : ℝ)
@@ -513,6 +522,12 @@ theorem binTail_shift_mono (k : ℕ) (t : ℝ) (m : ℤ) (t0 : 0 ≤ t) (t1 : t 
 of the adversary's seats when exactly `A` of the `N` are: `C(A, a)·C(N − A, k − a)/C(N, k)`
 (`thr_card_inter_eq` shows it is the share of the `k`-sets of seats meeting a set of `A` seats in `a`). -/
 noncomputable def hyp (N A k a : ℕ) : ℝ := ((A.choose a : ℝ) * ((N - A).choose (k - a) : ℝ)) / (N.choose k : ℝ)
+
+/-- (helper) The `k`-sets of `N` seats that meet a set `B` in exactly `a ≤ k` seats number `C(|B|, a)·C(N − |B|, k − a)`. -/
+theorem thr_card_inter_eq {N : ℕ} (B : Finset (Fin N)) (k a : ℕ) (hak : a ≤ k) :
+    (((Finset.univ : Finset (Fin N)).powersetCard k).filter (fun S => (S ∩ B).card = a)).card =
+      B.card.choose a * (N - B.card).choose (k - a) := by
+  sorry
 
 /-- **The panel's adversarial count is hypergeometric (Proposition 7.20, `h(a)`).** Averaged over the `k`-sets of
 `N` seats drawn uniformly, a function `G` of the number of seats of `B` on the panel has mean
@@ -1606,6 +1621,12 @@ theorem lineage_within {α : Type} [Fintype α] (P : Veil.Process α) (loss : Li
 (`Veil.lock_iff` with `1 − z` in place of `z`). -/
 theorem lineage_first_reach (ρ z : ℝ) (hρ0 : 0 < ρ) (hρ1 : ρ < 1) (hz1 : z < 1) (T : ℕ) :
     z ≤ 1 - (1 - ρ) ^ T ↔ ⌈Real.log (1 - z) / Real.log (1 - ρ)⌉₊ ≤ T := by
+  sorry
+
+/-- (helper) The mean of a geometric number of rounds: with removal chance `p ∈ (0, 1]` in each round, given none
+before, the rounds held, `t + 1` with chance `p(1 − p)^t`, have mean `1/p`. -/
+theorem excuse_geom_mean (p : ℝ) (hp0 : 0 < p) (hp1 : p ≤ 1) :
+    HasSum (fun t : ℕ => ((t : ℝ) + 1) * (p * (1 - p) ^ t)) (1 / p) := by
   sorry
 
 /-- **Proposition 14.17 (an excused decline, Section 14).** Let a bad party be removed in each round it holds a role,

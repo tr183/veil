@@ -15,8 +15,9 @@
 # Steps, in order:
 #   1. the toolchain on PATH is the one lean-toolchain names;
 #   2. every file of the package matches SHA256SUMS;
-#   3. statement checks (scripts/check_statements.py): each statements file against its proof module, word for
-#      word, and a scan of the proof modules for sorry, admit, native_decide, axiom, implemented_by and extern;
+#   3. statement checks (scripts/check_statements.py): each statements file against its proof module (Veil/ or
+#      VeilCtl/), word for word; a scan of the proof modules for sorry, admit, native_decide, axiom, implemented_by and
+#      extern; and every declaration named in statements/CITED.txt (those the paper cites) mirrored in a statements file;
 #   4. mathlib: up to date from its cache (or the local checkout), nothing of it rebuilt;
 #   5. build: each module with `lake build +<module>`, in dependency order, then every library (`lake build`);
 #      any error, or a "declaration uses sorry", fails it; other warnings are counted;
@@ -60,7 +61,7 @@ MODULES="Veil.Gate Veil.Ledger Veil.Continuation Veil.TopSum Veil.RoleLottery Ve
   Veil.Panels4 Veil.Panels4Controls Veil.Stock3 Veil.Stock3Controls Veil.Streamline Veil.StreamlineControls
   Veil.Review7 Veil.Review7Controls
   Veil.Review8 Veil.Review8Controls Veil.Review9 Veil.Review9Controls Veil.Review10 Veil.Review10Controls
-  Veil.Review11 Veil.Review11Controls VeilCtl.Restart VeilAudit.Core"
+  Veil.Review11 Veil.Review11Controls Veil.Review12 Veil.Review12Controls VeilCtl.Restart VeilAudit.Core"
 NMOD=$(echo $MODULES | wc -w | tr -d ' ')
 V="$ROOT/.lake/verify"
 mkdir -p "$V"

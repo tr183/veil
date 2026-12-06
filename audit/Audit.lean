@@ -164,6 +164,8 @@ import Veil.Review10
 import Veil.Review10Controls
 import Veil.Review11
 import Veil.Review11Controls
+import Veil.Review12
+import Veil.Review12Controls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -195,5 +197,6 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.LeftoversControls, `Veil.Gates2, `Veil.Gates2Controls, `Veil.Guarantee3, `Veil.Guarantee3Controls,
   `Veil.Panels4, `Veil.Panels4Controls, `Veil.Stock3, `Veil.Stock3Controls, `Veil.Streamline, `Veil.StreamlineControls,
   `Veil.Review7, `Veil.Review7Controls, `Veil.Review8, `Veil.Review8Controls, `Veil.Review9,
-  `Veil.Review9Controls, `Veil.Review10, `Veil.Review10Controls, `Veil.Review11, `Veil.Review11Controls]
+  `Veil.Review9Controls, `Veil.Review10, `Veil.Review10Controls, `Veil.Review11, `Veil.Review11Controls,
+  `Veil.Review12, `Veil.Review12Controls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]

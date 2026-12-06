@@ -7,7 +7,8 @@ Release (tags `veil` and `restart`): no axiom declaration, no dependent of sorry
 propext, Classical.choice and Quot.sound; the only extern or implemented_by entries are the compiler's `ctorIdx` of an
 inductive type declared in Veil/ (implemented by the unsafe `ctorIdx._impl`, which only compiled code uses), and the
 only unsafe entries are those `_impl`s and the compiler's `_unsafe_rec` copies of recursive definitions; every theorem
-of statements/*_Statements.lean is audited, in its file's namespace.
+of statements/*_Statements.lean is audited, in its file's namespace (those in VeilCtl under tag `restart`, the rest
+under `veil`).
 Control (tag `control`): the audit flags the planted `sorry` and axiom: sorryAx_dependents=1, axiom_declarations=1,
 nonallowlisted=3. Exits 0 only if both hold.
 """
@@ -80,11 +81,11 @@ def main():
                 thms[name] = set(re.findall(r'[A-Za-z_.]+', axs))
         need(thms and all(a <= ALLOWED for a in thms.values()),
              '%s: %d theorems, axioms within propext, Classical.choice, Quot.sound' % (tag, len(thms)))
-        if tag == 'veil':
-            missing = sorted(stated - set(thms))
-            need(not missing, 'veil: all %d stated theorems audited%s' % (len(stated), (' (missing %s)' % missing) if missing else ''))
-            for name in sorted(stated & set(thms)):
-                print('  %s  %s' % (name, ', '.join(sorted(thms[name])) or '(no axioms)'))
+        want = {n for n in stated if n.startswith('VeilCtl.') == (tag == 'restart')}
+        missing = sorted(want - set(thms))
+        need(not missing, '%s: all %d stated theorems audited%s' % (tag, len(want), (' (missing %s)' % missing) if missing else ''))
+        for name in sorted(want & set(thms)):
+            print('  %s  %s' % (name, ', '.join(sorted(thms[name])) or '(no axioms)'))
     c = ctl.get('control', {'count': {}})['count']
     need(c.get('sorryAx_dependents') == 1 and c.get('axiom_declarations') == 1 and c.get('nonallowlisted') == 3,
          'control: the planted sorry and axiom are flagged (sorryAx_dependents=%s, axiom_declarations=%s, nonallowlisted=%s)'

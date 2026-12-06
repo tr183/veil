@@ -82,6 +82,13 @@ theorem units_needed {ι κ : Type*} [DecidableEq κ] (E : Finset ι) (u : ι �
     ∑ i ∈ E, h i ≤ c * (E.image u).card := by
   sorry
 
+/-- (helper) The reading of `units_needed` in its docstring, for the units that hold at least one seat: the seats of
+`E` number at most `c` times the number of units with a name in `E` that holds a seat. -/
+theorem units_needed_holding {ι κ : Type*} [DecidableEq κ] (E : Finset ι) (u : ι → κ) (h : ι → ℕ) (c : ℕ)
+    (hcap : ∀ j : κ, ∑ i ∈ E.filter (fun i => u i = j), h i ≤ c) :
+    ∑ i ∈ E, h i ≤ c * ((E.filter (fun i => 0 < h i)).image u).card := by
+  sorry
+
 /-- **An outsider's catch-up (B4).** An outsider holds the share `φ` of capability (`0 < φ < 1`) and gains on the
 insiders by the factor `1 + ζ` (`ζ > 0`) each generation. Its capability `φ(1 + ζ)^t` reaches that of the insiders,
 `1 − φ`, at generation `t` exactly when `t ≥ ln((1 − φ)/φ)/ln(1 + ζ)`. -/
