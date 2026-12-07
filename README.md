@@ -1,6 +1,6 @@
 # veil
 
-Lean 4 statements and proofs for the paper "Enforcement at Bottlenecks under a Veil of Ignorance" (December 6, 2026; version 2, December 7, 2026): governing AI systems through the bottlenecks every
+Lean 4 statements and proofs for the paper "Enforcement at Bottlenecks under a Veil of Ignorance" (December 6, 2026; version 2, December 7, 2026; version 3, December 8, 2026): governing AI systems through the bottlenecks every
 consequential action must pass, under rules chosen behind a veil of ignorance.
 
 DOI: [10.5281/zenodo.24815193](https://doi.org/10.5281/zenodo.24815193), for every version of the paper's archive; it resolves
@@ -356,6 +356,7 @@ files with `VeilCtl/` as well as `Veil/` and checks that every name in `statemen
 `scripts/verify.sh` and `audit/Audit.lean` include the new modules.
 Release 41: adds `Veil.Efficiency` and its controls, Addendum 1's item E: algorithmic efficiency and a bottleneck on compute (the round at which uncovered compute reaches a capability, the time a cut buys in halving times, the long run with uncovered compute bounded below, the bound over every route and the chance of no harm when a gap stays open or the chances of a harm have an infinite sum, and Proposition 8.1 with potency per metered unit growing); no earlier statement or proof is changed; `scripts/verify.sh` and `audit/Audit.lean` include the new modules; `examples/efficiency.py` prints the item's numbers.
 Release 42: adds `Veil.OutsideStock` and its controls, Proposition 11.14 of the paper's version 2: a stock of harm fed by routes the gate does not see (the gate keeps it below its threshold while the inflow fits the recovery; an inflow beyond the recovery breaks every gate; an inflow that grows with efficiency takes the stock past any threshold for good); `statements/CITED.txt` is rewritten from the paper's version 2; no earlier statement or proof is changed; `scripts/verify.sh` and `audit/Audit.lean` include the new modules; `examples/outside_stock.py` prints the proposition's numbers.
+Release 43: no Lean file changes. `examples/efficiency.py` rounds the survival bounds of its part B up, as the paper's version 3 (8 December 2026) prints them; it had printed four of its six values to the nearest fourth place, below the bounds they state (a referee's second report on version 2 asked for this). This README and `CITATION.cff` name version 3.
 
 The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings keep the earlier ones:
 
