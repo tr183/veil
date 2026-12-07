@@ -1,0 +1,44 @@
+== A. Outside the bottleneck: the time a cut in uncovered compute buys (A1-A3)
+Crossing round t* = log(K/(c E0))/log rho; dividing c by r adds log r/log rho = D log2 r (Lean: cross_iff,
+cross_delay, delay_in_halvings).
+  D =  2 months (fast end): /2: 0.17 y, /10: 0.55 y, /100: 1.11 y, /1000: 1.66 y, /1000000: 3.32 y
+  D =  8 months (central): /2: 0.67 y, /10: 2.21 y, /100: 4.43 y, /1000: 6.64 y, /1000000: 13.29 y
+  D = 22 months (slow end): /2: 1.83 y, /10: 6.09 y, /100: 12.18 y, /1000: 18.27 y, /1000000: 36.54 y
+  1000 lies between 2^9 and 2^10, so a cut by 1,000 buys between 9 and 10 halving times.
+
+== A7. Shared efficiency leaves the outsider's share where it was; efficiency of its own does not
+  outsider with 5% of the compute and 0 halving(s) of efficiency the insiders lack: share 0.0500
+  outsider with 5% of the compute and 1 halving(s) of efficiency the insiders lack: share 0.0952
+  outsider with 5% of the compute and 2 halving(s) of efficiency the insiders lack: share 0.1739
+  outsider with 5% of the compute and 3 halving(s) of efficiency the insiders lack: share 0.2963
+
+== C. A class metered in compute: potency per metered unit grows by rho a round (C1, C2)
+Section 8 at constant use: the harm floor 3/5000000 lets full service (100 a round) last L/(100 floor) = 150 rounds,
+  so lasting full service needs the floor to fall by 149/150 a day at least, 11.51 times a year.
+  D =  2 months: potency per unit of compute grows 64.00 times a year; the other factors must then fall 736.6 times a year
+  D =  8 months: potency per unit of compute grows 2.83 times a year; the other factors must then fall 32.6 times a year
+  D = 22 months: potency per unit of compute grows 1.46 times a year; the other factors must then fall 16.8 times a year
+
+Section 8's charge at two authorizers falling by 0.99 a round sustains L(1-0.99)/kappa_2 = 29.04 a round forever (no efficiency).
+  D =  2 months: rho = 1.011451 a day, zeta*rho = 1.001337 >= 1: no positive level lasts (C2)
+      to keep 29.04 a round, the other factors must fall by 0.99/rho = 0.978791 a day, 2514.3 times a year (against 39.3 without efficiency)
+  D =  8 months: rho = 1.002851 a day, zeta*rho = 0.992822; sustains L(1 - zeta*rho)/kappa_2 = 20.85 a round of compute forever
+      to keep 29.04 a round, the other factors must fall by 0.99/rho = 0.987186 a day, 111.1 times a year (against 39.3 without efficiency)
+  D = 22 months: rho = 1.001036 a day, zeta*rho = 0.991025; sustains L(1 - zeta*rho)/kappa_2 = 26.07 a round of compute forever
+      to keep 29.04 a round, the other factors must fall by 0.99/rho = 0.988976 a day, 57.3 times a year (against 39.3 without efficiency)
+
+== C3. A reservation made at the first round's potency
+  D =  2 months, a term of 30 rounds: 35.6 rounds of round 0's charge fall due against 30 reserved (1.19 times); the potency of round 30 (the term's last) is 1.39 times round 1's
+  D =  2 months, a term of 365 rounds: 5485.6 rounds of round 0's charge fall due against 365 reserved (15.03 times); the potency of round 365 (the term's last) is 63.10 times round 1's
+  D =  8 months, a term of 30 rounds: 31.3 rounds of round 0's charge fall due against 30 reserved (1.04 times); the potency of round 30 (the term's last) is 1.09 times round 1's
+  D =  8 months, a term of 365 rounds: 640.7 rounds of round 0's charge fall due against 365 reserved (1.76 times); the potency of round 365 (the term's last) is 2.82 times round 1's
+  D = 22 months, a term of 30 rounds: 30.5 rounds of round 0's charge fall due against 30 reserved (1.02 times); the potency of round 30 (the term's last) is 1.03 times round 1's
+  D = 22 months, a term of 365 rounds: 443.3 rounds of round 0's charge fall due against 365 reserved (1.21 times); the potency of round 365 (the term's last) is 1.46 times round 1's
+
+== B. Every route, once the outside has crossed
+  outside chance at least delta = 1e-04 a day, given no harm before, from the crossing on: no harm in 1 years with chance at most 0.9642
+  outside chance at least delta = 1e-04 a day, given no harm before, from the crossing on: no harm in 10 years with chance at most 0.6940
+  outside chance at least delta = 1e-04 a day, given no harm before, from the crossing on: no harm in 100 years with chance at most 0.0259
+  outside chance at least delta = 1e-05 a day, given no harm before, from the crossing on: no harm in 1 years with chance at most 0.9964
+  outside chance at least delta = 1e-05 a day, given no harm before, from the crossing on: no harm in 10 years with chance at most 0.9641
+  outside chance at least delta = 1e-05 a day, given no harm before, from the crossing on: no harm in 100 years with chance at most 0.6940
