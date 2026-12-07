@@ -36,9 +36,9 @@ Section 8's charge at two authorizers falling by 0.99 a round sustains L(1-0.99)
   D = 22 months, a term of 365 rounds: 443.3 rounds of round 0's charge fall due against 365 reserved (1.21 times); the potency of round 365 (the term's last) is 1.46 times round 1's
 
 == B. Every route, once the outside has crossed
-  outside chance at least delta = 1e-04 a day, given no harm before, from the crossing on: no harm in 1 years with chance at most 0.9642
-  outside chance at least delta = 1e-04 a day, given no harm before, from the crossing on: no harm in 10 years with chance at most 0.6940
-  outside chance at least delta = 1e-04 a day, given no harm before, from the crossing on: no harm in 100 years with chance at most 0.0259
-  outside chance at least delta = 1e-05 a day, given no harm before, from the crossing on: no harm in 1 years with chance at most 0.9964
-  outside chance at least delta = 1e-05 a day, given no harm before, from the crossing on: no harm in 10 years with chance at most 0.9641
-  outside chance at least delta = 1e-05 a day, given no harm before, from the crossing on: no harm in 100 years with chance at most 0.6940
+  outside chance at least delta = 1e-04 a day, given no harm before, from the crossing on: no harm in 1 years with chance at most 0.9642 (rounded up)
+  outside chance at least delta = 1e-04 a day, given no harm before, from the crossing on: no harm in 10 years with chance at most 0.6941 (rounded up)
+  outside chance at least delta = 1e-04 a day, given no harm before, from the crossing on: no harm in 100 years with chance at most 0.0260 (rounded up)
+  outside chance at least delta = 1e-05 a day, given no harm before, from the crossing on: no harm in 1 years with chance at most 0.9964 (rounded up)
+  outside chance at least delta = 1e-05 a day, given no harm before, from the crossing on: no harm in 10 years with chance at most 0.9642 (rounded up)
+  outside chance at least delta = 1e-05 a day, given no harm before, from the crossing on: no harm in 100 years with chance at most 0.6941 (rounded up)

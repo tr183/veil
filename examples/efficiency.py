@@ -12,6 +12,7 @@ fractions; every power with a fractional exponent, and every result built on one
 """
 from fractions import Fraction as F
 import math
+from decimal import Decimal, ROUND_CEILING, localcontext
 
 DAYS = 365.25
 MONTH_DAYS = DAYS / 12
@@ -75,8 +76,18 @@ for label, D in HALVINGS.items():
               f" round 1's")
 
 print("\n== B. Every route, once the outside has crossed")
+
+
+def up4(delta, T):
+    """(1 - delta)^T rounded up to four places, so that it stays an upper bound."""
+    with localcontext() as ctx:
+        ctx.prec = 60
+        exact = (1 - Decimal(delta.numerator) / Decimal(delta.denominator)) ** T
+        return exact.quantize(Decimal("0.0001"), rounding=ROUND_CEILING)
+
+
 for delta in (F(1, 10**4), F(1, 10**5)):
     for years in (1, 10, 100):
         T = round(years * DAYS)
         print(f"  outside chance at least delta = {float(delta):.0e} a day, given no harm before, from the crossing on:"
-              f" no harm in {years} years with chance at most {(1 - float(delta)) ** T:.4f}")
+              f" no harm in {years} years with chance at most {up4(delta, T)} (rounded up)")
