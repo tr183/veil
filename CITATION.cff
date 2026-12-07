@@ -5,7 +5,17 @@ authors:
   - family-names: "Reichelt"
     given-names: "Thibault"
 license: Apache-2.0
-doi: "10.5281/zenodo.24815194"
+doi: "10.5281/zenodo.24815193"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24815193"
+    description: "Every version of the paper's archive; resolves to the latest."
+  - type: doi
+    value: "10.5281/zenodo.24927006"
+    description: "Version 2 of the paper's archive (7 December 2026), with this package at release 42."
+  - type: doi
+    value: "10.5281/zenodo.24815194"
+    description: "Version 1 of the paper's archive (6 December 2026)."
 repository-code: "https://github.com/tr183/veil"
 version: "42"
 date-released: "2026-12-07"

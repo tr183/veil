@@ -1,9 +1,11 @@
 # veil
 
-Lean 4 statements and proofs for the paper "Enforcement at Bottlenecks under a Veil of Ignorance" (December 6, 2026): governing AI systems through the bottlenecks every
+Lean 4 statements and proofs for the paper "Enforcement at Bottlenecks under a Veil of Ignorance" (December 6, 2026; version 2, December 7, 2026): governing AI systems through the bottlenecks every
 consequential action must pass, under rules chosen behind a veil of ignorance.
 
-DOI: [10.5281/zenodo.24815194](https://doi.org/10.5281/zenodo.24815194)
+DOI: [10.5281/zenodo.24815193](https://doi.org/10.5281/zenodo.24815193), for every version of the paper's archive; it resolves
+to the latest. Version 2, with this package at release 42: [10.5281/zenodo.24927006](https://doi.org/10.5281/zenodo.24927006).
+Version 1: [10.5281/zenodo.24815194](https://doi.org/10.5281/zenodo.24815194).
 
 ## What is here
 
