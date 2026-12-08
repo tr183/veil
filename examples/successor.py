@@ -1,7 +1,7 @@
 """Levers 30, 41, 55, 48: screening a built successor with planted flawed copies made by its recipe.
-Numbers for Proposition 14.8 (screening a successor). Run: python3 -I successor.py
+Numbers for Proposition 13.11 (screening a successor). Run: python3 -I successor.py
 
-Inputs: veil's delta_s = 1/6000 (Section 11), Proposition 14.7's example (eps_2 = 1/100, n_eps + 1 = 100,
+Inputs: veil's delta_s = 1/6000 (Section 11), Proposition 13.10's example (eps_2 = 1/100, n_eps + 1 = 100,
 screening of inputs that stops 99%, M = 1e8 units). The assessors' miss chances, the common-cause floor and the
 lineage counts are ILLUSTRATIVE.
 """
@@ -44,10 +44,10 @@ for x, floor in ((F(1, 10), F(1, 100)), (F(1, 5), F(1, 100))):
                   f"Prop 7.3 bound {float(prop73(k, 1, nL, pi)):.4f}; exact with one bad lineage "
                   f"{float(exact_one_bad(k, nL, pi)):.4f}")
 
-# Effect on Proposition 14.7's input shares: (eps + eps_2) * B <= target lets eps_2 grow by 1/B.
+# Effect on Proposition 13.10's input shares: (eps + eps_2) * B <= target lets eps_2 grow by 1/B.
 eps2, n1, dscr, M = F(1, 100), 100, F(99, 100), 10**8
 share = eps2 * n1 / ((1 - dscr) * M)
-print(f"\nProp 14.7 example: share {float(share):.1e} = {float(share * M):.0f} units without screening of the successor")
+print(f"\nProp 13.10 example: share {float(share):.1e} = {float(share * M):.0f} units without screening of the successor")
 assert share * M == 100
 for B in (F(1, 2), F(1, 10), F(1, 50)):
     print(f"  successor screening that passes a compromised candidate with chance at most {float(B):.2f}:"

@@ -14,9 +14,9 @@
   the urgent unit is admitted in round 4 and completed in round 8: done by round 9, 4 rounds after the end of its round of admission; it starts 4 rounds after it is admitted
   conclusion of part 1 in the form of Veil.wait_le (done by round u + 1 + bound) holds: False
 
-== 2. The same trace against Proposition 14.1 and against the strict premise
-  Proposition 14.1 on the whole queue, Y1 = 0, Y0 = 13: wait bound T + Y0/Omega = 13; holds (first in, first out over all work): True; worst wait of the whole queue 11
-  Proposition 14.1 on the whole queue, Y1 = 1/4, Y0 = 47/4: wait bound T + Y0/Omega = 47/4; holds (first in, first out over all work): True; worst wait of the whole queue 11
+== 2. The same trace against Proposition 13.1 and against the strict premise
+  Proposition 13.1 on the whole queue, Y1 = 0, Y0 = 13: wait bound T + Y0/Omega = 13; holds (first in, first out over all work): True; worst wait of the whole queue 11
+  Proposition 13.1 on the whole queue, Y1 = 1/4, Y0 = 47/4: wait bound T + Y0/Omega = 47/4; holds (first in, first out over all work): True; worst wait of the whole queue 11
   least T over every stretch throughout which work waits (strict): 4; over every stretch that starts with no urgent work waiting and throughout which urgent work waits: 4
   repaired part 1 with T = 4, b = 0: bound 5; holds: True
   repaired part 1 with T = 4, b = 1: bound 6; holds: True

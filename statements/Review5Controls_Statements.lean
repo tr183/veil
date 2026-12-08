@@ -19,7 +19,7 @@ theorem zero_slack_needs_c_pos :
     ¬ ∀ e ∈ slackSet 1 (0 : ℝ) 1 (fun _ : Fin 1 => 0) (fun _ => 0) (fun _ => 0) (fun _ => 1) 0, ∀ p, e p = 0 := by
   sorry
 
-/-- `slack_sealed` needs the outside sealed: in the round of Proposition 10.22(c), at the slack `1/20`, no common cap
+/-- `slack_sealed` needs the outside sealed: in the round of Proposition 10.12(c), at the slack `1/20`, no common cap
 lies within the slack. -/
 theorem common_cap_needs_sealed :
     ¬ ∃ θ, (fun p => min (exD p) θ) ∈ slackSet 1 1 (1 / 10) exLam exU (fun _ => 0) exD (1 / 20) := by

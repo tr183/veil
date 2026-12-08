@@ -22,7 +22,7 @@
   [PASS] the race bound is approached and eta/kappa is not
 
 == 5. One deposit backing two identities at once
-  each attempt: H = 3/10, C = 7/10, kappa H = 21/100 <= eta C = 21/100 (the premise of Proposition 7.12)
+  each attempt: H = 3/10, C = 7/10, kappa H = 21/100 <= eta C = 21/100 (the premise of Proposition 7.19)
   deposits the adversary can forfeit: 1; expected harms 3/5, expected removals 7/5, expected forfeits 91/100
   chance of a harm: 51/100 = 0.51;  M eta/kappa = 3/7 = 0.4286;  M eta/(eta+kappa) = 3/10
   [PASS] each attempt meets the race premise

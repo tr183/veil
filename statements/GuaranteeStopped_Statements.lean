@@ -1,12 +1,12 @@
 /-
-veil: the guarantee with removal, stopped at the certificate's failure, and the form η/(η + κ) (Section 10; Proposition 7.13). STATEMENTS, 4 December 2026.
+veil: the guarantee with removal, stopped at the certificate's failure, and the form η/(η + κ) (Section 10; Proposition 7.20). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/GuaranteeStopped.lean` repeats every definition and statement word for
 word.
 The process, histories (newest first), `Reach`, `harmWithin`, `failWithin`, `harmNext` and `remaining` are those of
 `Veil.Ledger`; `raceHarmNext`, `raceCatchNext` and `catchesAlong` are those of `Veil.Removal`.
 `Veil.Guarantee.guarantee_with_removal` asks its ratio `κ t · E[harms] ≤ η t · E[catches]` and its bound on lives at
-EVERY reachable history, and it is the form `η/κ` (Proposition 7.13, part 2). The paper's rates are certified bounds,
-which hold only on the certificate event, and the paper also quotes the form `η/(η + κ)` (Proposition 7.13, part 3).
+EVERY reachable history, and it is the form `η/κ` (Proposition 7.20, part 2). The paper's rates are certified bounds,
+which hold only on the certificate event, and the paper also quotes the form `η/(η + κ)` (Proposition 7.20, part 3).
 This module states: A. the guarantee with every premise asked only while the certificate has held (the process stopped
 at the certificate's first failure, which is charged once), the lives bound holding through the round in which it fails;
 and that the lives bound is needed there; B. the form `η/(η + κ)`: one race for each deposit, a union over the deposits,
@@ -39,7 +39,7 @@ def forfeited (caught : List α → α → Bool) : List α → Bool
 
 /-! ## A. Premises only while the certificate holds -/
 
-/-- **The guarantee with removal, on the certificate event (Section 10, the guarantee with removal; Proposition 7.13,
+/-- **The guarantee with removal, on the certificate event (Section 10, the guarantee with removal; Proposition 7.20,
 part 2).** As `Veil.Guarantee.guarantee_with_removal`, with every premise asked only at reachable histories at which
 the certificate has held throughout (`certHeld`): the cover and the spend of the ledger for the harms `harm₂`; the
 ratio `κ t · E[harms] ≤ η t · E[catches]` for the removal-backed class `harm₁`. The bound on lives is asked through the
@@ -80,13 +80,13 @@ theorem stopped_needs_lives_through_failure :
 /-! ## B. The form `η/(η + κ)` -/
 
 /-- **The guarantee with removal when each deposit backs one identity at a time (Section 10, the guarantee with
-removal; Proposition 7.13, part 3).** Index the deposits the adversary can lose within the horizon by a finite type
+removal; Proposition 7.20, part 3).** Index the deposits the adversary can lose within the horizon by a finite type
 `ι` (`M₀` at the start and those added later; a deposit not yet added, or between two identities, waits). For the
 deposit `c`, `harm c h x` says that the identity it backs causes a harm in the round that extends `h` by `x`, and
 `caught c h x` that the round ends in a finding against that identity, which forfeits the deposit and ends its chain.
 Suppose that at every reachable history at which the certificate has held and the deposit `c` is not yet forfeited,
 the next round's chances `H` of a harm by its identity and `C` of a finding without a harm satisfy
-`κ t · H ≤ η t · C`, with `η t ≥ 0`, `κ t > 0` and `η t / (η t + κ t) ≤ ρ` (the premise of Proposition 7.12, given
+`κ t · H ≤ η t · C`, with `η t ≥ 0`, `κ t > 0` and `η t / (η t + κ t) ≤ ρ` (the premise of Proposition 7.19, given
 the whole past, the other deposits' outcomes included; any number of identities may act in one round). Let the other
 harms `harm₂` meet the ledger's cover and spend while the certificate has held. Then, with the certificate holding at
 the start, the chance within `T` rounds of a harm by an identity whose deposit is not yet forfeited, or of a harm of
@@ -109,10 +109,10 @@ theorem guarantee_one_identity_per_deposit {ι : Type} [Fintype ι] (P : Process
 /-! ## C. A life is a deposit that backs one identity at a time -/
 
 /-- **One deposit that backs two identities at once (control).** There is a process of one round with two identities
-whose attempts each meet the premise of Proposition 7.12 with `η = 3/10` and `κ = 7/10` at every history, and in which
+whose attempts each meet the premise of Proposition 7.19 with `η = 3/10` and `κ = 7/10` at every history, and in which
 the chance of a harm within one round exceeds `η/κ = 3/7` (it is `51/100`). So if one deposit backed both, an
 adversary able to forfeit one deposit would exceed both `M η/κ` and `M η/(η + κ)` with `M = 1`: the lives of
-Proposition 7.13 count removals, and a removal costs a deposit only when each deposit backs one identity at a time. -/
+Proposition 7.20 count removals, and a removal costs a deposit only when each deposit backs one identity at a time. -/
 theorem shared_deposit_exceeds :
     ∃ (P : Process (Bool × Bool)) (harm caught : Bool → List (Bool × Bool) → Bool × Bool → Bool),
       (∀ c h, (7 / 10 : ℝ) * raceHarmNext P.law (harm c) h ≤

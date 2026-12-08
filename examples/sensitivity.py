@@ -1,5 +1,5 @@
-"""Joint sensitivity and value of information (Appendix D).
-Run: python3 -I sensitivity.py [N]   (needs numpy and scipy; sensitivity.out was made with N = 400000)
+"""Joint sensitivity and value of information (Section S3).
+Run: python3 -I sensitivity.py [N]   (needs numpy and scipy; default N = 400000, the run that made sensitivity.out)
 
 Premises are drawn independently and log-uniformly over a box around the worked values (on the odds scale for chances):
 the box "x3" is x/3 .. 3x and "x10" is x/10 .. 10x. These boxes are conventions of this script, not beliefs about the
@@ -21,7 +21,7 @@ import sys
 import numpy as np
 from scipy.stats import binom
 
-N = int(sys.argv[1]) if len(sys.argv) > 1 else 200_000
+N = int(sys.argv[1]) if len(sys.argv) > 1 else 400_000
 rng = np.random.default_rng(20261204)
 
 WORK = dict(gamma=1e-3, s=0.01, q=0.06, miss=0.10, f=0.01, m=6.0, qJ=0.25, dJ=0.9, sJ=1e-4, piA=1.0, M=5.0, T=100.0,

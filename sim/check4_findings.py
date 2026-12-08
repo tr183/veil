@@ -1,4 +1,4 @@
-"""Check 4 (Section 7, "Wrongful findings"; Appendix B, "Findings"): a wrongful-finding ledger for every honest party.
+"""Check 4 (Section 7, "Wrongful findings"; Section S1, "Findings"): a wrongful-finding ledger for every honest party.
 
 Trial j = 1, 2, ... of an honest party is charged c_j = epsW / (j (j + 1)); its panel has k_j judges, the least k with
 qw^k <= c_j (panel_size_iff: k_j = ceil(log(1/c_j) / log(1/qw))); a wrongful finding needs every judge wrong, each

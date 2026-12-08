@@ -1,6 +1,6 @@
 /-
 veil: the procedure selected, the cap owed, changes counted from the settlement, access before intake, and equal laws
-of observation (Propositions 5.6, 13.10, 13.11, S5.5 and the remark after Proposition 4.2). STATEMENTS, 5 December 2026.
+of observation (Propositions 5.6, 12.16, 12.17, S3.6 and the remark after Proposition 4.2). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Threats.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here. This file was made from the proof file by replacing each
 proof with `sorry`.
@@ -10,14 +10,14 @@ Proposition 5.6: the chance `F` that an assignment of cases to procedures fails 
 rates, and at most the average of bounds on the selected procedure's failure given each observed value of positive
 chance; rates on the whole population alone do not bound it: whenever `K·r ≤ 1`, `K` procedures each of rate `r` can
 be assigned so that `F = K·r`.
-Proposition 13.10: with `K` = `Veil.Kernel.capCost`, or any nondecreasing cost, every cap below the largest that fits
+Proposition 12.16: with `K` = `Veil.Kernel.capCost`, or any nondecreasing cost, every cap below the largest that fits
 passes the kernel's check; a cap is owed exactly when it passes and serves every party `min (D p) θ_K`; a cap that
 passes and is not owed serves the party with the largest demand at least one unit less than it is owed.
-Proposition 13.11: a test of each version against the one before admits a fall that grows with the number of
+Proposition 12.17: a test of each version against the one before admits a fall that grows with the number of
 versions; a test against the last settlement keeps every version within `G` of its settlement, and the falls approved
 explicitly cover the net fall less `G`. Version `0` counts as a settlement whether or not `S 0` holds, since
 `Nat.findGreatest` returns `0` when no version from `1` to `i` is a settlement.
-Proposition S5.5: access is the share that reaches intake times the rate among applicants, so bounds on both factors
+Proposition S3.6: access is the share that reaches intake times the rate among applicants, so bounds on both factors
 bound it; the rate among applicants alone bounds it by nothing, and can rise in every group while access falls.
 Section 4: where the harmful and the useful requests of a class have the same law of what a gate observes, every
 randomized gate passes the same share of the class's harmful mass as it serves of its useful mass.
@@ -105,7 +105,7 @@ theorem worked_assignment :
       failChance P id ignore f = 1 / 100 ∧ ∑ k, rate P f k = 2 / 100 := by
   sorry
 
-/-! ### Proposition 13.10 (the cap owed) -/
+/-! ### Proposition 12.16 (the cap owed) -/
 
 open Veil.Kernel (Params capCost step State)
 
@@ -129,12 +129,12 @@ def owedCap {n : ℕ} (P : Params n) (a : ℕ) (D : Fin n → ℕ) : ℕ :=
 def Owed {n : ℕ} (P : Params n) (a : ℕ) (D : Fin n → ℕ) (θ : ℕ) : Prop :=
   OwedOf (fun t => capCost P t D) a D θ
 
-/-- **Proposition 13.10(1), any nondecreasing cost.** `θ_K` fits when `K 0` does, and so does every cap below it. -/
+/-- **Proposition 12.16(1), any nondecreasing cost.** `θ_K` fits when `K 0` does, and so does every cap below it. -/
 theorem fits_below_of_monotone {ι : Type*} [Fintype ι] (K : ℕ → ℕ) (hK : Monotone K) (a : ℕ) (hK0 : K 0 ≤ a)
     (D : ι → ℕ) {θ : ℕ} (h : θ ≤ owedCapOf K a D) : K θ ≤ a := by
   sorry
 
-/-- **Proposition 13.10(3), any cost.** A cap that fits and is not owed is below `D̄` and below `θ_K`, and serves
+/-- **Proposition 12.16(3), any cost.** A cap that fits and is not owed is below `D̄` and below `θ_K`, and serves
 every party with the largest demand at least one unit less than `θ_K` serves it. -/
 theorem short_cap_of_cost {ι : Type*} [Fintype ι] (K : ℕ → ℕ) (a : ℕ) (D : ι → ℕ) {θ : ℕ} (hfit : K θ ≤ a)
     (hno : ¬ OwedOf K a D θ) :
@@ -142,13 +142,13 @@ theorem short_cap_of_cost {ι : Type*} [Fintype ι] (K : ℕ → ℕ) (a : ℕ) 
       ∀ p, D p = maxDemand D → min (D p) θ + 1 ≤ min (D p) (owedCapOf K a D) := by
   sorry
 
-/-- **Proposition 13.10(2), any nondecreasing cost.** A cap is owed exactly when it fits and serves every party
+/-- **Proposition 12.16(2), any nondecreasing cost.** A cap is owed exactly when it fits and serves every party
 `min (D p) θ_K`. -/
 theorem owed_iff_of_monotone {ι : Type*} [Fintype ι] (K : ℕ → ℕ) (hK : Monotone K) (a : ℕ) (D : ι → ℕ) (θ : ℕ) :
     OwedOf K a D θ ↔ K θ ≤ a ∧ ∀ p, min (D p) θ = min (D p) (owedCapOf K a D) := by
   sorry
 
-/-- **Proposition 13.10(1).** The kernel's cost `capCost` is nondecreasing in the cap. -/
+/-- **Proposition 12.16(1).** The kernel's cost `capCost` is nondecreasing in the cap. -/
 theorem capCost_mono {n : ℕ} (P : Params n) (D : Fin n → ℕ) : Monotone (fun θ => capCost P θ D) := by
   sorry
 
@@ -156,33 +156,33 @@ theorem capCost_mono {n : ℕ} (P : Params n) (D : Fin n → ℕ) : Monotone (fu
 theorem capCost_zero {n : ℕ} (P : Params n) (D : Fin n → ℕ) : capCost P 0 D = 0 := by
   sorry
 
-/-- **Proposition 13.10(1).** `θ_K` fits the allotment. -/
+/-- **Proposition 12.16(1).** `θ_K` fits the allotment. -/
 theorem owedCap_fits {n : ℕ} (P : Params n) (a : ℕ) (D : Fin n → ℕ) : capCost P (owedCap P a D) D ≤ a := by
   sorry
 
-/-- **Proposition 13.10(1).** Every cap at or below `θ_K` passes the kernel's check of feasibility, `0` included. -/
+/-- **Proposition 12.16(1).** Every cap at or below `θ_K` passes the kernel's check of feasibility, `0` included. -/
 theorem fits_below {n : ℕ} (P : Params n) (a : ℕ) (D : Fin n → ℕ) {θ : ℕ} (h : θ ≤ owedCap P a D) :
     capCost P θ D ≤ a := by
   sorry
 
-/-- **Proposition 13.10(1), in the kernel.** From every state with at least `a` remaining, the kernel accepts a
+/-- **Proposition 12.16(1), in the kernel.** From every state with at least `a` remaining, the kernel accepts a
 round of allotment `a` at every cap at or below `θ_K`. -/
 theorem kernel_accepts_below {n : ℕ} (P : Params n) (a : ℕ) (D : Fin n → ℕ) (s : State n) (hs : a ≤ s.remaining)
     {θ : ℕ} (h : θ ≤ owedCap P a D) : (step P s (.newRound a θ D)).isSome = true := by
   sorry
 
-/-- **Proposition 13.10(1), the largest.** Every cap at most `D̄` that passes the kernel's check is at most `θ_K`. -/
+/-- **Proposition 12.16(1), the largest.** Every cap at most `D̄` that passes the kernel's check is at most `θ_K`. -/
 theorem le_owedCap {n : ℕ} (P : Params n) (a : ℕ) (D : Fin n → ℕ) {θ : ℕ} (h : θ ≤ maxDemand D)
     (hfit : capCost P θ D ≤ a) : θ ≤ owedCap P a D := by
   sorry
 
-/-- **Proposition 13.10(2).** A cap is owed exactly when it passes the kernel's check and serves every party
+/-- **Proposition 12.16(2).** A cap is owed exactly when it passes the kernel's check and serves every party
 `min (D p) θ_K`. -/
 theorem owed_iff {n : ℕ} (P : Params n) (a : ℕ) (D : Fin n → ℕ) (θ : ℕ) :
     Owed P a D θ ↔ capCost P θ D ≤ a ∧ ∀ p, min (D p) θ = min (D p) (owedCap P a D) := by
   sorry
 
-/-- **Proposition 13.10(3).** A cap that passes the kernel's check and is not owed is below `D̄` and below `θ_K`, and
+/-- **Proposition 12.16(3).** A cap that passes the kernel's check and is not owed is below `D̄` and below `θ_K`, and
 serves every party with the largest demand at least one unit less than it is owed. -/
 theorem short_cap {n : ℕ} (P : Params n) (a : ℕ) (D : Fin n → ℕ) {θ : ℕ} (hfit : capCost P θ D ≤ a)
     (hno : ¬ Owed P a D θ) :
@@ -190,7 +190,7 @@ theorem short_cap {n : ℕ} (P : Params n) (a : ℕ) (D : Fin n → ℕ) {θ : �
       ∀ p, D p = maxDemand D → min (D p) θ + 1 ≤ min (D p) (owedCap P a D) := by
   sorry
 
-/-- **Proposition 13.10, the worked example.** Three parties demanding `4`, `m = 1`, `c = 3`, `u p = 1`, allotment
+/-- **Proposition 12.16, the worked example.** Three parties demanding `4`, `m = 1`, `c = 3`, `u p = 1`, allotment
 `12`: `K θ = 6 θ` up to the demands, the cap owed is `2`, serving `6` units in all; a cap of `1` passes the check,
 serves `3`, and is not owed, since `K 2 = 12`. -/
 theorem worked_service :
@@ -200,13 +200,13 @@ theorem worked_service :
       ∑ p, min (D p) 1 = 3 ∧ ∑ p, min (D p) (owedCap P 12 D) = 6 := by
   sorry
 
-/-- **Proposition 13.10, in the kernel.** The kernel itself accepts the short cap of the worked example: a round of
+/-- **Proposition 12.16, in the kernel.** The kernel itself accepts the short cap of the worked example: a round of
 `12` at cap `1` is a step it takes from every state with at least `12` remaining. -/
 theorem kernel_accepts_short_cap (s : State 3) (hs : 12 ≤ s.remaining) :
     (step ⟨1, 3, fun _ => 1⟩ s (.newRound 12 1 (fun _ => 4))).isSome = true := by
   sorry
 
-/-! ### Proposition 13.11 (changes counted from the settlement) -/
+/-! ### Proposition 12.17 (changes counted from the settlement) -/
 
 /-- `b(i)`: the last settlement at or before version `i`, where `S j` says that version `j` was approved explicitly;
 version `0` counts as a settlement (`Nat.findGreatest` returns `0` when no version from `1` to `i` is one). -/
@@ -226,46 +226,46 @@ def SettlementTest (S : ℕ → Prop) [DecidablePred S] (G : ℚ) (f : ℕ → �
 def explicitFall (S : ℕ → Prop) [DecidablePred S] (f : ℕ → ℚ) (j : ℕ) : ℚ :=
   max 0 (f (lastSettlement S (j - 1)) - f j)
 
-/-- **Proposition 13.11(1).** Under the step test, the versions `f i = f₀ - i·g` all pass by ordinary approval (no
+/-- **Proposition 12.17(1).** Under the step test, the versions `f i = f₀ - i·g` all pass by ordinary approval (no
 version approved explicitly), so `n` versions bring the floor to `f₀ - n·g`. -/
 theorem step_test_ratchet (f₀ g : ℚ) (n : ℕ) :
     StepTest (fun i => i = 0) g (fun i => f₀ - i * g) n := by
   sorry
 
-/-- **Proposition 13.11(1), as a negative statement.** With `g > 0`, no bound on the fall holds that does not grow
+/-- **Proposition 12.17(1), as a negative statement.** With `g > 0`, no bound on the fall holds that does not grow
 with the number of versions: for every `B`, some number of versions passing the step test by ordinary approval alone
 bring the floor below `f₀ - B`. -/
 theorem step_test_unbounded (f₀ g : ℚ) (hg : 0 < g) (B : ℚ) :
     ∃ n : ℕ, ∃ f : ℕ → ℚ, f 0 = f₀ ∧ StepTest (fun i => i = 0) g f n ∧ f n < f₀ - B := by
   sorry
 
-/-- **Proposition 13.11(2), every version.** Under the settlement test, with `G ≥ 0`, every version `i ≤ n` has
+/-- **Proposition 12.17(2), every version.** Under the settlement test, with `G ≥ 0`, every version `i ≤ n` has
 `f i ≥ f (b(i)) - G`. -/
 theorem settlement_floor (S : ℕ → Prop) [DecidablePred S] (G : ℚ) (hG : 0 ≤ G) (f : ℕ → ℚ) (n : ℕ)
     (hT : SettlementTest S G f n) : ∀ i ≤ n, f (lastSettlement S i) - G ≤ f i := by
   sorry
 
-/-- **Proposition 13.11(2), the total.** Under the settlement test, with `G ≥ 0`,
+/-- **Proposition 12.17(2), the total.** Under the settlement test, with `G ≥ 0`,
 `f n ≥ f 0 - G - Σ_j d_j`, the sum over the settlements `j` with `0 < j ≤ n`. -/
 theorem settlement_total (S : ℕ → Prop) [DecidablePred S] (G : ℚ) (hG : 0 ≤ G) (f : ℕ → ℚ) (n : ℕ)
     (hT : SettlementTest S G f n) :
     f 0 - G - ∑ j ∈ (Finset.Icc 1 n).filter S, explicitFall S f j ≤ f n := by
   sorry
 
-/-- **Proposition 13.11(2), with no explicit approval.** Under the settlement test with no version approved
+/-- **Proposition 12.17(2), with no explicit approval.** Under the settlement test with no version approved
 explicitly, no number of versions brings the floor more than `G` below `f 0`. -/
 theorem no_settlement_within (G : ℚ) (hG : 0 ≤ G) (f : ℕ → ℚ) (n : ℕ)
     (hT : SettlementTest (fun i => i = 0) G f n) : ∀ i ≤ n, f 0 - G ≤ f i := by
   sorry
 
-/-- **Proposition 13.11(3).** Under the settlement test, with `G ≥ 0`, the falls approved explicitly add up to at
+/-- **Proposition 12.17(3).** Under the settlement test, with `G ≥ 0`, the falls approved explicitly add up to at
 least `f 0 - f n - G`, however the change is split into versions. -/
 theorem explicit_covers_net (S : ℕ → Prop) [DecidablePred S] (G : ℚ) (hG : 0 ≤ G) (f : ℕ → ℚ) (n : ℕ)
     (hT : SettlementTest S G f n) :
     f 0 - f n - G ≤ ∑ j ∈ (Finset.Icc 1 n).filter S, explicitFall S f j := by
   sorry
 
-/-- **Proposition 13.11, the worked example.** From a floor of `95`, ten versions of one point each pass the step
+/-- **Proposition 12.17, the worked example.** From a floor of `95`, ten versions of one point each pass the step
 test with `g = 1` by ordinary approval alone and bring the floor to `85`; under the settlement test with `G = 1` they
 fail with no explicit approval, pass with the even versions approved explicitly (five approvals), and the falls those
 approvals cover add up to the ten points. -/
@@ -278,28 +278,28 @@ theorem worked_ratchet :
         = 10 := by
   sorry
 
-/-! ### Proposition S5.5 (access before intake) -/
+/-! ### Proposition S3.6 (access before intake) -/
 
-/-- **Proposition S5.5(1).** Of `N > 0` eligible people, `A > 0` reach intake and `S` are served on time: access
+/-- **Proposition S3.6(1).** Of `N > 0` eligible people, `A > 0` reach intake and `S` are served on time: access
 `S/N` is the share that reaches intake `A/N` times the rate among applicants `S/A`. -/
 theorem access_split (N A S : ℕ) (hN : 0 < N) (hA : 0 < A) :
     (S : ℚ) / N = ((A : ℚ) / N) * ((S : ℚ) / A) := by
   sorry
 
-/-- **Proposition S5.5(2).** If the share that reaches intake is at least `α` and the rate among applicants at least
+/-- **Proposition S3.6(2).** If the share that reaches intake is at least `α` and the rate among applicants at least
 `r ≥ 0`, access is at least `α·r`. -/
 theorem access_lower (N A S : ℕ) (hN : 0 < N) (hA : 0 < A) (α r : ℚ) (hr0 : 0 ≤ r) (hα : α ≤ (A : ℚ) / N)
     (hr : r ≤ (S : ℚ) / A) : α * r ≤ (S : ℚ) / N := by
   sorry
 
-/-- **Proposition S5.5(3), first sentence.** The rate among applicants bounds access from below by nothing: for every
+/-- **Proposition S3.6(3), first sentence.** The rate among applicants bounds access from below by nothing: for every
 `r ≤ 1` and every `ε > 0`, some counts `S ≤ A ≤ N` with `A > 0` have the rate among applicants `1`, at least `r`,
 and access below `ε`. -/
 theorem rate_bounds_nothing (r ε : ℚ) (hr : r ≤ 1) (hε : 0 < ε) :
     ∃ N A S : ℕ, 0 < N ∧ S ≤ A ∧ A ≤ N ∧ 0 < A ∧ (S : ℚ) / A = 1 ∧ r ≤ (S : ℚ) / A ∧ (S : ℚ) / N < ε := by
   sorry
 
-/-- **Proposition S5.5(3), second sentence.** A change can raise the rate among applicants in every group while
+/-- **Proposition S3.6(3), second sentence.** A change can raise the rate among applicants in every group while
 access falls in one group and in total: two groups of `50` eligible people, before the change `50` applicants and
 `40` served on time in each, after it `50` and `20` applicants with `45` and `18` served. -/
 theorem rate_rises_access_falls :
@@ -309,7 +309,7 @@ theorem rate_rises_access_falls :
       ((∑ g, S' g : ℕ) : ℚ) / (∑ g, N g : ℕ) < ((∑ g, S g : ℕ) : ℚ) / (∑ g, N g : ℕ) := by
   sorry
 
-/-- **Proposition S5.5, the worked example.** The rate among applicants rises from `40/50` to `45/50` and `18/20`;
+/-- **Proposition S3.6, the worked example.** The rate among applicants rises from `40/50` to `45/50` and `18/20`;
 access in the second group falls from `40/50` to `18/50 = 36/100`; the total served on time falls from `80` to
 `63`; a share reaching intake of at least `40/100` and a rate of at least `90/100` give access at least `36/100`. -/
 theorem worked_intake :

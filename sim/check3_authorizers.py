@@ -1,4 +1,4 @@
-"""Check 3 (Proposition 7.1; Appendix B, "Authorizers"): the least number of authorizers.
+"""Check 3 (Proposition 7.1; Section S1, "Authorizers"): the least number of authorizers.
 
 (a) Exact: for rational s, q, d and targets iota*, the least k with s + (1 - s) rho^k <= iota* (found by exact
     fractions) equals ceil(log((iota* - s)/(1 - s)) / log rho) when iota* > s, and no k reaches iota* <= s.

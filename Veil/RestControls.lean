@@ -99,9 +99,9 @@ section Panels
 
 open Veil.Panels Veil.Rest
 
-/-- **Proposition 7.16 needs the factor `q_j`, not the share `A/N'`.** A pool of `10` seats: one honest unit of `8`
+/-- **Proposition 7.6 needs the factor `q_j`, not the share `A/N'`.** A pool of `10` seats: one honest unit of `8`
 and two adversarial units of `1` (`A/N' = 1/5`). Once the honest unit is drawn (`8` seats removed), the next member is
-the adversary's with chance `2/2 = 1 > 1/5`; Proposition 7.16(a)'s `q_2 = min(1, 2/(10 − 8)) = 1` covers it. -/
+the adversary's with chance `2/2 = 1 > 1/5`; Proposition 7.6(a)'s `q_2 = min(1, 2/(10 − 8)) = 1` covers it. -/
 theorem weighted_unit_plain_share_fails :
     ¬ ∀ removed adv : ℝ, removed ≤ 1 * 8 → 0 ≤ adv → adv ≤ 2 → adv ≤ 10 - removed →
       adv / (10 - removed) ≤ (2 : ℝ) / 10 := by
@@ -109,7 +109,7 @@ theorem weighted_unit_plain_share_fails :
   have := H 8 2 (by norm_num) (by norm_num) (by norm_num) (by norm_num)
   norm_num at this
 
-/-- **Proposition 7.9(c): an attempt's passage given its submission has no bound.** A term leaks with chance
+/-- **Proposition 7.16(c): an attempt's passage given its submission has no bound.** A term leaks with chance
 `p ∈ (0, 1)`; the adversary submits exactly when it has leaked, and every submission passes. Submission and passage
 together have chance `p = p_ℓ`, while passage given submission has chance `1`, above `p + (1 − p)·ῑ` for every `ῑ < 1`. -/
 theorem term_leak_timing (p ι : ℝ) (hp0 : 0 < p) (hp1 : p < 1) (hι : ι < 1) :
@@ -124,7 +124,7 @@ theorem term_leak_timing (p ι : ℝ) (hp0 : 0 < p) (hp1 : p < 1) (hι : ι < 1)
   have hs2 : (∑ b, if submit b = true then P b else 0) = p := by simp [P, submit]
   refine ⟨hs, by rw [hs, hs2, div_self hp0.ne'], by nlinarith⟩
 
-/-- **Proposition 7.6(2)(iii) needs every reached load to be a tested mode.** At a load `ℓ` outside the modes `M`,
+/-- **Proposition 7.12(2)(iii) needs every reached load to be a tested mode.** At a load `ℓ` outside the modes `M`,
 plants run at the modes leave the pass chance free: any pass chance can be changed to `1` at `ℓ` without changing it at
 any mode. -/
 theorem modes_outside_free (M : Finset ℝ) (ℓ : ℝ) (hℓ : ℓ ∉ M) (pass : ℝ → ℝ) :
@@ -133,7 +133,7 @@ theorem modes_outside_free (M : Finset ℝ) (ℓ : ℝ) (hℓ : ℓ ∉ M) (pass
   have : x ≠ ℓ := fun h => hℓ (h ▸ hx)
   simp [Function.update_of_ne this]
 
-/-- **Proposition 7.20(b) without independence is not the independent bound.** Two honest seats, each refusing with
+/-- **Proposition 7.7(b) without independence is not the independent bound.** Two honest seats, each refusing with
 chance at most `1/2`: the law of `refusal_attained` makes both refuse with chance `1/2`, above the `(1/2)^2 = 1/4` of
 independent refusals. -/
 theorem refusal_dependence_exceeds_independent :
@@ -156,7 +156,7 @@ theorem plantPass_point {N : ℕ} (σ₀ : Fin N → Bool) (S : Finset (Fin N)) 
   · intro σ _ h; simp [h]
   · intro h; exact absurd (Finset.mem_univ _) h
 
-/-- **Proposition 7.19: the adversary moves `π_j` and not `π⁰_j`.** Two seats, seat `1` the adversary's, one state.
+/-- **Proposition 7.4: the adversary moves `π_j` and not `π⁰_j`.** Two seats, seat `1` the adversary's, one state.
 If it catches the plant (`σ = (pass, fail)`), `π_2 = 0`; if it passes it (`σ = (pass, pass)`), `π_2 = 1`, with nothing
 else changed; `π⁰_2 = 0` in both, since no pair of seats is all honest. A bound on `π_j` certified while adversarial
 seats catch plants fails when the adversary chooses. -/
@@ -180,7 +180,7 @@ theorem plants_on_command_moves_moment :
   · simp
   · simp
 
-/-- **Proposition 7.22 needs its factor.** Two seats, one state, seat `0` passing every plant and seat `1` none:
+/-- **Proposition 7.9 needs its factor.** Two seats, one state, seat `0` passing every plant and seat `1` none:
 `π_1 = 1/2` on the pool, and after seat `1` is suspended `π'_1 = 1 > π_1`; the factor `C(2, 1)/C(1, 1) = 2` of
 `suspended_moment_le` covers it exactly. -/
 theorem suspended_moment_needs_factor :
@@ -293,7 +293,7 @@ theorem shareHazard_eq (lq : ℝ) (e : Fin 2 → ℝ) :
   rw [Veil.Spillover.topSum_one_fin_two, Fin.sum_univ_two]
   simp
 
-/-- **Control for Proposition 11.3: service is not monotone in another party's share.** In the example
+/-- **Control for Proposition 11.9: service is not monotone in another party's share.** In the example
 (`examples/service_attacks.py`), at `λ_q = 0` every least plan serves `r` in full, with least hazard `1/4`; at
 `λ_q = 1` the only least plan serves `q` in full and refuses `r`, with least hazard `1`. Raising `q`'s share moves
 `r` out of service. -/

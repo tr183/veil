@@ -1,4 +1,4 @@
-"""Check 6 (Appendix B, "Certificates charged once"; the ledger of Section 5 with certificates, as in the
+"""Check 6 (Section S1, "Certificates charged once"; the ledger of Section 5 with certificates, as in the
 round of Section 10): the controller does not know the authorizers' pass chance rhoA; it
 measures it with planted items and acts on an anytime-valid upper bound, so the certificate event G ('every bound so
 far holds') fails with chance at most delta, charged once: P(harm within T) <= L + delta = eps.

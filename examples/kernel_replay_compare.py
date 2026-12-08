@@ -1,4 +1,4 @@
-"""Appendix B's log and its seven seeded faults, replayed entry by entry through the native kernel and compared with the
+"""Appendix D's log and its seven seeded faults, replayed entry by entry through the native kernel and compared with the
 Python transcriptions. Standard library only.
 
     python3 -I examples/kernel_replay_compare.py EXE DIR

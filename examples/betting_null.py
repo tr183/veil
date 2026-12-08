@@ -1,4 +1,4 @@
-"""Appendix D, item 4 (the betting test's null) and Proposition D.3 (selection and transport).
+"""Section S3, item 4 (the betting test's null) and Proposition S3.4 (selection and transport).
 Exact fractions. Run: python3 -I betting_null.py
 
 The wealth is M_n = prod_{i <= n} (1 + lam_i (x0 - X_i)), 0 <= lam_i <= 1/(1 - x0), lam_i fixed before X_i is seen;
@@ -11,7 +11,7 @@ the test certifies "below x0" when M_n >= 1/delta.
    trees with random bets that the chance of ever reaching 1/delta is at most delta; and one observation a round.
 4. Selection by the number of answers: seats that would pass answer less often.
 5. Transport inside a band of load: two loads.
-6. The repaired Proposition D.3 on the same data.
+6. The repaired Proposition S3.4 on the same data.
 """
 from fractions import Fraction as F
 from itertools import product
@@ -90,7 +90,7 @@ for _ in range(trials):
 print(f'   {trials} random trees and bets: the chance of ever reaching 1/delta never exceeds delta'
       f' (largest ratio {float(worst):.4f})')
 
-print('\n4. Selection by the number of answers (Proposition D.3 selects plants with "at least k answers")')
+print('\n4. Selection by the number of answers (Proposition S3.4 selects plants with "at least k answers")')
 p, r, k = F(1, 2), F(1, 2), 2
 # two seats drawn; each would pass with chance p, independently; a seat that would pass answers with chance r,
 # a seat that would refuse always answers. Selected: both seats answered.

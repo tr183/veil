@@ -13,8 +13,8 @@ follow. A *ledger state* is a world state with what remains of the allowance.
 Four groups. A: the viability kernel of a ledger game, with the worst-case continuation allowance as its certificate
 (Proposition 5.3, parts 1 to 3). B: decisions that outlast their round, and why charging their whole reach at admission
 makes the round's own check the viability check; the controller lost (Proposition 5.3, part 4). C: changes to the rules
-(a credential's scope, the definition of harm) as consequential actions (Section 13). D: quorums that stay live after
-losing seats (Proposition 13.9). `viable_ledger` is the bridge from a controller that keeps the ledger state viable to
+(a credential's scope, the definition of harm) as consequential actions (Section 12). D: quorums that stay live after
+losing seats (Proposition 12.11). `viable_ledger` is the bridge from a controller that keeps the ledger state viable to
 Theorem 5.1, with the definition `gameLedger` it uses.
 -/
 import Veil.Ledger
@@ -368,7 +368,7 @@ def addSched : List ℝ≥0 → List ℝ≥0 → List ℝ≥0
 
 /-- The commitment game. The world state `r` lists the hazards that decisions already issued will carry in each
 coming round, which no later decision can remove (a decision carried to a chip is revoked only at the end of its term,
-Section 13). An action issues new decisions with schedule `d` from the menu; `[]` issues nothing (the pause). The
+Section 12). An action issues new decisions with schedule `d` from the menu; `[]` issues nothing (the pause). The
 round's certified hazard is what both carry in this round, and the next world state is what both carry afterwards. -/
 def commitGame (menu : List ℝ≥0 → Finset (List ℝ≥0)) : LedgerGame (List ℝ≥0) (List ℝ≥0) where
   acts := menu
@@ -811,8 +811,8 @@ theorem quorum_loss_attains (N f x : ℕ) (h : 3 * f + 2 * x + 1 ≤ N) :
     N - f - x ≤ N ∧ f + N < 2 * (N - f - x) ∧ (N - f - x) + x + f ≤ N := by
   exact ⟨by omega, by omega, by omega⟩
 
-/-- **With no seat lost it is Proposition 13.4 (D5).** For `Q ≤ N`, the two conditions of `quorum_loss_exists_iff`
-with `x = 0` hold exactly when the harmful level of Proposition 13.4, `Veil.harmfulLevel N Q`, is at least `f + 1`. -/
+/-- **With no seat lost it is Proposition 12.6 (D5).** For `Q ≤ N`, the two conditions of `quorum_loss_exists_iff`
+with `x = 0` hold exactly when the harmful level of Proposition 12.6, `Veil.harmfulLevel N Q`, is at least `f + 1`. -/
 theorem no_loss_harmful_level (N Q f : ℕ) (hQ : Q ≤ N) :
     (f + N < 2 * Q ∧ Q + 0 + f ≤ N) ↔ f + 1 ≤ harmfulLevel N Q := by
   unfold harmfulLevel

@@ -19,22 +19,22 @@ A falling hazard keeps the lifetime chance bounded only if its sum converges.
 
 == C. beta at an unbounded horizon
   every refusal referred: referral rate 1.99e-02 a round; expected window J/r = 2,513 rounds; wrongful-finding rate w*r = 2.738e-06 a round, whatever the cap;
-     a person's chance of a wrongful finding reaches 1% after 3,670 rounds and 50% after 253,136
-     T =    10,000: chance the identity is still under the cap of 50: 1.444e-36
-     T =   100,000: chance the identity is still under the cap of 50: 0.000e+00
-     T = 1,000,000: chance the identity is still under the cap of 50: 0.000e+00
+     a person's chance of a wrongful finding stays below 1% through round 3,670 and below 50% through round 253,135 (crossings at t = 3,670.4 and 253,135.7)
+     T =    10,000: chance the identity is still under the cap of 50: 1.444e-36 (Poisson); 4.669e-37 (exact binomial)
+     T =   100,000: chance the identity is still under the cap of 50: 0.000e+00 (Poisson); 0.000e+00 (exact binomial)
+     T = 1,000,000: chance the identity is still under the cap of 50: 0.000e+00 (Poisson); 0.000e+00 (exact binomial)
   referral reads evidence: referral rate 1.99e-04 a round; expected window J/r = 251,256 rounds; wrongful-finding rate w*r = 2.738e-08 a round, whatever the cap;
-     a person's chance of a wrongful finding reaches 1% after 367,036 rounds and 50% after 25,313,602
-     T =    10,000: chance the identity is still under the cap of 50: 1.000e+00
-     T =   100,000: chance the identity is still under the cap of 50: 1.000e+00
-     T = 1,000,000: chance the identity is still under the cap of 50: 1.444e-36
+     a person's chance of a wrongful finding stays below 1% through round 367,036 and below 50% through round 25,313,601 (crossings at t = 367,036.3 and 25,313,601.8)
+     T =    10,000: chance the identity is still under the cap of 50: 1.000e+00 (Poisson); 1.000e+00 (exact binomial)
+     T =   100,000: chance the identity is still under the cap of 50: 1.000e+00 (Poisson); 1.000e+00 (exact binomial)
+     T = 1,000,000: chance the identity is still under the cap of 50: 1.444e-36 (Poisson); 1.428e-36 (exact binomial)
   every refusal referred, adversarial authorizers framing: referral rate 1.34e-01 a round; expected window J/r = 373 rounds; wrongful-finding rate w*r = 1.844e-05 a round, whatever the cap;
-     a person's chance of a wrongful finding reaches 1% after 545 rounds and 50% after 37,597
-     T =    10,000: chance the identity is still under the cap of 50: 0.000e+00
-     T =   100,000: chance the identity is still under the cap of 50: 0.000e+00
-     T = 1,000,000: chance the identity is still under the cap of 50: 0.000e+00
+     a person's chance of a wrongful finding stays below 1% through round 545 and below 50% through round 37,596 (crossings at t = 545.1 and 37,596.8)
+     T =    10,000: chance the identity is still under the cap of 50: 0.000e+00 (Poisson); 0.000e+00 (exact binomial)
+     T =   100,000: chance the identity is still under the cap of 50: 0.000e+00 (Poisson); 0.000e+00 (exact binomial)
+     T = 1,000,000: chance the identity is still under the cap of 50: 0.000e+00 (Poisson); 0.000e+00 (exact binomial)
   referral reads evidence, adversarial authorizers framing: referral rate 1.34e-03 a round; expected window J/r = 37,318 rounds; wrongful-finding rate w*r = 1.844e-07 a round, whatever the cap;
-     a person's chance of a wrongful finding reaches 1% after 54,514 rounds and 50% after 3,759,718
-     T =    10,000: chance the identity is still under the cap of 50: 1.000e+00
-     T =   100,000: chance the identity is still under the cap of 50: 7.604e-17
-     T = 1,000,000: chance the identity is still under the cap of 50: 0.000e+00
+     a person's chance of a wrongful finding stays below 1% through round 54,514 and below 50% through round 3,759,717 (crossings at t = 54,514.3 and 3,759,717.5)
+     T =    10,000: chance the identity is still under the cap of 50: 1.000e+00 (Poisson); 1.000e+00 (exact binomial)
+     T =   100,000: chance the identity is still under the cap of 50: 7.604e-17 (Poisson); 7.339e-17 (exact binomial)
+     T = 1,000,000: chance the identity is still under the cap of 50: 0.000e+00 (Poisson); 0.000e+00 (exact binomial)

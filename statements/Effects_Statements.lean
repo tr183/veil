@@ -1,14 +1,14 @@
 /-
-veil: Sections 5, 13 and 14: claims on effects, records, seats and service. STATEMENTS, 4 December 2026.
+veil: Sections 5, 12 and 13: claims on effects, records, seats and service. STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Effects.lean` repeats every definition and statement word for word.
 Built against mathlib v4.36.0 and the modules `Veil.Ledger`, `Veil.Gate`, `Veil.TopSum`, `Veil.Bottleneck` and
 `Veil.Viability`.
 Contents. Section 5: Corollary 5.2 on the bottleneck's information (its first form; `Veil.Measured` states the second);
 cover averaged over what the bottleneck cannot see; the charge for removal's lives; switching between stable rules; the
-plan's worst case as an allowance; the reservation numbers. Section 13: what the record omits; requalification on a
+plan's worst case as an allowance; the reservation numbers. Section 12: what the record omits; requalification on a
 calendar; no least reservation; rights that pass only downward; marks that follow routes; a captured layer; Proposition
-13.5 (what a change of control carries); seats rebuilt before they fail; the worked numbers of offers, succession and
-the bottleneck's counts. Section 14: a reporting channel's rate; the steps of the escape bound; Proposition 14.5 (check
+12.7 (what a change of control carries); seats rebuilt before they fail; the worked numbers of offers, succession and
+the bottleneck's counts. Section 13: a reporting channel's rate; the steps of the escape bound; Proposition 13.7 (check
 and effect in one step); the worked numbers of order of service and of the defenses. `rebuilt_seat_le` has the
 premise `0 ≤ p`, without which it is false.
 -/
@@ -140,28 +140,28 @@ theorem worked_reservation :
       (9 / 1000 : ℝ) / (1 / 10 ^ 6) = 9000 := by
   sorry
 
-/-! ## Section 13 -/
+/-! ## Section 12 -/
 
-/-- **What the record omits (Section 13, "The registry").** A successor that misses an outstanding reservation reads
+/-- **What the record omits (Section 12, "The registry").** A successor that misses an outstanding reservation reads
 the outstanding total as `o' < o`; if `o' ≤ L`, some reach `y ≥ 0` fits its record, `o' + y ≤ L`, and not the
 ledger, `L < o + y` (by `Veil.Viability.commit_viable_iff`, the ledger is then not viable). -/
 theorem omitted_reservation (L o o' : ℝ) (ho : o' < o) (hL : o' ≤ L) :
     ∃ y : ℝ, 0 ≤ y ∧ o' + y ≤ L ∧ L < o + y := by
   sorry
 
-/-- **Qualifications on a calendar (Section 13, "The registry").** With a qualification at every round congruent to
+/-- **Qualifications on a calendar (Section 12, "The registry").** With a qualification at every round congruent to
 `φ` modulo `P`, any `W` consecutive rounds from `o` hold at least `⌊W/P⌋` of them (for `P = 0`, `⌊W/0⌋ = 0` in Lean,
 so the statement asks nothing there). -/
 theorem qualifications_in_window (P W o φ : ℕ) :
     W / P ≤ ((Finset.Ico o (o + W)).filter (fun t => t % P = φ % P)).card := by
   sorry
 
-/-- **Requalification, worked (Section 13).** A qualification every `50` rounds that finds a rise with chance
+/-- **Requalification, worked (Section 12).** A qualification every `50` rounds that finds a rise with chance
 `d_q = 1/2` leaves it unseen `200` rounds after it began with chance at most `(1 − 1/2)^4 = 1/16`. -/
 theorem worked_requalify : (200 / 50 : ℕ) = 4 ∧ (1 - (1 / 2 : ℝ)) ^ (200 / 50 : ℕ) = 1 / 16 := by
   sorry
 
-/-- **No least reservation, no bound (Section 13, after Proposition 13.2).** With actions in parallel and no least
+/-- **No least reservation, no bound (Section 12, after Proposition 12.4).** With actions in parallel and no least
 reservation, a budget `B > 0` bounds nothing: for every total `X` and cost `c > 0`, some number of actions, each
 reserving a positive amount and together at most `B`, cost at least `X`. -/
 theorem no_least_reservation (B c X : ℝ) (hB : 0 < B) (hc : 0 < c) :
@@ -215,7 +215,7 @@ def ValidDesk {R : Type} : Desk R → List (DeskStep R) → Prop
   | _, [] => True
   | d, s :: ss => DeskStep.Valid d s ∧ ValidDesk (DeskStep.apply d s) ss
 
-/-- **Rights pass only downward (Section 13, "What a decision can grant").** Along any valid run: what has been spent
+/-- **Rights pass only downward (Section 12, "What a decision can grant").** Along any valid run: what has been spent
 plus every holder's budget is what it was at the start (budgets divide and never copy); every holder's rights lie
 within one starting holder's rights and its term within that holder's term, so no holder receives the union of what
 two held; and if the starting budgets are nonnegative, every budget stays nonnegative and what is spent stays within
@@ -231,7 +231,7 @@ theorem delegation_bounded {R : Type} (d₀ : Desk R) (ss : List (DeskStep R)) (
           (runDesk d₀ ss).spent ≤ d₀.spent + ∑ j ∈ Finset.range d₀.count, (d₀.holder j).budget) := by
   sorry
 
-/-- **Marks follow routes (Section 13, "What a decision can grant").** Let data flow along `flow`; let a mark pass
+/-- **Marks follow routes (Section 12, "What a decision can grant").** Let data flow along `flow`; let a mark pass
 along every flow that is not endorsed (whatever the data say), and let no protected store or sealed successor be
 marked. Then every route from a marked source (outside input) to a protected node passes an endorsement, a
 veto-capable visit. -/
@@ -241,14 +241,14 @@ theorem routes_pass_endorsement {V : Type} (marked prot : V → Prop) (flow endo
     ∃ i < k, endorsed (p i) (p (i + 1)) := by
   sorry
 
-/-- **A captured layer (Section 13, "A desk in layers").** A request is admitted when every layer passes it. If layer
+/-- **A captured layer (Section 12, "A desk in layers").** A request is admitted when every layer passes it. If layer
 `j` is fooled or captured and passes whatever it likes (`pj`), whatever is admitted is still passed by every other
 layer. -/
 theorem captured_layer {ι ρ : Type} (pass : ι → ρ → Bool) (j : ι) (pj : ρ → Bool) (r : ρ)
     (hadm : ∀ i, Function.update pass j pj i r = true) : ∀ i, i ≠ j → pass i r = true := by
   sorry
 
-/-- The registry's record for Proposition 13.5. Obligations are identifiers `i : I`, each with a fixed amount `amt i`
+/-- The registry's record for Proposition 12.7. Obligations are identifiers `i : I`, each with a fixed amount `amt i`
 (a debit or reservation of the ledger, an open hold or referral, a trial, the lock window of a deposit, a forfeit)
 and an owner `owner i`; `live` are the parties that exist; a deposit `d : D` backs at most one party, `backs d`. -/
 structure Registry (P I D : Type) where
@@ -257,7 +257,7 @@ structure Registry (P I D : Type) where
   live : Finset P
   backs : D → Option P
 
-/-- The events of Proposition 13.5, each the exit of the parties it ends and the entry of the party it makes.
+/-- The events of Proposition 12.7, each the exit of the parties it ends and the entry of the party it makes.
 `merge E n`: the parties `E` end and `n` is made (a transfer of control or a change of name is a merge of one party).
 `fork s n d`: `n` is made from `s`, which goes on, and enters through the room with a deposit `d` of its own.
 `enter n d`: a fresh entry with the deposit `d`. -/
@@ -316,11 +316,11 @@ def Change.fresh {P D : Type} : Change P D → ℕ
   | .fork _ _ _ => 1
   | .enter _ _ => 1
 
-/-- The parties a deposit backs: the units of Proposition 13.6 counted by controlling party. -/
+/-- The parties a deposit backs: the units of Proposition 12.8 counted by controlling party. -/
 def backed {P I D : Type} [Fintype P] (R : Registry P I D) : Finset P :=
   Finset.univ.filter fun p => ∃ d, R.backs d = some p
 
-/-- **Proposition 13.5 (what a change of control carries), the records.** No sequence of transfers, mergers, forks
+/-- **Proposition 12.7 (what a change of control carries), the records.** No sequence of transfers, mergers, forks
 and changes of name deletes an obligation or changes its amount: the ledger is not credited, no reservation is
 shortened, no hold, referral, trial count, lock window or forfeit ends; and if every obligation is owned by a live
 party at the start, it is owned by a live party after any sequence. -/
@@ -329,7 +329,7 @@ theorem changes_keep_records {P I D : Type} (R₀ : Registry P I D) (cs : List (
     (applyAll R₀ cs).amt = R₀.amt ∧ ∀ i, (applyAll R₀ cs).owner i ∈ (applyAll R₀ cs).live := by
   sorry
 
-/-- **Proposition 13.5, part (i).** The party a valid merge makes carries every obligation of the parties it ends,
+/-- **Proposition 12.7, part (i).** The party a valid merge makes carries every obligation of the parties it ends,
 each counted once: any quantity summed over identifiers is, over the made party's, what it was over the ended
 parties'. -/
 theorem merge_carries {P I D : Type} [Fintype I] (R : Registry P I D) (E : Finset P) (n : P)
@@ -338,7 +338,7 @@ theorem merge_carries {P I D : Type} [Fintype I] (R : Registry P I D) (E : Finse
       ∑ i ∈ Finset.univ.filter (fun i => R.owner i ∈ E), f i := by
   sorry
 
-/-- **Proposition 13.5, the coalition.** Follow the adversary's parties through any sequence of events (`followAll`).
+/-- **Proposition 12.7, the coalition.** Follow the adversary's parties through any sequence of events (`followAll`).
 Any nonnegative quantity counted against them (the forfeits against the deposits that back them, their debits,
 holds and lock windows) is at least what it was at the start. -/
 theorem coalition_keeps_obligations {P I D : Type} [Fintype I] (R₀ : Registry P I D) (cs : List (Change P D))
@@ -347,24 +347,24 @@ theorem coalition_keeps_obligations {P I D : Type} [Fintype I] (R₀ : Registry 
       ∑ i ∈ Finset.univ.filter (fun i => (applyAll R₀ cs).owner i ∈ followAll A S₀ cs), f i := by
   sorry
 
-/-- **Proposition 13.5, part (ii): units only through the room.** The parties backed by a deposit rise in number only
+/-- **Proposition 12.7, part (ii): units only through the room.** The parties backed by a deposit rise in number only
 through events that bring a deposit of their own through the room: after any sequence of events there are at most
 as many as at the start plus the number of forks and entries. -/
 theorem units_only_by_entry {P I D : Type} [Fintype P] (R₀ : Registry P I D) (cs : List (Change P D)) :
     (backed (applyAll R₀ cs)).card ≤ (backed R₀).card + (cs.map Change.fresh).sum := by
   sorry
 
-/-- **Seats rebuilt before they fail (Section 13).** If a seat is compromised in each round, given the past, with
+/-- **Seats rebuilt before they fail (Section 12).** If a seat is compromised in each round, given the past, with
 chance at most `p`, `0 ≤ p ≤ 1`, and it is rebuilt from a clean source at least every `W` rounds, then `w ≤ W` rounds
 after its last rebuild it is compromised with chance at most `1 − (1 − p)^W`. -/
 theorem rebuilt_seat_le (p : ℝ) (q : ℕ → ℝ) (W w : ℕ) (hqp : ∀ i, q i ≤ p) (hp0 : 0 ≤ p) (hp1 : p ≤ 1)
     (hw : w ≤ W) : 1 - ∏ i ∈ Finset.range w, (1 - q i) ≤ 1 - (1 - p) ^ W := by
   sorry
 
-/-- **Offers, worked (Section 13, after Propositions 13.6 and 13.7).** In the round of `Veil.Worked.worked_round_cap`
+/-- **Offers, worked (Section 12, after Propositions 12.8 and 12.9).** In the round of `Veil.Worked.worked_round_cap`
 (`k = 2`, `q̄ = 6/100`, detection `9/10`, the floor `s = 1/100`, `c = γ·ῑ(2)`, `a = 9·10⁻⁵`, `m = 6`, `U` for 90 records
 of `10⁻⁷` and 10 of `10⁻⁵`):
-* with a planted share of `1/51` and a planted mistake costing `100` (Proposition 14.6 at `e = r = 0`), a payment `g`
+* with a planted share of `1/51` and a planted mistake costing `100` (Proposition 13.8 at `e = r = 0`), a payment `g`
   leaves a holder correct exactly when `g < 2`;
 * if `2%` of honest seats take an offer, `q̄' = 0.0788`, the escape chance at two authorizers is `0.0389`, not the
   certified `0.0335`, and the common cap falls to `0.2628` (work `26.28`);
@@ -392,7 +392,7 @@ theorem worked_offers (c c' U a ρ₂ ρ₁₀ : ℝ) (hc : c = 1 / 1000 * (1 / 
       |(1 / 100 + (1 - 1 / 100) * (77 / 500 : ℝ) ^ 2) - 33 / 1000| ≤ 5 / 10000 := by
   sorry
 
-/-- **Succession, worked (Section 13, after Proposition 13.5).** In the same round, a fork that kept half a deposit
+/-- **Succession, worked (Section 12, after Proposition 12.7).** In the same round, a fork that kept half a deposit
 for each of two parties would turn five priced fronts into ten, so that the adversary holds `11` units where the
 regime counts `6`; at the round's cap the certified hazard is then `(11c + U)/(6c + U) = 1.54` times the allotment.
 Each good-record party (`u_p = 10⁻⁷`) that renews its configuration every round adds `u₀ − u_p` (`u₀ = 10⁻⁵`) to `U`:
@@ -405,19 +405,19 @@ theorem worked_succession (c U a : ℝ) (hc : c = 1 / 1000 * (1 / 100 + (1 - 1 /
       |a / (c * 6 + (U + 10 * (1 / 10 ^ 5 - 1 / 10 ^ 7))) - 2201 / 10000| ≤ 5 / 100000 := by
   sorry
 
-/-- **The bottleneck's counts, worked (Section 13).**
-* Grants made apart (after Proposition 13.3): two grants of `3/50` each fit a free allowance of `1/10` alone and take
+/-- **The bottleneck's counts, worked (Section 12).**
+* Grants made apart (after Proposition 12.5): two grants of `3/50` each fit a free allowance of `1/10` alone and take
   `3/25` together; two services needing `6` each fit a fallback of `10` alone and need `12` together; with `100`
   seats, a quorum of `67` and a coalition of `32`, the margin for lost seats is one, so two withdrawals leave the
   quorum dead.
 * A duty on the clock: detection in `2`, a switch of `1` and a run of `3` meet a deadline of `8`; detection in `4` and
   a switch of `2` do not.
 * A decision of `10` rounds at `9·10⁻⁶` a round reaches `9·10⁻⁵`, and `9.9·10⁻⁵` if stopping takes a round more.
-* Seats (after Proposition 13.6): with `z = 34`, one unit the counts miss at the cap of `5` brings six units and the
+* Seats (after Proposition 12.8): with `z = 34`, one unit the counts miss at the cap of `5` brings six units and the
   room of `2` to `37`, and seven units at the cap can reach it (at most `7·5 + 2 = 37` seats, each unit at the cap and
   the room the coalition's: a possibility, not an equality); at a cap of `3` the six hold `20` and four hidden units fit,
   five do not; at least `⌈98/3⌉ = 33` units hold seats instead of `⌈98/5⌉ = 20`.
-* Quorums that lose seats (after Proposition 13.9): no quorum among `100` tolerates `32` captured and `2` lost
+* Quorums that lose seats (after Proposition 12.11): no quorum among `100` tolerates `32` captured and `2` lost
   (`N ≥ 3f + 2x + 1` fails); tolerating `15` lost beside `32` captured takes `127` seats; with `31` seats cut off the
   quorum of `67` stays live, and with a coalition of `32` withholding as well it does not. -/
 theorem worked_bottleneck_counts :
@@ -431,20 +431,20 @@ theorem worked_bottleneck_counts :
       100 < 3 * 32 + 2 * 2 + 1 ∧ 3 * 32 + 2 * 15 + 1 = 127 ∧ 67 + 31 ≤ 100 ∧ 100 < 67 + 31 + 32 := by
   sorry
 
-/-! ## Section 14 -/
+/-! ## Section 13 -/
 
 /-- The weight of the outcome `ω` when event `i` occurs with chance `p i`, independently. -/
 def bernWeight {n : ℕ} (p : Fin n → ℝ) (ω : Fin n → Bool) : ℝ :=
   ∏ i, if ω i then p i else 1 - p i
 
-/-- **A reporting channel's rate (Section 14, "Review under a flood").** If the regime's own checks surface hidden
+/-- **A reporting channel's rate (Section 13, "Review under a flood").** If the regime's own checks surface hidden
 evidence in a round with chance `λ`, and a channel finds, independently of them, a share `r` of what they have not
 found, the evidence surfaces in the round with chance `1 − (1 − λ)(1 − r)`. -/
 theorem combined_rate (lam r : ℝ) :
     ∑ ω : Fin 2 → Bool, bernWeight ![lam, r] ω * (if ω 0 || ω 1 then 1 else 0) = 1 - (1 - lam) * (1 - r) := by
   sorry
 
-/-- **The reporting channel, worked (Section 14).** At `λ = 1/50` and `r = 1/100` the rate is `149/5000`; the least
+/-- **The reporting channel, worked (Section 13).** At `λ = 1/50` and `r = 1/100` the rate is `149/5000`; the least
 window for `z = 1/20` falls from `149` rounds (`Veil.lock_example`) to `100`; and an attempt found at once with chance
 `1/10` or later at the rate is found within `50` rounds with chance `0.802`, against `0.672` without the channel. -/
 theorem worked_report_channel :
@@ -457,14 +457,14 @@ theorem worked_report_channel :
 /-- The escape bound `ῑ(k) = s + (1 − s)·ρ^k` at `k` authorizers. -/
 def escBound (s ρ : ℝ) (k : ℕ) : ℝ := s + (1 - s) * ρ ^ k
 
-/-- **Each step is `ρ_A` times the last (Section 14, after Proposition 14.4).** What the `(k + 2)`-th authorizer
+/-- **Each step is `ρ_A` times the last (Section 13, after Proposition 13.6).** What the `(k + 2)`-th authorizer
 saves is `ρ_A` times what the `(k + 1)`-th saves; so the ratio of two successive savings is `1/ρ_A`. -/
 theorem escape_step_ratio (s ρ : ℝ) (k : ℕ) :
     escBound s ρ (k + 1) - escBound s ρ (k + 2) = ρ * (escBound s ρ k - escBound s ρ (k + 1)) := by
   sorry
 
-/-- **The steps, worked (Section 14, after Proposition 14.4).** The conjunct for the move, `9.5·10⁻⁵`, takes
-the hazard as adding over classes, as Proposition 14.4(1) assumes. In the worked round (`s = 1/100`, `ρ_A = 77/500`), the
+/-- **The steps, worked (Section 13, after Proposition 13.6).** The conjunct for the move, `9.5·10⁻⁵`, takes
+the hazard as adding over classes, as Proposition 13.6(1) assumes. In the worked round (`s = 1/100`, `ρ_A = 77/500`), the
 third authorizer saves `0.0199` per unit of exposure and the second `0.129`, a ratio of exactly `1/ρ_A = 500/77`,
 `6.49`. With half of every party's exposure, at the common cap `θ = a/(6c + U)`, in each of two classes, moving the
 second authorizer of one class to be the third of the other raises the hazard `γ·6·(θ/2)·(0.129 − 0.0199)` by
@@ -483,7 +483,7 @@ theorem worked_escape_steps (c U a : ℝ) (hc : c = 1 / 1000 * escBound (1 / 100
       |escBound (1 / 100) (77 / 500) 1 - 162 / 1000| ≤ 5 / 10000 := by
   sorry
 
-/-- **The move on a box, worked (Section 14, after Proposition 14.4).** (Proposition 14.4(4).)
+/-- **The move on a box, worked (Section 13, after Proposition 13.6).** (Proposition 13.6(4).)
 On the box `ρ_A ∈ [0.12, 0.154]`,
 `s ∈ [0, 1/100]`: the ratio of the second authorizer's saving to the third's, `1/ρ_A`, is largest at `ρ_A = 0.12`,
 where it is `8.33`; and the largest saving of the second, `(1 − s)ρ(1 − ρ)`, over the least saving of the third,
@@ -503,7 +503,7 @@ structure EffectRoute (S : Type) where
   visits : List (Visit S)
   acts : S
 
-/-- **Proposition 14.5 (check and effect in one step), first part.** A route on which the destination's state is
+/-- **Proposition 13.7 (check and effect in one step), first part.** A route on which the destination's state is
 changed after the check shows at the check (its only veto-capable visit, `hC`) the observation `s` that a required
 route also shows at a veto-capable visit. Then no public gate passes the required route and stops the changed one.
 -/
@@ -512,7 +512,7 @@ theorem check_then_change {S : Type} (s : S) (R C : List (Visit S))
     ¬ ∃ g : S → Bool, passes g R = true ∧ passes g C = false := by
   sorry
 
-/-- **Proposition 14.5, second part.** If the check and the effect are one step, every veto-capable visit of the
+/-- **Proposition 13.7, second part.** If the check and the effect are one step, every veto-capable visit of the
 route observes the state the effect acts on; then, when there is such a visit, the public gate that permits exactly
 the harmless states passes the route exactly when its effect is harmless. -/
 theorem one_step_enforces {S : Type} (harm : S → Bool) (r : EffectRoute S)
@@ -520,8 +520,8 @@ theorem one_step_enforces {S : Type} (harm : S → Bool) (r : EffectRoute S)
     passes (fun o => !harm o) r.visits = !harm r.acts := by
   sorry
 
-/-- **Order of service, worked (Section 14, Proposition 14.3 and before it).** The numbers are Proposition
-14.3(1)'s and (2)'s bounds; only their arithmetic is stated. Review completes `Ω = 20` a round after
+/-- **Order of service, worked (Section 13, Proposition 13.5 and before it).** The numbers are Proposition
+13.5(1)'s and (2)'s bounds; only their arithmetic is stated. Review completes `Ω = 20` a round after
 `T = 1`; an urgent class of burst `10` and rate `2` is served first, the rest (burst `40`, rate `14`) after it.
 * Urgent work waits at most `T + (Ω·τ_R + 10)/Ω`: `1.5`, `2`, `2.5` and `3.5` rounds when reviews hold a seat `0`,
   `1/2`, `1` and `2` rounds; the rest wait at most `T_2 + 40/R_2 = 35/9`, within `3.9`, with `R_2 = 20 − 2` and
@@ -544,16 +544,16 @@ theorem worked_order_of_service :
       (∀ τ : ℝ, 0 ≤ τ → 1 + min (10 / 5) ((15 * τ + 10) / 20) ≤ min (1 + 10 / 5) (1 + (20 * τ + 10) / 20)) := by
   sorry
 
-/-- **The defenses, worked (Section 14).**
+/-- **The defenses, worked (Section 13).**
 * A party that pays its own judge adds its leverage to the gain: a leverage of `10` raises the share of plants
-  needed from `1/101` to `11/111` (Proposition 14.6 at `g = 1 + 10`, `e = r = 0`, `L = 100`).
+  needed from `1/101` to `11/111` (Proposition 13.8 at `g = 1 + 10`, `e = r = 0`, `L = 100`).
 * With `5` bad records expected in a checker's data, an answer certified at `100` changes with chance at most
   `5/101`, `0.0495`, and at `500` at most `5/501`, `0.0100`.
 * With none passed, `83` planted copies certify a pass chance below `1/10` at `δ_s = 1/6000`, while `8` certify only
   `0.66`.
-* Inputs (Proposition 14.7): with `ε₂ = 1/100`, `n_ε + 1 = 100`, screening that stops `99%` and `10⁸` units, the
+* Inputs (Proposition 13.10): with `ε₂ = 1/100`, `n_ε + 1 = 100`, screening that stops `99%` and `10⁸` units, the
   coalition and newcomers may supply a share `10⁻⁶`, `100` units; at `B_k = 1/10`, `1,000`.
-* Input the adversary can reach (Section 14, "Influence through shared state"): if a tenth of all exposure reads it,
+* Input the adversary can reach (Section 13, "Influence through shared state"): if a tenth of all exposure reads it,
   charged at `c` beside the deliberate term, the common cap `a/(c·(6 + 100/10) + U)` falls to `0.140`; if all of it
   does, `a/(c·(6 + 100) + U)`, to `0.025`. -/
 theorem worked_defense_numbers (c U a : ℝ) (hc : c = 1 / 1000 * (1 / 100 + (1 - 1 / 100) * (77 / 500) ^ 2))

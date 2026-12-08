@@ -1,2 +1,4 @@
 p = 0.0001 per seat per round, T = 1000: without refresh P(>= 34 compromised at round T) = 1.82e-11; refresh every 10: <= 5.36e-73; refresh every 50: <= 2.26e-49; refresh every 100: <= 2.59e-39
+  without refresh, P(fewer than 34 compromised at round T) = 1
 p = 0.001 per seat per round, T = 1000: without refresh P(>= 34 compromised at round T) = 1; refresh every 10: <= 2.62e-39; refresh every 50: <= 6.01e-17; refresh every 100: <= 1.85e-08
+  without refresh, P(fewer than 34 compromised at round T) = 8.49e-10

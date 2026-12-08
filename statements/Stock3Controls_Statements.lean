@@ -18,7 +18,7 @@ namespace Veil.Stock3Controls
 
 open Veil.Stock2 Veil.Stock3
 
-/-! ## Controls of Proposition 11.4(f) and the text after it -/
+/-! ## Controls of Proposition 11.5(f) and the text after it -/
 
 /-- **The orbit of (d) is not a bound when effects land late.** One stock with recovery `1/2` and potency `1`: one
 unit admitted in step `0` with latest step `1`, landing whole in step `1`, takes the stock to `1` in round `2`, while
@@ -36,14 +36,14 @@ theorem immediate_charge_not_bound :
             (fun _ => 1) 2 () = 1 := by
   sorry
 
-/-- **The weighted register is not the most a sound gate sustains (Proposition 11.4(f), the example).** With every
+/-- **The weighted register is not the most a sound gate sustains (Proposition 11.5(f), the example).** With every
 delay `3`, the gate of (f) admits `210/563` forever (every stock within its threshold at that rate), more than the
 `15/109` of the register kept on the weighted stock. -/
 theorem weighted_register_not_sharp :
     (∀ i, (210 / 563 : ℝ) * delayG coupledAbarEx coupledBEx 3 i ≤ coupledXEx i) ∧ (15 / 109 : ℝ) < 210 / 563 := by
   sorry
 
-/-- **Folding is not exact (Proposition 11.4(f), the text after it).** In the example with every delay `3`, the
+/-- **Folding is not exact (Proposition 11.5(f), the text after it).** In the example with every delay `3`, the
 folded gate's rate `1/G'_1` is below `210/563`, a rate the gate of (f) admits forever: folding refuses what some sound
 gate admits. -/
 theorem fold_not_sharp :
@@ -51,9 +51,9 @@ theorem fold_not_sharp :
     (∀ i, (210 / 563 : ℝ) * delayG coupledAbarEx coupledBEx 3 i ≤ coupledXEx i) := by
   sorry
 
-/-! ## Control of Proposition 11.8(3) -/
+/-! ## Control of Proposition 11.2(3) -/
 
-/-- **The pooled mean age is not the age to carry (Proposition 11.8(3), the worked failover).** In the worked
+/-- **The pooled mean age is not the age to carry (Proposition 11.2(3), the worked failover).** In the worked
 failover, the rates `0` at `A` and the ramp from `3/25` at `B` (`1/50` in `B`'s round `−9`) lie in `[0, 1]`, rise by
 at most `1/100` a round, have aged pooled record exactly `1/100`, and reach `3/25` at `B` in round `1`: above
 `3/40`, `B`'s bound `1/50` of part 1 carried forward by the pooled record's mean age `11/2`. -/

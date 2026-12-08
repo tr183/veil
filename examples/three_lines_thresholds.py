@@ -1,4 +1,4 @@
-"""Proposition 10.15 (c) and (e): entry means do not determine capture; the repaired claims.
+"""Proposition 10.21 (c) and (e): entry means do not determine capture; the repaired claims.
 
 Run: python3 -I examples/three_lines_thresholds.py > examples/three_lines_thresholds.out
 
@@ -36,7 +36,7 @@ def ok(cond, what):
 
 
 # ---------------------------------------------------------------------------------------------------------------- 1
-print('== 1. Proposition 10.15(c) as stated: a marginal batch chance')
+print('== 1. Proposition 10.21(c) as stated: a marginal batch chance')
 for mstar in (2, 7):
     pz = F(1, 10)                       # the cause Z is drawn once: Pr(Z = 1) = 1/10; B_t = m* Z in every round
     # the two worlds and their weights
@@ -137,7 +137,7 @@ for mstar, b in ((7, F(1, 1000)), (2, F(1, 1000))):
 
 
 # ---------------------------------------------------------------------------------------------------------------- 3
-print('\n== 3. Proposition 10.15(e) as stated: each replacement harmful with chance eps0')
+print('\n== 3. Proposition 10.21(e) as stated: each replacement harmful with chance eps0')
 # two seats, both terms end every round (tau = 1); each round exactly one of the two fresh holders is harmful,
 # chosen uniformly and independently of the past.
 tau, nL, mstar, eps0 = F(1), 2, 2, F(1, 2)

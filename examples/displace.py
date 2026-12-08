@@ -17,7 +17,7 @@ Sections
  5. Measuring lamH: worst-case bounds with unresolved follow-up, and the counts.
  6. Custody: what a red team can certify about lamA, and what it cannot.
  7. The four-cell analog in veil's terms: targeting gain by record, on the own term and on the deliberate term.
- 8. Displacement over generations: Proposition 13.8's catch-up with a larger edge.
+ 8. Displacement over generations: Proposition 12.10's catch-up with a larger edge.
  9. What the displaced unit runs on outside: u° = u + gamma f_out, the lamH switch at lamA = 0.
 10. Work with nowhere unchecked to go against substitutable work: the exact least plan.
 11. The exclusion rule of Proposition 10.7(d) by record stratum (the four-cell analog): what each stratum must certify.
@@ -191,7 +191,7 @@ print(f' Scale: the deliberate term of serving one adversarial unit, gamma iota 
       f' targeting gain above: severe-harm differences of order 1e-6 per unit are not measurable (arith.py section 6),'
       f' so the four cells are run on displacement and proxy incidents, not on severe harm.')
 
-print('\n== 8. Displacement over generations (Proposition 13.8, examples/bottleneck.py)')
+print('\n== 8. Displacement over generations (Proposition 12.10, examples/bottleneck.py)')
 for phi, z in ((0.05, 0.1), (0.05, 0.3)):
     t = log((1 - phi) / phi) / log(1 + z)
     print(f' share {phi}, edge {z}: crossing time {t:.2f}, first whole generation {ceil(t)}')

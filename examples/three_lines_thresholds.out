@@ -1,4 +1,4 @@
-== 1. Proposition 10.15(c) as stated: a marginal batch chance
+== 1. Proposition 10.21(c) as stated: a marginal batch chance
  m* = 2: one cause drawn once with chance 1/10 makes a batch of m* in every round. In every round B_t in {0, m*} and Pr(B_t = m*) = b_t/m* = 1/10, so b_t = 1/5 and sum_t b_t = 1/5 T diverges; Pr(capture within T) = 1/10 for every T >= 1, not 1.
     for comparison, independent rounds at the same marginal chance: Pr(capture within 10) = 0.651322
     for comparison, independent rounds at the same marginal chance: Pr(capture within 100) = 0.999973
@@ -13,7 +13,7 @@
  m* = 7, b = 1/1000: a batch with chance 1.429e-04 given every history free of capture; Pr(capture within T) >= 1/2 from T = 4,852 on (exact).
  m* = 2, b = 1/1000: a batch with chance 5.000e-04 given every history free of capture; Pr(capture within T) >= 1/2 from T = 1,386 on (exact).
 
-== 3. Proposition 10.15(e) as stated: each replacement harmful with chance eps0
+== 3. Proposition 10.21(e) as stated: each replacement harmful with chance eps0
  two seats, tau = 1, exactly one of the two fresh holders harmful each round (a fair draw, independent of the past): each replacement is harmful with chance 1/2 given the past, b = tau n_L eps0 = 1 a round, constant; the number of harmful holders is 1 in every round, so Pr(capture within T) = 0 for every T at m* = 2. Part (b) does not apply: B_t = 1 is not Poisson, and the entries are not independent of the seats.
  with independent replacements the statement still fails when m* > n_L: n_L = 6 seats never hold m* = 7 harmful units, whatever tau and eps0.
 

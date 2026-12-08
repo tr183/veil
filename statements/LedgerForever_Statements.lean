@@ -1,6 +1,6 @@
 /-
 veil: the ledger and its cover over an unbounded horizon (Sections 2, 3 and 5; the guarantee displays of Sections 10
-and 11; Appendix B; supplement Section S5). STATEMENTS, 5 December 2026.
+and 11; Appendix D; supplement Section S3). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/LedgerForever.lean` repeats every definition and statement word
 for word. Its helper lemmas are not stated here. This file was made from the proof file by replacing each
 proof with `sorry`.
@@ -10,7 +10,7 @@ states the bounds for `T = ∞` in two ways: on the tree, as the limit of the ch
 `failEver`), and on the space of infinite paths, for every probability measure whose finite-dimensional laws are those
 of the process (`IsPathLaw`), where the limit is the measure of the event "a harm in some round" (`measure_harmEver`).
 It also states what Section 5 leaves unproved or proves only in a special case: Corollary 5.2's first form from every
-observed history and with failures charged round by round; Proposition S5.1 chained into Corollary 5.2's second
+observed history and with failures charged round by round; Proposition S3.1 chained into Corollary 5.2's second
 form; debits from qualified strata (Proposition 5.6(3)); Proposition 5.6; Proposition 5.3(4) for schedules that never
 end; Proposition 5.4(1) at the level of the game, with a horizon that may be infinite, and 5.4(3); the allowance over a
 set of laws; and the numbers of these passages.
@@ -297,7 +297,7 @@ theorem guarantee_with_removal_stopped_ever (P : Process α) (harm₁ harm₂ : 
     harmEver P (fun h x => harm₁ h x || harm₂ h x) [] ≤ failEver P G [] + (M₀ + ∑' t, lam t) * ρ + L₀ := by
   sorry
 
-/-- **The guarantee in the form `η/(η + κ)`, ever (Proposition 7.13, part 3).** Under the premises of
+/-- **The guarantee in the form `η/(η + κ)`, ever (Proposition 7.20, part 3).** Under the premises of
 `Veil.GuaranteeStopped.guarantee_one_identity_per_deposit`, with the deposits the adversary can lose over all time
 indexed by a finite type `ι` (its lives over all time, `M₀ + Σ_t M⁺_t`, finite): the chance ever of a harm by an
 identity whose deposit is not yet forfeited, or of a harm of the other kind, is at most `Pr(G fails ever) + |ι|·ρ +
@@ -318,13 +318,13 @@ theorem guarantee_one_identity_per_deposit_ever {ι : Type} [Fintype ι] (P : Pr
 
 end Removal
 
-/-! ## E. Proposition S5.1 chained into Corollary 5.2's second form -/
+/-! ## E. Proposition S3.1 chained into Corollary 5.2's second form -/
 
 section Chain
 
 variable {α ι : Type} [Fintype α] [Fintype ι] [DecidableEq ι]
 
-/-- **Proposition S5.1 chained into Corollary 5.2 (second form).** The world is a process on a finite alphabet; the
+/-- **Proposition S3.1 chained into Corollary 5.2 (second form).** The world is a process on a finite alphabet; the
 bottleneck sees `obs` of each outcome, and chooses the exposures `e o` and holds records `u o` as functions of what
 it has seen. At each world history `h` (which includes everything the adversary knows), the next round is blind or
 not (`blind h`), the adversary holds the parties `A h`, attempts through party `p` with chance `att h p ∈ [0, 1]`, its
@@ -367,7 +367,7 @@ theorem foresight_chain {β : Type} [DecidableEq β] (P : Process α) (obs : α 
 
 end Chain
 
-/-! ## F. Debits from qualified strata (Section 5; Proposition 5.6(3); Appendix B, round 3) -/
+/-! ## F. Debits from qualified strata (Section 5; Proposition 5.6(3); Appendix D, round 3) -/
 
 section Strata
 
@@ -642,7 +642,7 @@ theorem worked_stratum_debit :
       (800016 / 10 ^ 10 : ℝ) ≤ 4 / 49999 ∧ (4 / 49999 : ℝ) < 800017 / 10 ^ 10 := by
   sorry
 
-/-- **The call through an unsupported template (Appendix B, round 3).** Its debit, `(1 − w)·k + w` with `k ≥ 0` the
+/-- **The call through an unsupported template (Appendix D, round 3).** Its debit, `(1 − w)·k + w` with `k ≥ 0` the
 supported per-call bound, is at least its weight `w`. At `w = 1` it exceeds what remains before round 3,
 `L_3 = 873/100000`, and is the allotments `a = 9/100000` of `11,111` rounds (`1/a = 11,111.1…`); at `w = 1/1000` it is
 at least those of `11.1` rounds; and one such call fits a round's allotment only while `w ≤ 9.0·10⁻⁵`. -/
@@ -663,7 +663,7 @@ def capF : ℝ := (9 / 100000) / (1 / 1000 * iotaF 2 * 6 + (90 * (1 / 10 ^ 7) + 
 
 /-- **Section 5's worked step against the plan (`examples/spillover.py`, part F).** A third authorizer on half the
 worked round's exposure saves `G = γ·(m·θ*/2)·(ῑ(2) − ῑ(3))`, which is `1.73·10⁻⁵`; it adds `b = n·θ*/2` units of
-review work, `14.5`; in Proposition 14.1's flood (slack `Ω − Y₁ = 4`, `Ω = 20`) that lengthens the wait bound by `b/Ω`,
+review work, `14.5`; in Proposition 13.1's flood (slack `Ω − Y₁ = 4`, `Ω = 20`) that lengthens the wait bound by `b/Ω`,
 `0.73` rounds, and drains in `b/4`, `3.6` rounds; with up to `66` units waiting a round and a leave chance of `10⁻⁴` per
 unit and round, the work left waiting carries `γ·66·(b/4)·10⁻⁴`, `2.4·10⁻⁵`, at `f_out = 1`: more than the round
 saves, so the step passes the round's comparison and fails part 1. -/
@@ -680,7 +680,7 @@ theorem worked_spillover_reach :
 
 variable {α : Type} [Fintype α]
 
-/-- **Restarting the allowance, worked (Appendix B, round 4).** If every round is covered by a fresh allotment of
+/-- **Restarting the allowance, worked (Appendix D, round 4).** If every round is covered by a fresh allotment of
 `a = 9/100000`, the next round harming with chance exactly `a` at every reachable history, the chance of a harm within
 `1,000` rounds is `0.086` to three decimals and within `10,000` rounds `0.59` to two, while the ledger with allowance
 `L₀ = 9/1000` admits `100` such rounds in all. -/

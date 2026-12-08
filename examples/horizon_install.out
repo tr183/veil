@@ -44,7 +44,7 @@
      T =      1,000,000,000: 67.14
      T =  1,000,000,000,000: 124.4
      T = 1,000,000,000,000,000: 181.7
-     It grows like ln(1/d) ln T without bound: evidence that grows only as fast as use (here one clean unit of evidence per unit served) cannot certify a summable own hazard for a party served without end (Abel-Dini). Appendix D's records count errors on planted situations, so the plants behind a record must outgrow its use.
+     It grows like ln(1/d) ln T without bound: evidence that grows only as fast as use (here one clean unit of evidence per unit served) cannot certify a summable own hazard for a party served without end (Abel-Dini). Section S3's records count errors on planted situations, so the plants behind a record must outgrow its use.
  (iii) plants growing as 866 t^2 (quadratically): certified deliberate escape summed over all time <= m*gamma*ln(6/delta)*zeta(2)/866 = 9.91e-05; the true floor s must also fall, since no certificate goes below it
  (iii) plants growing as 8660 t^2 (quadratically): certified deliberate escape summed over all time <= m*gamma*ln(6/delta)*zeta(2)/8660 = 9.91e-06; the true floor s must also fall, since no certificate goes below it
       audits of refused work growing as 1,000 t^2: certified lam summed into the refuse channel over all time <= 6.94e-05 (the true lam must also fall)

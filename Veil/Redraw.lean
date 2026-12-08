@@ -1,14 +1,14 @@
 /-
-veil: bounds stated as equalities, and a bound that is per identity (Proposition 7.8(1); Proposition 7.15 and the exit rule). PROOFS, 4 December 2026.
+veil: bounds stated as equalities, and a bound that is per identity (Proposition 7.15(1); Proposition 7.22 and the exit rule). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Redraw_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
-Proposition 7.8(1) takes draws that pass "with chance at most `ῑ`" and concludes an escape chance equal to
+Proposition 7.15(1) takes draws that pass "with chance at most `ῑ`" and concludes an escape chance equal to
 `1 − (1 − ῑ)^(r+1)`. Under an upper bound the conclusion is an upper bound; it is an equality exactly when every draw
 passes with chance `ῑ`. `Veil.Panels` states the exact form and the bound apart (`redraw_escape_eq`, `redraw_escape_le`,
 `first_draw_le`); this module adds the characterization of equality and the control. `indepLaw` repeats the definition
 of `Veil.Panels.indepLaw`, so that this module stands alone.
-The second part is arithmetic for Appendix A's wording: a bound of `ε` on each identity's chance of a wrongful finding
+The second part is arithmetic for Appendix B's wording: a bound of `ε` on each identity's chance of a wrongful finding
 is not a bound of `ε` on a person who holds several identities in turn.
 -/
 import Mathlib
@@ -22,7 +22,7 @@ definition of `Veil.Panels.indepLaw`, repeated.) -/
 noncomputable def indepLaw {n : ℕ} (p : Fin n → ℝ) (ω : Fin n → Bool) : ℝ :=
   ∏ i, if ω i = true then p i else 1 - p i
 
-/-! ## Proposition 7.8(1): an upper bound, and when it is attained -/
+/-! ## Proposition 7.15(1): an upper bound, and when it is attained -/
 
 /-- (helper) The patterns' chances add up to one, for every real `p`. -/
 theorem indep_total (n : ℕ) (p : Fin n → ℝ) : ∑ ω : Fin n → Bool, indepLaw p ω = 1 := by
@@ -53,7 +53,7 @@ theorem escape_eq (n : ℕ) (p : Fin n → ℝ) :
   rw [Finset.sum_congr rfl (fun ω _ => hsplit ω), Finset.sum_sub_distrib, indep_total, Finset.sum_ite_eq']
   simp [indepLaw]
 
-/-- **Proposition 7.8(1), equality exactly when attained.** Let `r + 1` draws pass independently, draw `i` with chance
+/-- **Proposition 7.15(1), equality exactly when attained.** Let `r + 1` draws pass independently, draw `i` with chance
 `p i ≤ ῑ`, with `ῑ < 1`, and let the protocol execute a passing draw whenever one passes. The escape chance equals
 `1 − (1 − ῑ)^(r+1)` exactly when every draw passes with chance `ῑ`. -/
 theorem redraw_eq_iff_attained (r : ℕ) (p : Fin (r + 1) → ℝ) (ι : ℝ) (hp : ∀ i, p i ≤ ι) (hι : ι < 1) :
@@ -89,7 +89,7 @@ theorem redraw_failing_draws :
   rw [escape_eq]
   simp
 
-/-! ## A bound per identity is not a bound per person (Proposition 7.15; the exit rule) -/
+/-! ## A bound per identity is not a bound per person (Proposition 7.22; the exit rule) -/
 
 /-- **Identities held in turn.** If each of `j ≥ 2` identities is found against wrongly with chance `ε ∈ (0, 1)`,
 independently, the person who holds them in turn is found against with chance `1 − (1 − ε)^j`, which is above `ε` and at

@@ -8,8 +8,8 @@ Part A: a law of the infinite paths exists for every process (`Veil.LedgerForeve
 of countably many probability measures (`MeasureTheory.Measure.infinitePi`, which mathlib builds by the Ionescu-Tulcea
 theorem); the bounds of `Veil.LedgerForever` on the paths then hold on a measure that exists. Part B: Section 10's
 worked round at the allotment `9 × 10⁻⁵`, the cap rule at its best allotment and the floor of serving all. Part C:
-after Proposition 10.15(b), the mean times to a capture at `m* = 7`, between a subsolution and a supersolution of the
-chain's equations. Part D: Proposition 10.19(a), the subgradient with `−g` normal to the box exists for a convex
+after Proposition 10.21(b), the mean times to a capture at `m* = 7`, between a subsolution and a supersolution of the
+chain's equations. Part D: Proposition 10.13(a), the subgradient with `−g` normal to the box exists for a convex
 hazard (separation, mathlib's `geometric_hahn_banach_open`).
 -/
 import Veil.LedgerForever
@@ -496,11 +496,11 @@ theorem serve_all_floor :
 
 end Round
 
-/-! ## C. Proposition 10.15(b), worked: the mean time to a capture at `m* = 7` -/
+/-! ## C. Proposition 10.21(b), worked: the mean time to a capture at `m* = 7` -/
 
 section MeanTime
 
-/-- The chance, in one round of Proposition 10.15(b)'s chain below the threshold, of moving from `i` units present to
+/-- The chance, in one round of Proposition 10.21(b)'s chain below the threshold, of moving from `i` units present to
 `j`: `s` of the `i` keep their seats (each with chance `1 − τ`, independently) and `j − s` enter (Poisson with mean
 `b`). -/
 def stay (τ b : ℝ) (i j : ℕ) : ℝ :=
@@ -588,7 +588,7 @@ theorem subTen_sub : ∀ i : Fin 7, subTen i ≤ 1 + ∑ j : Fin 7, stay (1 / 10
     norm_num [Nat.choose, Nat.factorial]
     linarith
 
-/-- **Section 10, terms that end, worked: the mean time at `m* = 7` (after Proposition 10.15(b)).** Terms end with
+/-- **Section 10, terms that end, worked: the mean time at `m* = 7` (after Proposition 10.21(b)).** Terms end with
 chance `τ = 1/100` a round and entries are Poisson with mean `b = 1/100`. Below the threshold the count is `0, …, 6`;
 from `i` it moves to `j` with chance `stay τ b i j`, and every other move captures. The mean numbers of rounds `T i`
 to a capture from `i` solve the seven equations below, and `T 0` is `2.43 × 10⁵` to three figures (`2.429 × 10⁵`). -/
@@ -640,7 +640,7 @@ theorem subMil_sub : ∀ i : Fin 7, subMil i ≤ 1 + ∑ j : Fin 7, stay (1 / 10
     norm_num [Nat.choose, Nat.factorial]
     linarith
 
-/-- **Section 10, terms that end, worked: the mean time at `m* = 7` and `b = 1/1000` (after Proposition 10.15(b)).**
+/-- **Section 10, terms that end, worked: the mean time at `m* = 7` and `b = 1/1000` (after Proposition 10.21(b)).**
 As in `worked_mean_time_seven` with entries of mean `b = 1/1000`: `T 0` is `8.33 × 10¹¹` to three figures
 (`8.3337 × 10¹¹`). -/
 theorem worked_mean_time_seven_permille (T : Fin 7 → ℝ)
@@ -657,13 +657,13 @@ theorem worked_mean_time_seven_permille (T : Fin 7 → ℝ)
 
 end MeanTime
 
-/-! ## D. Proposition 10.19(a): a least plan of a convex hazard has a subgradient normal to the box -/
+/-! ## D. Proposition 10.13(a): a least plan of a convex hazard has a subgradient normal to the box -/
 
 section Subgradient
 
 variable {ι : Type} [Fintype ι]
 
-/-- **Proposition 10.19(a), the subgradient exists (the step the paper took from convex analysis).** Let `H` be convex
+/-- **Proposition 10.13(a), the subgradient exists (the step the paper took from convex analysis).** Let `H` be convex
 and finite on all of `ℝⁿ` and `e*` a least plan of `H` over the box `0 ≤ e ≤ D`. Then some `g` is a subgradient of
 `H` at `e*` (`H e ≥ H e* + g·(e − e*)` for every `e`) with `−g` normal to the box there (`g·(e − e*) ≥ 0` on the box).
 The proof separates the open convex set above the graph of `H − H e*` from the box times `(−∞, 0]` (mathlib's
@@ -777,7 +777,7 @@ theorem exists_subgrad_normal (H : (ι → ℝ) → ℝ) (hH : ConvexOn ℝ Set.
     have := hφC (x, 0) ⟨hx, le_rfl⟩
     exact div_nonneg (by linarith) (neg_pos.mpr hβ).le
 
-/-- **Proposition 10.19(a), the bound with the subgradient that exists.** For `H` convex on `ℝⁿ` and `e*` a least plan
+/-- **Proposition 10.13(a), the bound with the subgradient that exists.** For `H` convex on `ℝⁿ` and `e*` a least plan
 of `H` over the box `0 ≤ e ≤ D`, some subgradient `g` at `e*` with `−g` normal to the box gives, for floors `f`, every
 plan `f ≤ e ≤ D` the bound `H(e) − H(e*) ≥ Σ_{p: g_p > 0} g_p f_p` (`exists_subgrad_normal` with
 `Veil.Frontier.floor_price_subgradient`). -/

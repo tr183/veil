@@ -8,7 +8,7 @@ The process, histories (newest first), `Reach`, `harmWithin`, `failWithin`, `har
 `harmWithin P` under another name). This file states: that harms of two kinds add on the tree; the guarantee with
 removal of Section 10 ("Split the harms ...; add"); the general form of the restart example of Section 5 and of the
 retry count of Section 2; Ville's inequality for the pooled finding rule of Section 7; the long-run form of the converse
-of Proposition 7.12, the race; the expected rounds to a trial cap; the threshold panels' error bound; and two counts of
+of Proposition 7.19, the race; the expected rounds to a trial cap; the threshold panels' error bound; and two counts of
 Section 9.1.
 -/
 import Veil.Ledger
@@ -107,7 +107,7 @@ the removal-backed class (`harm₁`) and all others (`harm₂`). The others are 
 allowance `L₀` (the premises of `Veil.ledger`, for `harm₂` only). For the attempts, count harms `nh ≥ 0` (at least `1`
 on a round with a harm of the first kind) and catches `nc ≥ 0` round by round; in the round after a reachable history
 with `t` rounds behind it, `κ t·E[harms] ≤ η t·E[catches]` with `κ t > 0` and `η t/κ t ≤ ρ`, where `ρ ≥ 0` (Proposition
-7.13, part 2: any concurrency); and the adversary can have lost at most `M₀ + λ 0 + … + λ (t − 1)` lives along any
+7.20, part 2: any concurrency); and the adversary can have lost at most `M₀ + λ 0 + … + λ (t − 1)` lives along any
 reachable history of `t ≤ T` rounds (`M₀` at the start, `λ s ≥ 0` added in round `s`). Then, with the certificates
 holding at the start, the chance of a harm within `T` rounds is at most the chance that they fail within `T` rounds,
 plus `(M₀ + Σ_{t<T} λ t)·ρ`, plus `L₀`. -/
@@ -215,7 +215,7 @@ theorem harmWithin_le_restart (P : Process α) (harm : List α → α → Bool) 
           rw [pow_succ]
           nlinarith [mul_nonneg hp (sub_nonneg.mpr hn)]
 
-/-- **The pooled finding rule meets the budget (Section 7, before Proposition 7.11; Ville's inequality on the tree).**
+/-- **The pooled finding rule meets the budget (Section 7, before Proposition 7.18; Ville's inequality on the tree).**
 Under the law of an honest party, let `Mg` be nonnegative at reachable histories and a supermartingale: at every
 reachable history its expected next value is at most its value. For `c > 0`, the chance that `Mg` reaches `c` within `n`
 rounds is at most `Mg h / c`. With `Mg [] = 1` and `c = 1/ε_W`, a rule that finds against the party when its test
@@ -251,7 +251,7 @@ theorem ville_first_crossing (P : Process α) (Mg : List α → ℝ) (c : ℝ) (
           exact Finset.sum_congr rfl fun x _ => (mul_div_assoc _ _ _).symm
       _ ≤ Mg h / c := div_le_div_of_nonneg_right (hsuper h hr) hc.le
 
-/-- **The race's converse in the long run (Proposition 7.12, the converse).** Let the attempts of an identity harm with
+/-- **The race's converse in the long run (Proposition 7.19, the converse).** Let the attempts of an identity harm with
 chance `η > 0` and end in a catch with chance `κ i ≥ 0` (the `i`-th attempt), `η + κ i ≤ 1`, and let the catch chances
 sum to at most `K` however many attempts are counted. The chance of a harm before a catch within `T` attempts is
 `Σ_{t<T} η·∏_{i<t} (1 − η − κ i)`; for every `ε > 0` it is at least `1 − K − ε` for all large `T`. -/
@@ -415,7 +415,7 @@ theorem chernoff (n : ℕ) (q δ : ℝ) (hq0 : 0 ≤ q) (hq1 : q ≤ 1) (hδ : 0
         congr 1
         ring
 
-/-- **Threshold panels keep both errors small (Section 7, after Proposition 7.13; Hoeffding's inequality).** A panel of
+/-- **Threshold panels keep both errors small (Section 7, after Proposition 7.20; Hoeffding's inequality).** A panel of
 `n` judges deciding independently finds against when at least the midpoint fraction `(π + q)/2` of them find against.
 Each judge finds against an honest party with chance `q` and against an intercepted attempt with chance `π > q`. If
 `n ≥ 2·ln(1/w)/(π − q)^2` with `0 < w ≤ 1`, the panel finds against an honest party with chance at most `w`, and fails

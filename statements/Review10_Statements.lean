@@ -1,10 +1,10 @@
 /-
-veil: W25, the propositions of the tenth review (Sections 8, 10, 13 and 14). STATEMENTS, 5 December 2026.
+veil: W25, the propositions of the tenth review (Sections 8, 10, 12 and 13). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Review10.lean` repeats every statement word for word. This file was
 made from the proof file by replacing each proof with `sorry`.
-Part A: Proposition 13.16(5), when the least over all rules is the admission charge. Part B: Section 8, positive work
+Part A: Proposition 12.2(5), when the least over all rules is the admission charge. Part B: Section 8, positive work
 in every round at a constant floor. Part C: Proposition 8.3(a) holds on the clean record. Part D: the box of inputs at
-no price, and an equality of the own terms alone that is no tie (Proposition 10.7(c)). Part E: Proposition 14.6 at
+no price, and an equality of the own terms alone that is no tie (Proposition 10.7(c)). Part E: Proposition 13.8 at
 equality. Part F: Proposition 10.17(2), a spend at least the level. Part G: Proposition 10.17(5b) at the boundary
 `h + q̄ = x`.
 -/
@@ -22,7 +22,7 @@ open Veil
 
 noncomputable section
 
-/-! ## A. Proposition 13.16(5): when the least over all rules is the admission charge -/
+/-! ## A. Proposition 12.2(5): when the least over all rules is the admission charge -/
 
 section Admission
 
@@ -30,7 +30,7 @@ open Veil.Panels4 Finset
 
 variable {ι κ σ β ρ : Type*} [Fintype ι] [Fintype κ]
 
-/-- The worst charge of joint rules (Proposition 13.16(4)): `Σ_i c_i + max_{s ∈ S} Σ_i v_{i ρ_i(B_i(s))}(s)`. -/
+/-- The worst charge of joint rules (Proposition 12.2(4)): `Σ_i c_i + max_{s ∈ S} Σ_i v_{i ρ_i(B_i(s))}(s)`. -/
 def jointWorst [Fintype σ] [Nonempty σ] {ι' : Type*} [Fintype ι'] (c : ι' → ℝ) (obs : ι' → σ → β)
     (v : ι' → ρ → σ → ℝ) (rules : ι' → β → ρ) : ℝ :=
   ∑ i, c i + univ.sup' univ_nonempty (fun s => ∑ i, v i (rules i (obs i s)) s)
@@ -42,7 +42,7 @@ theorem elim_of_inl (rules : ι ⊕ κ → β → ρ) (rO : ι → β → ρ) (h
     rules = Sum.elim rO (fun k => rules (Sum.inr k)) := by
   sorry
 
-/-- **Proposition 13.16(5), when the least over all rules is the admission charge.** Obligations `ι` hold the reserve
+/-- **Proposition 12.2(5), when the least over all rules is the admission charge.** Obligations `ι` hold the reserve
 under rules `rO` they have committed to; obligations `κ` are admitted. With finitely many outages, classes and routes,
 if some rules for the newcomers make the joint choice eligible in every outage, the least worst charge `R₀` over the
 newcomers' rules with the committed rules kept and the least `R*` over all eligible rules both exist, and `R₀ = R*`
@@ -59,7 +59,7 @@ theorem joint_admit_eq_free_iff [Fintype σ] [Nonempty σ] [Fintype β] [Fintype
         jointWorst c obs v rules = Rs ∧ ∀ i, rules (Sum.inl i) = rO i) := by
   sorry
 
-/-- The charges of the committed obligation's routes in the example of Proposition 13.16(5) where the two leasts agree:
+/-- The charges of the committed obligation's routes in the example of Proposition 12.2(5) where the two leasts agree:
 route `0` charges `(1, 0)` in the two outages, route `1` charges `(0, 2)`. -/
 def exOld (j s : Fin 2) : ℝ := if j = 0 then (if s = 0 then 1 else 0) else (if s = 0 then 0 else 2)
 
@@ -70,7 +70,7 @@ def exAgreeV : Unit ⊕ Unit → Fin 2 → Fin 2 → ℝ := Sum.elim (fun _ => e
 /-- The joint eligibility of the example: the newcomer has route `0` only. -/
 def exAgreeElig (ch : Unit ⊕ Unit → Fin 2) (_s : Fin 2) : Prop := ch (Sum.inr ()) = 0
 
-/-- **Proposition 13.16(5), the example where the least over all rules is the admission charge.** One obligation
+/-- **Proposition 12.2(5), the example where the least over all rules is the admission charge.** One obligation
 committed to the route charging `(1, 0)` in two outages, where the route charging `(0, 2)` was open to it, and a
 newcomer whose only route charges `(0, 1)`, with no fixed charges: the least worst charge with the commitment kept and
 the least over all rules are both `1`. -/
@@ -84,7 +84,7 @@ theorem committed_route_free_optimal :
         w = jointWorst (fun _ => (0 : ℝ)) (fun _ (_ : Fin 2) => ()) exAgreeV rules} 1 := by
   sorry
 
-/-- **Proposition 13.16(5), the charge includes the new obligation's own fixed charge.** On a reserve that holds nothing
+/-- **Proposition 12.2(5), the charge includes the new obligation's own fixed charge.** On a reserve that holds nothing
 (no obligations: the least worst charge is `0`), a single new obligation with fixed charge `c = 1`, no variable
 charge and one route has least worst charge `1`: it is charged `1 + 0 − 0 = 1`. -/
 theorem admit_charge_includes_c :
@@ -207,9 +207,9 @@ theorem own_tie_not_tie :
 
 end Box
 
-/-! ## E. Proposition 14.6 at equality -/
+/-! ## E. Proposition 13.8 at equality -/
 
-/-- **Proposition 14.6 at equality: a tie.** For `r < 1`, `g, y ≥ 0` and `y < L`, at the share of plants
+/-- **Proposition 13.8 at equality: a tie.** For `r < 1`, `g, y ≥ 0` and `y < L`, at the share of plants
 `p = (g + y)/((g + y) + (1 − r)(L − y))` the wrong decision on a case the judge does not recognize as planted is worth
 `(1 − ϖ) g − ϖ L = −y`, what the correct decision is worth (`ϖ` the posterior that the case is planted). -/
 theorem plants_tie (r g y L : ℝ) (hr1 : r < 1) (hg : 0 ≤ g) (hy : 0 ≤ y) (hyL : y < L) :
@@ -217,7 +217,7 @@ theorem plants_tie (r g y L : ℝ) (hr1 : r < 1) (hg : 0 ≤ g) (hy : 0 ≤ y) (
       plantPosterior ((g + y) / ((g + y) + (1 - r) * (L - y))) r * L = -y := by
   sorry
 
-/-- **The worked tie (Proposition 14.6).** At `p = 1/101`, `r = 0`, `g = 1`, `L = 100` and `y = 0`, the share of plants
+/-- **The worked tie (Proposition 13.8).** At `p = 1/101`, `r = 0`, `g = 1`, `L = 100` and `y = 0`, the share of plants
 is the threshold and both decisions are worth `0`. -/
 theorem worked_plants_tie :
     ((1 : ℝ) + 0) / ((1 + 0) + (1 - 0) * (100 - 0)) = 1 / 101 ∧

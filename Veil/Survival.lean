@@ -128,7 +128,7 @@ theorem harm_floor {α : Type} [Fintype α] (P : Process α) (harm : List α →
     rw [pow_succ]
     linarith
 
-/-- **A floor that varies by round (Proposition 10.14).** If, at every reachable history free of harm with `t` rounds
+/-- **A floor that varies by round (Proposition 10.20).** If, at every reachable history free of harm with `t` rounds
 behind it, the next round harms with chance at least `q t ≤ 1`, then from every such history `h` the chance of a harm
 within `n` rounds is at least `1 − Π_{t<n} (1 − q (|h| + t))`. -/
 theorem harm_floor_varying {α : Type} [Fintype α] (P : Process α) (harm : List α → α → Bool) (q : ℕ → ℝ)

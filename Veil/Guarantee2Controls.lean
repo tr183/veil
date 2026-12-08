@@ -52,7 +52,7 @@ theorem race_needs_running_ratio :
 
 /-! ### Section 7 -/
 
-/-- **Proposition 7.9(c), passage given submission has no such bound.** Terms leak with chance `p_ℓ ∈ (0, 1)` and the
+/-- **Proposition 7.16(c), passage given submission has no such bound.** Terms leak with chance `p_ℓ ∈ (0, 1)` and the
 adversary submits exactly in those that have, and every submission passes: submission and passage together have chance
 `p_ℓ`, at most the leak's, but the chance of passage given submission is `1`, above `p_ℓ + (1 − p_ℓ)·ῑ` for every
 `ῑ < 1`. -/
@@ -67,7 +67,7 @@ theorem term_pass_given_submit_unbounded (pl ι : ℝ) (hpl0 : 0 < pl) (hpl1 : p
   · simp [hpl0.ne']
   · nlinarith
 
-/-- **Proposition 7.6(2)(i) needs a pass chance that does not fall within the band.** Plants at the top of the band
+/-- **Proposition 7.12(2)(i) needs a pass chance that does not fall within the band.** Plants at the top of the band
 `[1, 2]` bound nothing below it: the pass chance `1` at load `1` and `0` at load `2`. -/
 theorem band_top_needs_monotone :
     ¬ ∀ f : ℝ → ℝ, ∀ x ∈ Set.Icc (1 : ℝ) 2, f x ≤ f 2 := by
@@ -75,7 +75,7 @@ theorem band_top_needs_monotone :
   have := h (fun x => if x = 1 then 1 else 0) 1 ⟨le_rfl, by norm_num⟩
   norm_num at this
 
-/-- **Proposition 7.6(2)(ii) needs the vector of class loads.** Two classes and a pass chance that changes by at most
+/-- **Proposition 7.12(2)(ii) needs the vector of class loads.** Two classes and a pass chance that changes by at most
 `1/1000` per unit of the sum of the classes' differences: the mixes `(40, 20)` and `(20, 40)` have one total, but the
 chance at the second exceeds the bound at the first plus `1/1000` times the difference of the totals. -/
 theorem scalar_envelope_needs_fixed_mix :
@@ -139,9 +139,9 @@ theorem topSum_11h : topSum 2 (![1, 1, 3 / 2] : Fin 3 → ℝ) = 5 / 2 := by
   · have := le_topSum 2 (![1, 1, 3 / 2] : Fin 3 → ℝ) {0, 2} (by decide)
     simp at this; norm_num at this; linarith
 
-/-- **Proposition S4.1: the saving of a cut is read from the `m`-th largest exposure, not from the common level.** With
+/-- **Proposition S2.1: the saving of a cut is read from the `m`-th largest exposure, not from the common level.** With
 `m = 2`, `c = 1`, `u = 0` and `e = (1, 1, 2)`, cutting the third party from `2` to `3/2` saves `1/2`, `c` a unit,
-though every unit moved lies at or below the common level `2` of the example of S4.1's proof. -/
+though every unit moved lies at or below the common level `2` of the example of S2.1's proof. -/
 theorem cut_below_level_costs_c :
     hazard 2 1 (fun _ : Fin 3 => 0) ![1, 1, 3 / 2] = hazard 2 1 (fun _ => 0) ![1, 1, 2] - 1 / 2 := by
   simp only [hazard, topSum_112, topSum_11h]

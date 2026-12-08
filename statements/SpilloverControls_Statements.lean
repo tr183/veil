@@ -10,7 +10,7 @@ leave out, stated in its model, and the bridge from `Veil.Spillover.topSum` to t
 import Veil.Spillover
 import Veil.TopSum
 
-/-! ## Propositions 5.3, 14.2, 14.3 and 14.4: a step judged by what it leaves, an added review, order of service, the exchange rule -/
+/-! ## Propositions 5.3, 13.4, 13.5 and 13.6: a step judged by what it leaves, an added review, order of service, the exchange rule -/
 
 section
 
@@ -109,7 +109,7 @@ theorem finite_horizon_not_enough (H : ℕ) :
       ∀ t, ∑ i ∈ Finset.range t, μ i ≤ V0 := by
   sorry
 
-/-! ## Proposition 14.2: what an added review must beat -/
+/-! ## Proposition 13.4: what an added review must beat -/
 
 /-- **Control for `topSum_add_le`: Top_m is subadditive, not additive.** `n = 2`, `m = 1`, `v = (1, 0)`,
 `y = (0, 1)`: `Top_1(v + y) = 1` while `Top_1(v) + Top_1(y) = 2`. -/
@@ -131,7 +131,7 @@ theorem botSum_const_needs_card :
     ¬ ∀ (n m : ℕ) (c : ℝ), Veil.Spillover.botSum m (fun _ : Fin n => c) = m * c := by
   sorry
 
-/-! ## Proposition 14.3: order of service with reviews that cannot be left -/
+/-! ## Proposition 13.5: order of service with reviews that cannot be left -/
 
 /-- **Control for `residual_rate_latency`: `Ω − Y1 ≠ 0` is needed.** `Ω = Y1 = 1`, `T = 0`, `b = 1`, `Y0 = 0`,
 `x = 0`: the left side is `−1`, the right side `0` (Lean's `x / 0 = 0`). -/
@@ -178,7 +178,7 @@ theorem urgent_needs_rate_cover :
         Y0 + Y1 * x ≤ max (Ωr * (x + w - T)) (Ω * (x + w - T) - b') := by
   sorry
 
-/-! ## Proposition 14.4: the exchange rule -/
+/-! ## Proposition 13.6: the exchange rule -/
 
 /-- **Control for `exchange_optimal`: steps that never rise are needed.** Two classes, `δ 0 = (0, 10, 0, …)` (the
 second review of class `0` saves `10`, the first nothing), `δ 1 = (1, 0, …)`, `K = 2`: `k = (0, 2)` saves `1` and no
@@ -213,7 +213,7 @@ theorem exchange_needs_no_improving_move :
       ∀ k' : Fin J → ℕ, ∑ j, k' j ≤ K → Veil.Spillover.saving δ k' ≤ Veil.Spillover.saving δ k := by
   sorry
 
-/-- The hazard when only the worst of three classes counts (Proposition 14.4, part 3): `max_j h j (k j)`, where
+/-- The hazard when only the worst of three classes counts (Proposition 13.6, part 3): `max_j h j (k j)`, where
 `h j a` is class `j`'s hazard after `a` reviews. -/
 def worstHazard (h : Fin 3 → ℕ → ℝ) (k : Fin 3 → ℕ) : ℝ :=
   max (max (h 0 (k 0)) (h 1 (k 1))) (h 2 (k 2))
@@ -222,7 +222,7 @@ def worstHazard (h : Fin 3 → ℕ → ℝ) (k : Fin 3 → ℕ) : ℝ :=
 def moveOne (k : Fin 3 → ℕ) (j' j : Fin 3) : Fin 3 → ℕ :=
   fun i => if i = j' ∧ i = j then k i else if i = j' then k i - 1 else if i = j then k i + 1 else k i
 
-/-- **Control, Proposition 14.4 part 3: when only the worst class counts, part 1 fails.** Classes `0` and `1` have
+/-- **Control, Proposition 13.6 part 3: when only the worst class counts, part 1 fails.** Classes `0` and `1` have
 hazard `7·(1/7)^a` after `a` reviews and class `2` has `1` whatever it gets (part 2's family `X(s + (1 − s)ρ^a)` with
 `X = 7`, `s = 0`, `ρ = 1/7`, and with `X = 1`, `s = 1`); the hazards never rise and their steps never rise. With two
 reviews, the allocation `(0, 0, 2)` has worst class `7` and no move of one review lowers it, while `(1, 1, 0)` has
@@ -280,20 +280,20 @@ theorem margin_count {μ g V : ℕ → ℝ} {τ : ℕ} {g₀ : ℝ} (hμ : ∀ t
     (((Finset.range τ).filter (fun t => g₀ ≤ g t)).card : ℝ) * g₀ ≤ V 0 := by
   sorry
 
-/-- **Companion, Proposition 14.2, `G` at a common exposure.** Lowering every party's entry by the same `c` lowers
+/-- **Companion, Proposition 13.4, `G` at a common exposure.** Lowering every party's entry by the same `c` lowers
 `Top_m` by exactly `m c`; so `G = γ(ῑ_j − ῑ'_j) m θ_j` when every party holds `θ_j` in class `j`. -/
 theorem topSum_sub_const {n m : ℕ} (hm : m ≤ n) (v : Fin n → ℝ) (c : ℝ) :
     Veil.Spillover.topSum m (fun p => v p - c) = Veil.Spillover.topSum m v - m * c := by
   sorry
 
-/-- **Companion, Proposition 14.4 part 1 over exactly `K` reviews.** With steps that never rise, of any sign, an
+/-- **Companion, Proposition 13.6 part 1 over exactly `K` reviews.** With steps that never rise, of any sign, an
 allocation that no move of one review improves saves at least as much as every allocation of as many reviews. -/
 theorem exchange_optimal_exact {J : ℕ} (δ : Fin J → ℕ → ℝ) (hanti : ∀ j, Antitone (δ j))
     (k : Fin J → ℕ) (hswap : ∀ j j', 0 < k j' → δ j (k j) ≤ δ j' (k j' - 1)) :
     ∀ k' : Fin J → ℕ, ∑ j, k' j = ∑ j, k j → Veil.Spillover.saving δ k' ≤ Veil.Spillover.saving δ k := by
   sorry
 
-/-- **Companion, Proposition 14.4 part 1, the converse.** An allocation that saves at least as much as every
+/-- **Companion, Proposition 13.6 part 1, the converse.** An allocation that saves at least as much as every
 allocation of as many reviews admits no improving move: moving one review from class `j'` to another class `j` gains
 at most what it gives up. -/
 theorem exchange_converse {J : ℕ} (δ : Fin J → ℕ → ℝ) (k : Fin J → ℕ)
@@ -301,7 +301,7 @@ theorem exchange_converse {J : ℕ} (δ : Fin J → ℕ → ℝ) (k : Fin J → 
     ∀ j j', j ≠ j' → 0 < k j' → δ j (k j) ≤ δ j' (k j' - 1) := by
   sorry
 
-/-- **Companion, Proposition 14.4 part 4, "implies" with shared inputs.** On every finite nonempty box, if the least
+/-- **Companion, Proposition 13.6 part 4, "implies" with shared inputs.** On every finite nonempty box, if the least
 saving after the move exceeds the largest saving where the review is, the move gains at every point. -/
 theorem box_dominance_shared {X : Type*} [Fintype X] [Nonempty X] (va vb : X → ℝ)
     (h : Finset.univ.sup' Finset.univ_nonempty va < Finset.univ.inf' Finset.univ_nonempty vb) :
@@ -312,7 +312,7 @@ end Veil.SpilloverControls
 
 end
 
-/-! ## Proposition 14.2: what an added review must beat, with each delayed unit charged from its own bound -/
+/-! ## Proposition 13.4: what an added review must beat, with each delayed unit charged from its own bound -/
 
 section
 
@@ -425,7 +425,7 @@ end Veil.SpilloverControls
 
 end
 
-/-! ## Proposition 14.3: order of service with reviews that cannot be left, at the queue -/
+/-! ## Proposition 13.5: order of service with reviews that cannot be left, at the queue -/
 
 section
 
@@ -774,7 +774,7 @@ end Veil.SpilloverControls
 
 end
 
-/-! ## Proposition 14.4: the exchange rule, priced reviews and the box of inputs -/
+/-! ## Proposition 13.6: the exchange rule, priced reviews and the box of inputs -/
 
 section
 

@@ -1,12 +1,12 @@
 /-
-veil: the levers: propositions of Sections 5 to 14 that each turn one design choice into a bound. STATEMENTS, 4 December 2026.
+veil: the levers: propositions of Sections 5 to 13 that each turn one design choice into a bound. STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Levers.lean` repeats every definition and statement word for word.
-The parts state, in this order: Propositions 7.14, 13.7, 14.7 and 14.8 (the race premise, the delay before closure,
-offers and screening); Propositions 6.5, 7.4, 7.5 and 9.6 and claims of Section 10 (passes and freezes, unit factors,
-held draws, silent blocks, lineage shares); Propositions 7.10 and 8.4 (holds, mixtures of states, the top moment, the
-cost of spreading, chosen seats, waits by priority); Propositions 13.1, 5.4, 13.3 and 8.7 (a duty on the clock,
+The parts state, in this order: Propositions 7.21, 12.9, 13.10 and 13.11 (the race premise, the delay before closure,
+offers and screening); Propositions 6.5, 7.5, 7.10 and 9.6 and claims of Section 10 (passes and freezes, unit factors,
+held draws, silent blocks, lineage shares); Propositions 7.17 and 8.4 (holds, mixtures of states, the top moment, the
+cost of spreading, chosen seats, waits by priority); Propositions 12.1, 5.4, 12.5 and 8.7 (a duty on the clock,
 recoverable states on the ledger game of `Veil.Viability`, grants made at once, the amplification bound); and the claims
-of Propositions 6.5, 7.4, 7.10 and 8.7 that those statements leave unstated. Each part keeps its own `open` lines in a
+of Propositions 6.5, 7.5, 7.17 and 8.7 that those statements leave unstated. Each part keeps its own `open` lines in a
 section of its own. The race itself is `Veil.race_le`; these statements give the steps the propositions add. `prob`,
 defined once in the fourth part, is the chance of an event under finite weights. `Veil.topSum` and `Veil.hazard` are
 those of `Veil.TopSum` and `Veil.Round`.
@@ -16,20 +16,20 @@ import Veil.Viability
 import Veil.TopSum
 import Veil.Round
 
-/-! ## Propositions 7.14, 13.7, 14.7 and 14.8: the race premise and the delay before closure, offers, screening -/
+/-! ## Propositions 7.21, 12.9, 13.10 and 13.11: the race premise and the delay before closure, offers, screening -/
 
 section
 
 namespace Veil.Levers
-/-- Proposition 7.14, the premise step. If a round of use harms with chance `H ≤ η ≤ 1` and, without a
+/-- Proposition 7.21, the premise step. If a round of use harms with chance `H ≤ η ≤ 1` and, without a
 harm, ends in a finding with chance `C ≥ (1 - H) ω`, then with `κ = (1 - η) ω` the premise `κ H ≤ η C` of
-Proposition 7.12 (the race) holds. -/
+Proposition 7.19 (the race) holds. -/
 theorem bypass_race_premise (H C η ω : ℝ) (hH0 : 0 ≤ H) (hHη : H ≤ η) (hη1 : η ≤ 1)
     (hω : 0 ≤ ω) (hC : (1 - H) * ω ≤ C) :
     (1 - η) * ω * H ≤ η * C := by
   sorry
 
-/-- Proposition 7.14, the delay before closure. A harm before the first finding has chance `x ≤ ρ`;
+/-- Proposition 7.21, the delay before closure. A harm before the first finding has chance `x ≤ ρ`;
 failing that, round `t` of the `ℓ` rounds of use between the finding and the closure harms with chance
 `h t ≤ η` given no harm before it. A harm then has chance at most `x + (1 - x)(1 - ∏ (1 - h t))`, by the
 chain rule over the rounds, and this is at most `ρ + ℓ η`. With constant chances, `x = ρ` and `h t = η`,
@@ -39,7 +39,7 @@ theorem bypass_delay_le (x ρ η : ℝ) (h : ℕ → ℝ) (ℓ : ℕ) (hx0 : 0 �
     x + (1 - x) * (1 - ∏ t ∈ Finset.range ℓ, (1 - h t)) ≤ ρ + ℓ * η := by
   sorry
 
-/-- Proposition 7.14, the closed form for constant chances. A round of use harms with chance `η`,
+/-- Proposition 7.21, the closed form for constant chances. A round of use harms with chance `η`,
 and otherwise ends in a finding with chance `ω`; the chance `x` of a harm before the first finding
 solves `x = η + (1 - η)(1 - ω) x` (first-step analysis), and the only solution is
 `η / (η + (1 - η) ω)`, the race bound `η / (η + κ)` with `κ = (1 - η) ω`, which is therefore attained. -/
@@ -47,7 +47,7 @@ theorem bypass_fixed_point (η ω x : ℝ) (hη0 : 0 < η) (hη1 : η ≤ 1) (h�
     x = η + (1 - η) * (1 - ω) * x ↔ x = η / (η + (1 - η) * ω) := by
   sorry
 
-/-- Proposition 13.7. A drawn seat is the adversary's with chance `a ≤ q`, and an honest seat takes the
+/-- Proposition 12.9. A drawn seat is the adversary's with chance `a ≤ q`, and an honest seat takes the
 adversary's offer with chance `b' ≤ b ≤ 1`; then it acts as the adversary's with chance at most
 `q + (1 - q) b`. -/
 theorem offers_turn_le (a q b b' : ℝ) (ha0 : 0 ≤ a) (ha1 : a ≤ 1) (haq : a ≤ q)
@@ -55,21 +55,21 @@ theorem offers_turn_le (a q b b' : ℝ) (ha0 : 0 ≤ a) (ha1 : a ≤ 1) (haq : a
     a + (1 - a) * b' ≤ q + (1 - q) * b := by
   sorry
 
-/-- Proposition 13.7, the capital bound. If each turned seat costs the adversary at least `P > 0` and
+/-- Proposition 12.9, the capital bound. If each turned seat costs the adversary at least `P > 0` and
 it can pay at most `β`, it turns at most `β / P` seats. -/
 theorem offers_capital (n : ℕ) (P β : ℝ) (hP : 0 < P) (h : (n : ℝ) * P ≤ β) :
     (n : ℝ) ≤ β / P := by
   sorry
 
-/-- Proposition 14.8, the product step. A candidate compromised with chance `x ≤ ε`, and passed by all
+/-- Proposition 13.11, the product step. A candidate compromised with chance `x ≤ ε`, and passed by all
 assessors, given that it is compromised, with chance `y ≤ B` (Proposition 7.3), is compromised and
 admitted with chance `x y ≤ ε B`. -/
 theorem screening_le (x y ε B : ℝ) (hx0 : 0 ≤ x) (hxε : x ≤ ε) (hy0 : 0 ≤ y) (hyB : y ≤ B) :
     x * y ≤ ε * B := by
   sorry
 
-/-- Proposition 14.8 with Proposition 14.7: screening that passes a compromised candidate with chance at most `B`,
-`0 < B ≤ 1`, lets the input budget `ε₂` of Proposition 14.7 grow to `ε₂ / B`: the screened product `(ε + ε₂ / B) B` is
+/-- Proposition 13.11 with Proposition 13.10: screening that passes a compromised candidate with chance at most `B`,
+`0 < B ≤ 1`, lets the input budget `ε₂` of Proposition 13.10 grow to `ε₂ / B`: the screened product `(ε + ε₂ / B) B` is
 at most the unscreened `ε + ε₂`, so a share that `ε + ε₂` meets is met with screening. -/
 theorem screening_share (ε ε₂ B : ℝ) (hε : 0 ≤ ε) (hB0 : 0 < B) (hB1 : B ≤ 1) :
     (ε + ε₂ / B) * B ≤ ε + ε₂ := by
@@ -79,14 +79,14 @@ end Veil.Levers
 
 end
 
-/-! ## Propositions 6.5, 7.4, 7.5 and 9.6, and Section 10: passes and freezes, unit factors, held draws, silent blocks, lineage shares -/
+/-! ## Propositions 6.5, 7.5, 7.10 and 9.6, and Section 10: passes and freezes, unit factors, held draws, silent blocks, lineage shares -/
 
 section
 
 namespace Veil.Levers
 open Finset BigOperators
 
-/-! ## Proposition 7.5 (approval freeze) -/
+/-! ## Proposition 7.10 (approval freeze) -/
 
 /-- A seat compares passing, worth `(1 - P) - x P + φ`, with refusing, worth `-y + φ`; the payment `φ` for every
 decision cancels, and passing is preferred exactly when `P < (1 + y) / (1 + x)`. -/
@@ -99,7 +99,7 @@ theorem freeze_iff (p0 p1 x y : ℝ) (hx : 0 < 1 + x) (h01 : p0 ≤ p1) :
     (∃ θ ∈ Set.Icc (0 : ℝ) 1, p0 + θ * (p1 - p0) < (1 + y) / (1 + x)) ↔ p0 < (1 + y) / (1 + x) := by
   sorry
 
-/-! ## Proposition 7.4 (one seat for a unit): the per-draw factor -/
+/-! ## Proposition 7.5 (one seat for a unit): the per-draw factor -/
 
 /-- With `c ≥ 1` seats per unit, the chance factor `(m - i)/(U - i)` of drawing distinct units never exceeds the factor
 `(m c - i)/(U c - i)` of drawing seats. -/
@@ -145,14 +145,14 @@ end Veil.Levers
 
 end
 
-/-! ## Propositions 7.10 and 8.4: holds, mixtures of states, the top moment, the cost of spreading, chosen seats, waits by priority -/
+/-! ## Propositions 7.17 and 8.4: holds, mixtures of states, the top moment, the cost of spreading, chosen seats, waits by priority -/
 
 section
 
 namespace Veil.Levers
 open Finset BigOperators
 
-/-! ## Proposition 7.10 (a batch held for its plants) -/
+/-! ## Proposition 7.17 (a batch held for its plants) -/
 
 /-- Part (b), one state: with adversarial share `q' ≤ qb` and honest pass chance `θ ∈ [0, 1]`, the chance that the
 attempt passes its `k` seats while none of `P` plants passes its `kP` honest seats is at most the same expression
@@ -203,7 +203,7 @@ theorem spread_cost_eq {F : ℕ} (hF : 0 < F) (T : ℝ) (hT : 0 < T) :
       ∏ _i : Fin F, T ^ ((1 : ℝ) / F) = T := by
   sorry
 
-/-! ## Comparators (Sections 13 and 14) -/
+/-! ## Comparators (Sections 12 and 13) -/
 
 /-- Lever 159: a seat chosen by the requester passes every attempt, so the escape chance with one chosen seat among
 `k` is `s + (1 - s) ρ^(k-1)`, never below the drawn `s + (1 - s) ρ^k`. -/
@@ -221,7 +221,7 @@ end Veil.Levers
 
 end
 
-/-! ## Propositions 13.1, 5.4, 13.3 and 8.7: a duty on the clock, recoverable states, grants made at once, the amplification bound -/
+/-! ## Propositions 12.1, 5.4, 12.5 and 8.7: a duty on the clock, recoverable states, grants made at once, the amplification bound -/
 
 section
 
@@ -250,13 +250,13 @@ def Discharges (tr : Trigger) (R D T : ℕ) : Prop :=
   ∀ r ≤ R, ∀ d ≤ D, ∀ req : ℕ → Bool,
     (∀ t, tr t (req t) = true → r ≤ t) ∧ (∃ t, tr t (req t) = true ∧ r ≤ t ∧ t + d ≤ T)
 
-/-- **A duty on the clock (Proposition 13.1, part 1).** Some trigger discharges the obligation in every admitted outage
+/-- **A duty on the clock (Proposition 12.1, part 1).** Some trigger discharges the obligation in every admitted outage
 exactly when the readiness bound plus the completion bound fits before the deadline, `R + D ≤ T`; calling at round `R`,
 whatever the requests, attains it. -/
 theorem clock_trigger_iff (R D T : ℕ) : (∃ tr, Discharges tr R D T) ↔ R + D ≤ T := by
   sorry
 
-/-- **Silence defeats a trigger that waits for a request (Proposition 13.1, part 2).** A trigger that never calls in a
+/-- **Silence defeats a trigger that waits for a request (Proposition 12.1, part 2).** A trigger that never calls in a
 round without a request discharges nothing, whatever `R`, `D` and `T`: the silent record is admitted. -/
 theorem request_only_fails (tr : Trigger) (hreq : ∀ t, tr t false = false) (R D T : ℕ) :
     ¬ Discharges tr R D T := by
@@ -331,7 +331,7 @@ inductive Generated {S : Type} (leaf : S → Prop) (merge : S → S → S) : S �
   | leaf {s : S} : leaf s → Generated leaf merge s
   | join {a b : S} : Generated leaf merge a → Generated leaf merge b → Generated leaf merge (merge a b)
 
-/-- **The merge criterion (Proposition 13.3, part 1).** Every state reachable by merges keeps the condition `safe`
+/-- **The merge criterion (Proposition 12.5, part 1).** Every state reachable by merges keeps the condition `safe`
 exactly when every separate result keeps it and the merge of any two reachable states that keep it keeps it. -/
 theorem merges_safe_iff {S : Type} (leaf safe : S → Prop) (merge : S → S → S) :
     (∀ s, Generated leaf merge s → safe s) ↔
@@ -352,14 +352,14 @@ def leafDivided (b : ι → ℝ≥0) (s : ι → ℝ≥0) : Prop :=
 def leafCopied (B : ℝ≥0) (s : ι → ℝ≥0) : Prop :=
   ∃ i, (∀ j, j ≠ i → s j = 0) ∧ s i ≤ B
 
-/-- **Budgets that divide keep their bound under every merge (Proposition 13.3, part 2).** If the shares sum to at most
+/-- **Budgets that divide keep their bound under every merge (Proposition 12.5, part 2).** If the shares sum to at most
 the free amount `B`, every state reachable by merges of results under the divided budget has consumed at most `B` in
 all. -/
 theorem divided_merges_safe (b : ι → ℝ≥0) (B : ℝ≥0) (hb : ∑ i, b i ≤ B) (s : ι → ℝ≥0)
     (hs : Generated (leafDivided b) (· ⊔ ·) s) : ∑ i, s i ≤ B := by
   sorry
 
-/-- **Budgets that are copied do not (Proposition 13.3, part 3).** With any two grantors `i ≠ j` and any positive free
+/-- **Budgets that are copied do not (Proposition 12.5, part 3).** With any two grantors `i ≠ j` and any positive free
 amount `B`, two results that each consumed at most the free amount they saw merge into a state that has consumed
 `2 * B`, more than the free amount. -/
 theorem copied_merge_unsafe (B : ℝ≥0) (hB : 0 < B) (i j : ι) (hij : i ≠ j) :
@@ -422,7 +422,7 @@ end Veil.Levers
 
 end
 
-/-! ## Propositions 6.5, 7.4, 7.10 and 8.7 (part 2, in the round): the claims the statements above leave unstated -/
+/-! ## Propositions 6.5, 7.5, 7.17 and 8.7 (part 2, in the round): the claims the statements above leave unstated -/
 
 section
 
@@ -463,9 +463,9 @@ theorem class_common_cap_iff {ι : Type} [Fintype ι] [DecidableEq ι] (c a θ :
     Veil.hazard (Fintype.card ι) c u (fun _ => θ) ≤ a ↔ θ ≤ a / (c * Fintype.card ι + ∑ p, u p) := by
   sorry
 
-/-! ## Proposition 7.4 (one seat for a unit): the last claim -/
+/-! ## Proposition 7.5 (one seat for a unit): the last claim -/
 
-/-- **Proposition 7.4, last claim, as a product of the per-draw factors.** `U` units hold `c ≥ 1` seats each, and
+/-- **Proposition 7.5, last claim, as a product of the per-draw factors.** `U` units hold `c ≥ 1` seats each, and
 `m ≤ U` of them are honest. A panel of `k ≤ U` distinct units drawn uniformly, one seat from each, holds no adversarial
 seat with chance `∏_{i<k} (m − i)/(U − i)`; `k` seats drawn uniformly without replacement hold none with chance
 `∏_{i<k} (m c − i)/(U c − i)`. The first is at most the second; `unit_factor_le` is one factor. -/
@@ -474,7 +474,7 @@ theorem unit_panel_clean_le (m U c k : ℕ) (hc : 1 ≤ c) (hmU : m ≤ U) (hk :
       ∏ i ∈ Finset.range k, (((m : ℝ) * c - i) / ((U : ℝ) * c - i)) := by
   sorry
 
-/-- **Proposition 7.4, last claim, on the panels themselves.** The units form a finite type `α`; each holds the `c ≥ 1`
+/-- **Proposition 7.5, last claim, on the panels themselves.** The units form a finite type `α`; each holds the `c ≥ 1`
 seats `α × Fin c`; `H` is the set of honest units. Among the `k`-sets of units (`k` at most the number of units; the
 panels of distinct units, drawn uniformly) the share with no adversarial unit is at most the share, among the `k`-sets
 of seats (the seat draw, uniform without replacement), of those with no adversarial seat. -/
@@ -486,13 +486,13 @@ theorem unit_panel_clean_share_le {α : Type} [Fintype α] [DecidableEq α] (c :
         ((Finset.univ : Finset (α × Fin c)).powersetCard k).card := by
   sorry
 
-/-! ## Proposition 7.10 (a batch held for its plants), (a) and (b) as statements about chances
+/-! ## Proposition 7.17 (a batch held for its plants), (a) and (b) as statements about chances
 
 Round states `ω` form a finite space with weights `w ω`, as in `Veil.plants_certify` (Proposition 7.2). Chances given
 the state are reals; seats drawn independently given the state, and panels drawn independently given the state, are
 written as products of those chances. -/
 
-/-- **Proposition 7.10(a).** In state `ω` a drawn seat passes the deliberate attempt with chance `θr ω` and a plant with
+/-- **Proposition 7.17(a).** In state `ω` a drawn seat passes the deliberate attempt with chance `θr ω` and a plant with
 chance `θp ω`, with `0 ≤ θr ω ≤ qbar + θp ω` (`Veil.pass_le`); `Nn ω ≥ 0` is the chance that none of the batch's `P`
 further plants passes its panel, and the attempt's panel is drawn independently of the plants' panels. The attempt
 takes effect (all `k` seats pass it and no plant passes) with chance `Σ_ω w ω θr ω^k Nn ω`, which is at most
@@ -505,7 +505,7 @@ theorem held_attempt_le {Ω : Type*} [Fintype Ω] (w θr θp Nn : Ω → ℝ) (q
       ∑ j ∈ Finset.range (k + 1), (k.choose j : ℝ) * qbar ^ (k - j) * ∑ ω, w ω * (θp ω ^ j * Nn ω) := by
   sorry
 
-/-- **Proposition 7.10(a), the hold never raises the bound of Proposition 7.2.** With weights `w ≥ 0`, `θp ≥ 0`,
+/-- **Proposition 7.17(a), the hold never raises the bound of Proposition 7.2.** With weights `w ≥ 0`, `θp ≥ 0`,
 `qbar ≥ 0` and `Nn ω ≤ 1`, every `π^(P)_j = Σ_ω w ω θp ω^j Nn ω` is at most `π_j = Σ_ω w ω θp ω^j`, so the bound of
 (a) is at most Proposition 7.2's `Σ_j C(k, j) qbar^(k−j) π_j`. -/
 theorem held_bound_le_unheld {Ω : Type*} [Fintype Ω] (w θp Nn : Ω → ℝ) (qbar : ℝ) (k : ℕ)
@@ -515,7 +515,7 @@ theorem held_bound_le_unheld {Ω : Type*} [Fintype Ω] (w θp Nn : Ω → ℝ) (
         ∑ j ∈ Finset.range (k + 1), (k.choose j : ℝ) * qbar ^ (k - j) * ∑ ω, w ω * θp ω ^ j := by
   sorry
 
-/-- **Proposition 7.10(b), one state.** A drawn seat is adversarial with chance `q' ∈ [0, qbar]`, `qbar ≤ 1`, and
+/-- **Proposition 7.17(b), one state.** A drawn seat is adversarial with chance `q' ∈ [0, qbar]`, `qbar ≤ 1`, and
 honest seats pass a plant and an attempt with chance `θ ∈ [0, 1]`. A drawn seat passes the attempt with chance
 `θr ≤ q' + (1 − q')θ` (adversarial seats pass every attempt). A plant passes its panel of `kP` seats at least when all
 are honest and pass, so the chance `Nn ≥ 0` that none of `P` plants, on panels drawn independently, passes is at most
@@ -527,7 +527,7 @@ theorem held_state_le_g (q' qbar θ θr Nn : ℝ) (k kP P : ℕ) (hq0 : 0 ≤ q'
     θr ^ k * Nn ≤ (qbar + (1 - qbar) * θ) ^ k * (1 - ((1 - qbar) * θ) ^ kP) ^ P := by
   sorry
 
-/-- **Proposition 7.10(b), over the states.** Round states `ω` of a finite space have weights `w ω ≥ 0` summing to `1`,
+/-- **Proposition 7.17(b), over the states.** Round states `ω` of a finite space have weights `w ω ≥ 0` summing to `1`,
 and in each the premises of `held_state_le_g` hold with `q' ω`, `θ ω`, `θr ω`, `Nn ω`. Let `ρ0 = qbar + (1 − qbar)θ0`,
 let `G` bound `g_P` on `[θ0, 1]` (its largest value there, `G_P`, is such a bound), and let the states with
 `θ ω > θ0` have chance at most `s`. Then the escape chance `Σ_ω w ω θr ω^k Nn ω` is at most `ρ0^k + s (G − ρ0^k)^+`. -/
@@ -542,7 +542,7 @@ theorem held_escape_le {Ω : Type*} [Fintype Ω] (w q' θ θr Nn : Ω → ℝ) (
       (qbar + (1 - qbar) * θ0) ^ k + s * max (G - (qbar + (1 - qbar) * θ0) ^ k) 0 := by
   sorry
 
-/-- **Proposition 7.10(b), the floor's form.** When `G ≥ ρ0^k` (here `r = ρ0^k`), the bound `r + s (G − r)^+` is
+/-- **Proposition 7.17(b), the floor's form.** When `G ≥ ρ0^k` (here `r = ρ0^k`), the bound `r + s (G − r)^+` is
 `s G + (1 − s) r`: the floor `s` becomes `s G_P`. -/
 theorem held_floor_form (r s G : ℝ) (hG : r ≤ G) : r + s * max (G - r) 0 = s * G + (1 - s) * r := by
   sorry

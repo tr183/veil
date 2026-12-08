@@ -56,6 +56,7 @@
   f_out = 1: the veto beats one more authorizer (k = 3) exactly when lam_V < 0.0017972
   f_out = 1: the veto beats two more (k = 4) exactly when lam_V < 0.0016242
   f_out = 1: the veto beats every number of authorizers (iota -> s) exactly when lam_V < 0.0015927
+  f_out = 1: the least plan refuses all exactly below lam_V = 0.002186 (serves 90 units just above)
  Designs used in the text: C3 (k = 3, no veto) 0.0001907; C4 0.0001723; every authorizer 0.000169; V (k = 2, lam_V = 3/100, f_out = 0) 0.0001833; V (k = 2, lam_V = 15/10000, f_out = 1) 0.0001592
   custody alone (lam_A = 0, lam_H = 1, f_out = 1): refuse all = 0.1001 against serve all 0.001084 at k = 1: no installation on lam_A alone makes refusal the least plan
 

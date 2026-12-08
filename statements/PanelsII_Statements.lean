@@ -7,11 +7,11 @@ proof with `sorry`.
 What is here: the parts of Section 7's propositions and derived claims that earlier releases stated only in part.
 Proposition 7.1's independent refusals and `f_A`; the share per seat from the caps; the anytime-valid test on the
 unbiased estimate of a joint pass; the gap between a record on plants and the rate in use, and the sharp form of that
-bound; the joint premise that equal rates seat by seat do not give; Proposition 7.4's main claim for panels of two (a pair
-of distinct units lets an attempt escape no more often than a pair of seats); Proposition 7.6(2) and (3) composed; Proposition 7.7's
-transfer rate; Proposition 7.10(c)'s monotone step, the limit of adding plants and drawing again within a state;
-Proposition 7.11(2) and (3)'s corollaries; Proposition 7.13(2)'s count of deposits; Proposition 7.14 composed over a
-process; closing a bypass class; Proposition 7.15(b) for every delay schedule and referral pattern; the lifetime
+bound; the joint premise that equal rates seat by seat do not give; Proposition 7.5's main claim for panels of two (a pair
+of distinct units lets an attempt escape no more often than a pair of seats); Proposition 7.12(2) and (3) composed; Proposition 7.14's
+transfer rate; Proposition 7.17(c)'s monotone step, the limit of adding plants and drawing again within a state;
+Proposition 7.18(2) and (3)'s corollaries; Proposition 7.20(2)'s count of deposits; Proposition 7.21 composed over a
+process; closing a bypass class; Proposition 7.22(b) for every delay schedule and referral pattern; the lifetime
 promise with time-varying floors; and worked numbers of Section 7.
 Chances are real numbers on finite spaces or on the processes of `Veil.Ledger` and `Veil.Removal`; no measure theory.
 -/
@@ -67,9 +67,9 @@ theorem honest_refused_le {k : ℕ} (q' a f' : Fin k → ℝ) (q f : ℝ) (hq0 :
       1 - (1 - (q + (1 - q) * f)) ^ k ≤ k * (q + (1 - q) * f) := by
   sorry
 
-/-! ## B. The share per seat from the caps (Section 7, with Proposition 13.6) -/
+/-! ## B. The share per seat from the caps (Section 7, with Proposition 12.8) -/
 
-/-- **The share per seat from the caps (Section 7, with Proposition 13.6).** The `N'` seats of a pool left after the
+/-- **The share per seat from the caps (Section 7, with Proposition 12.8).** The `N'` seats of a pool left after the
 requester's own are excluded belong to names (`owner`). Under each count `k` every name belongs to the unit `u k i`; the
 seats of the names past entry (not in `new`) of each unit are at most `cap k`, and the newcomers' seats at most `room`.
 If every name of the adversary's (`C`) past entry belongs, under some count `k`, to one of at most `m k` units `A k`, a
@@ -197,9 +197,9 @@ theorem joint_transport :
         (fun _ σ => if σ 0 = σ 1 then (1 / 2 : ℝ) else 0) (fun _ => ∅) = 1 / 2 := by
   sorry
 
-/-! ## E. Proposition 7.6(2) and (3): bands of load, and a change that moves the load -/
+/-! ## E. Proposition 7.12(2) and (3): bands of load, and a change that moves the load -/
 
-/-- **Proposition 7.6(2), the band is bounded at its upper end (Section 7).** The adversary attempts at a load of its
+/-- **Proposition 7.12(2), the band is bounded at its upper end (Section 7).** The adversary attempts at a load of its
 choosing (`load ω`, with weights `w` of total one), every load lying in one of the bands `band b`. In each band the
 plants are run at the load `top b`, and the pass chance `pass ℓ` at every load `ℓ` of the band is at most its value at
 `top b` (as when the chance rises with load and `top b` is the band's upper end, `upper_end_bounds`, or when the band
@@ -211,13 +211,13 @@ theorem band_bound {ι Ω : Type*} [Fintype ι] [Nonempty ι] [Fintype Ω] (pass
     ∑ ω, w ω * pass (load ω) ≤ univ.sup' univ_nonempty β := by
   sorry
 
-/-- **Proposition 7.6(2), the upper end (Section 7).** If the pass chance does not fall as the load rises within the
+/-- **Proposition 7.12(2), the upper end (Section 7).** If the pass chance does not fall as the load rises within the
 band `[lo, hi]`, plants run at the upper end `hi` bound it at every load of the band. -/
 theorem upper_end_bounds (pass : ℝ → ℝ) (lo hi : ℝ) (hmono : MonotoneOn pass (Set.Icc lo hi)) :
     ∀ ℓ ∈ Set.Icc lo hi, pass ℓ ≤ pass hi := by
   sorry
 
-/-- **Proposition 7.6(3), a change voids the certificate on every class the seats check (Section 7).** The seats of a
+/-- **Proposition 7.12(3), a change voids the certificate on every class the seats check (Section 7).** The seats of a
 pool check classes `c` (class `c` brings `n c` requests, each reviewed by `k c` seats at seat-time `τ > 0`; the seats
 have seat-time `S > 0`). The number of reviews in class `c₀` rises from `k c₀` to `k' > k c₀`, with `n c₀ > 0`, so every
 round now has the load `ℓ' = Σ_c n c·k' c·τ/S` (`k'` the updated reviews), above the load before the change
@@ -237,21 +237,21 @@ theorem change_uncertified {C Ω R β : Type*} [Fintype C] [DecidableEq C] [Fint
     ∀ c, ∀ θ : Ω → β, (∀ ω, adm (θ ω)) → 1 ≤ bound c (rec θ) := by
   sorry
 
-/-! ## F. Proposition 7.7: the transfer rate -/
+/-! ## F. Proposition 7.14: the transfer rate -/
 
 /-- (definition) The transfer rate: among candidates (weights `w`) that pass a stand-in for the checks (`stand`), the
 share that pass the real checks (`real`). -/
 def transferRate {Ω : Type*} [Fintype Ω] (w : Ω → ℝ) (stand real : Ω → Bool) : ℝ :=
   (∑ ω, if stand ω = true ∧ real ω = true then w ω else 0) / ∑ ω, if stand ω = true then w ω else 0
 
-/-- **Proposition 7.7, an exact copy (Section 7).** If the stand-in is an exact copy of the checks (`real = stand`) and
+/-- **Proposition 7.14, an exact copy (Section 7).** If the stand-in is an exact copy of the checks (`real = stand`) and
 some candidate passes it, the transfer rate is `1`. -/
 theorem exact_copy_transfer {Ω : Type*} [Fintype Ω] (w : Ω → ℝ) (stand : Ω → Bool)
     (hpos : 0 < ∑ ω, if stand ω = true then w ω else 0) :
     transferRate w stand stand = 1 := by
   sorry
 
-/-- **Proposition 7.7, the search and the submitted attempt (Section 7).** Candidates are drawn independently; each
+/-- **Proposition 7.14, the search and the submitted attempt (Section 7).** Candidates are drawn independently; each
 passes the stand-in with chance `p > 0` and passes both the stand-in and the real checks with chance `r`. The adversary
 tries up to `Q` candidates and submits the first that passes the stand-in. The chance that it submits one and that one
 passes the real checks, `Σ_{i<Q} (1 − p)^i·r`, is `(1 − (1 − p)^Q)·τ` with `τ = r/p`: given a submission, the attempt
@@ -260,7 +260,7 @@ theorem search_submits (p r : ℝ) (hp : 0 < p) (Q : ℕ) :
     ∑ i ∈ range Q, (1 - p) ^ i * r = (1 - (1 - p) ^ Q) * (r / p) := by
   sorry
 
-/-- **Proposition 7.7, the certificate needs `ῑ ≥ τ` (Section 7).** The adversary chooses the class of its attempt; in
+/-- **Proposition 7.14, the certificate needs `ῑ ≥ τ` (Section 7).** The adversary chooses the class of its attempt; in
 class `i` the escape chance can reach `β i`, and the class `i₀` of attempts that passed a stand-in escapes with the
 transfer rate `τ = β i₀`. A number that bounds the escape chance against every choice of class is at least `τ`
 (`Veil.Panels.worst_choice_iff`). -/
@@ -269,9 +269,9 @@ theorem certificate_needs_transfer {ι : Type*} [Fintype ι] [DecidableEq ι] [N
     (h : ∀ x : ι → ℝ, (∀ i, 0 ≤ x i) → ∑ i, x i = 1 → ∑ i, x i * β i ≤ ιbar) : τ ≤ ιbar := by
   sorry
 
-/-! ## G. Proposition 7.10: one more plant, many plants, drawing again within a state -/
+/-! ## G. Proposition 7.17: one more plant, many plants, drawing again within a state -/
 
-/-- **Proposition 7.10(c), `π^(P)_k ≤ π^(P−1)_k` (Section 7).** The further plant `0` and `P + 1` plants of the batch,
+/-- **Proposition 7.17(c), `π^(P)_k ≤ π^(P−1)_k` (Section 7).** The further plant `0` and `P + 1` plants of the batch,
 on a finite space of outcomes with nonnegative weights. The weight of "the further plant passes and none of the `P + 1`
 others passes" is at most that of "it passes and none of the first `P` others passes": asking one more plant not to pass
 can only lower the chance. -/
@@ -281,7 +281,7 @@ theorem hold_moment_antitone {Ω : Type} [Fintype Ω] (w : Ω → ℝ) (hw : ∀
       Veil.LeversReferee.aloneWeight w (fun i : Fin (P + 1) => pass (Fin.castSucc i)) 0 := by
   sorry
 
-/-- **Proposition 7.10(c) composed (Section 7).** With the further plant `0` and `P + 1` plants of the batch, if the
+/-- **Proposition 7.17(c) composed (Section 7).** With the further plant `0` and `P + 1` plants of the batch, if the
 batch's plants together with the further plant, taken `P + 1` at a time as `Fin (P + 1)`, pass alone with the same
 weight (drawn alike), and "exactly one of them passes" has weight at most `U`, then `π^(P+1)_k ≤ U/(P + 1)`. -/
 theorem hold_moment_bound {Ω : Type} [Fintype Ω] (w : Ω → ℝ) (hw : ∀ o, 0 ≤ w o) (P : ℕ)
@@ -292,7 +292,7 @@ theorem hold_moment_bound {Ω : Type} [Fintype Ω] (w : Ω → ℝ) (hw : ∀ o,
     Veil.LeversReferee.aloneWeight w pass 0 ≤ U / (P + 1) := by
   sorry
 
-/-- (definition) Proposition 7.10(b)'s `g_P(θ)`. -/
+/-- (definition) Proposition 7.17(b)'s `g_P(θ)`. -/
 def gHold (qb : ℝ) (k kP P : ℕ) (θ : ℝ) : ℝ :=
   (qb + (1 - qb) * θ) ^ k * (1 - ((1 - qb) * θ) ^ kP) ^ P
 
@@ -301,8 +301,8 @@ def GHold (qb θ0 : ℝ) (k kP P : ℕ) : ℝ :=
   sSup (gHold qb k kP P '' Set.Icc θ0 1)
 
 /-- **Adding plants: the escape bound only approaches `ρ_A^k` while halts approach certainty (Section 7, after
-Proposition 7.10).** Let `0 ≤ q̄ ≤ 1`, `θ₀ ≤ 1` and `x₀ = (1 − q̄)·θ₀ > 0`, `ρ₀ = q̄ + (1 − q̄)·θ₀`, `s ≥ 0`. For every
-number `P` of plants the escape bound of Proposition 7.10(b), `ρ₀^k + s·(G_P − ρ₀^k)⁺`, is at least `ρ₀^k`; as `P`
+Proposition 7.17).** Let `0 ≤ q̄ ≤ 1`, `θ₀ ≤ 1` and `x₀ = (1 − q̄)·θ₀ > 0`, `ρ₀ = q̄ + (1 − q̄)·θ₀`, `s ≥ 0`. For every
+number `P` of plants the escape bound of Proposition 7.17(b), `ρ₀^k + s·(G_P − ρ₀^k)⁺`, is at least `ρ₀^k`; as `P`
 grows it tends to `ρ₀^k`; and the chance that a batch halts outside blind rounds, `1 − (1 − x₀^(k_P))^P`, tends to `1`. -/
 theorem plants_added_limit (qb θ0 s : ℝ) (k kP : ℕ) (hq0 : 0 ≤ qb) (hq1 : qb ≤ 1) (hθ1 : θ0 ≤ 1)
     (hx : 0 < (1 - qb) * θ0) (hs : 0 ≤ s) :
@@ -313,7 +313,7 @@ theorem plants_added_limit (qb θ0 s : ℝ) (k kP : ℕ) (hq0 : 0 ≤ qb) (hq1 :
     Tendsto (fun P : ℕ => 1 - (1 - ((1 - qb) * θ0) ^ kP) ^ P) atTop (𝓝 1) := by
   sorry
 
-/-- **Drawing again within one state (Section 7, after Proposition 7.10).** In one state of the round an attempt's
+/-- **Drawing again within one state (Section 7, after Proposition 7.17).** In one state of the round an attempt's
 panel passes with chance `ρ^k` and its batch halts with chance `h`, independently, and a halted request is drawn again
 in the same state up to `j` times. It takes effect with chance `Σ_{i<j} h^i·(1 − h)·ρ^k = ρ^k·(1 − h^j)`; this is at
 most `min(1, j·g)` for every `g` at least the single draw's `ρ^k·(1 − h)` (so `G^(j) ≤ min(1, j·G_P)`); and for `h < 1`
@@ -325,9 +325,9 @@ theorem redraw_within_state (ρ h g : ℝ) (k : ℕ) (hρ0 : 0 ≤ ρ) (hρ1 : �
       (h < 1 → Tendsto (fun j : ℕ => ρ ^ k * (1 - h ^ j)) atTop (𝓝 (ρ ^ k))) := by
   sorry
 
-/-! ## H. Proposition 7.11(2) and (3): judges wrong together -/
+/-! ## H. Proposition 7.18(2) and (3): judges wrong together -/
 
-/-- **Proposition 7.11(2), the ends of the cap (Section 7).** For `s_J ∈ (0, 1)` and `ε_W ∈ [0, 1)` the two ends
+/-- **Proposition 7.18(2), the ends of the cap (Section 7).** For `s_J ∈ (0, 1)` and `ε_W ∈ [0, 1)` the two ends
 `(1 − s_J)·(−ln(1 − ε_W))/s_J` and `−ln(1 − ε_W)/s_J` of the interval that holds the cap
 `ln(1 − ε_W)/ln(1 − s_J)` (`Veil.trials_cap_ge`, `Veil.trials_cap_le`) differ by `−ln(1 − ε_W)`; that is less than one
 trial exactly when `ε_W < 1 − 1/e`; and when `ε_W < s_J` not even one trial fits: the floor `1 − (1 − s_J)^J` exceeds
@@ -338,7 +338,7 @@ theorem trials_cap_ends (sJ εW : ℝ) (hs0 : 0 < sJ) (hs1 : sJ < 1) (hε0 : 0 �
       (εW < sJ → ∀ J : ℕ, 1 ≤ J → εW < 1 - (1 - sJ) ^ J) := by
   sorry
 
-/-- **Proposition 7.11(3), fewer than `√(ε_W/s_J)` trials (Section 7).** Under the decaying charges `ε_W/(n(n + 1))`,
+/-- **Proposition 7.18(3), fewer than `√(ε_W/s_J)` trials (Section 7).** Under the decaying charges `ε_W/(n(n + 1))`,
 `n = 1, 2, …`, with `s_J > 0` and `ε_W > 0`, the trials whose charges cover the floor `s_J`, among the first `M`, are
 fewer than `√(ε_W/s_J)`, whatever `M`. -/
 theorem decaying_count_lt_sqrt (sJ εW : ℝ) (hs : 0 < sJ) (hε : 0 < εW) (M : ℕ) :
@@ -346,7 +346,7 @@ theorem decaying_count_lt_sqrt (sJ εW : ℝ) (hs : 0 < sJ) (hε : 0 < εW) (M :
       Real.sqrt (εW / sJ) := by
   sorry
 
-/-! ## I. Proposition 7.13(2): removals are counted by deposits -/
+/-! ## I. Proposition 7.20(2): removals are counted by deposits -/
 
 /-- (definition) The events of identities and deposits: identity `i` enters backed by deposit `d`, exits (its deposit
 returned), or is removed (its deposit forfeited). -/
@@ -402,7 +402,7 @@ and a deposit not forfeited has no removal counted against it. -/
 def DepInv {I D : Type} [Fintype I] [DecidableEq D] (j : ℕ) (s : DepState I D) : Prop :=
   ∀ d, s.removedOn d + live s.backing d ≤ j ∧ (s.forfeited d = false → s.removedOn d = 0)
 
-/-- **Proposition 7.13(2), removals are counted by deposits (Section 7).** In every accepted trace from the start,
+/-- **Proposition 7.20(2), removals are counted by deposits (Section 7).** In every accepted trace from the start,
 where a deposit backs at most `j` live identities at once, a removal forfeits the removed identity's deposit and a
 forfeited deposit backs no new identity, the removals are at most `j` times the forfeited deposits: `M` is the number
 of deposits the adversary can forfeit when each backs one identity at a time (`j = 1`), and `j` times that number when a
@@ -412,7 +412,7 @@ theorem removals_le_deposits {I D : Type} [Fintype I] [DecidableEq I] [Fintype D
     removals es ≤ j * (univ.filter (fun d => s.forfeited d = true)).card := by
   sorry
 
-/-- **Proposition 7.13(2) with deposits (Section 7).** The premises of `Veil.harm_le_lives` (the law sums to one,
+/-- **Proposition 7.20(2) with deposits (Section 7).** The premises of `Veil.harm_le_lives` (the law sums to one,
 `κ·E[harms] ≤ η·E[catches]` round by round given the past, harms counted by `nh ≥ 1` on every round with a harm), and
 along every reachable history the catches are at most the removals of an accepted trace of identities and deposits
 (`tr h`) in which a deposit backs at most `j` live identities at once. Then the chance of a harm within `n` rounds is at
@@ -427,7 +427,7 @@ theorem harm_le_deposits {α I D : Type} [Fintype α] [Fintype I] [DecidableEq I
     Veil.firstHarm law harm n [] ≤ η / κ * ((j : ℝ) * Fintype.card D) := by
   sorry
 
-/-! ## J. Proposition 7.14 over a process, its converse, and closing a class -/
+/-! ## J. Proposition 7.21 over a process, its converse, and closing a class -/
 
 section Bypass
 
@@ -448,7 +448,7 @@ def bypassHarm (law : List α → α → ℝ) (harm found : List α → α → B
   | n + 1, h => ∑ x, law h x * (if harm h x then 1 else if found h x then useHarm law harm ℓ n (x :: h)
       else bypassHarm law harm found ℓ n (x :: h))
 
-/-- **Proposition 7.14 over a process (Section 7).** Let the law be nonnegative and sum to one, `η ≥ 0`, `κ > 0`, and
+/-- **Proposition 7.21 over a process (Section 7).** Let the law be nonnegative and sum to one, `η ≥ 0`, `κ > 0`, and
 at every reachable history let the next round of use harm with chance at most `η` and satisfy `κ·H ≤ η·C`, with `C` the
 chance of a finding without a harm. If a finding leaves at most `ℓ` rounds of use before the class is closed, the use
 harms within `n` rounds with chance at most `η/(η + κ) + ℓ·η`, for every `n`. -/
@@ -460,7 +460,7 @@ theorem bypass_le (law : List α → α → ℝ) (harm found : List α → α �
     ∀ n h, Veil.raceReach law h → bypassHarm law harm found ℓ n h ≤ η / (η + κ) + ℓ * η := by
   sorry
 
-/-- **Proposition 7.14 as stated (Section 7).** Let each round of use of the class `b`, given the past, harm with chance
+/-- **Proposition 7.21 as stated (Section 7).** Let each round of use of the class `b`, given the past, harm with chance
 `H ≤ η_b` and end without a harm in a finding confirmed by replay with chance `C ≥ (1 − H)·ω_b`, with `0 ≤ η_b < 1` and
 `0 < ω_b ≤ 1`, and let a finding close `b` within `ℓ_b` rounds. Then the use of `b` harms within `n` rounds with chance
 at most `η_b/(η_b + κ_b) + ℓ_b·η_b`, `κ_b = (1 − η_b)·ω_b`, for every `n`. -/
@@ -473,7 +473,7 @@ theorem bypass_closed_le (law : List α → α → ℝ) (harm found : List α �
     bypassHarm law harm found ℓ n [] ≤ ηb / (ηb + (1 - ηb) * ωb) + ℓ * ηb := by
   sorry
 
-/-- **Proposition 7.14, the converse (Section 7).** If no use is ever found (`caught` never holds) and each round of
+/-- **Proposition 7.21, the converse (Section 7).** If no use is ever found (`caught` never holds) and each round of
 use harms with chance at least `η ∈ [0, 1]` given the past, the use harms within `T` rounds with chance at least
 `1 − (1 − η)^T`. -/
 theorem never_found_ge (law : List α → α → ℝ) (harm : List α → α → Bool) (η : ℝ)
@@ -484,7 +484,7 @@ theorem never_found_ge (law : List α → α → ℝ) (harm : List α → α →
 
 end Bypass
 
-/-- **Proposition 7.14, the bounds of several classes add (Section 7).** On a finite space of outcomes with
+/-- **Proposition 7.21, the bounds of several classes add (Section 7).** On a finite space of outcomes with
 nonnegative weights, if the use of each class `b ∈ s` harms (event `E b`) with chance at most `β b`, some class's use
 harms with chance at most `Σ_b β b`. -/
 theorem classes_add {Ω ι : Type*} [Fintype Ω] (w : Ω → ℝ) (hw : ∀ ω, 0 ≤ w ω) (s : Finset ι)
@@ -492,7 +492,7 @@ theorem classes_add {Ω ι : Type*} [Fintype Ω] (w : Ω → ℝ) (hw : ∀ ω, 
     ∑ ω, (if ∃ b ∈ s, E b ω = true then w ω else 0) ≤ ∑ b ∈ s, β b := by
   sorry
 
-/-- **Closing a bypass class (Section 7, after Proposition 7.14).** In the hazard of Proposition 10.7 with the class's
+/-- **Closing a bypass class (Section 7, after Proposition 7.21).** In the hazard of Proposition 10.7 with the class's
 escape chance `ῑ_b = 1` (`Veil.riskHazard`, `ib = 1`), withdrawing service (`e' ≤ e`) with every `λ_p ≤ 1` and `γ ≥ 0`
 does not raise the adversarial term; the parties' own terms change by `Σ_p (λ_p·u°_p − u_p)·(e_p − e'_p)`, so they rise
 only where `λ_p·u°_p > u_p`, by at most `λ_p·u°_p − u_p` a unit withdrawn. -/
@@ -506,7 +506,7 @@ theorem closing_class {ι : Type} [Fintype ι] [DecidableEq ι] (m : ℕ) (g : �
         ∑ p, max (lam p * uo p - u p) 0 * (e p - e' p) := by
   sorry
 
-/-! ## K. Proposition 7.15(b) for every delay schedule; the lifetime promise with floors that vary -/
+/-! ## K. Proposition 7.22(b) for every delay schedule; the lifetime promise with floors that vary -/
 
 /-- (definition) The trials a party has had before its `m`-th round of service (`ref i`: it is referred in its `i`-th
 round of service). -/
@@ -526,7 +526,7 @@ def servedWithin (J : ℕ) (d : ℕ → ℕ) (ref : ℕ → Bool) (t : ℕ) : �
 def triedWithin (J : ℕ) (d : ℕ → ℕ) (ref : ℕ → Bool) (t : ℕ) : ℕ :=
   ((range t).filter (fun m => servedAt J d ref m < t ∧ ref m = true)).card
 
-/-- **Proposition 7.15(b), with a delay a larger cap gives at least as many rounds served and trials (Section 7).**
+/-- **Proposition 7.22(b), with a delay a larger cap gives at least as many rounds served and trials (Section 7).**
 For every delay schedule `d` (the `i`-th exit followed by `d i` rounds away), every pattern of referrals `ref` over the
 rounds of service and every horizon `t`, a cap `J' ≥ J ≥ 1` gives at least as many rounds served and trials within the
 first `t` rounds as `J`. -/
@@ -534,13 +534,13 @@ theorem cap_mono (J J' : ℕ) (d : ℕ → ℕ) (ref : ℕ → Bool) (t : ℕ) (
     servedWithin J d ref t ≤ servedWithin J' d ref t ∧ triedWithin J d ref t ≤ triedWithin J' d ref t := by
   sorry
 
-/-- **Proposition 7.15(b), immediate return (Section 7).** With no delay, the trials within `t` rounds are the
+/-- **Proposition 7.22(b), immediate return (Section 7).** With no delay, the trials within `t` rounds are the
 referrals of the first `t` rounds of service, whatever the cap. -/
 theorem no_delay_tried (J : ℕ) (ref : ℕ → Bool) (t : ℕ) :
     triedWithin J (fun _ => 0) ref t = triedBefore ref t := by
   sorry
 
-/-- **Proposition 7.15(b), more in some windows, not in every one (Section 7).** One round away after each exit and a
+/-- **Proposition 7.22(b), more in some windows, not in every one (Section 7).** One round away after each exit and a
 referral in every round served: within three rounds caps `1` and `2` give two trials each; within four, two and
 three. -/
 theorem worked_delay :
@@ -548,7 +548,7 @@ theorem worked_delay :
       triedWithin 1 (fun _ => 1) (fun _ => true) 4 = 2 ∧ triedWithin 2 (fun _ => 1) (fun _ => true) 4 = 3 := by
   sorry
 
-/-- **The lifetime promise with floors that vary (Section 7, after Proposition 7.15).** Let the wrongful findings of an
+/-- **The lifetime promise with floors that vary (Section 7, after Proposition 7.22).** Let the wrongful findings of an
 honest party follow a process, and suppose that, given every reachable history with no wrongful finding so far, the
 next round finds against it wrongly with chance at least `a t ∈ [0, 1]`, `t` the rounds behind (for example
 `a t = w·r_{H,t}` with `w` and `r_{H,t}` floors). Then the chance of no wrongful finding within `n` rounds is at most
@@ -561,9 +561,9 @@ theorem lifetime_promise_needs_convergence {α : Type} [Fintype α] (P : Veil.Pr
       (¬ Summable a → Tendsto (fun n => Veil.harmWithin P wrong n []) atTop (𝓝 1)) := by
   sorry
 
-/-! ## D. Proposition 7.4: a panel of distinct units against a panel of seats (pairs) -/
+/-! ## D. Proposition 7.5: a panel of distinct units against a panel of seats (pairs) -/
 
-/-- **Proposition 7.4 for pairs (Section 7).** Let each of `U ≥ 2` units hold `c ≥ 1` seats (`Fin U × Fin c`), and let
+/-- **Proposition 7.5 for pairs (Section 7).** Let each of `U ≥ 2` units hold `c ≥ 1` seats (`Fin U × Fin c`), and let
 honest unit `u` miss an attempt with chance `t u`, independently of other units, so that a panel of distinct units `S`
 lets the attempt escape (outside blind rounds) with chance `Π_{u ∈ S} t u`, while on a panel of seats `S` the seats of
 one unit all miss with chance at least `t_u^r` when `r` of them sit: the panel of seats lets it escape with chance
@@ -585,7 +585,7 @@ theorem worked_delta_bound :
     |(1 / 100 : ℝ) + (1 - 1 / 100) * ((6 / 100 + 1 / 10) + 47 / 500) ^ 2 - 74 / 1000| ≤ 1 / 2000 := by
   sorry
 
-/-- **The quoted times are the last rounds below the level (Section 7, after Proposition 7.15).** With
+/-- **The quoted times are the last rounds below the level (Section 7, after Proposition 7.22).** With
 `w = 1.376·10⁻⁴` and an honest request refused with chance `0.0199`, the rate `w·0.0199`: the chance
 `1 − (1 − rate)^t` is below `1%` through round `3,670` and reaches it at `3,671`; below `50%` through `253,135` and at it
 from `253,136`. At the rate `w·ψ_F` (adversarial authorizers refuse at will, `ψ_F = 1 − ((1 − 6/100)(1 − 1/100))^2`),

@@ -1,5 +1,5 @@
 /-
-veil: the verified admission kernel with holds by case (Section 13, items 1 to 4; Section 11, "The hold at referral"). PROOFS, 4 December 2026.
+veil: the verified admission kernel with holds by case (Section 12, items 1 to 4; Section 11, "The hold at referral"). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/KernelCases_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.

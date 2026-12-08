@@ -1,3 +1,5 @@
 R7 largest floor = min(theta_R, a/(c min(m, nF) + U + N(c + u0))): 400/400
 R7 at that floor, total work = (positions) x floor (the common level is the only allocation): 400/400
+  of which the per-round budget binds (theta_R at least the per-round level, or no removal-backed party), so the check is not vacuous: 279
 R9 removal floor >= ledger-only floor at the same allotment: 400/400
+  of which theta_R is at least the ledger-only level, so the check is not vacuous: 296

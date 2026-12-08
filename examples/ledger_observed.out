@@ -9,7 +9,7 @@
    in 400 of them the same allotments do not cover the harm chance given the observations and the certificate flag (Corollary 5.2's first form), and the bound holds all the same
    200 more with a certificate event that is not nested (it may hold again after failing; the joint cover is asked wherever it holds, the failure term counts the first failure): the bound holds in every one
 
-3. Proposition D.1's round with the certificate's indicator
+3. Proposition S3.1's round with the certificate's indicator
    2000 random rounds: E[g alpha (b + (1 - b) rho_k)] <= s_bar + (1 - s_bar) rho_k whenever P(blind and certificates hold | O_t) <= s_bar: violations 0
 
 4. Two authorizers outside a blind round, each passing an attempt with chance 1/2, drawn independently of it

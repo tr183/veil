@@ -1,6 +1,6 @@
 /-
 veil: W19, the record that can be afforded once more and the welfare frontier (Section 10: Proposition 10.17 parts 2
-and 5, Proposition 10.21(b); Appendix B, round 5). PROOFS, 5 December 2026.
+and 5, Proposition 10.15(b); Appendix D, round 5). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/Guarantee3_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build, the axiom audit and a
 replay.
@@ -13,9 +13,9 @@ on clean records and keeps `1 − δ` after a clean draw and an event; and the p
 `(1 − x)^N ≤ δ − x^k (1 − x)^(m − k)`, is proved with the paper's worked counts. Part B: Proposition 10.17(5), the
 honest seats' contribution not identified by the plant records (two installations with the same verdicts), and the
 renewal chance against every adaptive conduct at least the binomial chance at `h + q̄`, with the worked figures of
-Appendix B, round 5. The binomial machinery (`binCdf`, `binBelow`, `binAcc` and their lemmas) is `Veil.Final`'s
+Appendix D, round 5. The binomial machinery (`binCdf`, `binBelow`, `binAcc` and their lemmas) is `Veil.Final`'s
 (release 28), exported under this namespace since the integration of release 33. Part C: Proposition
-10.21(b) with `W` upper semicontinuous on the box and `H` convex and finite on `ℝⁿ` (release 26's
+10.15(b) with `W` upper semicontinuous on the box and `H` convex and finite on `ℝⁿ` (release 26's
 `Veil.Frontier.welfare_frontier` takes `W` continuous; this module states the paper's weaker premise), and the
 paper's counterexample: concavity alone does not give a least plan.
 -/
@@ -851,7 +851,7 @@ theorem promise_needs_margin_real (h qbar x δ : ℝ) (hh : 0 ≤ h) (hq : 0 ≤
 /-- The paper's seats `1` to `10` (indices `0` to `9`) pass every plant. -/
 def passTen : Fin 100 → Bool := fun s => decide ((s : ℕ) < 10)
 
-/-- The first installation of Appendix B, round 5: the adversary holds seats `1` to `5` and `11`. -/
+/-- The first installation of Appendix D, round 5: the adversary holds seats `1` to `5` and `11`. -/
 def instA : Installation 100 :=
   ⟨Finset.univ.filter fun s => (s : ℕ) < 5 ∨ (s : ℕ) = 10, passTen, passTen⟩
 
@@ -859,7 +859,7 @@ def instA : Installation 100 :=
 def instB : Installation 100 :=
   ⟨Finset.univ.filter fun s => 10 ≤ (s : ℕ) ∧ (s : ℕ) < 16, passTen, passTen⟩
 
-/-- **Appendix B, round 5, the two installations (`examples/renewal_identify.py`, part A).** Among `100` seats of
+/-- **Appendix D, round 5, the two installations (`examples/renewal_identify.py`, part A).** Among `100` seats of
 which seats `1` to `10` pass every plant, the adversary holding seats `1` to `5` and `11`, or seats `11` to `16`, six
 seats either way, gives the same verdict at every seat, so the same records, seat identities included; the honest
 contributions are `1/20` and `1/10`, the second above `47/500`; the adversary's are `1/20` and `0`; and a plan valid at
@@ -980,7 +980,7 @@ theorem renew_ge_binom (hon adv : List Bool → ℝ) (h qbar : ℝ) (hh : ∀ s,
       · rw [(binCdf_succ k c v).2]; simp only [renewChance, ih]
   exact ⟨key n c [], keq n c []⟩
 
-/-- **Appendix B, round 5, renewal at an honest value (`examples/renewal_identify.py`, parts B and D).** At an honest
+/-- **Appendix D, round 5, renewal at an honest value (`examples/renewal_identify.py`, parts B and D).** At an honest
 value of `1/20` with the adversary's six seats in a hundred passing every plant, the plant passes with chance
 `1/20 + 6/100 = 11/100`, and the plan of `1,080` plants renewing on at most `63` passes renews with chance
 `P(Bin(1080, 11/100) ≤ 63)`, between `2.752 × 10⁻⁹` and `2.753 × 10⁻⁹` (printed `2.8 × 10⁻⁹`). The plan of `12,384`
@@ -1012,7 +1012,7 @@ theorem worked_renewal_identify :
     rw [show (1 / 50 : ℝ) + 6 / 100 = 2 / 25 by norm_num] at this
     linarith
 
-/-! ## C. Proposition 10.21(b): the least hazard under a welfare constraint -/
+/-! ## C. Proposition 10.15(b): the least hazard under a welfare constraint -/
 
 section Welfare
 
@@ -1063,14 +1063,14 @@ theorem sInf_eq_of_isMinOn (H : (ι → ℝ) → ℝ) (K : Set (ι → ℝ)) (e 
   · rintro _ ⟨f, hf, rfl⟩; exact hmin hf
 
 omit [Fintype ι] in
-/-- **Proposition 10.21(b), the most welfare on the box is attained.** `W` upper semicontinuous on the box `0 ≤ e ≤ D`,
+/-- **Proposition 10.15(b), the most welfare on the box is attained.** `W` upper semicontinuous on the box `0 ≤ e ≤ D`,
 `D ≥ 0`: some plan `ē` has `W e ≤ W ē = w̄` for every plan `e` of the box. -/
 theorem welfare_max_exists (W : (ι → ℝ) → ℝ) (D : ι → ℝ) (hD : ∀ p, 0 ≤ D p)
     (hW : UpperSemicontinuousOn W (planBox D)) : ∃ ebar ∈ planBox D, ∀ e ∈ planBox D, W e ≤ W ebar := by
   obtain ⟨e, he, hmax⟩ := hW.exists_isMaxOn ⟨0, fun p => ⟨le_rfl, hD p⟩⟩ (planBox_compact D)
   exact ⟨e, he, fun f hf => hmax hf⟩
 
-/-- **Proposition 10.21(b), the least hazard under the welfare constraint exists.** With `H` convex and finite on
+/-- **Proposition 10.15(b), the least hazard under the welfare constraint exists.** With `H` convex and finite on
 `ℝⁿ` and `W` upper semicontinuous on the box, for every `w` at most the welfare of some plan of the box (`w ≤ w̄`),
 some plan `e` of the box with `W e ≥ w` has the least hazard among them, and `H*_W(w) = H(e)`. -/
 theorem welfare_least_exists (H W : (ι → ℝ) → ℝ) (D : ι → ℝ) (hH : ConvexOn ℝ Set.univ H)
@@ -1082,7 +1082,7 @@ theorem welfare_least_exists (H W : (ι → ℝ) → ℝ) (D : ι → ℝ) (hH :
   refine ⟨e, he.1, he.2, fun f hf hwf => hmin ⟨hf, hwf⟩, ?_⟩
   exact sInf_eq_of_isMinOn H _ e he hmin
 
-/-- **Proposition 10.21(b), `H*_W` is nondecreasing.** For `w₁ ≤ w₂ ≤ w̄`, `H*_W(w₁) ≤ H*_W(w₂)`. -/
+/-- **Proposition 10.15(b), `H*_W` is nondecreasing.** For `w₁ ≤ w₂ ≤ w̄`, `H*_W(w₁) ≤ H*_W(w₂)`. -/
 theorem welfareLeast_mono (H W : (ι → ℝ) → ℝ) (D : ι → ℝ) (hH : ConvexOn ℝ Set.univ H)
     (hW : UpperSemicontinuousOn W (planBox D)) (w₁ w₂ : ℝ) (h12 : w₁ ≤ w₂) (hw : ∃ e ∈ planBox D, w₂ ≤ W e) :
     welfareLeast H W D w₁ ≤ welfareLeast H W D w₂ := by
@@ -1092,7 +1092,7 @@ theorem welfareLeast_mono (H W : (ι → ℝ) → ℝ) (D : ι → ℝ) (hH : Co
   rw [he₁, he₂']
   exact hmin₁ e₂ he₂ (le_trans h12 hw₂)
 
-/-- **Proposition 10.21(b), `H*_W` is convex where `W` is concave**, on the levels `w ≤ w̄` that some plan meets. -/
+/-- **Proposition 10.15(b), `H*_W` is convex where `W` is concave**, on the levels `w ≤ w̄` that some plan meets. -/
 theorem welfareLeast_convex (H W : (ι → ℝ) → ℝ) (D : ι → ℝ) (hH : ConvexOn ℝ Set.univ H)
     (hW : UpperSemicontinuousOn W (planBox D)) (hWc : ConcaveOn ℝ (planBox D) W) :
     ConvexOn ℝ {w | ∃ e ∈ planBox D, w ≤ W e} (welfareLeast H W D) := by
@@ -1115,7 +1115,7 @@ theorem welfareLeast_convex (H W : (ι → ℝ) → ℝ) (D : ι → ℝ) (hH : 
     rw [hv, hv₁, hv₂]
     exact le_trans (hmin _ hmix hlev) (hH.2 (Set.mem_univ _) (Set.mem_univ _) ha hb hab)
 
-/-- **Proposition 10.21(b), the frontier.** With `H` convex and finite on `ℝⁿ`, `W` upper semicontinuous on the box
+/-- **Proposition 10.15(b), the frontier.** With `H` convex and finite on `ℝⁿ`, `W` upper semicontinuous on the box
 and `D ≥ 0`: a least plan `e*` of most welfare `w* = W e*` among the least plans exists; `H*_W(w) = H*` for `w ≤ w*`,
 and `H*_W(w) > H*` for `w* < w ≤ w̄` (levels some plan meets). -/
 theorem welfare_frontier_usc (H W : (ι → ℝ) → ℝ) (D : ι → ℝ) (hD : ∀ p, 0 ≤ D p) (hH : ConvexOn ℝ Set.univ H)
@@ -1149,7 +1149,7 @@ theorem welfare_frontier_usc (H W : (ι → ℝ) → ℝ) (D : ι → ℝ) (hD :
 
 end Welfare
 
-/-- **Proposition 10.21(b), concavity alone does not give a least plan.** On `[0, 1]` with `H(e) = e`, `W(0) = 0` and
+/-- **Proposition 10.15(b), concavity alone does not give a least plan.** On `[0, 1]` with `H(e) = e`, `W(0) = 0` and
 `W(e) = 1` for `e > 0`: `W` is concave on `[0, 1]`, the plans with `W ≥ 1` are `(0, 1]`, and `H` has no least value
 on them. -/
 theorem welfare_concave_not_enough :

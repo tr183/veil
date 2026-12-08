@@ -224,7 +224,7 @@ theorem worked_spells :
     rw [abs_le]
     constructor <;> norm_num [Nat.choose_eq_descFactorial_div_factorial, Nat.descFactorial, Nat.factorial]
 
-/-- **Panel sizes under decaying charges (Section 7, before Proposition 7.11).** With `q_J = 1/4` and `ε_W = 1/100`, the
+/-- **Panel sizes under decaying charges (Section 7, before Proposition 7.18).** With `q_J = 1/4` and `ε_W = 1/100`, the
 `j`-th trial meets the charge `ε_W/(j(j + 1))` with a unanimous panel of `k` judges exactly when
 `q_J^k ≤ ε_W/(j(j + 1))` (`Veil.panel_size_iff`). At the millionth trial the least such `k` is `24`; at the first it is
 `4`. -/
@@ -236,7 +236,7 @@ theorem worked_panel_sizes :
   exact ⟨antitone_le_iff _ hf _ 24 (by norm_num) (by norm_num) (by norm_num),
     antitone_le_iff _ hf _ 4 (by norm_num) (by norm_num) (by norm_num)⟩
 
-/-- **Judges wrong together (Section 7, after Proposition 7.11).** With `ε_W = 1/100`, `s_J = 10⁻⁶` and `q_J = 1/4`: a
+/-- **Judges wrong together (Section 7, after Proposition 7.18).** With `ε_W = 1/100`, `s_J = 10⁻⁶` and `q_J = 1/4`: a
 trial `j ≥ 1` can meet the decaying charge only while the floor `s_J` is below it, `s_J < ε_W/(j(j + 1))`, which holds
 exactly for `j ≤ 99`; charging each trial `2·s_J` allows `ε_W/(2·s_J) = 5000` trials, each met by a panel of `k` judges,
 `s_J + (1 − s_J)·q_J^k ≤ 2·s_J`, exactly when `k ≥ 10`. -/
@@ -342,7 +342,7 @@ theorem worked_potency {κ : Type} [Fintype κ] (w γ ι : κ → ℝ) (Γ : ℝ
   exact Finset.sum_le_sum fun i _ => by
     nlinarith [mul_nonneg (sub_nonneg.2 (hγ i)) (mul_nonneg (hw i) (hι i))]
 
-/-- **Seats against a quorum (Section 13, after Proposition 13.6, and "A state as the attacker").** Among `100` seats
+/-- **Seats against a quorum (Section 12, after Proposition 12.8, and "A state as the attacker").** Among `100` seats
 with a two-thirds quorum `Q = 67`, the harmful level `min(2Q − N, N − Q + 1)` is `z = 34` (`Veil.harmfulLevel`). Six
 units at a cap of `5` and a room of `2` hold `32 < 34`; at a cap of `6` they hold `38 ≥ 34`. With the room of `2`, `j`
 states acting together may host `h` seats each exactly when `j·h + 2 < 34`: at most `31` for one state, `15` for two,
@@ -357,7 +357,7 @@ theorem worked_seats :
   refine ⟨by norm_num, by norm_num, by norm_num, fun h => by omega, fun h => by omega, fun h => by omega,
     fun J => by omega, fun J => by omega, fun J => by omega, fun h => by omega⟩
 
-/-- **An outsider's catch-up (Section 13, after Proposition 13.8).** An outsider with the share `φ` of capability
+/-- **An outsider's catch-up (Section 12, after Proposition 12.10).** An outsider with the share `φ` of capability
 gaining the factor `1 + ζ` a generation reaches the insiders, `1 − φ ≤ φ·(1 + ζ)^t`, in generation `t`
 (`Veil.catch_up_iff`; the case `φ = 5%`, `ζ = 30%` is `Veil.catch_up_example`). At `φ = 1%`, `ζ = 30%` the first such
 generation is the eighteenth; at `φ = 5%`, `ζ = 10%`, the thirty-first. -/
@@ -374,7 +374,7 @@ theorem worked_catch_up :
     have := pow_le_pow_right₀ (a := (1 + 1 / 10 : ℝ)) (by norm_num) (Nat.le_add_right t 1)
     nlinarith
 
-/-- **Review under a flood (Section 14, after Proposition 14.1).** Honest filings of burst `20` and rate `10`, six
+/-- **Review under a flood (Section 13, after Proposition 13.1).** Honest filings of burst `20` and rate `10`, six
 adversarial units at a quota of burst `5` and rate `1`, and review completing `Ω = 20` a round after a delay `T = 1`:
 `Y₀ = 20 + 6·5`, `Y₁ = 10 + 6·1 ≤ Ω`; the backlog bound `Y₀ + Y₁·T` is `66` and the wait bound `T + Y₀/Ω` is `3.5`
 (`Veil.backlog_le`, `wait_le`). -/
@@ -382,7 +382,7 @@ theorem worked_backlog :
     (10 + 6 * 1 : ℝ) ≤ 20 ∧ (20 + 6 * 5 : ℝ) + (10 + 6 * 1) * 1 = 66 ∧ (1 : ℝ) + (20 + 6 * 5) / 20 = 7 / 2 := by
   norm_num
 
-/-- **How many plants deter (Section 14, after Proposition 14.6).** A judge moved by loss decides correctly exactly when
+/-- **How many plants deter (Section 13, after Proposition 13.8).** A judge moved by loss decides correctly exactly when
 the share of plants exceeds `(g + e)/((g + e) + (1 − r)·(L − e))` (`Veil.plants_iff`). With `g = 1` and `L = 100`:
 `1/101` when `e = 0` and `r = 0`; `1/51` when the judge recognizes half the plants (`r = 1/2`); `11/101` when a correct
 decision costs it `e = 10`. -/
@@ -392,7 +392,7 @@ theorem worked_plants_deter :
       ((1 : ℝ) + 10) / ((1 + 10) + (1 - 0) * (100 - 10)) = 11 / 101 := by
   norm_num
 
-/-- **Outcomes that need several roles (Section 14, after Proposition 14.9).** A coalition holding `S` of `N` roles
+/-- **Outcomes that need several roles (Section 13, after Proposition 13.14).** A coalition holding `S` of `N` roles
 completes an outcome that needs `k` distinct roles alone with chance `C(S, k)/C(N, k)` (`Veil.composite_le`): `0.0092`
 for `32` of `100` at `k = 4`; `0.0031` for `6` of `20` at `k = 4` and `0.0175` at `k = 3` (to four decimals). -/
 theorem worked_composite :
@@ -415,7 +415,7 @@ theorem worked_lock_simple :
   · rw [div_le_iff₀ (by norm_num)]
     linarith
 
-/-- **A successor's inputs (Section 14, after Proposition 14.7).** With `ε₂ = 1/100`, `n_ε + 1 = 100` and screening that
+/-- **A successor's inputs (Section 13, after Proposition 13.10).** With `ε₂ = 1/100`, `n_ε + 1 = 100` and screening that
 stops `99%` (`d = 99/100`), the condition `(m·q + ψ)·M ≤ ε₂·(n_ε + 1)/(1 − d)` of `Veil.inputs_share` allows the
 coalition and the newcomers `100` units together, which of `10^8` units of input is the share `10⁻⁶`. -/
 theorem worked_inputs :

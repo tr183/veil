@@ -1,4 +1,4 @@
-"""Check 5 (Section 8, Proposition 8.1; Appendix B, "Generations"): sustainability across generations.
+"""Check 5 (Section 8, Proposition 8.1; Section S1, "Generations"): sustainability across generations.
 
 (a) Exact: with floors phi_t = phi0 rho^t and work W = L(1 - rho)/phi0 in every round, hazards h_t = phi_t W sum to
     L(1 - rho^T) <= L for every T (fractions, T up to 5000), and W is the largest constant work that does so.

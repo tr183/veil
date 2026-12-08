@@ -26,7 +26,7 @@ theorem ctl_mth : IsMth 1 (![0, 1] : Fin 2 → ℝ) 1 := by
   · exact Finset.card_pos.mpr ⟨1, by simp⟩
 
 /-- **Control for `three_tiers`: the common level is not always the `m`-th largest exposure.** A first reading of
-Proposition S4.1 is "a common level `ℓ ≥ φ` (the `m`-th largest exposure)". Three parties, `m = 2`, `c = 1`, no records,
+Proposition S2.1 is "a common level `ℓ ≥ φ` (the `m`-th largest exposure)". Three parties, `m = 2`, `c = 1`, no records,
 demands `(1, 1, 10)`, allotment `3`, `ϖ = 1/2`: the allocation `(1, 1, 2)` is optimal (it has the largest floor, `2`,
 and the largest total, `4`), and its second largest exposure is `1`, below the floor `2`. So no `m`-th largest exposure
 is at least the floor, and `three_tiers` must take `ℓ = max φ v`. -/

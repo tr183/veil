@@ -1,6 +1,6 @@
 /-
-veil: the admission kernel with a limit for each party, written for native execution (Section 13; Appendix B; supplement
-Section S3). STATEMENTS, 5 December 2026.
+veil: the admission kernel with a limit for each party, written for native execution (Section 12; Appendix D; supplement
+Section S1). STATEMENTS, 5 December 2026.
 The proof file `Veil/KernelExec.lean` repeats every definition word for word; it has no theorems. It imports nothing
 but Lean's core library, so that the program `veil-kernel` (VeilApp/Main.lean), which imports it, compiles to a native
 binary without compiling mathlib. Its step, `xstep`, is `Veil.KernelLimits.step` written over core's lists: a sum over
@@ -8,7 +8,7 @@ binary without compiling mathlib. Its step, `xstep`, is `Veil.KernelLimits.step`
 `xstep` is `Veil.KernelLimits.step` read through the conversions `Veil.Capstone.toXState`, `toXParams` and `toXEvent`,
 and `Veil.Capstone.xrun_eq` the same for traces, so the binary computes the function whose properties
 `Veil.KernelLimits` and `Veil.BottleneckII` prove. `xreplay` is the replay the binary prints: each event's verdict, a
-refused event changing nothing and the replay going on, as the auditor of Appendix B replays a log.
+refused event changing nothing and the replay going on, as the auditor of Appendix D replays a log.
 -/
 
 namespace Veil.KernelExec

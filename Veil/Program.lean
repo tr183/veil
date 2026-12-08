@@ -1,5 +1,5 @@
 /-
-veil: the round's program, completed (Section 10 and supplement Section S4). PROOFS, 4 December 2026.
+veil: the round's program, completed (Section 10 and supplement Section S2). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Program_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
@@ -11,7 +11,7 @@ floor, the only allocation; the role lottery's bound and its attainment; the cap
 This file adds what those statements leave out: that the tight cap exists and is the largest; that the common cap is the
 unique leximin-optimal allocation; the sets of best records and the closed form of the price of the floor, with
 uniqueness above it; that no party gains useful work by misstating its own demand; the room's exchange and displacement;
-the round with removal; and the interval of weights of supplement Section S4.
+the round with removal; and the interval of weights of supplement Section S2.
 -/
 import Veil.Round
 
@@ -600,9 +600,9 @@ theorem removal_round_attained (m : ℕ) (N c u₀ a θR : ℝ) (u : ι → ℝ)
   have h1 := mul_le_mul_of_nonneg_left htop hc.le
   nlinarith [h1, hKℓ]
 
-/-- **The weights at which an allocation is optimal reach up to `1` (Proposition S4.2).** Let `X` be a set of
+/-- **The weights at which an allocation is optimal reach up to `1` (Proposition S2.2).** Let `X` be a set of
 allocations (the feasible ones), `F` any function of allocations (the floor) and `x` an allocation. Write
-`J ϖ e = ϖ·F e + ((1 − ϖ)/n)·Σ_p e p`, the role-lottery objective of supplement Section S4. If `x` maximizes `J ϖ₀` over `X` and
+`J ϖ e = ϖ·F e + ((1 − ϖ)/n)·Σ_p e p`, the role-lottery objective of supplement Section S2. If `x` maximizes `J ϖ₀` over `X` and
 has the largest floor in `X` (it maximizes `J 1`), it maximizes `J ϖ` over `X` for every `ϖ ∈ [ϖ₀, 1]`. -/
 theorem weights_up_closed (X : Set (ι → ℝ)) (F : (ι → ℝ) → ℝ) (x : ι → ℝ) (ϖ₀ ϖ : ℝ)
     (h₀ : ∀ e ∈ X, ϖ₀ * F e + (1 - ϖ₀) / Fintype.card ι * ∑ p, e p ≤
@@ -636,7 +636,7 @@ theorem weights_up_closed (X : Set (ι → ℝ)) (F : (ι → ℝ) → ℝ) (x :
     have := mul_neg_of_pos_of_neg hpos hneg
     linarith
 
-/-- **The critical weight as a supremum (Proposition S4.2).** Let `x` have the largest floor in `X` and the largest
+/-- **The critical weight as a supremum (Proposition S2.2).** Let `x` have the largest floor in `X` and the largest
 total work among the allocations of `X` with that floor (Proposition 10.1). For `ϖ ∈ [0, 1)`, `x` maximizes `J ϖ`
 over `X` exactly when every allocation of `X` with a smaller floor buys at most `ϖ/(1 − ϖ)` units of per-capita work,
 `(Σ_p e p − Σ_p x p)/n`, for each unit of floor it gives up. So the least such weight `ϖ*_D` has

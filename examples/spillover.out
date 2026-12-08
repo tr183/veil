@@ -59,7 +59,7 @@ Inputs: rho_A = 77/500 ; iota(1), iota(2), iota(3) = 0.16246 0.0334788 0.0136157
 
 == F. No finite horizon: the one-round test against the reach test (illustrative)
   round 0: the candidate saves G = 1.731e-05
-  its review work b = 14.52 joins the flood of Prop 14.1: wait bound +0.726 rounds, drained in 3.63 rounds, up to 66 units waiting a round
+  its review work b = 14.52 joins the flood of Prop 13.1: wait bound +0.726 rounds, drained in 3.63 rounds, up to 66 units waiting a round
   added leave chance 0.0001 per unit-round: reach of the backlog 2.396e-05; one-round test passes; reach test passes: False
   added leave chance 0.001 per unit-round: reach of the backlog 0.0002396; one-round test passes; reach test passes: False
   fixed margin 1e-06 per passing step against a reach of at most L = 9/1000: at most 9,000 steps in all time
@@ -76,7 +76,7 @@ Inputs: rho_A = 77/500 ; iota(1), iota(2), iota(3) = 0.16246 0.0334788 0.0136157
   additive peer effects at their caps: rollout 1/25, bound 1/25
   veil reading: peers are the classes sharing seats; a_j, b_j cap the rise in the focal class's escape bound when class j adds its review; the caps must hold at every setting of the other classes
 
-== H. Order of service with non-preemptible reviews (Proposition 14.3)
+== H. Order of service with non-preemptible reviews (Proposition 13.5)
   review occupies a seat up to 0 rounds: urgent waits <= 1.5; the rest <= 3.889
   review occupies a seat up to 0.25 rounds: urgent waits <= 1.75; the rest <= 3.889
   review occupies a seat up to 0.5 rounds: urgent waits <= 2; the rest <= 3.889
@@ -92,7 +92,7 @@ Inputs: rho_A = 77/500 ; iota(1), iota(2), iota(3) = 0.16246 0.0334788 0.0136157
   simulation, 10 seats, every seat blocked 1.0 rounds at the burst: worst urgent wait 1.501; bound tau_R + Y0u/Omega = 1.500
   simulation, 1 seats, every seat blocked 0.5 rounds at the burst: worst urgent wait 1.001; bound tau_R + Y0u/Omega = 1.000
 
-== I. Authorizers for a composite (Prop 14.9) in hazard terms
+== I. Authorizers for a composite (Prop 13.14) in hazard terms
   S = 6, N = 20: P(k) for k = 1..4: ['0.3', '0.07895', '0.01754', '0.003096']; P(7) = 0
     steps P(k) - P(k+1), k = 1..4: ['0.2211', '0.0614', '0.01445', '0.002709']; non-increasing: True
   S = 32, N = 100: P(k) for k = 1..4: ['0.32', '0.1002', '0.03067', '0.009171']; P(33) = 0
@@ -105,7 +105,7 @@ Inputs: rho_A = 77/500 ; iota(1), iota(2), iota(3) = 0.16246 0.0334788 0.0136157
   reviewer time 40: hazard cap 0.2904, review cap 0.2: common cap 0.2 for all 100
     dominant-resource shares: least exposure 0.07838, most 0.4183 (floor below the common cap: True)
 
-== K. Pool-rounds needed for a pool-level event (Appendix D)
+== K. Pool-rounds needed for a pool-level event (Section S3)
   bound 1/100 on the chance a pool-round is blind, at confidence 1 - 1/6000: 866 pool-rounds with none blind
   bound 1/100 on the chance a pool-round is blind, at confidence 1 - 1/8000: 895 pool-rounds with none blind
   bound 1/10 on the chance a pool-round is blind, at confidence 1 - 1/6000: 83 pool-rounds with none blind

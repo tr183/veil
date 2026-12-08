@@ -1,22 +1,22 @@
 /-
 veil: the guarantee composed end to end on one probability space, and the kernel that runs natively (Theorem 5.1,
-Corollary 5.2, Section 10's guarantee, Section 11; Section 13; Appendix B; supplement Sections S3 and S5). STATEMENTS,
+Corollary 5.2, Section 10's guarantee, Section 11; Section 12; Appendix D; supplement Sections S1 and S3). STATEMENTS,
 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Capstone.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here. This file was made from the proof file by replacing each proof with `sorry`.
 Part 1. The kernel the program `veil-kernel` runs: `Veil.KernelExec.xstep`, written over Lean's core library, is
-`Veil.KernelLimits.step` (`xstep_eq`), and its runs are the kernel's (`xrun_eq`); on Appendix B's log it reaches the
+`Veil.KernelLimits.step` (`xstep_eq`), and its runs are the kernel's (`xrun_eq`); on Appendix D's log it reaches the
 states of `Veil.BottleneckII.appB_replay` and refuses the seeded faults of `appB_faults` (`worked_xrun_appB`).
 Part 2. The capstone. The world is a process on a finite alphabet of round outcomes and `μ` a law of its infinite paths
 (`Veil.LedgerForever.IsPathLaw`), the probability space on which the coordinates generate the filtration; the bottleneck
 sees `obs` of each outcome. A broker submits, in the round entered at each observed history, the opening of the round
 (allotment, threshold, limits, demands) and then admissions, referrals, resolutions and exits, all functions of what the
 bottleneck has observed, to the kernel `Veil.KernelLimits.step`. The certificate event is the conjunction of a
-statistical certificate, the anytime-valid bound of Proposition 7.19(b) on the escape chance computed from planted
+statistical certificate, the anytime-valid bound of Proposition 7.4(b) on the escape chance computed from planted
 items (`Veil.Panels3.betU`), whose failure is the crossing of `1/δ_stat` by its betting process at the true escape
 bound, and a structural certificate `Gstr`, whose failure has chance at most `δ_str`. From premise (H) as Proposition
-S5.1 states it, given what the bottleneck observes; the seat cap `m` on the adversary's parties where the certificates
-hold; plants missed at least as often as the adversary's attempts escape (the premise of Proposition 7.19(b)); the
+S3.1 states it, given what the bottleneck observes; the seat cap `m` on the adversary's parties where the certificates
+hold; plants missed at least as often as the adversary's attempts escape (the premise of Proposition 7.4(b)); the
 acceptance by the kernel of the broker's trace along every reachable history; and the rule that a round is opened with
 all limits zero while the certified bound exceeds the escape bound `ρ_k` the kernel's constant `c` was computed with,
 the capstone concludes `Pr(severe harm through the bottleneck, ever) ≤ δ_stat + δ_str + L₀` on the space of paths,
@@ -86,7 +86,7 @@ theorem xreplay_accepted (P : Params n) : ∀ (es : List (KernelLimits.Event n))
       ∀ r ∈ (xreplay (toXParams P) (toXState s) (es.map toXEvent)).getLast?, r.2 = toXState s' := by
   sorry
 
-/-- **Appendix B's log, on the program's step.** On the kernel events of Appendix B's log, the program's run reaches,
+/-- **Appendix D's log, on the program's step.** On the kernel events of Appendix D's log, the program's run reaches,
 after entries 27, 44, 59, 68 and 76 and at the end, the states of `Veil.BottleneckII.appB_replay` (read by the
 program), and it refuses the seeded faults 2 and 3 of `Veil.BottleneckII.appB_faults`. -/
 theorem worked_xrun_appB :
@@ -156,7 +156,7 @@ theorem capstone_spend {α : Type} [Fintype α] (Q : Process α) (obs : α → �
 
 /-- **The round's certified hazard within its allotment, from the kernel.** Let the certified deliberate hazard per unit
 of exposure, `γ·(s̄ + (1 − s̄)·ρ_k)`, be at most the kernel's `c` in the unit `scale`, and the parties' own hazards be
-the kernel's `u p` in that unit. Then at every observed history the hazard of Proposition S5.1 at the exposures the
+the kernel's `u p` in that unit. Then at every observed history the hazard of Proposition S3.1 at the exposures the
 kernel admitted, `γ·ῑ·Top_m(e) + Σ_p u_p e_p`, is within the round's allotment `al o / scale`. -/
 theorem capstone_cap (P : Params n) (s₀ : KernelLimits.State n) (B : Broker n β) (scale γ ρk sbar : ℝ)
     (hscale : 0 < scale) (hadm : ∀ o, ∀ e ∈ B.adm o, isRound e = false)
@@ -172,7 +172,7 @@ section Certificates
 variable {α β : Type}
 
 /-- The statistical certificate after the world history `h`: at every prefix of what the bottleneck has observed, the
-betting process of Proposition 7.19(b) (`Veil.Panels3.betM`) on the planted items' scores `Yo`, with bets `lamo`, at
+betting process of Proposition 7.4(b) (`Veil.Panels3.betM`) on the planted items' scores `Yo`, with bets `lamo`, at
 the true escape bound `ρ`, is below `1/δ`. -/
 noncomputable def certStat (obs : α → β) (Yo : List β → β → ℝ) (lamo : List β → ℝ) (ρ δ : ℝ) (h : List α) : Bool :=
   (h.map obs).tails.all fun o => decide (Panels3.betM Yo lamo ρ o < 1 / δ)
@@ -242,7 +242,7 @@ broker `B` submits each round's events, functions of what the bottleneck has obs
 `Veil.KernelLimits.step` with parameters `P` (the adversary's size `m ≤ n`, the certified `c` and `u p` in the unit
 `scale`) from the state `s₀`. The certificate event is `capG`: the statistical certificate `certStat` on the planted
 items, and a structural certificate `Gstr`. The premises are of five kinds.
-(1) The hazard premise (H) on the world's histories where the certificates hold, as Proposition S5.1 states it: the
+(1) The hazard premise (H) on the world's histories where the certificates hold, as Proposition S3.1 states it: the
 chance of a severe harm through the bottleneck in the next round is at most `Σ_{p ∈ A h} att·esc·hm + own` over the
 adversary's parties `A h` (`hharm`); an escaped attempt through party `p` harms with chance at most `γ` times the
 exposure the kernel admitted to `p` (`hhm`); given each observed history, the round is blind while the certificates

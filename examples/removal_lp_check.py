@@ -63,6 +63,7 @@ def program(c, m, u_R, u_F, N, u0, a, thetaR, removal=True, floor=None):
 
 
 ok_r7 = ok_tot = ok_r9 = 0
+n_tot = n_r9 = 0                      # instances in which the check is not vacuous
 cases = 400
 for it in range(cases):
     n = int(rng.integers(3, 30))
@@ -84,6 +85,7 @@ for it in range(cases):
     if thetaR >= lvl or nR == 0:          # the per-round budget binds: the common level is the only allocation
         x2, tot = program(c, m, u_R, u_F, N, u0, a, thetaR, floor=phi * (1 - 1e-12))
         ok_tot += abs(tot - (n + N) * phi) <= 1e-5 * (n + N) * phi
+        n_tot += 1
     else:
         ok_tot += 1
     # R9: ledger-only floor with the same allotment
@@ -91,8 +93,12 @@ for it in range(cases):
     pred0 = a / (c * min(m, n) + U + N * (c + u0))
     if thetaR >= phi0:
         ok_r9 += phi >= phi0 * (1 - 1e-9) and abs(phi0 - pred0) <= 1e-7 * pred0
+        n_r9 += 1
     else:
         ok_r9 += 1
 print(f'R7 largest floor = min(theta_R, a/(c min(m, nF) + U + N(c + u0))): {ok_r7}/{cases}')
 print(f'R7 at that floor, total work = (positions) x floor (the common level is the only allocation): {ok_tot}/{cases}')
+print(f'  of which the per-round budget binds (theta_R at least the per-round level, or no removal-backed party), '
+      f'so the check is not vacuous: {n_tot}')
 print(f'R9 removal floor >= ledger-only floor at the same allotment: {ok_r9}/{cases}')
+print(f'  of which theta_R is at least the ledger-only level, so the check is not vacuous: {n_r9}')

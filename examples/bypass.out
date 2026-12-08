@@ -1,10 +1,10 @@
 iota (k=2) = 0.03347884 ; common cap theta* = 0.2904
 eta_b = gamma*m*theta* = 1.7426e-03 a round of use
-never closed: harm within 100 rounds 0.1601 (paper, Prop 7.7: 0.160); over all time the chance tends to 1
+never closed: harm within 100 rounds 0.1601 (paper, Prop 7.14: 0.160); over all time the chance tends to 1
   never closed, within 1000 rounds: 0.8252
   never closed, within 10000 rounds: 1.0000
 
-Proposition 7.14 bound eta/(eta+kappa) + D*eta, kappa = (1-eta)*omega, against L = 0.009:
+Proposition 7.21 bound eta/(eta+kappa) + D*eta, kappa = (1-eta)*omega, against L = 0.009:
  omega   D   bound        exact(const)  bound/L   factor below 'charged in delta at 1'
   0.01   0   1.4862e-01   1.4862e-01    16.514        6.7
   0.01   1   1.5037e-01   1.5011e-01    16.707        6.7

@@ -1,4 +1,4 @@
-"""Worked examples of Section 10.6 (where the tolerance comes from). Run: python3 -I examples/values.py
+"""Worked examples of Section 10, "Where the tolerance comes from" (Propositions 10.6 and 10.7). Run: python3 -I examples/values.py
 Exact arithmetic. Inputs: Section 10's round (n = 100, m = 6, gamma = 1/1000, s = 1/100, rho_A = 77/500, two
 authorizers; 90 parties at u = 1e-7 and 10 at u = 1e-5, demand 1), and outside hazards h per unit of unserved demand
 from Section 9.2's illustration (5e-6) downward. Numbers are examples, not recommendations."""
@@ -142,7 +142,7 @@ for trial in range(300):
     worst = max(worst, v - b)
 print(' 300 cases: the rule was never worse than the best grid allocation (largest excess', worst, ')')
 
-print('\nComposites (Proposition 14.9, a coalition with 6 of 20 units): the chance falls by')
+print('\nComposites (Proposition 13.14, a coalition with 6 of 20 units): the chance falls by')
 P = [F(comb(6, k), comb(20, k)) for k in range(0, 7)]
 for k in range(2, 6):
     print(f' k = {k} -> {k + 1}: {f(P[k] - P[k + 1])}  (P(k) = {f(P[k])})')

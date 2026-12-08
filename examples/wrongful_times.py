@@ -2,7 +2,7 @@
 """The quoted times: rounds to a 1% or 50% chance of a wrongful finding are "no sooner than" times.
 
 Extends part C of examples/horizon.py and the lever-158 comparator of examples/comparators.py, which print
-ln(1 - level) / ln(1 - rate) for a rate w * r that Proposition 7.15 gives only as an upper bound ("at most w given
+ln(1 - level) / ln(1 - rate) for a rate w * r that Proposition 7.22 gives only as an upper bound ("at most w given
 the past"). Here: (1) with a chance of at most rho in every round given the past, the chance within t rounds is at
 most 1 - (1 - rho)^t, checked on random history-dependent processes with exact fractions; (2) for each number the
 earlier text quoted, the last round at which that bound is still below the level and the first at
@@ -76,7 +76,7 @@ print(f" 300 random history-dependent processes (t <= 5): the chance of a findin
 # ---------------------------------------------------------------------------------------------------------------
 print("\n== 2. The quoted times, at the bound")
 
-w = F(1376, 10 ** 7)                       # a panel's wrongful chance a trial: an upper bound (Proposition 7.15)
+w = F(1376, 10 ** 7)                       # a panel's wrongful chance a trial: an upper bound (Proposition 7.22)
 r_refer = F(199, 10000)                    # an honest request refused at k = 2, every refusal referred
 psi_frame = 1 - ((1 - F(6, 100)) * (1 - F(1, 100))) ** 2    # adversarial authorizers refuse at will
 ok(abs(float(psi_frame) - 0.134) < 5e-4, "0.134")

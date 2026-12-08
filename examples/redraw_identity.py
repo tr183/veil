@@ -1,4 +1,4 @@
-"""Proposition 7.8(1) as a bound and as an equality; a wrongful-finding bound per identity.
+"""Proposition 7.15(1) as a bound and as an equality; a wrongful-finding bound per identity.
 
 Exact fractions. Extends examples/resample.py (the redraw numbers) and the per-identity lines of Section 10's
 the exit rule; it replaces neither. Run: python3 -I examples/redraw_identity.py > examples/redraw_identity.out
@@ -23,7 +23,7 @@ def escape(p):
     return tot
 
 
-print("== A. Proposition 7.8(1): draws that never pass")
+print("== A. Proposition 7.15(1): draws that never pass")
 iota = F(1, 10)
 p = [F(0), F(0)]
 print(f"two independent draws that never pass: each passes with chance {p[0]} <= iota = {iota} (the premise holds);")

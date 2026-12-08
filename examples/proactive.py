@@ -1,6 +1,6 @@
 """Lever 182 (refresh seats before they show a fault) in veil's terms. Run: python3 -I examples/proactive.py
 
-veil's function: N = 100 seats, quorum 67, harmful level z = 34 (Proposition 13.4). Illustrative
+veil's function: N = 100 seats, quorum 67, harmful level z = 34 (Proposition 12.6). Illustrative
 premise: each seat is compromised in a round with chance p, independently of other seats and rounds, and a compromise
 persists until the seat is rebuilt from a clean source with fresh keys. Without refresh, after t rounds a seat is
 compromised with chance 1 - (1 - p)^t. With staggered refresh, each seat rebuilt at least every W rounds, a seat is
@@ -22,3 +22,6 @@ for p in (1e-4, 1e-3):
     for W in (10, 50, 100):
         line += f"; refresh every {W}: <= {min(1.0, T * tail(N, 1 - (1 - p) ** W, z)):.3g}"
     print(line)
+    q = 1 - (1 - p) ** T
+    lower = sum(comb(N, j) * q ** j * (1 - q) ** (N - j) for j in range(z))
+    print(f"  without refresh, P(fewer than {z} compromised at round T) = {lower:.3g}")

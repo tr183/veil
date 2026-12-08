@@ -1,4 +1,4 @@
-"""Input the adversary can reach (Section 14, shared state): the common cap of the worked round of Section 10 when a
+"""Input the adversary can reach (Section 13, shared state): the common cap of the worked round of Section 10 when a
 share x of all exposure is read by runs that take input from outside the bottleneck. Such exposure carries the
 deliberate charge c as the adversary's own parties' does, so the cap is a / (c (m + x n) + U): the round's cap with
 m + x n in place of m (an upper count: the adversary's own m parties are counted in full besides the share x).

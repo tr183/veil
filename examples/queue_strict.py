@@ -1,9 +1,9 @@
-"""Proposition 14.3, part 1: service over a shorter stretch than the premise guarantees.
+"""Proposition 13.5, part 1: service over a shorter stretch than the premise guarantees.
 Run: python3 -I queue_strict.py > queue_strict.out     (standard library only; exact fractions)
 
 Extends examples/spillover.py, part H (it would be added there as part H2; part H's numbers are unchanged).
 
-Discrete rounds, as in Proposition 14.1 and its Lean model (Veil.backlog_le, Veil.wait_le): in round j class X
+Discrete rounds, as in Proposition 13.1 and its Lean model (Veil.backlog_le, Veil.wait_le): in round j class X
 admits a_X[j] and completes c_X[j]; Q_X[j+1] = Q_X[j] + a_X[j] - c_X[j], Q_X[0] = 0. Three groups of classes seen
 from class c: H (earlier classes), M (class c), L (later classes).
 
@@ -19,8 +19,8 @@ Premises computed from a trace (each is the least constant for which the trace m
   Y0        least burst for a given rate Y1, per class
 
 Sections
- 1. A counterexample to the earlier wording, rebuilt; every stated premise of Proposition 14.3 checked; the bound of part 1.
- 2. The same trace against Proposition 14.1 (whole queue, first in first out) and against the strict premise.
+ 1. A counterexample to the earlier wording, rebuilt; every stated premise of Proposition 13.5 checked; the bound of part 1.
+ 2. The same trace against Proposition 13.1 (whole queue, first in first out) and against the strict premise.
  3. Random traces of a priority server with reviews that cannot be left: the paper's bound with T_empty, the
     repaired bound with T_class (Lean statement class_wait_le), and how close the repaired bound comes.
  4. Part 2 (two services at once) on random traces (Lean statement urgent_wait_two_le).
@@ -156,12 +156,12 @@ print('  conclusion of part 1 in the form of Veil.wait_le (done by round u + 1 +
 assert T_empty == 0 and order_ok and b == 0 and not holds(aU, cU, bnd) and ww == 4
 
 # ---------------------------------------------------------------- 2
-print('\n== 2. The same trace against Proposition 14.1 and against the strict premise')
+print('\n== 2. The same trace against Proposition 13.1 and against the strict premise')
 a_all = [x + y for x, y in zip(aU, aO)]
 for Y1 in (F(0), F(1, 4)):
     Y0 = least_burst(a_all, Y1)
     W = T_empty + Y0 / Om
-    print(f'  Proposition 14.1 on the whole queue, Y1 = {Y1}, Y0 = {Y0}: wait bound T + Y0/Omega = {W};'
+    print(f'  Proposition 13.1 on the whole queue, Y1 = {Y1}, Y0 = {Y0}: wait bound T + Y0/Omega = {W};'
           f' holds (first in, first out over all work): {holds(a_all, ctot, W)};'
           f' worst wait of the whole queue {worst_wait(a_all, ctot)}')
 T_strict = least_T(Om, ctot, busy)

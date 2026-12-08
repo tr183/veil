@@ -1,12 +1,12 @@
 /-
-veil: W26, the claims a citation sweep found only partly checked (Sections 7, 10, 11, Appendix B and supplement
-Section S5). STATEMENTS, 6 December 2026.
+veil: W26, the claims a citation sweep found only partly checked (Sections 7, 10, 11, Appendix D and supplement
+Section S3). STATEMENTS, 6 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Review11.lean` repeats every statement word for word. This file was
 made from the proof file by replacing each proof with `sorry`.
-Part A: Proposition 10.7(e), `H*` rises with every input. Part B: Proposition 11.4(f) with one stock, for every
+Part A: Proposition 10.7(e), `H*` rises with every input. Part B: Proposition 11.5(f) with one stock, for every
 recovery rate `r_lo ≥ 0`. Part C: Proposition 10.17(2)'s worked recovery counts by a draw. Part D: Section 7, the
-Neyman–Pearson power where the scans start. Part E: supplement Section S5, measurement 6, where the power at `1/50`
-dips below `0.8`. Part F: Appendix B's `60` kernel events.
+Neyman–Pearson power where the scans start. Part E: supplement Section S3, measurement 6, where the power at `1/50`
+dips below `0.8`. Part F: Appendix D's `60` kernel events.
 -/
 import Veil.Review8
 import Veil.Stock3
@@ -42,7 +42,7 @@ theorem leastHazard_mono (m : ℕ) (g g' ib ib' : ℝ) (lam lam' u u' uo uo' D :
 
 end LeastHazard
 
-/-! ## B. Proposition 11.4(f) with one stock, for every recovery rate `r_lo ≥ 0` -/
+/-! ## B. Proposition 11.5(f) with one stock, for every recovery rate `r_lo ≥ 0` -/
 
 section Scalar
 
@@ -67,7 +67,7 @@ theorem scalar_inverse (r_lo : ℝ) (hr0 : 0 < r_lo) :
       ∀ j, r_lo * coupledW (Matrix.of fun _ _ : Unit => 1 / r_lo) j ≤ 1 := by
   sorry
 
-/-- **Proposition 11.4(f) with one stock, every rate `r_lo ≥ 0`: admitted forever.** With `0 ≤ r_lo ≤ 1`,
+/-- **Proposition 11.5(f) with one stock, every rate `r_lo ≥ 0`: admitted forever.** With `0 ≤ r_lo ≤ 1`,
 `g_hi > 0`, a threshold `xstar ≥ 0` and every delay `D`, a constant `e ≥ 0` is admitted forever from empty (with the
 constant admitted in steps `0 … t` counted, the bound is at most `xstar` in every round, for every `t`) exactly when
 `e ≤ r_lo · xstar / (g_hi (1 + r_lo D))`. At `r_lo = 0` the rate is `0`: no positive constant is admitted forever. -/
@@ -77,7 +77,7 @@ theorem scalar_admitted_iff (r_lo g_hi xstar e : ℝ) (D : ℕ) (hr0 : 0 ≤ r_l
         (fun _ => D) u () ≤ xstar) ↔ e ≤ r_lo * xstar / (g_hi * (1 + r_lo * D)) := by
   sorry
 
-/-- **Proposition 11.4(f) with one stock, every rate `r_lo ≥ 0`: no sound gate sustains more.** With
+/-- **Proposition 11.5(f) with one stock, every rate `r_lo ≥ 0`: no sound gate sustains more.** With
 `0 ≤ r_lo ≤ 1`, `g_hi > 0` and every delay `D`, if a constant `e ≥ 0` exceeds `r_lo · xstar / (g_hi (1 + r_lo D))`,
 there are a round `K` and landings within the windows of delay `D` (each of the admissions of `e` in steps
 `0 … K − 1` landing `e · g_hi` in all) such that the path from empty with the rate at its bound takes the stock above
@@ -180,7 +180,7 @@ theorem np_stays_below_at_start :
 
 end NeymanPearson
 
-/-! ## E. Supplement Section S5, measurement 6: where the power at `1/50` dips below `0.8` -/
+/-! ## E. Supplement Section S3, measurement 6: where the power at `1/50` dips below `0.8` -/
 
 section Dips
 
@@ -224,7 +224,7 @@ theorem low_of_scan (n0 n : ℕ) (L : List ℕ) (h0 : 0 < n0)
     klPower n remNeed (1 / 6000) (1 / 50) < 4 / 5 := by
   sorry
 
-/-- **Measurement 6 of Section S5, where the power at `1/50` falls below `0.8` (`examples/extra_counts.py`).** With
+/-- **Measurement 6 of Section S3, where the power at `1/50` falls below `0.8` (`examples/extra_counts.py`).** With
 the need `250000/24163029` certified by the KL lower confidence bound at `δ_s = 1/6000` and a true removal chance
 `1/50`, the power is below `0.8` at every count from `3,581` to `3,632`, from `3,653` to `3,684` and from `3,726` to
 `3,737` (`96` counts), and at least `0.8` at every count from `3,633` to `3,652` and from `3,685` to `3,725`, and at
@@ -240,13 +240,13 @@ theorem worked_removal_dips :
 
 end Dips
 
-/-! ## F. Appendix B: the kernel events of the log -/
+/-! ## F. Appendix D: the kernel events of the log -/
 
 section AppB
 
 open Veil.BottleneckII
 
-/-- **Appendix B's log has `60` kernel events.** Of the `78` entries of `appBLog`, `60` are events of the kernel
+/-- **Appendix D's log has `60` kernel events.** Of the `78` entries of `appBLog`, `60` are events of the kernel
 (`kernelEvents`, the five round openings, `52` admissions and the referral, resolution and exit of T3's case), and the
 other `18` (the eleven registrations, the desk's refusal, the certificate's failure, the forfeit and T3's four case
 records) are not. -/

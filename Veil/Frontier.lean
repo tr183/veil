@@ -8,15 +8,15 @@ paper's own quantities can be proved, and the governance propositions added on 5
 runs elsewhere (who runs it, the least plan with work that has nowhere to go, the small party, when refusal is safer)
 and the price of the box of inputs, by exact primal and dual certificates for the worst case over all plans. Part B:
 the horizon's power-law threshold, the level's costs, the hold's floor, partial coverage and Proposition 10.6's worked
-totals, with interval bounds where the numbers need logs or real powers. Part C: Proposition 13.11's worked example,
+totals, with interval bounds where the numbers need logs or real powers. Part C: Proposition 12.17's worked example,
 that five, two and one explicit approvals are needed and not only enough (the settlement test's definitions are copied
-from release 13's `Veil.Threats`, to be deduplicated at integration). Part D: Propositions 10.18 (the slack
-frontier), 10.20(a) (a schedule of service) and 10.21 (welfare and weights). Part E: Proposition 10.19 (what a floor
+from release 13's `Veil.Threats`, to be deduplicated at integration). Part D: Propositions 10.11 (the slack
+frontier), 10.14(a) (a schedule of service) and 10.15 (welfare and weights). Part E: Proposition 10.13 (what a floor
 costs in hazard: the subgradient bound with the top-`m` correction, the exact benchmark form and the common floor).
 Part F: numbers other packages left uncertified (the rebuild tails, the majority panel drawn without replacement, the
 box thresholds of a move, delayed review, the hold's own escape bounds), computed exactly where they are long rationals.
 What stays outside Lean is named in each docstring: the existence of a normal-cone subgradient for a general convex
-function (10.19(a)), the ledger bookkeeping of 10.20(b) (Proposition 5.3, Proposition 13.16 and Theorem 5.1, cited),
+function (10.13(a)), the ledger bookkeeping of 10.14(b) (Proposition 5.3, Proposition 12.2 and Theorem 5.1, cited),
 and, where a worked number is a choice among exponentially many sets, the choice itself (checked by the scripts).
 -/
 import Veil.Risk
@@ -1289,7 +1289,7 @@ theorem b_amgm23 (x y : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) : x ^ 2 * y ^ 3 ≤ (
   calc x ^ 2 * y ^ 3 ≤ (2 / 5 * x + 3 / 5 * y) ^ 5 := h5
     _ = ((2 * x + 3 * y) / 5) ^ 5 := by ring
 
-/-- **The hold's factor (Proposition 7.10; `examples/horizon_labels.py`, part D, `examples/hold.py`).** With two
+/-- **The hold's factor (Proposition 7.17; `examples/horizon_labels.py`, part D, `examples/hold.py`).** With two
 authorizers, two seats on each plant's panel and three plants a batch (`k = 2`, `k_P = 2`, `P = 3`) and a seat share
 `q̄ = 6/100`, a round in state `θ` escapes with chance `(q̄ + (1 − q̄)θ)²·(1 − ((1 − q̄)θ)²)³`. -/
 noncomputable def holdFactor (θ : ℝ) : ℝ :=
@@ -1716,14 +1716,14 @@ theorem worked_spread_cap (c : ℝ) (hc : c = 1 / 1000 * (1 / 100 + (1 - 1 / 100
 
 end PartB
 
-/-! ## Part C. Changes counted from the settlement: how many approvals are needed (Proposition 13.11) -/
+/-! ## Part C. Changes counted from the settlement: how many approvals are needed (Proposition 12.17) -/
 
 section PartC
 
 open Finset
-/-! ### Proposition 13.11 (changes counted from the settlement): how many explicit approvals are needed
+/-! ### Proposition 12.17 (changes counted from the settlement): how many explicit approvals are needed
 
-The four definitions below are copied word for word from release 13 (`Veil.Threats`, Proposition 13.11), which is not
+The four definitions below are copied word for word from release 13 (`Veil.Threats`, Proposition 12.17), which is not
 in this tree; they are to be deduplicated at integration. -/
 
 /-- `b(i)`: the last settlement at or before version `i`, where `S j` says that version `j` was approved explicitly;
@@ -1744,7 +1744,7 @@ def SettlementTest (S : ℕ → Prop) [DecidablePred S] (G : ℚ) (f : ℕ → �
 def explicitFall (S : ℕ → Prop) [DecidablePred S] (f : ℕ → ℚ) (j : ℕ) : ℚ :=
   max 0 (f (lastSettlement S (j - 1)) - f j)
 
-/-- **Proposition 13.11, steps that each fall by more than `G` (`examples/amendment_ratchet.py`).** If the floor never
+/-- **Proposition 12.17, steps that each fall by more than `G` (`examples/amendment_ratchet.py`).** If the floor never
 rises (`f` antitone) and every version falls by more than `G` from the one before, then under the settlement test every
 version from `1` to `n` must be approved explicitly: none passes by ordinary approval. -/
 theorem every_step_settled (S : ℕ → Prop) [DecidablePred S] (G : ℚ) (f : ℕ → ℚ) (n : ℕ) (hf : Antitone f)
@@ -1777,7 +1777,7 @@ theorem c_prev_settled (S : ℕ → Prop) [DecidablePred S] (c : ℚ) (n i : ℕ
     have := (Nat.findGreatest_eq_iff.1 heq).2.1 h0
     exact this
 
-/-- **Proposition 13.11, the worked example: five explicit approvals are needed, not only enough.** From a floor of
+/-- **Proposition 12.17, the worked example: five explicit approvals are needed, not only enough.** From a floor of
 `95`, ten versions of one point each (`f i = 95 − i`) under the settlement test with `G = 1`: whichever versions are
 approved explicitly, if the test passes then at least five of the versions `1` to `10` are settlements, since each
 pair `(2k − 1, 2k)` holds one. With release 13's `worked_ratchet` (the even versions pass with five), five is the
@@ -1828,7 +1828,7 @@ theorem c_lin_fall (c a : ℚ) (i : ℕ) (hi1 : 1 ≤ i) (hG : 1 < a) :
   push_cast [Nat.cast_sub hi1]
   linarith
 
-/-- **Proposition 13.11, the worked example's other two cases.** Two versions of five points (`95, 90, 85`) need two
+/-- **Proposition 12.17, the worked example's other two cases.** Two versions of five points (`95, 90, 85`) need two
 explicit approvals, and one version of ten points (`95, 85`) needs one: under the settlement test with `G = 1` every
 version is a settlement; and approving every version passes the test. -/
 theorem ratchet_two_and_one :
@@ -1845,25 +1845,25 @@ theorem ratchet_two_and_one :
 
 end PartC
 
-/-! ## Part D. The slack frontier, a schedule of service, welfare and weights (Propositions 10.18, 10.20, 10.21) -/
+/-! ## Part D. The slack frontier, a schedule of service, welfare and weights (Propositions 10.11, 10.14, 10.15) -/
 
 section PartD
 
 
 variable {ι : Type}
 
-/-- **Propositions 10.18, 10.20, 10.21, the box of plans.** The plans `0 ≤ e ≤ D`. -/
+/-- **Propositions 10.11, 10.14, 10.15, the box of plans.** The plans `0 ≤ e ≤ D`. -/
 def planBox (D : ι → ℝ) : Set (ι → ℝ) := Set.univ.pi fun p => Set.Icc 0 (D p)
 
-/-- **Proposition 10.18, the slack frontier.** `𝓕(ξ)`: the largest common level `φ` (a level every entry of the plan
+/-- **Proposition 10.11, the slack frontier.** `𝓕(ξ)`: the largest common level `φ` (a level every entry of the plan
 reaches) over plans of the box whose hazard is within `ξ` of the least `Hs`. -/
 noncomputable def slackFrontier (H : (ι → ℝ) → ℝ) (D : ι → ℝ) (Hs ξ : ℝ) : ℝ :=
   sSup {φ | ∃ e ∈ planBox D, H e ≤ Hs + ξ ∧ ∀ p, φ ≤ e p}
 
-/-- **Propositions 10.18 to 10.21, the least over a set of plans.** `inf_{e ∈ K} H e`. -/
+/-- **Propositions 10.11 and 10.13 to 10.15, the least over a set of plans.** `inf_{e ∈ K} H e`. -/
 noncomputable def leastOn (H : (ι → ℝ) → ℝ) (K : Set (ι → ℝ)) : ℝ := sInf (H '' K)
 
-/-- **Proposition 10.18, the price of a common floor.** `𝓟(φ)`: the least of `H` over the plans of the box with every
+/-- **Proposition 10.11, the price of a common floor.** `𝓟(φ)`: the least of `H` over the plans of the box with every
 entry at least `φ`, less the least `Hs`. -/
 noncomputable def commonFloorPrice (H : (ι → ℝ) → ℝ) (D : ι → ℝ) (Hs φ : ℝ) : ℝ :=
   leastOn H {e | e ∈ planBox D ∧ ∀ p, φ ≤ e p} - Hs
@@ -1939,7 +1939,7 @@ theorem d_limit {H : (ι → ℝ) → ℝ} {D : ι → ℝ} (hHc : ContinuousOn 
     linarith
 
 
-/-! ### Proposition 10.18 on an abstract convex hazard -/
+/-! ### Proposition 10.11 on an abstract convex hazard -/
 
 section Frontier
 
@@ -1958,13 +1958,13 @@ theorem d_frontier_zero (hes : es ∈ planBox D) {ξ : ℝ} (hξ : 0 ≤ ξ) :
     (0 : ℝ) ∈ {φ | ∃ e ∈ planBox D, H e ≤ H es + ξ ∧ ∀ p, φ ≤ e p} :=
   ⟨es, hes, by linarith, fun p => ((d_mem_box.mp hes) p).1⟩
 
-/-- **Proposition 10.18(a), every feasible level is below the frontier.** A plan of the box within `ξ` of the least
+/-- **Proposition 10.11(a), every feasible level is below the frontier.** A plan of the box within `ξ` of the least
 whose entries all reach `φ` has `φ ≤ 𝓕(ξ)`. -/
 theorem le_slackFrontier [Nonempty ι] {ξ φ : ℝ} {e : ι → ℝ} (he : e ∈ planBox D) (hH : H e ≤ H es + ξ)
     (hφ : ∀ p, φ ≤ e p) : φ ≤ slackFrontier H D (H es) ξ := by
   exact le_csSup (d_frontier_bdd (H es) ξ) ⟨e, he, hH, hφ⟩
 
-/-- **Proposition 10.18(a), the frontier is attained.** Let `H` be continuous on the box and `es` a plan of the box.
+/-- **Proposition 10.11(a), the frontier is attained.** Let `H` be continuous on the box and `es` a plan of the box.
 For `ξ ≥ 0` some plan of the box has hazard within `ξ` of `H es` and every entry at least `𝓕(ξ)`: the maximum of the
 definition exists. -/
 theorem slackFrontier_attained [Nonempty ι] (hHc : ContinuousOn H (planBox D)) (hes : es ∈ planBox D) {ξ : ℝ}
@@ -1977,13 +1977,13 @@ theorem slackFrontier_attained [Nonempty ι] (hHc : ContinuousOn H (planBox D)) 
     (show slackFrontier H D (H es) ξ - 1 / ((k : ℝ) + 1) < slackFrontier H D (H es) ξ by linarith)
   exact ⟨e, he, by linarith, fun p => by linarith [hφ p]⟩
 
-/-- **Proposition 10.18(a), nondecreasing.** For `0 ≤ ξ ≤ ξ'`, `𝓕(ξ) ≤ 𝓕(ξ')`. -/
+/-- **Proposition 10.11(a), nondecreasing.** For `0 ≤ ξ ≤ ξ'`, `𝓕(ξ) ≤ 𝓕(ξ')`. -/
 theorem slackFrontier_mono [Nonempty ι] (hHc : ContinuousOn H (planBox D)) (hes : es ∈ planBox D) {ξ ξ' : ℝ}
     (hξ : 0 ≤ ξ) (hξξ : ξ ≤ ξ') : slackFrontier H D (H es) ξ ≤ slackFrontier H D (H es) ξ' := by
   obtain ⟨e, he, hH, hφ⟩ := slackFrontier_attained hHc hes hξ
   exact le_slackFrontier he (by linarith) hφ
 
-/-- **Proposition 10.18(a), concave.** For `H` convex and continuous on the box, `𝓕` is concave on `[0, ∞)`. -/
+/-- **Proposition 10.11(a), concave.** For `H` convex and continuous on the box, `𝓕` is concave on `[0, ∞)`. -/
 theorem slackFrontier_concave [Nonempty ι] (hHc : ContinuousOn H (planBox D)) (hHv : ConvexOn ℝ (planBox D) H)
     (hes : es ∈ planBox D) : ConcaveOn ℝ (Set.Ici 0) (slackFrontier H D (H es)) := by
   refine ⟨convex_Ici 0, ?_⟩
@@ -2004,7 +2004,7 @@ theorem slackFrontier_concave [Nonempty ι] (hHc : ContinuousOn H (planBox D)) (
   simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul]
   nlinarith [hφ₁ p, hφ₂ p]
 
-/-- **Proposition 10.18(a), bounded by every demand, and reaching `min_p D_p`.** `𝓕(ξ) ≤ D p` for every `p`, and once
+/-- **Proposition 10.11(a), bounded by every demand, and reaching `min_p D_p`.** `𝓕(ξ) ≤ D p` for every `p`, and once
 `ξ ≥ H D − H es` every common lower bound of the demands is at most `𝓕(ξ)` (so `𝓕(ξ) = min_p D_p`). -/
 theorem slackFrontier_le_demand [Nonempty ι] (hHc : ContinuousOn H (planBox D)) (hes : es ∈ planBox D) {ξ : ℝ}
     (hξ : 0 ≤ ξ) :
@@ -2015,7 +2015,7 @@ theorem slackFrontier_le_demand [Nonempty ι] (hHc : ContinuousOn H (planBox D))
   have hDbox : D ∈ planBox D := d_mem_box.mpr fun p => ⟨((d_mem_box.mp hes) p).1.trans ((d_mem_box.mp hes) p).2, le_rfl⟩
   exact le_slackFrontier hDbox (by linarith) hφD
 
-/-- **Proposition 10.18(a), continuous on `[0, ∞)`.** For `H` convex and continuous on the box, `𝓕` is continuous on
+/-- **Proposition 10.11(a), continuous on `[0, ∞)`.** For `H` convex and continuous on the box, `𝓕` is continuous on
 `[0, ∞)`: on the open half-line as a concave function, and at `0` from the right because plans within slacks falling
 to `0` have limit points that are least plans (compactness of the box). -/
 theorem slackFrontier_continuous [Fintype ι] [Nonempty ι] (hHc : ContinuousOn H (planBox D)) (hHv : ConvexOn ℝ (planBox D) H)
@@ -2049,7 +2049,7 @@ theorem slackFrontier_continuous [Fintype ι] [Nonempty ι] (hHc : ContinuousOn 
     rw [Real.dist_eq, abs_lt]
     constructor <;> linarith
 
-/-- **Proposition 10.18(b), the rate does not rise.** For `0 ≤ ξ₁ < ξ₂ < ξ₃`, the floor bought per unit of slack on
+/-- **Proposition 10.11(b), the rate does not rise.** For `0 ≤ ξ₁ < ξ₂ < ξ₃`, the floor bought per unit of slack on
 `[ξ₂, ξ₃]` is at most that on `[ξ₁, ξ₂]`. -/
 theorem slackFrontier_rate_falls [Nonempty ι] (hHc : ContinuousOn H (planBox D)) (hHv : ConvexOn ℝ (planBox D) H)
     (hes : es ∈ planBox D) {ξ₁ ξ₂ ξ₃ : ℝ} (h1 : 0 ≤ ξ₁) (h12 : ξ₁ < ξ₂) (h23 : ξ₂ < ξ₃) :
@@ -2057,7 +2057,7 @@ theorem slackFrontier_rate_falls [Nonempty ι] (hHc : ContinuousOn H (planBox D)
       (slackFrontier H D (H es) ξ₂ - slackFrontier H D (H es) ξ₁) / (ξ₂ - ξ₁) := by
   exact (slackFrontier_concave hHc hHv hes).slope_anti_adjacent h1 (show (0 : ℝ) ≤ ξ₃ by linarith) h12 h23
 
-/-- **Proposition 10.18(b), the least-hazard rule is the point `ξ = 0`.** If `es` is a least plan of the box,
+/-- **Proposition 10.11(b), the least-hazard rule is the point `ξ = 0`.** If `es` is a least plan of the box,
 `𝓕(0)` is the largest common level among least plans. -/
 theorem slackFrontier_zero [Nonempty ι] (hHc : ContinuousOn H (planBox D)) (hes : es ∈ planBox D)
     (hmin : ∀ e ∈ planBox D, H es ≤ H e) :
@@ -2093,7 +2093,7 @@ theorem d_mix_between {lo hi x y a b : ℝ} (ha : 0 ≤ a) (hb : 0 ≤ b) (hab :
   · nlinarith [mul_le_mul_of_nonneg_left hx.1 ha, mul_le_mul_of_nonneg_left hy.1 hb]
   · nlinarith [mul_le_mul_of_nonneg_left hx.2 ha, mul_le_mul_of_nonneg_left hy.2 hb]
 
-/-- **Proposition 10.18(a), the price of a common floor.** On `0 ≤ φ ≤ min_p D_p`, `𝓟` is nondecreasing and convex
+/-- **Proposition 10.11(a), the price of a common floor.** On `0 ≤ φ ≤ min_p D_p`, `𝓟` is nondecreasing and convex
 (for `H` convex and continuous on the box). -/
 theorem commonFloorPrice_mono_convex (hHc : ContinuousOn H (planBox D)) (hHv : ConvexOn ℝ (planBox D) H) (Hs : ℝ) :
     (∀ φ φ', 0 ≤ φ → φ ≤ φ' → (∀ p, φ' ≤ D p) → commonFloorPrice H D Hs φ ≤ commonFloorPrice H D Hs φ') ∧
@@ -2128,7 +2128,7 @@ theorem commonFloorPrice_mono_convex (hHc : ContinuousOn H (planBox D)) (hHv : C
     rw [hab, one_mul] at e3
     linarith
 
-/-- **Proposition 10.18(a), the frontier read through the price.** For `ξ ≥ 0` and a least plan `es`,
+/-- **Proposition 10.11(a), the frontier read through the price.** For `ξ ≥ 0` and a least plan `es`,
 `𝓕(ξ)` is the largest `φ ∈ [0, min_p D_p]` with `𝓟(φ) ≤ ξ`. -/
 theorem slackFrontier_eq_price [Nonempty ι] (hHc : ContinuousOn H (planBox D)) (hes : es ∈ planBox D) {ξ : ℝ}
     (hξ : 0 ≤ ξ) :
@@ -2150,21 +2150,21 @@ theorem slackFrontier_eq_price [Nonempty ι] (hHc : ContinuousOn H (planBox D)) 
 
 end Frontier
 
-/-! ### Proposition 10.18(c): the floor of Section 10 with unequal demands -/
+/-! ### Proposition 10.11(c): the floor of Section 10 with unequal demands -/
 
-/-- **Proposition 10.18(c), the two floors agree up to `min_p D_p`.** If `φ ≤ D p` for every `p`, the floor
+/-- **Proposition 10.11(c), the two floors agree up to `min_p D_p`.** If `φ ≤ D p` for every `p`, the floor
 `e p ≥ min (D p) φ` of Section 10 is the common floor `e p ≥ φ`. -/
 theorem capped_floor_eq {D e : ι → ℝ} {φ : ℝ} (hφ : ∀ p, φ ≤ D p) :
     (∀ p, min (D p) φ ≤ e p) ↔ ∀ p, φ ≤ e p := by
   refine forall_congr' fun p => ?_
   rw [min_eq_right (hφ p)]
 
-/-- **Proposition 10.18(c), the instance.** Two parties, `c = 0`, net own hazards `(1, 1)` (so `H(e) = e₀ + e₁` and
+/-- **Proposition 10.11(c), the instance.** Two parties, `c = 0`, net own hazards `(1, 1)` (so `H(e) = e₀ + e₁` and
 `H* = 0`), demands `D = (1, 2)`: the frontier of the floor `e p ≥ min (D p) φ` over `φ ∈ [0, 2]`. -/
 noncomputable def cappedFrontier (ξ : ℝ) : ℝ :=
   sSup {φ | 0 ≤ φ ∧ φ ≤ 2 ∧ ∃ e ∈ planBox ![(1 : ℝ), 2], e 0 + e 1 ≤ ξ ∧ ∀ p, min (![(1 : ℝ), 2] p) φ ≤ e p}
 
-/-- **Proposition 10.18(c), the instance's frontier.** For `0 ≤ ξ ≤ 3` the frontier is `ξ/2` up to `ξ = 2` and
+/-- **Proposition 10.11(c), the instance's frontier.** For `0 ≤ ξ ≤ 3` the frontier is `ξ/2` up to `ξ = 2` and
 `ξ − 1` from `2` to `3` (the floor costs `2φ` up to `1` and `1 + φ` after): slopes `1/2` then `1`. -/
 theorem cappedFrontier_eq {ξ : ℝ} (h0 : 0 ≤ ξ) (h3 : ξ ≤ 3) :
     cappedFrontier ξ = if ξ ≤ 2 then ξ / 2 else ξ - 1 := by
@@ -2193,7 +2193,7 @@ theorem cappedFrontier_eq {ξ : ℝ} (h0 : 0 ≤ ξ) (h3 : ξ ≤ 3) :
       · rw [min_eq_right h] at h0'; linarith
       · rw [min_eq_left h] at h0'; linarith
 
-/-- **Proposition 10.18(c), not concave past `min_p D_p`.** The instance's frontier is not concave on `[0, 3]`:
+/-- **Proposition 10.11(c), not concave past `min_p D_p`.** The instance's frontier is not concave on `[0, 3]`:
 `𝓕(2) = 1` lies below the chord from `𝓕(0) = 0` to `𝓕(3) = 2`. -/
 theorem cappedFrontier_not_concave : ¬ ConcaveOn ℝ (Set.Icc 0 3) cappedFrontier := by
   intro h
@@ -2204,7 +2204,7 @@ theorem cappedFrontier_not_concave : ¬ ConcaveOn ℝ (Set.Icc 0 3) cappedFronti
   rw [e2, cappedFrontier_eq (by norm_num) (by norm_num)] at h2
   norm_num at h2
 
-/-! ### Proposition 10.18, the worked installation (six parties, the sixth refused) -/
+/-! ### Proposition 10.11, the worked installation (six parties, the sixth refused) -/
 
 /-- **Section 10, the installation of the least-hazard rule (`examples/installation.py`,
 `examples/governance_frontier.py` part A).** Records: `10⁻⁷` for the first five parties, `9 × 10⁻⁵` for the sixth. -/
@@ -2261,7 +2261,7 @@ theorem d_gov_plan (φ : ℝ) (h1 : φ ≤ 1) :
   norm_num
   linarith
 
-/-- **Proposition 10.18, the worked frontier (`examples/governance_frontier.py` part A).** In the installation the
+/-- **Proposition 10.11, the worked frontier (`examples/governance_frontier.py` part A).** In the installation the
 least plan serves the first five in full and refuses the sixth, `H* = 1.695 × 10⁻⁴`, and for every slack `ξ ≥ 0`
 `𝓕(ξ) = min(1, ξ/(4.1 × 10⁻⁵))`: a floor `φ` for the sixth party costs `4.1 × 10⁻⁵·φ`, its own net hazard
 `8.1 × 10⁻⁵` less the `4 × 10⁻⁵` by which serving it lowers the adversary's largest entry. -/
@@ -2300,7 +2300,7 @@ theorem worked_gov_frontier :
         rw [le_div_iff₀ (by norm_num)]; nlinarith
       exact le_min hψ1 hψξ
 
-/-- **Proposition 10.18, the worked numbers after the proposition, and Proposition 10.20's.** In the installation, a
+/-- **Proposition 10.11, the worked numbers after the proposition, and Proposition 10.14's.** In the installation, a
 floor of `1/2` for the sixth party costs `2.05 × 10⁻⁵` a round over every route, `12%` of `H*` (`0.1209…`); the
 ledger's charge `c·Top_2(e) + Σ u e` (`c = γ·ῑ`) rises from `1.205 × 10⁻⁴` to `1.655 × 10⁻⁴`; the report a lifetime
 target `1/100` supports at `δ = 1/1000` falls from `53.1` to `47.4` rounds; ten rounds at that floor cost
@@ -2340,13 +2340,13 @@ theorem worked_gov_numbers :
   refine ⟨by norm_num, ?_, by norm_num, by norm_num, ?_, ?_, by norm_num, by norm_num, by norm_num, by norm_num⟩ <;>
     rw [abs_le] <;> constructor <;> norm_num
 
-/-! ### Proposition 10.20(a): a schedule of service -/
+/-! ### Proposition 10.14(a): a schedule of service -/
 
 section Schedule
 
 variable {H : (ι → ℝ) → ℝ} {D es : ι → ℝ}
 
-/-- **Proposition 10.20(a), a schedule's cost in a round.** Let `H` be continuous on the box, `es` a least plan of
+/-- **Proposition 10.14(a), a schedule's cost in a round.** Let `H` be continuous on the box, `es` a least plan of
 the box and `S` a closed set of plans that meets the box. Then the least over `S ∩ box` is attained; the cost
 `leastOn H (S ∩ box) − H es` is nonnegative; it is `0` exactly when `S` holds a least plan; and it does not rise as
 `S` grows (for a closed `S' ⊇ S`). -/
@@ -2370,7 +2370,7 @@ theorem schedule_cost (hHc : ContinuousOn H (planBox D)) (hes : es ∈ planBox D
   · rw [hv, hv']
     exact hm' e ⟨hSS he.1, he.2⟩
 
-/-- **Proposition 10.20(a), the least under floors.** `V(f)`: the least of `H` over the plans of the box with
+/-- **Proposition 10.14(a), the least under floors.** `V(f)`: the least of `H` over the plans of the box with
 `e ≥ f`. -/
 noncomputable def floorValue (H : (ι → ℝ) → ℝ) (D f : ι → ℝ) : ℝ := leastOn H {e | e ∈ planBox D ∧ ∀ p, f p ≤ e p}
 
@@ -2386,7 +2386,7 @@ theorem d_floorValue_attain (hHc : ContinuousOn H (planBox D)) {f : ι → ℝ} 
     ⟨f, hf, fun p => le_rfl⟩
   exact ⟨e, he, d_leastOn_eq he hm, hm⟩
 
-/-- **Proposition 10.20(a), convex in the floors.** For `H` convex and continuous on the box, the least under floors
+/-- **Proposition 10.14(a), convex in the floors.** For `H` convex and continuous on the box, the least under floors
 `V(f)` is convex in the floor vector `f` over the box. -/
 theorem floorValue_convex (hHc : ContinuousOn H (planBox D)) (hHv : ConvexOn ℝ (planBox D) H) :
     ConvexOn ℝ (planBox D) (floorValue H D) := by
@@ -2404,7 +2404,7 @@ theorem floorValue_convex (hHc : ContinuousOn H (planBox D)) (hHv : ConvexOn ℝ
   simp only [smul_eq_mul] at h2 ⊢
   linarith
 
-/-- **Proposition 10.20(a), a steady floor is cheapest.** Where the inputs repeat over a term of `T > 0` rounds, the
+/-- **Proposition 10.14(a), a steady floor is cheapest.** Where the inputs repeat over a term of `T > 0` rounds, the
 steady floor at the mean of the floors `s t` costs no more over the term than the floors themselves:
 `T·V(mean) ≤ Σ_t V(s t)`. -/
 theorem steady_floor_cheapest (hHc : ContinuousOn H (planBox D)) (hHv : ConvexOn ℝ (planBox D) H) {T : ℕ}
@@ -2421,13 +2421,13 @@ theorem steady_floor_cheapest (hHc : ContinuousOn H (planBox D)) (hHv : ConvexOn
 
 end Schedule
 
-/-! ### Proposition 10.21: welfare and weights -/
+/-! ### Proposition 10.15: welfare and weights -/
 
-/-- **Proposition 10.21(a), the round's order with welfare placed after the third position.** Keys to be made least
+/-- **Proposition 10.15(a), the round's order with welfare placed after the third position.** Keys to be made least
 in order (the hazard, then the floor and the work with their signs reversed), followed by `W` (welfare, reversed). -/
 def key3 {X : Type} (k₁ k₂ k₃ : X → ℝ) (x : X) : ℝ ×ₗ (ℝ ×ₗ ℝ) := toLex (k₁ x, toLex (k₂ x, k₃ x))
 
-/-- **Proposition 10.21(a), the order with `W` as a fourth key.** -/
+/-- **Proposition 10.15(a), the order with `W` as a fourth key.** -/
 def key4 {X : Type} (k₁ k₂ k₃ W : X → ℝ) (x : X) : ℝ ×ₗ (ℝ ×ₗ (ℝ ×ₗ ℝ)) :=
   toLex (k₁ x, toLex (k₂ x, toLex (k₃ x, W x)))
 
@@ -2449,7 +2449,7 @@ theorem d_key4_le {X : Type} (k₁ k₂ k₃ W : X → ℝ) (x y : X) :
     · exact Or.inr ⟨h1, Or.inr ⟨h2, Or.inl h⟩⟩
     · exact Or.inr ⟨h1, Or.inr ⟨h2, Or.inr ⟨h3, h⟩⟩⟩
 
-/-- **Proposition 10.21(a).** Placed after the third position, `W` changes the plan only among plans that are least on
+/-- **Proposition 10.15(a).** Placed after the third position, `W` changes the plan only among plans that are least on
 the first three keys: a plan least on all four keys over `K` is least on the first three; among plans least on the
 first three, the four-key order is `W`'s order; and when the plan least on the first three is unique, it is the plan
 least on all four. -/
@@ -2478,7 +2478,7 @@ section Welfare
 
 variable {H W : (ι → ℝ) → ℝ} {D es : ι → ℝ}
 
-/-- **Proposition 10.21(b), the least hazard under a welfare constraint.** `H*_W(w)`: the least of `H` over the plans of
+/-- **Proposition 10.15(b), the least hazard under a welfare constraint.** `H*_W(w)`: the least of `H` over the plans of
 the box with `W(e) ≥ w`. -/
 noncomputable def welfareLeast (H W : (ι → ℝ) → ℝ) (D : ι → ℝ) (w : ℝ) : ℝ :=
   leastOn H {e | e ∈ planBox D ∧ w ≤ W e}
@@ -2497,7 +2497,7 @@ theorem d_welfare_attain (hHc : ContinuousOn H (planBox D)) (hWc : ContinuousOn 
   obtain ⟨e, he, hm⟩ := d_attain hHc (K := {e | e ∈ planBox D ∧ w ≤ W e}) (fun e he => he.1) hcl ⟨e₀, he₀, hw₀⟩
   exact ⟨e, he, d_leastOn_eq he hm, hm⟩
 
-/-- **Proposition 10.21(b).** Let `H` and `W` be continuous on the box. On the levels `w` some plan of the box
+/-- **Proposition 10.15(b).** Let `H` and `W` be continuous on the box. On the levels `w` some plan of the box
 reaches, `H*_W` is nondecreasing; it is convex when `H` is convex and `W` concave on the box; and, for a least plan
 `es` of the box, `H*_W(w) = H es` exactly when some least plan has `W ≥ w` (so `H*_W = H*` up to the most welfare of a
 least plan). -/
@@ -2542,7 +2542,7 @@ theorem welfare_frontier (hHc : ContinuousOn H (planBox D)) (hWc : ContinuousOn 
 
 end Welfare
 
-/-! ### Proposition 10.21(c): weights in place of the floor -/
+/-! ### Proposition 10.15(c): weights in place of the floor -/
 
 section Weights
 
@@ -2638,7 +2638,7 @@ theorem d_layer_cake_weighted (m : ℕ) (c R : ℝ) (u ω z : ι → ℝ)
       rw [hsum, hadd, e1]
       linarith
 
-/-- **Proposition 10.21(c), weights in place of the floor.** Let `c > 0`, `0 < m ≤ n`, every `u p ≥ 0`, weights
+/-- **Proposition 10.15(c), weights in place of the floor.** Let `c > 0`, `0 < m ≤ n`, every `u p ≥ 0`, weights
 `ω ≥ 0` and `a ≥ 0`, and let `T₀` be a nonempty set whose ratio `ω(T₀)/v(T₀)`, with
 `v(T) = c·min(m, |T|) + Σ_{p ∈ T} u p`, is at least every nonempty set's. Then every plan `e ≥ 0` within the
 allotment, `c·Top_m(e) + Σ_p u p e p ≤ a`, has weighted work `Σ_p ω p e p ≤ a·ω(T₀)/v(T₀)`; and serving `T₀` at the
@@ -2683,7 +2683,7 @@ theorem weighted_value (m : ℕ) (c a : ℝ) (u ω : ι → ℝ) (hm0 : 0 < m) (
     field_simp
 
 omit [DecidableEq ι] in
-/-- **Proposition 10.21(c), a maximizing set exists.** Among the nonempty sets there is one of largest ratio
+/-- **Proposition 10.15(c), a maximizing set exists.** Among the nonempty sets there is one of largest ratio
 `ω(T)/v(T)`. -/
 theorem weighted_best_exists [Nonempty ι] (m : ℕ) (c : ℝ) (u ω : ι → ℝ) :
     ∃ T₀ : Finset ι, T₀.Nonempty ∧ ∀ T : Finset ι, T.Nonempty →
@@ -2695,7 +2695,7 @@ theorem weighted_best_exists [Nonempty ι] (m : ℕ) (c : ℝ) (u ω : ι → �
     (fun T : Finset ι => (∑ p ∈ T, ω p) / (c * ((min m T.card : ℕ) : ℝ) + ∑ p ∈ T, u p)) hne
   exact ⟨T₀, (Finset.mem_filter.mp hT₀).2, fun T hT => hmax T (by simp [hT])⟩
 
-/-- **Proposition 10.21(c), the worked round (`examples/governance_frontier.py` part E).** `n = 100`, `m = 6`,
+/-- **Proposition 10.15(c), the worked round (`examples/governance_frontier.py` part E).** `n = 100`, `m = 6`,
 `c = γ·ῑ` with `ῑ = 836971/25000000`, ninety records `10⁻⁷`, ten `10⁻⁵`, `a = 9/100000`, weight `1` for each good
 record and `r` for each poor one. The common cap `a/(cm + U)` is `0.290`, whatever the weights; the ninety alone are
 served at `a/(6c + 90·10⁻⁷) = 0.429`; the ninety and all hundred tie at
@@ -2716,7 +2716,7 @@ end Weights
 
 end PartD
 
-/-! ## Part E. What a floor costs in hazard (Proposition 10.19) -/
+/-! ## Part E. What a floor costs in hazard (Proposition 10.13) -/
 
 section PartE
 
@@ -2725,36 +2725,36 @@ open Veil
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
-/-! ### Proposition 10.19 (what a floor costs in hazard): the benchmark form -/
+/-! ### Proposition 10.13 (what a floor costs in hazard): the benchmark form -/
 
-/-- **Proposition 10.19(b), the function `Φ` of Proposition 10.6.** `Φ(θ) = c·m·θ + Σ_p` the least of
+/-- **Proposition 10.13(b), the function `Φ` of Proposition 10.6.** `Φ(θ) = c·m·θ + Σ_p` the least of
 `c·(x − θ)⁺ + (u p − h p)·x` over `0 ≤ x ≤ D p`, which the tier of Proposition 10.6 attains (`Veil.tier_min`). The
 same function as WP5's `Veil.RoundII.sepObj`. -/
 noncomputable def benchPhi (m : ℕ) (c : ℝ) (u h D : ι → ℝ) (θ : ℝ) : ℝ :=
   c * m * θ + ∑ p, partCost c θ (u p) (h p) (tier c θ (u p) (h p) (D p))
 
-/-- **Proposition 10.19(b), a party's weight in `Γ`.** `(c − κ⁻)⁺` for the net own hazard `κ = u − h`. -/
+/-- **Proposition 10.13(b), a party's weight in `Γ`.** `(c − κ⁻)⁺` for the net own hazard `κ = u − h`. -/
 noncomputable def floorWeight (c κ : ℝ) : ℝ := max (c - max (-κ) 0) 0
 
-/-- **Proposition 10.19(b), the function minimized in the least under floors `f`.** `Φ(θ) + Σ_p (c − κ_p⁻)⁺·(f p − θ)⁺`. -/
+/-- **Proposition 10.13(b), the function minimized in the least under floors `f`.** `Φ(θ) + Σ_p (c − κ_p⁻)⁺·(f p − θ)⁺`. -/
 noncomputable def floorObj (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) (θ : ℝ) : ℝ :=
   benchPhi m c u h D θ + ∑ p, floorWeight c (u p - h p) * max (f p - θ) 0
 
-/-- **Proposition 10.19, the least total hazard of Proposition 10.6 under floors `f`.** The greatest lower bound of
+/-- **Proposition 10.13, the least total hazard of Proposition 10.6 under floors `f`.** The greatest lower bound of
 `totalHazard` over the plans `f ≤ e ≤ D`. -/
 noncomputable def floorLeast (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) : ℝ :=
   sInf (totalHazard m c u h D '' {e | ∀ p, f p ≤ e p ∧ e p ≤ D p})
 
-/-- **Proposition 10.19, what floors cost in hazard.** `𝒫(f)`: the least under the floors less the least over the
+/-- **Proposition 10.13, what floors cost in hazard.** `𝒫(f)`: the least under the floors less the least over the
 box. -/
 noncomputable def floorPrice (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) : ℝ :=
   floorLeast m c u h D f - floorLeast m c u h D (fun _ => 0)
 
-/-- **Proposition 10.19(b), `Φ(ν*)`.** The least of `Φ` over `θ ≥ 0`. -/
+/-- **Proposition 10.13(b), `Φ(ν*)`.** The least of `Φ` over `θ ≥ 0`. -/
 noncomputable def benchMin (m : ℕ) (c : ℝ) (u h D : ι → ℝ) : ℝ :=
   sInf (benchPhi m c u h D '' Set.Ici 0)
 
-/-- **Proposition 10.19(b), `Γ(f)`.** The least over `θ ≥ 0` of `Φ(θ) − Φ(ν*) + Σ_p (c − κ_p⁻)⁺·(f p − θ)⁺`. -/
+/-- **Proposition 10.13(b), `Γ(f)`.** The least over `θ ≥ 0` of `Φ(θ) − Φ(ν*) + Σ_p (c − κ_p⁻)⁺·(f p − θ)⁺`. -/
 noncomputable def floorGamma (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) : ℝ :=
   sInf ((fun θ => benchPhi m c u h D θ - benchMin m c u h D +
     ∑ p, floorWeight c (u p - h p) * max (f p - θ) 0) '' Set.Ici 0)
@@ -2940,7 +2940,7 @@ theorem e_floorObj_min (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) (hc : 0 ≤ c)
     have : (0 : ℝ) ≤ c * m := mul_nonneg hc (Nat.cast_nonneg m)
     nlinarith
 
-/-- **Proposition 10.19(b), the least under floors.** For `0 ≤ c`, `m ≤ n`, floors `0 ≤ f ≤ D` and a least point
+/-- **Proposition 10.13(b), the least under floors.** For `0 ≤ c`, `m ≤ n`, floors `0 ≤ f ≤ D` and a least point
 `θ₀ ≥ 0` of `floorObj` (one exists: `e_floorObj_min`), the least of Proposition 10.6's total hazard over the plans
 `f ≤ e ≤ D` is `Σ_p h p·D p + Σ_p κ_p⁺·f p + Φ(θ₀) + Σ_p (c − κ_p⁻)⁺·(f p − θ₀)⁺`, with `κ = u − h`, and a plan
 attains it. -/
@@ -2982,7 +2982,7 @@ theorem e_obj_zero (m : ℕ) (c : ℝ) (u h D : ι → ℝ) (θ : ℝ) (hθ : 0 
   unfold floorObj
   rw [Finset.sum_eq_zero fun p _ => by rw [max_eq_right (by linarith : (0 : ℝ) - θ ≤ 0), mul_zero], add_zero]
 
-/-- (helper) **The values behind Proposition 10.19(b).** For `0 ≤ c`, `m ≤ n` and `0 ≤ f ≤ D` there are least points
+/-- (helper) **The values behind Proposition 10.13(b).** For `0 ≤ c`, `m ≤ n` and `0 ≤ f ≤ D` there are least points
 `θ_f` of `floorObj` and `ν` of `Φ` on `θ ≥ 0`, and with them the least under the floors, the least over the box,
 `Φ(ν*)` and `Γ(f)` are as follows. -/
 theorem e_values (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) (hc : 0 ≤ c) (hm : m ≤ Fintype.card ι)
@@ -3026,7 +3026,7 @@ theorem e_values (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) (hc : 0 ≤ c) (hm :
 /-- (helper) A party's weight in `Γ` is nonnegative. -/
 theorem e_weight_nonneg (c κ : ℝ) : 0 ≤ floorWeight c κ := le_max_right _ _
 
-/-- **Proposition 10.19(b), the exact price of floors.** For the total hazard of Proposition 10.6,
+/-- **Proposition 10.13(b), the exact price of floors.** For the total hazard of Proposition 10.6,
 `c·Top_m(e) + Σ_p κ_p e_p + Σ_p h_p D_p` with `κ = u − h`, `0 ≤ c`, `m ≤ n` and floors `0 ≤ f ≤ D`:
 `𝒫(f) = Σ_p κ_p⁺ f_p + Γ(f)`, `Γ(f) ≥ 0`, and the least over `θ ≥ 0` that defines `Γ(f)` is attained. -/
 theorem floor_price_exact (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) (hc : 0 ≤ c) (hm : m ≤ Fintype.card ι)
@@ -3072,7 +3072,7 @@ theorem e_phi_flat_c0 (m : ℕ) (u h D : ι → ℝ) (θ : ℝ) :
   · ring
   · exfalso; push Not at h1 h2; linarith
 
-/-- **Proposition 10.19(b), when the floors cost only their linear part.** For `0 ≤ c`, `m ≤ n` and `0 ≤ f ≤ D`,
+/-- **Proposition 10.13(b), when the floors cost only their linear part.** For `0 ≤ c`, `m ≤ n` and `0 ≤ f ≤ D`,
 `Γ(f) = 0` exactly when some least point `θ ≥ 0` of `Φ` is at least every `f p` with `κ_p > −c`. -/
 theorem gamma_zero_iff (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) (hc : 0 ≤ c) (hm : m ≤ Fintype.card ι)
     (hf : ∀ p, 0 ≤ f p ∧ f p ≤ D p) :
@@ -3115,7 +3115,7 @@ theorem gamma_zero_iff (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) (hc : 0 ≤ c)
       rw [← hte, hbm]; linarith [hminν t ht, hS t]
     linarith
 
-/-- **Proposition 10.19(b), every party refused.** When every `κ_p ≥ 0` (`h p ≤ u p`), for `0 ≤ c`, `m ≤ n` and
+/-- **Proposition 10.13(b), every party refused.** When every `κ_p ≥ 0` (`h p ≤ u p`), for `0 ≤ c`, `m ≤ n` and
 `0 ≤ f ≤ D`, `Γ(f) = c·Top_m(f)`. -/
 theorem gamma_all_refused (m : ℕ) (c : ℝ) (u h D f : ι → ℝ) (hc : 0 ≤ c) (hm : m ≤ Fintype.card ι)
     (hf : ∀ p, 0 ≤ f p ∧ f p ≤ D p) (hall : ∀ p, h p ≤ u p) :
@@ -3201,7 +3201,7 @@ theorem e_least_part_slope (c θ u h D : ℝ) (hc : 0 ≤ c) (hD : 0 ≤ D) (hθ
       · intro hθD
         rw [min_eq_right hθD]; ring
 
-/-- (helper) The weight in the filter form of Proposition 10.19(c): `(c − κ⁻)⁺ = c − κ⁻` where `κ > −c`, else `0`. -/
+/-- (helper) The weight in the filter form of Proposition 10.13(c): `(c − κ⁻)⁺ = c − κ⁻` where `κ > −c`, else `0`. -/
 theorem e_weight_ite (c κ : ℝ) (hc : 0 ≤ c) :
     floorWeight c κ = if -c < κ then c - max (-κ) 0 else 0 := by
   split_ifs with h
@@ -3212,7 +3212,7 @@ theorem e_weight_ite (c κ : ℝ) (hc : 0 ≤ c) :
     · rw [max_eq_left (by linarith : (0 : ℝ) ≤ -κ)]; linarith
   · exact e_weight_zero c κ hc (by push Not at h; exact h)
 
-/-- **Proposition 10.19(c), a common floor.** For the total hazard of Proposition 10.6 with `0 ≤ c`, `m ≤ n`, and a
+/-- **Proposition 10.13(c), a common floor.** For the total hazard of Proposition 10.6 with `0 ≤ c`, `m ≤ n`, and a
 common floor `0 ≤ φ ≤ min_p D_p`, the floor costs exactly `φ·(Σ_p κ_p⁺ + min(s₀⁺, Σ_{p: κ_p > −c} (c − κ_p⁻)))`, with
 `κ = u − h` and `s₀ = c·m − c·#{p : κ_p ≤ −c} + Σ_{p: −c < κ_p < 0} κ_p`, the slope of `Φ` at `0`. -/
 theorem common_floor_price (m : ℕ) (c : ℝ) (u h D : ι → ℝ) (φ : ℝ) (hc : 0 ≤ c) (hm : m ≤ Fintype.card ι)
@@ -3289,7 +3289,7 @@ theorem common_floor_price (m : ℕ) (c : ℝ) (u h D : ι → ℝ) (φ : ℝ) (
     rw [hobj, hobj, max_eq_right (by linarith : φ - θs ≤ 0), mul_zero, add_zero] at hup
     nlinarith
 
-/-! ### Proposition 10.19(a): the subgradient bound and the top-m correction -/
+/-! ### Proposition 10.13(a): the subgradient bound and the top-m correction -/
 
 omit [DecidableEq ι] in
 /-- (helper) At a point `e*` of the box where `g·(e − e*) ≥ 0` on the box, `e*_p = 0` where `g_p > 0` and
@@ -3313,7 +3313,7 @@ theorem e_normal_cone (D es g : ι → ℝ) (hes : ∀ p, 0 ≤ es p ∧ es p �
     nlinarith [(hes p).2]
 
 omit [DecidableEq ι] in
-/-- **Proposition 10.19(a), the subgradient bound.** Let `H` have a subgradient `g` at a plan `e*` of the box
+/-- **Proposition 10.13(a), the subgradient bound.** Let `H` have a subgradient `g` at a plan `e*` of the box
 `0 ≤ e ≤ D` (`H e ≥ H e* + g·(e − e*)` for every `e`) with `g·(e − e*) ≥ 0` on the box (so `e*` is a least plan;
 that a convex `H` has such a `g` at a least plan is cited from convex analysis, and for `H_λ` it is built by
 `riskHazard_subgrad`). Then for floors `f` every plan `f ≤ e ≤ D` has
@@ -3335,7 +3335,7 @@ theorem floor_price_subgradient (H : (ι → ℝ) → ℝ) (D f es g : ι → �
   linarith [hsub e]
 
 omit [DecidableEq ι] in
-/-- **Proposition 10.19(a), equality where `H` is affine.** If moreover `H(e) = H(e*) + g·(e − e*)` on the box, the
+/-- **Proposition 10.13(a), equality where `H` is affine.** If moreover `H(e) = H(e*) + g·(e − e*)` on the box, the
 plan that serves `f_p` where `g_p > 0` and `max(f_p, e*_p)` elsewhere lies in `[f, D]` and has
 `H − H(e*) = Σ_{p: g_p > 0} g_p f_p`: the bound of `floor_price_subgradient` is the price. -/
 theorem floor_price_affine (H : (ι → ℝ) → ℝ) (D f es g : ι → ℝ) (hes : ∀ p, 0 ≤ es p ∧ es p ≤ D p)
@@ -3361,7 +3361,7 @@ theorem floor_price_affine (H : (ι → ℝ) → ℝ) (D f es g : ι → ℝ) (h
     · rw [hn.2 hg, max_eq_right (hf p).2, sub_self, mul_zero, max_eq_right hg.le, zero_mul]
     · rw [hg]; simp
 
-/-- **Proposition 10.19(a), the subgradients of Top_m.** Let `w ∈ [0, 1]ⁿ` with `Σ w = m ≤ n`, `w_p = 1` where `v_p`
+/-- **Proposition 10.13(a), the subgradients of Top_m.** Let `w ∈ [0, 1]ⁿ` with `Σ w = m ≤ n`, `w_p = 1` where `v_p`
 lies above a level `t` and `w_p = 0` where it lies below (for `t` the `m`-th largest entry: the weights the
 proposition describes). Then `Top_m(v) = Σ_p w_p v_p` and, for every `x`, `Top_m(x) ≥ Top_m(v) + Σ_p w_p (x_p − v_p)`. -/
 theorem topSum_subgrad (m : ℕ) (v w : ι → ℝ) (t : ℝ) (hm : m ≤ Fintype.card ι) (hw0 : ∀ p, 0 ≤ w p)
@@ -3383,7 +3383,7 @@ theorem topSum_subgrad (m : ℕ) (v w : ι → ℝ) (t : ℝ) (hm : m ≤ Fintyp
   rw [heq, ← Finset.sum_add_distrib]
   refine le_trans (le_of_eq (Finset.sum_congr rfl fun p _ => by ring)) this
 
-/-- **Proposition 10.19(a), the subgradient of `H_λ` with the top-`m` correction.** For the worst-case total hazard
+/-- **Proposition 10.13(a), the subgradient of `H_λ` with the top-`m` correction.** For the worst-case total hazard
 `H_λ = riskHazard` of Proposition 10.7, a plan `e*`, and top-`m` weights `w` of the adversarial entries
 `v_p = γ(ῑ e*_p + λ_p(D_p − e*_p))` at `e*` (as in `topSum_subgrad`), `g_p = κ_p + γ(ῑ − λ_p)·w_p` with
 `κ_p = u_p − λ_p u°_p` is a subgradient: `H_λ(e) ≥ H_λ(e*) + Σ_p g_p (e_p − e*_p)` for every `e`. -/
@@ -3405,7 +3405,7 @@ theorem riskHazard_subgrad (m : ℕ) (g ib : ℝ) (lam u uo D es w : ι → ℝ)
   rw [hs]
   linarith
 
-/-! ### Proposition 10.19, the worked numbers -/
+/-! ### Proposition 10.13, the worked numbers -/
 
 /-- (helper) Top_m over all `n` parties is the total. -/
 theorem e_topSum_all (v : ι → ℝ) : topSum (Fintype.card ι) v = ∑ p, v p := by
@@ -3415,7 +3415,7 @@ theorem e_topSum_all (v : ι → ℝ) : topSum (Fintype.card ι) v = ∑ p, v p 
     rw [Finset.eq_univ_of_card A hA]
   · simpa using le_topSum (Fintype.card ι) v Finset.univ rfl
 
-/-- **Table 15.1's floor priced (Section 10, after Proposition 10.19; `examples/governance_frontier.py` part B).** Two
+/-- **Table 14.1's floor priced (Section 10, after Proposition 10.13; `examples/governance_frontier.py` part B).** Two
 parties, unit demands, `m = n = 2`, `γ = 1/10`, `ῑ = 1/5`, `λ = (1, 1/10)`, own hazards `u = (0, 0)` inside and
 `u° = (0, 1/100)` outside: `H_λ(e) = 111/1000 − (2/25)e₁ + (9/1000)e₂` (affine, since `Top_2` of two entries is their
 sum); its least over the box is `31/1000`; under a floor of `1/2` for the second party the least is
@@ -3447,7 +3447,7 @@ theorem worked_table151_floor :
   · unfold hazard; rw [htop, Fin.sum_univ_two]; simp; norm_num
   · unfold hazard; rw [htop, Fin.sum_univ_two]; simp; norm_num
 
-/-- **The installation's floor priced (Section 10, after Proposition 10.19; `examples/governance_frontier.py` parts A
+/-- **The installation's floor priced (Section 10, after Proposition 10.13; `examples/governance_frontier.py` parts A
 and B).** Six parties, `m = 2`, `γ = 1/1000`, `ῑ = 0.06`, `λ = 0.1`, five records at `10⁻⁷` and the sixth at
 `9 × 10⁻⁵`, `u° = u`, unit demands. With top-`2` weights `(1/5, …, 1/5, 1)` at the least plan `e*` (serve the five),
 the sixth party's subgradient entry is `g₆ = 8.1 × 10⁻⁵ − 4 × 10⁻⁵ = 4.1 × 10⁻⁵`: its net own hazard less the
@@ -3535,12 +3535,12 @@ theorem worked_installation_floor :
 
 end PartE
 
-/-! ## Part F. Leftover numbers of Sections 7, 13 and 14 (rebuild tails, majority panel, the move box, delayed review, the hold) -/
+/-! ## Part F. Leftover numbers of Sections 7, 12 and 13 (rebuild tails, majority panel, the move box, delayed review, the hold) -/
 
 section PartF
 
 
-/-! ## Part F. Binomial and hypergeometric tails of Section 13, computed exactly -/
+/-! ## Part F. Binomial and hypergeometric tails of Section 12, computed exactly -/
 
 /-- **The binomial tail.** `P[Bin(n, q) ≥ z]`: the sum over `j` from `z` to `n` of `C(n, j)·q^j·(1 − q)^(n − j)`. -/
 noncomputable def binTail (n z : ℕ) (q : ℝ) : ℝ :=
@@ -3613,7 +3613,7 @@ theorem f_rebuild_nat :
     (10 ^ 44) * f_tailN 100 34 (1000 ^ 10) (999 ^ 10) ≤ 263 * (1000 ^ 10) ^ 100 := by
   refine ⟨by decide, by decide, by decide, by decide, by decide⟩
 
-/-- **Seats rebuilt before they fail (Section 13, `examples/proactive.py`).** Each of `100` seats is compromised in a
+/-- **Seats rebuilt before they fail (Section 12, `examples/proactive.py`).** Each of `100` seats is compromised in a
 round with chance `p = 10⁻³`, independently, and stays so until it is rebuilt. Without rebuilding, after `1,000`
 rounds the chance that `34` or more (the harmful level of a quorum of `67`) are compromised is
 `P[Bin(100, 1 − (1 − p)^1000) ≥ 34] ≥ 1 − 10⁻⁹` ("almost surely"). Rebuilt at least every `W` rounds, a seat is
@@ -3635,19 +3635,19 @@ theorem worked_rebuild_tails :
     f_ratio_le _ _ _ _ (by norm_num) (by positivity) k3, f_le_ratio _ _ _ _ (by norm_num) (by positivity) k4,
     f_ratio_le _ _ _ _ (by norm_num) (by positivity) k5⟩
 
-/-- **The hypergeometric weight of Section 13's pool.** A panel of `k` distinct seats drawn from the `95` eligible
+/-- **The hypergeometric weight of Section 12's pool.** A panel of `k` distinct seats drawn from the `95` eligible
 seats, `32` of them the adversary's, holds `a` adversarial seats with chance `C(32, a)·C(63, k − a)/C(95, k)`. -/
 noncomputable def poolHyp (k a : ℕ) : ℝ :=
   (Nat.choose 32 a : ℝ) * (Nat.choose 63 (k - a) : ℝ) / (Nat.choose 95 k : ℝ)
 
-/-- **A threshold panel's escape chance in Section 13's pool (`examples/threshold_panels.py`, Part 3).** A panel of
+/-- **A threshold panel's escape chance in Section 12's pool (`examples/threshold_panels.py`, Part 3).** A panel of
 `k` seats drawn without replacement that acts when at most `r` refuse lets an attempt through in a blind round
 (chance `s = 1/100`) and otherwise when its adversarial seats (which pass every attempt) and the honest seats that
 pass (each with chance `1/10`, independently) number at least `k − r`. -/
 noncomputable def poolEscape (k r : ℕ) : ℝ :=
   1 / 100 + (1 - 1 / 100) * ∑ a ∈ Finset.range (k + 1), poolHyp k a * binTail (k - a) (k - r - a) (1 / 10)
 
-/-- **A threshold panel's refusal of honest actions in Section 13's pool (`examples/threshold_panels.py`).** The
+/-- **A threshold panel's refusal of honest actions in Section 12's pool (`examples/threshold_panels.py`).** The
 adversarial seats refuse every honest request and each honest seat refuses one with chance `1/100`, independently;
 the panel refuses when more than `r` refuse. -/
 noncomputable def poolRefusal (k r : ℕ) : ℝ :=
@@ -3695,12 +3695,12 @@ theorem f_panel_nat :
     10 ^ 6 * f_poolN 61 (fun a => 28 + 1 - a) 100 99 ≤ 357 * (f_cho 95 61 * 100 ^ 61) := by
   refine ⟨by decide, by decide, by decide, by decide, by decide, by decide⟩
 
-/-- **The majority panel under the bottleneck's draw (Section 13, after Proposition 13.7; `examples/threshold_panels.py`,
+/-- **The majority panel under the bottleneck's draw (Section 12, after Proposition 12.9; `examples/threshold_panels.py`,
 Part 3).** In the pool of `95` seats of which the adversary holds `32`, a panel of `61` drawn without replacement that
 acts when `31` pass lets an attempt through with chance in `[0.0271, 0.0272]` (the paper's `0.027`, blind rounds
 included); one that acts when `33` pass, with chance in `[0.01249, 0.01250]` (the paper's `0.0125`), and it refuses
 an honest action with chance in `[3.56, 3.57] × 10⁻⁴` (the paper's `0.04%`). The independence of honest seats outside
-blind rounds is the premise of Proposition 7.4, as the paper says; the chances under it are computed here exactly. -/
+blind rounds is the premise of Proposition 7.5, as the paper says; the chances under it are computed here exactly. -/
 theorem worked_majority_draw :
     (271 / 10000 : ℝ) ≤ poolEscape 61 30 ∧ poolEscape 61 30 ≤ 272 / 10000 ∧
       (1249 / 100000 : ℝ) ≤ poolEscape 61 28 ∧ poolEscape 61 28 ≤ 1250 / 100000 ∧
@@ -3723,7 +3723,7 @@ theorem worked_majority_draw :
   push_cast at l1 l2 l3 l4 l5 l6 ⊢
   refine ⟨by linarith, by linarith, by linarith, by linarith, by linarith, by linarith⟩
 
-/-- **Proposition 7.3(a)'s bound in Section 13's pool (`examples/threshold_panels.py`, Part 1).** Unanimous panels of
+/-- **Proposition 7.3(a)'s bound in Section 12's pool (`examples/threshold_panels.py`, Part 1).** Unanimous panels of
 `k` distinct seats from the `95` eligible, `32` of them the adversary's; the bound prices the draw without replacement
 from plant moments: `Σ_j C(k, j)·q_k^(k − j)·π_j` with `q_k = 32/(95 − k + 1)` and the moments of `j` distinct honest
 seats `π_j = C(63, j)/C(95, j)·(s + (1 − s)·t^j)` (`π_0 = 1`), `s = 1/100`, `t = 1/10`. -/
@@ -3731,7 +3731,7 @@ noncomputable def poolBound73 (k : ℕ) : ℝ :=
   ∑ j ∈ Finset.range (k + 1), (Nat.choose k j : ℝ) * (32 / (95 - k + 1 : ℝ)) ^ (k - j) *
     (if j = 0 then 1 else (Nat.choose 63 j : ℝ) / (Nat.choose 95 j : ℝ) * (1 / 100 + (1 - 1 / 100) * (1 / 10) ^ j))
 
-/-- **Seven authorizers by the bound of Proposition 7.3 (Section 13, after Proposition 13.7).** With the target
+/-- **Seven authorizers by the bound of Proposition 7.3 (Section 12, after Proposition 12.9).** With the target
 `15/1000`, the bound exceeds the target for one to six authorizers and meets it at seven: the least `k` is `7`. -/
 theorem worked_seven_by_bound :
     (∀ k ∈ Finset.Icc 1 6, (15 / 1000 : ℝ) < poolBound73 k) ∧ poolBound73 7 ≤ 15 / 1000 := by
@@ -3744,10 +3744,10 @@ theorem worked_seven_by_bound :
   · simp only [poolBound73, ← f_cho_eq, Finset.sum_range_succ, Finset.sum_range_zero]
     norm_num [f_cho, Nat.descFactorial, Nat.factorial]
 
-/-- **The move on a box, composed (Section 14, after Proposition 14.4; `examples/spillover.py`, parts A and D).** A
+/-- **The move on a box, composed (Section 13, after Proposition 13.6; `examples/spillover.py`, parts A and D).** A
 review moved from the second authorizer of one class to the third of another, where the potency-weighted exposure is
 `R` times as large, lowers the certified hazard at a point `(ρ_A, s)` exactly when
-`R·(ῑ(2) − ῑ(3)) > ῑ(1) − ῑ(2)` (Proposition 14.4(1)). On the box `ρ_A ∈ [0.12, 0.154]`, `s ∈ [0, 1/100]`:
+`R·(ῑ(2) − ῑ(3)) > ῑ(1) − ῑ(2)` (Proposition 13.6(1)). On the box `ρ_A ∈ [0.12, 0.154]`, `s ∈ [0, 1/100]`:
 (1) at the box's corner, where the least-hazard rule evaluates, it does so exactly when `R > 500/77 = 6.49`;
 (2) it does so at every point of the box exactly when `R > 25/3 = 8.33`; (3) the lower end of the new saving beats the
 upper end of the displaced one exactly when `R` exceeds the ratio of the two ends, `10.39`. -/
@@ -3790,7 +3790,7 @@ theorem move_box_thresholds (R : ℝ) :
   · rw [gt_iff_lt, div_lt_iff₀ (by norm_num)]
     constructor <;> intro h <;> linarith
 
-/-- **What the gain on the whole class omits (Section 14, after the proposition on added review; the rearranged
+/-- **What the gain on the whole class omits (Section 13, after the proposition on added review; the rearranged
 identity).** In class `j`, `−(ῑ_j − ῑ'_j)(e − z) + (λ̄_A − ῑ_j)z = −(ῑ_j − ῑ'_j)e + (λ̄_A − ῑ'_j)z`; and for
 `ῑ'_j ≤ ῑ_j` the positive part that `H_D` charges a delayed unit, `(λ̄_A − ῑ'_j)⁺` against `(λ̄_A − ῑ_j)⁺`, is more
 by at most `ῑ_j − ῑ'_j`, and by exactly that when `λ̄_A ≥ ῑ_j` (only then, when `ῑ'_j < ῑ_j`). -/
@@ -3814,7 +3814,7 @@ theorem delayed_charge_coefficient (ι ι' lam e z : ℝ) (hι : ι' ≤ ι) :
     · rw [max_eq_right h'] at heq; linarith
     · rw [max_eq_left h'] at heq; linarith
 
-/-- **At `f_out = 1` the test does not depend on `γ` (Section 14, after the proposition on added review).** With
+/-- **At `f_out = 1` the test does not depend on `γ` (Section 13, after the proposition on added review).** With
 `u°_p = u_p + γ·f_out` and `f_out = 1`, `u°_p − u_p = γ`; then the gain `γ·G₁`, the delayed term `γ·D₁` and the own
 term `(u°_p − u_p)·O₁ = γ·O₁` all carry `γ`, and for every `γ > 0` the review pays (`G > H_D + H_O`) exactly when
 `G₁ > D₁ + O₁`. -/
@@ -3827,7 +3827,7 @@ theorem outside_test_free_of_gamma (γ u G₁ D₁ O₁ : ℝ) (hγ : 0 < γ) :
   · intro hh; by_contra hc; rw [not_lt] at hc; nlinarith
   · intro hh; nlinarith
 
-/-- **Review paid for by delaying honest work, worked (Section 14, after the proposition on added review;
+/-- **Review paid for by delaying honest work, worked (Section 13, after the proposition on added review;
 `examples/spillover.py`, part C).** Section 10's round (`k = 2`, `γ = 1/1000`, `m = 6`, `n = 100`, `a = 9 × 10⁻⁵`,
 `U = 1.09 × 10⁻⁴`, common cap `θ = a/(6γῑ(2) + U)`), half of every party's exposure in class `A`, a third authorizer
 on class `A`. Writing `v₃ = ῑ(2) − ῑ(3)` and `G₁ = 6θ/2·v₃` (the gain over `γ`): `G = γG₁ = 1.73 × 10⁻⁵`; the review
@@ -3860,19 +3860,19 @@ theorem worked_delayed_review (i2 i3 θ v3 G1 : ℝ) (hi2 : i2 = 1 / 100 + (1 - 
     | (rw [abs_le]; constructor <;> norm_num)
     | field_simp
 
-/-- **The hold's factor at three authorizers (Proposition 7.10; `examples/hold.py`).** With three authorizers, two
+/-- **The hold's factor at three authorizers (Proposition 7.17; `examples/hold.py`).** With three authorizers, two
 seats on each plant's panel and three plants a batch (`k = 3`, `k_P = 2`, `P = 3`) and `q̄ = 6/100`, a round in state
 `θ` escapes with chance `(q̄ + (1 − q̄)θ)³·(1 − ((1 − q̄)θ)²)³`. -/
 noncomputable def holdFactor3 (θ : ℝ) : ℝ :=
   (6 / 100 + (1 - 6 / 100) * θ) ^ 3 * (1 - ((1 - 6 / 100) * θ) ^ 2) ^ 3
 
-/-- **The hold's own escape bounds (Section 7, after Proposition 7.10, worked example; `examples/hold.py`).** Over
+/-- **The hold's own escape bounds (Section 7, after Proposition 7.17, worked example; `examples/hold.py`).** Over
 states `θ ∈ [1/10, 1]` the factor `G_P` at `k = 3` lies in `[0.07707, 0.07709]` (at most `0.42558³` everywhere, and at
 least its value at `θ = 0.5933`); at `k = 2` it lies in `[0.132922, 0.1329232]` (`worked_hold_floor`). Under any law of
 states with chance at most `s = 1/100` above `θ = 1/10`, the hold's escape bound `s·G_P + (1 − s)·ρ_A^k`
 (`ρ_A = 77/500`) is then in `[0.00435, 0.00445)` at `k = 3` (the paper's `0.0044`) and in `[0.02475, 0.02485)` at
 `k = 2` (the paper's `0.0248`), for every `G_P` in those ranges. The bound `s·G_P + (1 − s)ρ_A^k` for any such law is
-the script's (Proposition 7.10's grey states); its values are certified here. -/
+the script's (Proposition 7.17's grey states); its values are certified here. -/
 theorem worked_hold_escape :
     (∀ θ : ℝ, 1 / 10 ≤ θ → θ ≤ 1 → holdFactor3 θ ≤ (42558 / 100000) ^ 3) ∧
       7707 / 100000 ≤ holdFactor3 (5933 / 10000) ∧ ((42558 : ℝ) / 100000) ^ 3 ≤ 7709 / 100000 ∧

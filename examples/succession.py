@@ -4,7 +4,7 @@
     its deposit, the adversary holds m = 11 units where the regime counts 6. Certified hazard at the round's cap.
 (2) Successors' shares of delta_S (Section 10, "Prices that follow"): the i-th successor is given delta_S/(i(i+1)), which sums to
     less than delta_S however many there are and however fast they come. What the share asks of screening, by
-    Proposition 14.7 (Section 14): (m q + psi) <= eps2 (n_eps + 1)/((1 - d) M). Inputs as the paper's example:
+    Proposition 13.10 (Section 13): (m q + psi) <= eps2 (n_eps + 1)/((1 - d) M). Inputs as the paper's example:
     n_eps + 1 = 100, M = 1e8 units of input, coalition and newcomers' share m q + psi = 1e-6; illustrative
     delta_S = 1e-3, half of each successor's share given to eps2. Solve for the screening miss (1 - d) allowed.
 (3) Churn: a party that renews its configuration every round is charged the no-record bound u0 (Section 8,

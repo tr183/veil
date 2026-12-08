@@ -1,4 +1,4 @@
-== A. Proposition 7.8(1): draws that never pass
+== A. Proposition 7.15(1): draws that never pass
 two independent draws that never pass: each passes with chance 0 <= iota = 1/10 (the premise holds);
   escape chance 0; the proposition's value 1-(1-iota)^2 = 19/100
 

@@ -22,7 +22,7 @@ section Controls
 
 open Matrix
 
-/-- **The start premise of Proposition 11.4(d) carries weight.** Three stocks with the upper matrix `coupledA3` (the
+/-- **The start premise of Proposition 11.5(d) carries weight.** Three stocks with the upper matrix `coupledA3` (the
 second taking all of the first, the third half of each), thresholds `(1, 1, 2/5)` and the start `X 0 = X̄ 0 =
 (1, 0, 0)`, below the thresholds: with the rates at their bounds and no exposure landing (`b t = 0`), whatever the
 gate admits, the third stock is `1/2 > 2/5` in round `1`. The start's orbit passes the thresholds at `k = 1`. -/
@@ -38,7 +38,7 @@ theorem coupled_start_needed (adm : ℕ → ℝ) (X : ℕ → Fin 3 → ℝ) (hX
   · simp [coupledA3, Matrix.mulVec, dotProduct, Fin.sum_univ_three]
     norm_num
 
-/-- **A rate certified from empty is not safe from a higher start (Proposition 11.4(e)).** In the worked example,
+/-- **A rate certified from empty is not safe from a higher start (Proposition 11.5(e)).** In the worked example,
 `21/50` is admitted forever from empty, but from a start known only to lie below `(1, 1/2)` the worst path passes the
 first threshold in round `1` (`1002/1000 > 1`): the start counts. -/
 theorem rate_from_empty_not_from_start :
@@ -47,7 +47,7 @@ theorem rate_from_empty_not_from_start :
   simp [coupledAbarEx, coupledBEx, coupledXEx]
   norm_num
 
-/-- **The condition of part 3 is not that of part 2 (Proposition 11.7).** Ages `1` and `2` with weights `9/10` and
+/-- **The condition of part 3 is not that of part 2 (Proposition 11.1).** Ages `1` and `2` with weights `9/10` and
 `1/10`, `U = 1/10` and `d = 1/5` meet `U ≥ d (w − 1)/2`, yet the sharp bound `14/45` is below the simple bound
 `8/25` of part 2. -/
 theorem window_part3_condition_not_part2 :

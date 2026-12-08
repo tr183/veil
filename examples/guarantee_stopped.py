@@ -1,4 +1,4 @@
-"""Veil.Guarantee.guarantee_with_removal and Proposition 7.13: the guarantee with removal (Section 10) when the
+"""Veil.Guarantee.guarantee_with_removal and Proposition 7.20: the guarantee with removal (Section 10) when the
 bounds hold only while the certificate holds, its eta/(eta+kappa) form, and a deposit shared by two identities.
 
 Run: python3 -I guarantee_stopped.py        (standard library only; exact fractions; fixed seed)
@@ -14,7 +14,7 @@ harmWithin and failWithin as defined there (the first harm, the first failure of
 3. Control: with the lives bound asked only where the certificate has held, the conclusion fails.
 4. The form eta/(eta+kappa) (`guarantee_one_identity_per_deposit`): one race per deposit, a union over deposits, the
    ledger for the rest, the certificate's failure charged once. Checked on random processes.
-5. A deposit that backs two identities at once: each attempt meets the premise of Proposition 7.12, the adversary can
+5. A deposit that backs two identities at once: each attempt meets the premise of Proposition 7.19, the adversary can
    forfeit one deposit, and it harms with chance 51/100 > eta/kappa = 3/7 > eta/(eta+kappa) = 3/10.
 """
 from fractions import Fraction as F
@@ -284,7 +284,7 @@ harm = sum(p for (o1, o2), p in outcomes.items() if "harm" in (o1, o2))
 removals = sum(p * [o1, o2].count("caught") for (o1, o2), p in outcomes.items())
 forfeits = sum(p for (o1, o2), p in outcomes.items() if "caught" in (o1, o2))
 harms = sum(p * [o1, o2].count("harm") for (o1, o2), p in outcomes.items())
-print(f"  each attempt: H = {H1}, C = {C1}, kappa H = {kappa * H1} <= eta C = {eta * C1} (the premise of Proposition 7.12)")
+print(f"  each attempt: H = {H1}, C = {C1}, kappa H = {kappa * H1} <= eta C = {eta * C1} (the premise of Proposition 7.19)")
 print(f"  deposits the adversary can forfeit: 1; expected harms {harms}, expected removals {removals}, expected forfeits {forfeits}")
 print(f"  chance of a harm: {harm} = {float(harm)};  M eta/kappa = {eta / kappa} = {float(eta / kappa):.4f};"
       f"  M eta/(eta+kappa) = {eta / (eta + kappa)}")

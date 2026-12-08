@@ -1,12 +1,12 @@
-"""Holds, freezes and the quorums of Section 13 (Proposition 13.4; the example after Proposition 13.6).
+"""Holds, freezes and the quorums of Section 12 (Proposition 12.6; the example after Proposition 12.8).
 Run: python3 -I quorum_hold.py
 
 A function held by N = 100 seats with a two-thirds quorum Q = 67; a coalition of six units at a cap of 5 and a room
-of 2 holds 32 seats. h honest seats cast no vote (held, if a hold removed seats, or frozen, Proposition 7.5).
+of 2 holds 32 seats. h honest seats cast no vote (held, if a hold removed seats, or frozen, Proposition 7.10).
 (a) Quorum fixed in seats: the coalition blocks every entry from N - Q + 1 - h seats; two conflicting entries need
     2Q - N + h coalition seats (each needs Q approvals, honest voters approve at most one, and only N - h - c vote).
-(b) Quorum recomputed as two thirds of the N - h seats left: Proposition 13.4 on N - h seats.
-Also the authorizer pool of Section 13: 32 adversarial of the 95 seats left after the requester's five, with h
+(b) Quorum recomputed as two thirds of the N - h seats left: Proposition 12.6 on N - h seats.
+Also the authorizer pool of Section 12: 32 adversarial of the 95 seats left after the requester's five, with h
 honest seats removed."""
 from fractions import Fraction as F
 from math import ceil

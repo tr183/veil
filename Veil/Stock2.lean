@@ -1,12 +1,12 @@
 /-
-veil: stocks of harm, second module (Section 11: Propositions 11.1(a) second sentence, (c) with a reserve, (d) the
-register gate, 11.4, 11.5, 11.6, 11.7, 11.8, 11.9, and the text around them). PROOFS, 5 December 2026.
+veil: stocks of harm, second module (Section 11: Propositions 11.4(a) second sentence, (c) with a reserve, (d) the
+register gate, 11.1, 11.2, 11.5, 11.6, 11.7, 11.11, and the text around them). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/Stock2_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
 `sorry` and leaving the helper lemmas out. The proofs are checked here: the word-for-word check, a build, the axiom
 audit and a replay.
 Built on `Veil.Stock` (release 12): its gate (`gateU`, `gateAdm`), its stock model and its alarm theorems are used,
-not restated. The register gate of 11.1(d) models effects in flight explicitly (each admission's recorded latest
+not restated. The register gate of 11.4(d) models effects in flight explicitly (each admission's recorded latest
 landing step and its landings), proves the stock below `U + R`, and discharges the premises `Veil.Stock.alarm_chance`
 takes on the rise and on what lands after the stop (`alarm_chance_register`).
 -/
@@ -22,7 +22,7 @@ namespace Veil.Stock2
 
 open Veil.Stock
 
-/-! ## Proposition 11.1: zero recovery, the alarm with a reserve, the register gate (d), and the link -/
+/-! ## Proposition 11.4: zero recovery, the alarm with a reserve, the register gate (d), and the link -/
 
 section Reg
 
@@ -31,9 +31,9 @@ open scoped ENNReal BigOperators
 open Veil.Stock
 
 
-/-! ### Zero recovery, the gate run (Proposition 11.1(a), second sentence) -/
+/-! ### Zero recovery, the gate run (Proposition 11.4(a), second sentence) -/
 
-/-- **Zero recovery, the gate run (Proposition 11.1(a)).** The gate of `Veil.Stock` run with no certified recovery
+/-- **Zero recovery, the gate run (Proposition 11.4(a)).** The gate of `Veil.Stock` run with no certified recovery
 (`r_lo = 0`), from `0 ≤ U0 ≤ sStar`, with potency bound `g_hi > 0` and any nonnegative requests, admits at most
 `(sStar − U0) / g_hi` of exposure in all: over every horizon `T`, `g_hi` times the total admitted is at most
 `sStar − U0`. -/
@@ -89,9 +89,9 @@ theorem after_stop_le (S r y : ℕ → ℝ) (A : ℕ) (R : ℝ)
   rw [show A + (t - A) = t by omega] at this
   linarith [hR t ht]
 
-/-! ### The alarm with a reserve, rising only while exposure runs (Proposition 11.1(c)) -/
+/-! ### The alarm with a reserve, rising only while exposure runs (Proposition 11.4(c)) -/
 
-/-- **One path under a detector, with a reserve (Proposition 11.1(c), on a path).** The stock rises by at most
+/-- **One path under a detector, with a reserve (Proposition 11.4(c), on a path).** The stock rises by at most
 `v ≥ 0` a round while exposure runs (rounds `t` with `t < A`, where the alarm stops exposure at the end of round `A`,
 `A = ⊤`: never), and after the stop it rises by at most `R ≥ 0` in all above its value at the stop. With the alarm
 level `xStar − v · (ℓ + 1) − R`, a start at most that level, and an alarm that comes by the end of round `τ + ℓ`,
@@ -167,7 +167,7 @@ theorem alarm_path_reserve (X : ℕ → ℝ) (A : ℕ∞) (v R xStar : ℝ) (ℓ
       rw [e] at h2
       linarith
 
-/-- **The chance of passing the threshold, with a reserve (Proposition 11.1(c)).** On any measure space of
+/-- **The chance of passing the threshold, with a reserve (Proposition 11.4(c)).** On any measure space of
 outcomes, let every path rise by at most `v ≥ 0` a round while exposure runs, rise by at most `R ≥ 0` in all after
 its alarm stops exposure, and start at most `xa = xStar − v · (ℓ + 1) − R`. If the outcomes on which the alarm comes
 late (the stock first exceeds `xa` in some round `τ` and the alarm is not raised by the end of round `τ + ℓ`) have
@@ -191,7 +191,7 @@ theorem alarm_chance_reserve {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
   have := alarm_path_reserve (X ω) (A ω) v R xStar ℓ hv hR (hrise ω) (hafter ω) (h0 ω) hin t
   linarith
 
-/-! ### The register gate (Proposition 11.1(d)): effects that land later
+/-! ### The register gate (Proposition 11.4(d)): effects that land later
 
 Rounds as in `Veil.Stock`: the step from `t` to `t + 1` admits `e t`. The exposure admitted in step `s` carries a
 recorded latest landing step `s + Δ s`; what of it lands in step `j` (adds to the stock at `j + 1`) is `L s j ≥ 0`,
@@ -231,7 +231,7 @@ theorem reg_partial_le (L : ℕ → ℕ → ℝ) (Δ : ℕ → ℕ) (e : ℕ →
 noncomputable def regLanded (L : ℕ → ℕ → ℝ) (Δ : ℕ → ℕ) (t : ℕ) : ℝ :=
   ∑ s ∈ Finset.range t, if t ≤ s + Δ s then ∑ j ∈ Finset.range t, L s j else 0
 
-/-- **Conservation of the register (Proposition 11.1(d)).** Moving an increment from `R` to `U` when its latest
+/-- **Conservation of the register (Proposition 11.4(d)).** Moving an increment from `R` to `U` when its latest
 step comes changes nothing: `U (t+1) + R (t+1) = (1 − r_lo) · U t + R t + g_hi · e t`. -/
 theorem register_step (r_lo g_hi U0 : ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ) (t : ℕ) :
     regU r_lo g_hi U0 e Δ (t + 1) + regR g_hi e Δ (t + 1)
@@ -270,7 +270,7 @@ theorem regR_nonneg (g_hi : ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ) (hg : 0 �
     0 ≤ regR g_hi e Δ t :=
   mul_nonneg hg (Finset.sum_nonneg fun s _ => by split_ifs; exacts [he s, le_rfl])
 
-/-- **The register does not rise in a round that admits nothing (Proposition 11.1(d)).** -/
+/-- **The register does not rise in a round that admits nothing (Proposition 11.4(d)).** -/
 theorem register_noninc (r_lo g_hi U0 : ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ) (t : ℕ)
     (hr : 0 ≤ r_lo) (hU : 0 ≤ regU r_lo g_hi U0 e Δ t) (he : e t = 0) :
     regU r_lo g_hi U0 e Δ (t + 1) + regR g_hi e Δ (t + 1)
@@ -278,7 +278,7 @@ theorem register_noninc (r_lo g_hi U0 : ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ
   rw [register_step, he, mul_zero, add_zero]
   nlinarith [mul_nonneg hr hU]
 
-/-- **The register bounds the stock (Proposition 11.1(d)).** Let round `s` admit `e s ≥ 0` with recorded latest
+/-- **The register bounds the stock (Proposition 11.4(d)).** Let round `s` admit `e s ≥ 0` with recorded latest
 landing step `s + Δ s`, let what of it lands in step `t` be `L s t ≥ 0`, zero outside the steps `s … s + Δ s`, the
 amounts summing to at most `g_hi · e s`, and let the stock follow `S (t + 1) = (1 − r t) · S t + y t` with
 `y t = Σ_{s ≤ t} L s t`, recovery `r t ∈ [r_lo, 1]`, `0 ≤ r_lo`, and `0 ≤ S 0 ≤ U0`. (The admitted `e s` need no
@@ -352,7 +352,7 @@ theorem register_tracks (S r y : ℕ → ℝ) (L : ℕ → ℕ → ℝ) (e : ℕ
   intro t
   exact ⟨hSn t, by linarith [hinv t, hPR t]⟩
 
-/-- **The register gate keeps the stock below its threshold (Proposition 11.1(d)).** In the model of
+/-- **The register gate keeps the stock below its threshold (Proposition 11.4(d)).** In the model of
 `register_tracks`, with `0 ≤ U0 ≤ sStar` and `g_hi ≥ 0`, let the gate admit a round's exposure only if the register
 then stays at most `sStar`: whenever `e t > 0`, `U (t+1) + R (t+1) ≤ sStar`. Then in every round
 `0 ≤ S t ≤ U t + R t ≤ sStar`. -/
@@ -431,7 +431,7 @@ theorem regAdm_eq (r_lo g_hi sStar U0 : ℝ) (req : ℕ → ℝ) (Δ : ℕ → �
     (regAdmUpTo_eq r_lo g_hi sStar U0 req Δ t)
   rw [regAdm, regAdmUpTo, Function.update_self, hc.1, hc.2]
 
-/-- **The register gate, run, keeps the stock below its threshold (Proposition 11.1(d)).** For any nonnegative
+/-- **The register gate, run, keeps the stock below its threshold (Proposition 11.4(d)).** For any nonnegative
 requests with recorded latest landing steps, the stock built from what the register gate admits, landing in any split
 over each admission's window and summing to at most `g_hi` times it, with recovery in `[r_lo, 1]`, `0 ≤ r_lo`,
 `g_hi ≥ 0` and `0 ≤ S 0 ≤ U0 ≤ sStar`, satisfies `0 ≤ S t ≤ U t + R t ≤ sStar` in every round. -/
@@ -457,7 +457,7 @@ theorem register_run_keeps_below (S r y : ℕ → ℝ) (L : ℕ → ℕ → ℝ)
   · rw [h]; exact hc
   · rw [h] at hpos; exact absurd hpos (lt_irrefl 0)
 
-/-- **With no delays the register is the gate of Proposition 11.1(a).** With every `Δ s = 0` the reserve is `0` and
+/-- **With no delays the register is the gate of Proposition 11.4(a).** With every `Δ s = 0` the reserve is `0` and
 the decayed part follows the upper-stock recursion `U (t+1) = (1 − r_lo) · U t + g_hi · e t` of `Veil.Stock`. -/
 theorem register_reduces (r_lo g_hi U0 : ℝ) (e : ℕ → ℝ) :
     ∀ t, regR g_hi e (fun _ => 0) t = 0 ∧
@@ -491,7 +491,7 @@ theorem register_run_reduces (r_lo g_hi sStar U0 : ℝ) (req : ℕ → ℝ) :
     rw [regAdm_eq, (register_reduces r_lo g_hi U0 _ (t + 1)).1, hU]
     simp [gateAdm]
 
-/-- **A restart or transfer from the register's record (Proposition 11.1(d) and the text after it).** From round `T`
+/-- **A restart or transfer from the register's record (Proposition 11.4(d) and the text after it).** From round `T`
 on, the register's two parts depend only on `U T`, on the records still outstanding at `T` (admissions `s < T` with
 `T ≤ s + Δ s`: the increment and the latest step) and on the admissions from `T` on. So a holder that takes over at
 `T` with that record computes the same register, and the same gate, in every later round. -/
@@ -531,9 +531,9 @@ theorem register_restart (r_lo g_hi U0 U0' : ℝ) (e e' : ℕ → ℝ) (Δ Δ' :
     congr 1
     exact Finset.sum_congr rfl fun s hs => (hterm t ht s (Finset.mem_range.mp hs) t ht).1
 
-/-! ### The link to the alarm: the reserve read from the register (Proposition 11.1(c) with (d)) -/
+/-! ### The link to the alarm: the reserve read from the register (Proposition 11.4(c) with (d)) -/
 
-/-- **After the alarm the stock rises by at most the register's reserve (Proposition 11.1(c), discharged by (d)).**
+/-- **After the alarm the stock rises by at most the register's reserve (Proposition 11.4(c), discharged by (d)).**
 In the model of `register_tracks` with recovery only in `[0, 1]`, if no exposure is admitted from step `n` on (the
 alarm stops exposure at the end of round `n`), then in every round `m ≥ n` the stock is at most its value at `n` plus
 the register's reserve `R n`: the premise `X s ≤ X n + R` of `Veil.Stock.alarm_path` holds with `R = R n`. -/
@@ -651,7 +651,7 @@ theorem register_rise_le (S r y : ℕ → ℝ) (L : ℕ → ℕ → ℝ) (e : �
   rw [hstep]
   nlinarith [mul_nonneg (hr t).1 (hSn t)]
 
-/-- **The alarm with its reserve read from the register (Proposition 11.1(c) and (d) together).** On any measure
+/-- **The alarm with its reserve read from the register (Proposition 11.4(c) and (d) together).** On any measure
 space of outcomes, let each outcome's stock follow the register model of `register_tracks` (recovery only in
 `[0, 1]`, landings within each admission's recorded window and summing to at most `g_hi` times it), with no recorded
 delay above `D` and no round admitting more than `ebar`, and let the alarm stop all exposure from the end of its
@@ -687,7 +687,7 @@ theorem alarm_chance_register {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω
 
 end Reg
 
-/-! ## Proposition 11.1, text: the leaky bucket and Lorden's delay; Proposition 11.6, the room shared -/
+/-! ## Proposition 11.4, text: the leaky bucket and Lorden's delay; Proposition 11.7, the room shared -/
 
 section Misc
 
@@ -696,9 +696,9 @@ open scoped ENNReal BigOperators
 open Veil.Stock
 
 
-/-! ### The gate as a leaky bucket, and Lorden's delay (the text after Proposition 11.1) -/
+/-! ### The gate as a leaky bucket, and Lorden's delay (the text after Proposition 11.4) -/
 
-/-- **Every flow the gate admits fits a leaky bucket (Proposition 11.1(a), the text after it).** If an upper stock
+/-- **Every flow the gate admits fits a leaky bucket (Proposition 11.4(a), the text after it).** If an upper stock
 `xbar` follows `xbar (t + 1) = (1 − ρ) · xbar t + ν · adm t` with `0 ≤ ρ ≤ 1`, `ν > 0`, a nonnegative start and
 nonnegative admissions, and stays at most `x` in every round, then over any rounds `s … t − 1`
 `ν · Σ adm ≤ x + ρ · x · (t − s)`: the arrival curve of a leaky bucket of size `x / ν` and rate `ρ · x / ν`. -/
@@ -741,7 +741,7 @@ theorem gate_run_arrival_curve (r_lo g_hi sStar U0 : ℝ) (req : ℕ → ℝ) (h
     hU0 (fun k => ?_) (fun t => (hb t).2) (gateU_succ r_lo g_hi sStar U0 req) s t hst
   simp only [gateAdm]; split_ifs; exacts [hreq (k + 1), le_rfl]
 
-/-- **Lorden's delay gives the premise of Proposition 11.1(c) (Markov's inequality).** For an alarm round `N`
+/-- **Lorden's delay gives the premise of Proposition 11.4(c) (Markov's inequality).** For an alarm round `N`
 (measurable) and a change in round `τ`, if `E[(N − τ + 1)⁺] ≤ A` under a law `μ` (the law given the history before
 the change, in Lorden's model), the chance that the alarm comes after round `τ + ℓ` is at most `A / (ℓ + 2)`, since
 `(N − τ + 1)⁺ ≥ ℓ + 2` exactly then. The expectation is a lower Lebesgue integral, so no integrability is assumed. -/
@@ -772,9 +772,9 @@ theorem lorden_delay_markov {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) 
             ENNReal.ofReal_of_nonpos (div_nonpos_of_nonpos_of_nonneg hA0 hpos.le)]
         · rw [ENNReal.ofReal_div_of_pos hpos]
 
-/-! ### A stock's room shared by a common cap (Proposition 11.6) -/
+/-! ### A stock's room shared by a common cap (Proposition 11.7) -/
 
-/-- **The room keeps the upper stock below the threshold (Proposition 11.6(a)).** If each round admits a total
+/-- **The room keeps the upper stock below the threshold (Proposition 11.7(a)).** If each round admits a total
 `e t` with `0 ≤ e t` and `g_hi · e t ≤ sStar − (1 − r_lo) · U t` (at most the round's room `E t`), the upper stock
 `U (t+1) = (1 − r_lo) · U t + g_hi · e t` stays at most `sStar` from `U 0 ≤ sStar`; and a stock with recovery in
 `[r_lo, 1]`, potency in `[0, g_hi]` and `0 ≤ S 0 ≤ U 0` satisfies `0 ≤ S t ≤ U t ≤ sStar` in every round. -/
@@ -793,20 +793,20 @@ theorem shared_keeps_below (S U r g e : ℕ → ℝ) (r_lo g_hi sStar : ℝ)
   | zero => exact hU0
   | succ t => rw [hU]; linarith [hroom t]
 
-/-- **The room is at least the steady rate (Proposition 11.6(b), first part).** With `r_lo ≤ 1`, `g_hi > 0` and an
+/-- **The room is at least the steady rate (Proposition 11.7(b), first part).** With `r_lo ≤ 1`, `g_hi > 0` and an
 upper stock at most `sStar`, the round's room `(sStar − (1 − r_lo) · U) / g_hi` is at least `r_lo · sStar / g_hi`. -/
 theorem room_ge (r_lo g_hi sStar U : ℝ) (hr1 : r_lo ≤ 1) (hg : 0 < g_hi) (hU : U ≤ sStar) :
     r_lo * sStar / g_hi ≤ (sStar - (1 - r_lo) * U) / g_hi := by
   refine div_le_div_of_nonneg_right ?_ hg.le
   nlinarith [mul_le_mul_of_nonneg_left hU (sub_nonneg.mpr hr1)]
 
-/-- **The common level of the room (Proposition 11.6).** For demands `D p ≥ 0` and a room `E ≥ 0`, `θ` is the
+/-- **The common level of the room (Proposition 11.7).** For demands `D p ≥ 0` and a room `E ≥ 0`, `θ` is the
 common level when either it is the largest level at which `Σ_p min (D p) θ ≤ E`, or every demand fits
 (`Σ_p D p ≤ E`) and `θ` is at least every demand. -/
 def IsRoomLevel {ι : Type*} [Fintype ι] (D : ι → ℝ) (E θ : ℝ) : Prop :=
   (∑ p, min (D p) θ ≤ E ∧ ∀ θ', ∑ p, min (D p) θ' ≤ E → θ' ≤ θ) ∨ (∑ p, D p ≤ E ∧ ∀ p, D p ≤ θ)
 
-/-- **The common level exists (Proposition 11.6).** For nonnegative demands and a nonnegative room there is a level
+/-- **The common level exists (Proposition 11.7).** For nonnegative demands and a nonnegative room there is a level
 `θ` as `IsRoomLevel` asks, and what it admits fits the room. -/
 theorem room_level_exists {ι : Type*} [Fintype ι] [Nonempty ι] (D : ι → ℝ) (E : ℝ) (hD : ∀ p, 0 ≤ D p)
     (hE : 0 ≤ E) : ∃ θ, IsRoomLevel D E θ ∧ ∑ p, min (D p) θ ≤ E := by
@@ -832,7 +832,7 @@ theorem room_level_exists {ι : Type*} [Fintype ι] [Nonempty ι] (D : ι → �
     have hmem := hclosed.csSup_mem hne hbdd
     exact ⟨sSup A, Or.inl ⟨hmem, fun θ' h => le_csSup hbdd h⟩, hmem⟩
 
-/-- **Each party's floor (Proposition 11.6(b)).** At the common level, each of `n ≥ 1` parties with nonnegative
+/-- **Each party's floor (Proposition 11.7(b)).** At the common level, each of `n ≥ 1` parties with nonnegative
 demands is admitted at least `min (D p) (E / n)` (no sign premise is needed), whatever the others state. -/
 theorem room_floor {ι : Type*} [Fintype ι] [Nonempty ι] (D : ι → ℝ) (E θ : ℝ)
     (hθ : IsRoomLevel D E θ) (p : ι) :
@@ -846,7 +846,7 @@ theorem room_floor {ι : Type*} [Fintype ι] [Nonempty ι] (D : ι → ℝ) (E �
   · rw [min_eq_left (hall p)]
     exact min_le_left _ _
 
-/-- **The shared gate's floor in every round (Proposition 11.6(b)).** With `g_hi > 0`, an upper stock at
+/-- **The shared gate's floor in every round (Proposition 11.7(b)).** With `g_hi > 0`, an upper stock at
 most `sStar`, `r_lo ≤ 1`, and the room `E = (sStar − (1 − r_lo) · U) / g_hi` shared at a common level, each of `n` parties with a
 nonnegative demand receives at least `min (D p) (r_lo · sStar / (g_hi · n))`. -/
 theorem shared_floor {ι : Type*} [Fintype ι] [Nonempty ι] (D : ι → ℝ) (r_lo g_hi sStar U θ : ℝ)
@@ -859,7 +859,7 @@ theorem shared_floor {ι : Type*} [Fintype ι] [Nonempty ι] (D : ι → ℝ) (r
   rw [← div_div]
   exact div_le_div_of_nonneg_right hroom hn.le
 
-/-- **Lowering exposures keeps the plan's charge (Proposition 11.6(c)).** With `c ≥ 0` and `u p ≥ 0`, the charge
+/-- **Lowering exposures keeps the plan's charge (Proposition 11.7(c)).** With `c ≥ 0` and `u p ≥ 0`, the charge
 `c · Top_m(e) + Σ_p u p · e p` does not rise when every exposure is lowered; so giving each party the lesser of its
 cap from the round's plan and its share of the room keeps the plan's charge within its allotment. -/
 theorem charge_mono {ι : Type} [Fintype ι] [DecidableEq ι] (m : ℕ) (c a : ℝ) (u e e' : ι → ℝ) (hc : 0 ≤ c) (hu : ∀ p, 0 ≤ u p)
@@ -912,7 +912,7 @@ theorem worked_shared :
 
 end Misc
 
-/-! ## Proposition 11.4: stocks that feed each other -/
+/-! ## Proposition 11.5: stocks that feed each other -/
 
 section Coupled
 
@@ -921,7 +921,7 @@ open Filter Topology Matrix
 
 variable {ι : Type*} [Fintype ι] [DecidableEq ι]
 
-/-- The weights of Proposition 11.4: the column sums of `N`, `w' = 1'N`. -/
+/-- The weights of Proposition 11.5: the column sums of `N`, `w' = 1'N`. -/
 def coupledW (N : Matrix ι ι ℝ) : ι → ℝ := fun j => ∑ i, N i j
 
 /-- (helper) `N (1 − Abar) = 1` gives `N = 1 + N Abar` entrywise. -/
@@ -931,7 +931,7 @@ theorem coupled_N_eq (N Abar : Matrix ι ι ℝ) (hinv : N * (1 - Abar) = 1) (k 
   rw [Matrix.mul_sub, Matrix.mul_one, Matrix.sub_apply, Matrix.mul_apply] at h
   linarith
 
-/-- **The weights (Proposition 11.4(a), first claim).** If `N (1 − Abar) = 1` with `N` and `Abar` nonnegative, the
+/-- **The weights (Proposition 11.5(a), first claim).** If `N (1 − Abar) = 1` with `N` and `Abar` nonnegative, the
 weights `w' = 1'N` are at least `1`, and `w' Abar = w' − 1'`; so for every `ρ` with `ρ · w j ≤ 1` for all `j` (as
 `ρ = 1 / max_i w_i` is), `w' Abar ≤ (1 − ρ) w'`. -/
 theorem coupled_weights (N Abar : Matrix ι ι ℝ) (hN : ∀ i j, 0 ≤ N i j) (hA : ∀ i j, 0 ≤ Abar i j)
@@ -982,7 +982,7 @@ theorem coupled_step (w : ι → ℝ) (A Abar : Matrix ι ι ℝ) (b bbar X : ι
     Finset.sum_congr rfl fun j _ => by ring
   linarith
 
-/-- **Every stock below its threshold (Proposition 11.4(a)).** Let `N (1 − Abar) = 1` with `N, Abar ≥ 0`,
+/-- **Every stock below its threshold (Proposition 11.5(a)).** Let `N (1 − Abar) = 1` with `N, Abar ≥ 0`,
 `w' = 1'N`, `0 ≤ ρ` with `ρ · w j ≤ 1` (e.g. `ρ = 1 / max_i w_i`), and `ystar ≤ w i · xstar i` for every `i` (e.g.
 `ystar = min_i w_i x*_i`). Let the stocks follow `X (t + 1) i = Σ_j A t i j X t j + e t · b t i` with
 `0 ≤ A t ≤ Abar`, `0 ≤ b t ≤ bbar`, `e t ≥ 0`, `X 0 ≥ 0`, and let the gate keep
@@ -1064,7 +1064,7 @@ theorem coupledGateY_succ (ρ k ystar y0 : ℝ) (req : ℕ → ℝ) (t : ℕ) :
       (1 - ρ) * coupledGateY ρ k ystar y0 req t + k * coupledGateAdm ρ k ystar y0 req t := by
   simp only [coupledGateY, coupledGateAdm]; split_ifs <;> ring
 
-/-- **The gate on the weighted stock, run (Proposition 11.4(a)).** For any nonnegative requests, the gate on
+/-- **The gate on the weighted stock, run (Proposition 11.5(a)).** For any nonnegative requests, the gate on
 `ȳ` with `k = w' bbar` admits a nonnegative exposure, keeps `ȳ` within `ystar` whenever it admits a positive one,
 and so, with the other premises of `coupled_path`, keeps every stock below its threshold on every path:
 `0 ≤ X t i ≤ ȳ t / w i ≤ xstar i`. -/
@@ -1096,7 +1096,7 @@ theorem coupled_gate_run [Nonempty ι] (A : ℕ → Matrix ι ι ℝ) (Abar N : 
   obtain ⟨h1, h2, h3, h4⟩ := h i
   exact ⟨h1, le_trans h2 h3, h4⟩
 
-/-- **A constant exposure admitted forever (Proposition 11.4(a), last claim).** With `ρ ≤ 1`, `k ≥ 0`, a start
+/-- **A constant exposure admitted forever (Proposition 11.5(a), last claim).** With `ρ ≤ 1`, `k ≥ 0`, a start
 `0 ≤ y0 ≤ ystar` and a constant request `e ≥ 0` with `k · e ≤ ρ · ystar` (that is, `e ≤ ρ y* / (w' bbar)`), the
 gate on the weighted stock admits `e` in every round. -/
 theorem coupled_constant_admitted (ρ k ystar y0 e : ℝ) (hρ1 : ρ ≤ 1) (hk : 0 ≤ k) (he : 0 ≤ e)
@@ -1117,7 +1117,7 @@ theorem coupled_constant_admitted (ρ k ystar y0 e : ℝ) (hρ1 : ρ ≤ 1) (hk 
     nlinarith [mul_le_mul_of_nonneg_left (hb t).2 (by linarith : (0:ℝ) ≤ 1 - ρ)]
   simp only [coupledGateAdm, hc, ↓reduceIte]
 
-/-- **With the rates at their bounds the stocks tend to `N bbar e` (Proposition 11.4(b)).** Let `N (1 − Abar) = 1`
+/-- **With the rates at their bounds the stocks tend to `N bbar e` (Proposition 11.5(b)).** Let `N (1 − Abar) = 1`
 with `N, Abar ≥ 0`, `0 < ρ` with `ρ · w j ≤ 1`, and let the stocks follow `X (t + 1) = Abar X t + e · bbar` from
 any start, with a constant exposure `e`. Writing `L = N (e · bbar)`, every stock is within
 `(1 − ρ)^t · Σ_j w j |X 0 j − L j|` of `L` in round `t`, so `X t i → L i`. -/
@@ -1184,7 +1184,7 @@ theorem coupled_tends [Nonempty ι] (Abar N : Matrix ι ι ℝ) (bbar : ι → �
   exact squeeze_zero (fun t => norm_nonneg _) (fun t => by
     simpa [Real.norm_eq_abs, hY, hL, hv] using hpt t i) hlim
 
-/-- **No sound gate admits more (Proposition 11.4(b)).** Under the premises of `coupled_tends`, if
+/-- **No sound gate admits more (Proposition 11.5(b)).** Under the premises of `coupled_tends`, if
 `(N bbar e)_i > xstar i` for some stock `i`, then the path with every rate at its bound and the constant exposure
 `e` admitted in every round passes `xstar i` in some round; so no gate that keeps every path within the bounds below
 the thresholds admits `e` forever. -/
@@ -1199,10 +1199,10 @@ theorem coupled_no_sound_gate [Nonempty ι] (Abar N : Matrix ι ι ℝ) (bbar : 
 
 /-! ### Part (c): modes certified one at a time -/
 
-/-- The first mode of Proposition 11.4(c): rows `(0.95, 1)` and `(0, 0.95)`. -/
+/-- The first mode of Proposition 11.5(c): rows `(0.95, 1)` and `(0, 0.95)`. -/
 noncomputable def coupledM1 : Matrix (Fin 2) (Fin 2) ℝ := !![19 / 20, 1; 0, 19 / 20]
 
-/-- The second mode of Proposition 11.4(c): rows `(0.95, 0)` and `(1, 0.95)`. -/
+/-- The second mode of Proposition 11.5(c): rows `(0.95, 0)` and `(1, 0.95)`. -/
 noncomputable def coupledM2 : Matrix (Fin 2) (Fin 2) ℝ := !![19 / 20, 0; 1, 19 / 20]
 
 /-- The two modes alternated: round `t + 1` (from `t` to `t + 1`) uses the first mode when `t` is even. -/
@@ -1225,7 +1225,7 @@ theorem coupled_eig2 (a b c d : ℝ) (μ : ℂ) (v : Fin 2 → ℂ) (hv : v ≠ 
   have v1 : v 1 = 0 := (mul_eq_zero.mp e1).resolve_left hP
   exact hv (funext fun i => by fin_cases i <;> simp [v0, v1])
 
-/-- **Each mode is stable alone (Proposition 11.4(c)).** Every complex eigenvalue of either mode is `19/20`, and
+/-- **Each mode is stable alone (Proposition 11.5(c)).** Every complex eigenvalue of either mode is `19/20`, and
 `19/20` is an eigenvalue of each: their spectral radii are `0.95`. -/
 theorem coupled_modes_radius :
     (∀ (μ : ℂ) (v : Fin 2 → ℂ), v ≠ 0 → coupledM1.map (fun x : ℝ => (x : ℂ)) *ᵥ v = μ • v → μ = 19 / 20) ∧
@@ -1243,7 +1243,7 @@ theorem coupled_modes_radius :
   · ext i; fin_cases i <;> simp [coupledM1, Matrix.mulVec, dotProduct, Fin.sum_univ_two]
   · ext i; fin_cases i <;> simp [coupledM2, Matrix.mulVec, dotProduct, Fin.sum_univ_two]
 
-/-- **The entrywise upper matrix of the two modes (Proposition 11.4(c), prose).** `!![0.95, 1; 1, 0.95]` has every
+/-- **The entrywise upper matrix of the two modes (Proposition 11.5(c), prose).** `!![0.95, 1; 1, 0.95]` has every
 complex eigenvalue of modulus at most `39/20`, and `39/20` is an eigenvalue (eigenvector `(1, 1)`): its spectral
 radius is `1.95`. -/
 theorem coupled_upper_radius :
@@ -1267,7 +1267,7 @@ theorem coupled_product : coupledM2 * coupledM1 = !![361 / 400, 19 / 20; 19 / 20
 /-- The largest eigenvalue of `M2 · M1`: `(561/200 + √4.61) / 2`. -/
 noncomputable def coupledRadius : ℝ := (561 / 200 + Real.sqrt (461 / 100)) / 2
 
-/-- **Alternating the modes (Proposition 11.4(c)).** The product of two rounds, `M2 · M1`, has every complex
+/-- **Alternating the modes (Proposition 11.5(c)).** The product of two rounds, `M2 · M1`, has every complex
 eigenvalue of modulus at most `r = (561/200 + √4.61)/2`, and `r` is an eigenvalue with eigenvector
 `(19/20, r − 361/400)`, so `r` is its spectral radius; and `2.4755 ≤ r < 2.4765` (the paper's `2.476`). -/
 theorem coupled_product_radius :
@@ -1304,7 +1304,7 @@ theorem coupled_product_radius :
   · simp only [coupledRadius, ← hs]; linarith
   · simp only [coupledRadius, ← hs]; linarith
 
-/-- **Alternation grows the stock without bound (Proposition 11.4(c)).** For any path alternating the two modes
+/-- **Alternation grows the stock without bound (Proposition 11.5(c)).** For any path alternating the two modes
 (round `t + 1` applies the first mode when `t` is even, the second otherwise), with no exposure, from a start at
 least `c · (1, 2)` with `c ≥ 0`, the stock after `2k` rounds is at least `c · 2^k · (1, 2)`. -/
 theorem coupled_alternation_grows (X : ℕ → Fin 2 → ℝ) (c : ℝ) (hc : 0 ≤ c)
@@ -1329,7 +1329,7 @@ theorem coupled_alternation_grows (X : ℕ → Fin 2 → ℝ) (c : ℝ) (hc : 0 
     rw [pow_succ]
     constructor <;> nlinarith [ih.1, ih.2]
 
-/-- **The alternated stock after 20 rounds (Proposition 11.4, prose).** From `(1/100, 0)` with no exposure,
+/-- **The alternated stock after 20 rounds (Proposition 11.5, prose).** From `(1/100, 0)` with no exposure,
 alternating the two modes (the first in odd rounds) gives after `20` rounds a stock in `[23.13, 23.14) × [38.32, 38.33)`
 (the paper's `(23.1, 38.3)`), the exact values being
 `242607157408884603277997293601 / 10485760000000000000000000000` and
@@ -1442,7 +1442,7 @@ theorem worked_coupled_alternation (X : ℕ → Fin 2 → ℝ)
   rw [h20.1, h20.2]
   norm_num
 
-/-! ### The worked example of Proposition 11.4 -/
+/-! ### The worked example of Proposition 11.5 -/
 
 /-- The example's upper matrix: recovery `1/20` for each stock, feeding up to `1/50` each way. -/
 noncomputable def coupledAbarEx : Matrix (Fin 2) (Fin 2) ℝ := !![19 / 20, 1 / 50; 1 / 50, 19 / 20]
@@ -1456,12 +1456,12 @@ noncomputable def coupledBEx : Fin 2 → ℝ := ![1 / 10, 0]
 /-- The example's thresholds `1` and `1/2`. -/
 noncomputable def coupledXEx : Fin 2 → ℝ := ![1, 1 / 2]
 
-/-- **The worked example (Proposition 11.4, examples/coupled_stocks.py).** `N` is the nonnegative inverse of
+/-- **The worked example (Proposition 11.5, examples/coupled_stocks.py).** `N` is the nonnegative inverse of
 `1 − Abar`; the weights are `(100/3, 100/3)`, so `ρ = 3/100` (`ρ · w j = 1`); `y* = min_i w_i x*_i = 50/3` (attained
 at the second stock); `w' bbar = 10/3`; the weighted gate sustains `ρ y* / (w' bbar) = 3/20 = 0.15` a round;
 `N bbar = (50/21, 20/21)`, so a constant exposure `e ≥ 0` has `N bbar e ≤ x*` exactly when `e ≤ 21/50 = 0.42`; at
 `e = 1/2` the stocks tend to `(25/21, 10/21)`, the first above its threshold `1` (`1.19 ≤ 25/21 < 1.195`); and the
-first stock gated alone by Proposition 11.1 (recovery `1/20`, potency `1/10`, threshold `1`) admits
+first stock gated alone by Proposition 11.4 (recovery `1/20`, potency `1/10`, threshold `1`) admits
 `(1/20) · 1 / (1/10) = 1/2` a round. -/
 theorem worked_coupled_example :
     coupledNEx * (1 - coupledAbarEx) = 1 ∧ (∀ i j, 0 ≤ coupledNEx i j) ∧ (∀ i j, 0 ≤ coupledAbarEx i j) ∧
@@ -1496,7 +1496,7 @@ theorem worked_coupled_example :
     · intro h; constructor <;> linarith
   · constructor <;> simp [coupledNEx, coupledBEx, Fin.sum_univ_two] <;> norm_num
 
-/-- **The example's gate sustains `0.15` and no sound gate more than `0.42` (Proposition 11.4(a)–(b)).** In the
+/-- **The example's gate sustains `0.15` and no sound gate more than `0.42` (Proposition 11.5(a)–(b)).** In the
 worked example, the weighted gate with `ρ = 3/100`, `k = w' bbar = 10/3` and `y* = 50/3` admits a constant request
 `3/20` in every round from any start `0 ≤ y0 ≤ 50/3`; and for any constant exposure `e > 21/50`, the path with
 every rate at its bound passes the first stock's threshold `1` in some round, from any start. -/
@@ -1516,7 +1516,7 @@ theorem worked_coupled_rates :
 
 end Coupled
 
-/-! ## Proposition 11.5: a stock bounded only in mean -/
+/-! ## Proposition 11.6: a stock bounded only in mean -/
 
 section Mean
 
@@ -1630,7 +1630,7 @@ theorem meanZ_le_step {Ω : Type*} (B B' : Set Ω) (hBB : B' ⊆ B) (Y : Ω → 
     · rw [Set.indicator_of_mem (show ω ∈ B'ᶜ from h1), Set.indicator_of_notMem h1,
         Set.indicator_of_mem (show ω ∈ Bᶜ from h2), Set.indicator_of_notMem h2]
 
-/-- **A stock bounded only in mean, finite horizon (Proposition 11.5(a)).** On a probability space with a
+/-- **A stock bounded only in mean, finite horizon (Proposition 11.6(a)).** On a probability space with a
 filtration `ℱ`, let the stock `X t ≥ 0` be adapted and integrable, let `xs > 0`, `0 ≤ ρ ≤ 1`, and let the
 increments `c t` (the paper's `ν̄ ē_t`, for round `t ≥ 1`) satisfy `0 ≤ c t ≤ ρ · xs`. If, given every past, the
 next stock is at most `(1 − ρ) X_t + c_{t+1}` in mean, stated as `∫_A X_{t+1} ≤ ∫_A ((1 − ρ) X_t + c_{t+1})` for every
@@ -1759,7 +1759,7 @@ theorem mean_cross_le {Ω : Type*} {m0 : MeasurableSpace Ω} (μ : Measure Ω) [
     rw [e2]
     linarith
 
-/-- **The same with the premise as a conditional expectation (Proposition 11.5(a)).** With every hypothesis of
+/-- **The same with the premise as a conditional expectation (Proposition 11.6(a)).** With every hypothesis of
 `mean_cross_le` except the premise, which is now `E[X_{t+1} | ℱ_t] ≤ (1 − ρ) X_t + c_{t+1}` almost surely, the same
 two bounds hold. -/
 theorem mean_cross_le_condExp {Ω : Type*} {m0 : MeasurableSpace Ω} (μ : Measure Ω) [IsProbabilityMeasure μ]
@@ -1790,7 +1790,7 @@ theorem mean_prod_props (c : ℕ → ℝ) (xs : ℝ) (hxs : 0 < xs) (hc : ∀ t,
   rw [Finset.prod_Icc_succ_top (by omega)]
   exact mul_le_of_le_one_right (hb T).1 (h _).2
 
-/-- **A stock bounded only in mean, unbounded horizon (Proposition 11.5(a)).** Under the hypotheses of
+/-- **A stock bounded only in mean, unbounded horizon (Proposition 11.6(a)).** Under the hypotheses of
 `mean_cross_le` and `E[X_0] ≤ xs`, the chance that the stock ever reaches `xs` is at most
 `1 − (1 − E[X_0]/xs) · P∞`, with `P∞ = inf_T ∏_{t=1}^{T} (1 − c_t/xs)`, the infinite product, which is also the
 limit of the finite products. -/
@@ -1841,7 +1841,7 @@ theorem mean_weierstrass (z : ℕ → ℝ) (hz : ∀ k, 0 ≤ z k ∧ z k ≤ 1)
     · nlinarith
     · nlinarith
 
-/-- **When the infinite product is positive (Proposition 11.5(c)).** For `xs > 0` and `0 ≤ c t ≤ xs`, the infinite
+/-- **When the infinite product is positive (Proposition 11.6(c)).** For `xs > 0` and `0 ≤ c t ≤ xs`, the infinite
 product `inf_T ∏_{t=1}^{T} (1 − c_t/xs)` is positive exactly when every factor is (`c t < xs` for `t ≥ 1`) and the
 increments are summable. -/
 theorem mean_prod_pos_iff_summable (c : ℕ → ℝ) (xs : ℝ) (hxs : 0 < xs) (hc : ∀ t, 0 ≤ c t ∧ c t ≤ xs) :
@@ -1913,7 +1913,7 @@ theorem mean_prod_pos_iff_summable (c : ℕ → ℝ) (xs : ℝ) (hxs : 0 < xs) (
         nlinarith
     exact lt_of_lt_of_le (by linarith) (le_ciInf hlow)
 
-/-- **When the unbounded bound is below one (Proposition 11.5(c)).** With `xs > 0`, `0 ≤ c t ≤ xs` and
+/-- **When the unbounded bound is below one (Proposition 11.6(c)).** With `xs > 0`, `0 ≤ c t ≤ xs` and
 `0 ≤ m ≤ xs` (`m` the mean start `E[X_0]`), the bound `1 − (1 − m/xs) · P∞` of `mean_cross_unbounded` is below one
 exactly when `m < xs`, every `c t < xs` (`t ≥ 1`), and `Σ c t < ∞`. -/
 theorem mean_bound_lt_one_iff (c : ℕ → ℝ) (xs m : ℝ) (hxs : 0 < xs) (hc : ∀ t, 0 ≤ c t ∧ c t ≤ xs)
@@ -1936,7 +1936,7 @@ theorem mean_bound_lt_one_iff (c : ℕ → ℝ) (xs m : ℝ) (hxs : 0 < xs) (hc 
     have := mul_pos h1 h2
     linarith
 
-/-- **A constant inflow is reached with certainty (Proposition 11.5(c)).** For `0 < q ≤ 1` and any `p0`, the
+/-- **A constant inflow is reached with certainty (Proposition 11.6(c)).** For `0 < q ≤ 1` and any `p0`, the
 crossing chance `1 − (1 − p0)(1 − q)^T` of the jump process tends to `1`. -/
 theorem mean_constant_certain (p0 q : ℝ) (hq : 0 < q) (hq1 : q ≤ 1) :
     Tendsto (fun T : ℕ => 1 - (1 - p0) * (1 - q) ^ T) atTop (𝓝 1) := by
@@ -1944,7 +1944,7 @@ theorem mean_constant_certain (p0 q : ℝ) (hq : 0 < q) (hq1 : q ≤ 1) :
   have := (h.const_mul (1 - p0)).const_sub 1
   simpa using this
 
-/-- **The law of one round of the jump process (Proposition 11.5(b)).** On `Bool` (`true`: the stock is at `xs`),
+/-- **The law of one round of the jump process (Proposition 11.6(b)).** On `Bool` (`true`: the stock is at `xs`),
 `true` with chance `p0` in round `0` and with chance `q` in every later round. -/
 noncomputable def jumpLaw (p0 q : unitInterval) (t : ℕ) : Measure Bool :=
   bernoulliMeasure true false (if t = 0 then p0 else q)
@@ -1953,11 +1953,11 @@ noncomputable def jumpLaw (p0 q : unitInterval) (t : ℕ) : Measure Bool :=
 instance jumpLaw_prob (p0 q : unitInterval) (t : ℕ) : IsProbabilityMeasure (jumpLaw p0 q t) := by
   unfold jumpLaw; infer_instance
 
-/-- **The jump process's law on paths (Proposition 11.5(b)).** The rounds are independent, with the laws
+/-- **The jump process's law on paths (Proposition 11.6(b)).** The rounds are independent, with the laws
 `jumpLaw p0 q`. -/
 noncomputable def jumpMeasure (p0 q : unitInterval) : Measure (ℕ → Bool) := Measure.infinitePi (jumpLaw p0 q)
 
-/-- **The jump process (Proposition 11.5(b)).** The stock in round `t` is `xs` when the round's draw is `true`,
+/-- **The jump process (Proposition 11.6(b)).** The stock in round `t` is `xs` when the round's draw is `true`,
 and `0` otherwise. -/
 def jumpX (xs : ℝ) (t : ℕ) (ω : ℕ → Bool) : ℝ := if ω t then xs else 0
 
@@ -1994,7 +1994,7 @@ theorem jump_none_real (p0 q : unitInterval) (T : ℕ) :
   simp [jumpLaw, ENNReal.toReal_mul]
   ring
 
-/-- **The jump process attains the bound (Proposition 11.5(b)).** For `xs > 0`, `p0, q ∈ [0, 1]` and every
+/-- **The jump process attains the bound (Proposition 11.6(b)).** For `xs > 0`, `p0, q ∈ [0, 1]` and every
 recovery `ρ` with `q ≤ ρ ≤ 1` (full recovery `ρ = 1` included), the jump process under its law, with the filtration
 of the first rounds (`Filtration.piLE`), meets every hypothesis of `mean_cross_le` with `c t = q · xs`: it is adapted,
 nonnegative and integrable, `0 ≤ q xs ≤ ρ xs`, and `∫_A X_{t+1} ≤ ∫_A ((1 − ρ) X_t + q xs)` for every event `A` of the
@@ -2096,7 +2096,7 @@ theorem mean_root_bounds (r : ℝ) (hr0 : 0 ≤ r) (hr60 : r ^ 60 = 99 / 100) :
     rw [hr60] at this
     norm_num at this
 
-/-- **The numbers of the example (Proposition 11.5, examples/stock_mean.out).** With `x* = 1`, `ν̄ = 1/10` and the
+/-- **The numbers of the example (Proposition 11.6, examples/stock_mean.out).** With `x* = 1`, `ν̄ = 1/10` and the
 exposure `1/2` that pathwise bounds sustain forever at `ϱ = 1/20`, so `c_t = ν̄ ē = 1/20`, from `E[X_0] = 0` the bound
 of part (a) is `1 − (19/20)^T`: `0.40` within `10` rounds (`0.401263`) and `0.954` within `60` (`0.953930`). The
 largest constant exposure whose bound within `60` rounds is at most `1/100` is
@@ -2149,13 +2149,13 @@ theorem worked_mean :
 
 end Mean
 
-/-! ## Propositions 11.7, 11.8, 11.9 and the size of a harm -/
+/-! ## Propositions 11.1, 11.2, 11.11 and the size of a harm -/
 
 section Design
 
 open scoped BigOperators
 
-/-! ### Proposition 11.7: a window moved forward -/
+/-! ### Proposition 11.1: a window moved forward -/
 
 /-- (helper) A risk that rises by at most `d` a round rises by at most `d · n` over `n` rounds. -/
 theorem window_rise_le (p : ℤ → ℝ) (d : ℝ) (hrise : ∀ s, p (s + 1) ≤ p s + d) :
@@ -2181,7 +2181,7 @@ theorem window_sum_id (n : ℕ) : ∑ i ∈ Finset.range n, (i : ℝ) = (n : ℝ
     push_cast
     ring
 
-/-- **A window moved forward (Proposition 11.7).** Let `p s ≤ 1` (the paper's `p_s ∈ [0, 1]`) be the conditional
+/-- **A window moved forward (Proposition 11.1).** Let `p s ≤ 1` (the paper's `p_s ∈ [0, 1]`) be the conditional
 risk of round `s : ℤ`, rising by at most `d` a round, `p (s + 1) ≤ p s + d`. If `U` bounds the mean of `p` over the
 `w ≥ 1` rounds `s = t − L − i`, `i < w` (the rounds `t − L − w + 1, …, t − L`, which end `L` rounds before `t`), then
 `p (t + 1) ≤ min 1 (U + d · (L + (w + 1) / 2))`. Neither `d ≥ 0` nor `p ≥ 0` is needed. -/
@@ -2209,7 +2209,7 @@ theorem window_moved (p : ℤ → ℝ) (d U : ℝ) (t : ℤ) (L w : ℕ) (hw : 0
     nlinarith
   exact le_min (hp _).2 (le_of_mul_le_mul_left hmul hwpos)
 
-/-- **A window moved forward, with weights (Proposition 11.7).** With weights `ω s ≥ 0` summing to `1` over a finite
+/-- **A window moved forward, with weights (Proposition 11.1).** With weights `ω s ≥ 0` summing to `1` over a finite
 set `S` of past rounds `s ≤ t`, a risk that rises by at most `d` a round satisfies
 `p (t + 1) ≤ Σ_s ω s · p s + d · Σ_s ω s · (t + 1 − s)`: the weighted mean plus `d` times the weighted mean age. -/
 theorem window_weighted (p : ℤ → ℝ) (d : ℝ) (t : ℤ) (S : Finset ℤ) (ω : ℤ → ℝ)
@@ -2234,7 +2234,7 @@ theorem window_weighted (p : ℤ → ℝ) (d : ℝ) (t : ℤ) (S : Finset ℤ) (
       intro s _
       ring
 
-/-- **A window moved forward, with weights and a bound (Proposition 11.7).** If moreover `p s ≤ 1` and `U` bounds the
+/-- **A window moved forward, with weights and a bound (Proposition 11.1).** If moreover `p s ≤ 1` and `U` bounds the
 weighted mean, `p (t + 1) ≤ min 1 (U + d · Σ_s ω s · (t + 1 − s))`. -/
 theorem window_weighted_min (p : ℤ → ℝ) (d U : ℝ) (t : ℤ) (S : Finset ℤ) (ω : ℤ → ℝ)
     (hp : ∀ s, 0 ≤ p s ∧ p s ≤ 1) (hrise : ∀ s, p (s + 1) ≤ p s + d) (hω : ∀ s ∈ S, 0 ≤ ω s)
@@ -2249,7 +2249,7 @@ theorem window_clamp_rise (a d : ℝ) (hd : 0 ≤ d) :
   simp only [min_def, max_def]
   split_ifs <;> linarith
 
-/-- **The window bound is attained (Proposition 11.7).** For `w ≥ 1`, `d ≥ 0`, `U ≥ d (w − 1) / 2` and
+/-- **The window bound is attained (Proposition 11.1).** For `w ≥ 1`, `d ≥ 0`, `U ≥ d (w − 1) / 2` and
 `U + d · (L + (w + 1) / 2) ≤ 1`, some risk path with values in `[0, 1]`, rising by at most `d` a round, has mean exactly
 `U` on the window and `p (t + 1) = min 1 (U + d · (L + (w + 1) / 2))`. The path is the linear rise
 `U + d · (s − s̄)`, `s̄` the window's mean round, clamped to `[0, 1]` (the clamp is inactive on the window and at
@@ -2291,7 +2291,7 @@ theorem window_attained (d U : ℝ) (t : ℤ) (L w : ℕ) (hw : 0 < w) (hd : 0 �
     have e : lin (t + 1) = U + d * ((L : ℝ) + ((w : ℝ) + 1) / 2) := by simp only [lin]; push_cast; ring
     rw [e, max_eq_right (by nlinarith)]
 
-/-- **The worked windows (Proposition 11.7, examples/design_screens.out part C).** With `U = 6/1000`, `d = 2/10000`
+/-- **The worked windows (Proposition 11.1, examples/design_screens.out part C).** With `U = 6/1000`, `d = 2/10000`
 and `w = 20`, a reporting lag of `5` rounds gives the bound `91/10000` and a lag of `15` gives `111/10000` (the paper's
 `0.0091` and `0.0111`): every path that meets the premises with those inputs is below them in the next round. -/
 theorem worked_window :
@@ -2313,7 +2313,7 @@ theorem worked_window :
 
 /-- The window trade-off of examples/design_screens.py part C: `100` clean observations a round over a window of `w`
 rounds certify a mean risk below `1 − δ^{1/(100 w)}` at level `δ = 1/8000` (the zero-event bound), and with
-`d = 2/10000` and a lag of `5` Proposition 11.7 adds `d · (5 + (w + 1)/2)`. -/
+`d = 2/10000` and a lag of `5` Proposition 11.1 adds `d · (5 + (w + 1)/2)`. -/
 noncomputable def windowBound (w : ℕ) : ℝ :=
   1 - (1 / 8000 : ℝ) ^ ((1 : ℝ) / (100 * w)) + 2 / 10000 * (5 + ((w : ℝ) + 1) / 2)
 
@@ -2350,7 +2350,7 @@ theorem window_one_sub_exp (x : ℝ) (hx : 0 ≤ x) :
     nlinarith [mul_le_mul_of_nonneg_left h1 hx]
   · linarith
 
-/-- **The window trade-off (Proposition 11.7, examples/design_screens.out part C).** With `100` clean observations a
+/-- **The window trade-off (Proposition 11.1, examples/design_screens.out part C).** With `100` clean observations a
 round at level `1/8000`, `d = 2/10000` and a lag of `5`, the bound of a window of `30` rounds lies in
 `[0.00705, 0.00715)` (the paper's `0.0071`), that of a window of `200` in `[0.02150, 0.02160)` (the paper's `0.0216`),
 and the window of `30` rounds is the best: every other window `w ≥ 1` gives a strictly larger bound. -/
@@ -2435,9 +2435,9 @@ theorem worked_window_tradeoff :
       push_cast
       nlinarith
 
-/-! ### Proposition 11.8: a pooled record at one site -/
+/-! ### Proposition 11.2: a pooled record at one site -/
 
-/-- **A pooled record at one site (Proposition 11.8(1)).** Sites `s` carry shares `w s > 0` of the reference work,
+/-- **A pooled record at one site (Proposition 11.2(1)).** Sites `s` carry shares `w s > 0` of the reference work,
 with rates `p s ∈ [0, 1]` and `Σ_s w s · p s ≤ U`. Then `p s ≤ min 1 (U / w s)` at every site. The shares need not
 sum to `1`. -/
 theorem pooled_site {ι : Type*} [Fintype ι] (w p : ι → ℝ) (U : ℝ) (hw : ∀ s, 0 < w s)
@@ -2448,7 +2448,7 @@ theorem pooled_site {ι : Type*} [Fintype ι] (w p : ι → ℝ) (U : ℝ) (hw :
     Finset.single_le_sum (fun s' _ => mul_nonneg (hw s').le (hp s').1) (Finset.mem_univ s)
   linarith [mul_comm (p s) (w s)]
 
-/-- **The site bound is attained (Proposition 11.8(1)).** For `U ≥ 0`, the rates `min 1 (U / w s₀)` at `s₀` and `0`
+/-- **The site bound is attained (Proposition 11.2(1)).** For `U ≥ 0`, the rates `min 1 (U / w s₀)` at `s₀` and `0`
 elsewhere lie in `[0, 1]`, meet the pooled premise, and reach the bound at `s₀`. -/
 theorem pooled_site_attained {ι : Type*} [Fintype ι] [DecidableEq ι] (w : ι → ℝ) (U : ℝ)
     (hw : ∀ s, 0 < w s) (hU : 0 ≤ U) (s₀ : ι) :
@@ -2468,7 +2468,7 @@ theorem pooled_site_attained {ι : Type*} [Fintype ι] [DecidableEq ι] (w : ι 
 noncomputable def pooledDual {ι : Type*} [Fintype ι] (w w' : ι → ℝ) (U lam : ℝ) : ℝ :=
   lam * U + ∑ s, max 0 (w' s - lam * w s)
 
-/-- **Weak duality for a moved mix (Proposition 11.8(2)).** For rates `p s ∈ [0, 1]` with `Σ_s w s · p s ≤ U` and
+/-- **Weak duality for a moved mix (Proposition 11.2(2)).** For rates `p s ∈ [0, 1]` with `Σ_s w s · p s ≤ U` and
 any `lam ≥ 0`, `Σ_s w' s · p s ≤ lam · U + Σ_s max 0 (w' s − lam · w s)`. -/
 theorem pooled_dual_bound {ι : Type*} [Fintype ι] (w w' p : ι → ℝ) (U : ℝ)
     (hp : ∀ s, 0 ≤ p s ∧ p s ≤ 1) (hpool : ∑ s, w s * p s ≤ U) (lam : ℝ) (hlam : 0 ≤ lam) :
@@ -2487,7 +2487,7 @@ theorem pooled_dual_bound {ι : Type*} [Fintype ι] (w w' p : ι → ℝ) (U : �
         rw [Finset.sum_add_distrib, Finset.mul_sum]
     _ ≤ lam * U + ∑ s, max 0 (w' s - lam * w s) := by nlinarith
 
-/-- **The moved mix, sharp (Proposition 11.8(2)).** For shares `w s > 0`, new shares `w' s ≥ 0` and `U ≥ 0` there is a
+/-- **The moved mix, sharp (Proposition 11.2(2)).** For shares `w s > 0`, new shares `w' s ≥ 0` and `U ≥ 0` there is a
 price `lam ≥ 0` and rates `p s ∈ [0, 1]` with `Σ_s w s · p s ≤ U` that are the greedy vector: `p s = 1` where
 `w' s / w s > lam`, `p s = 0` where `w' s / w s < lam`, and either the pooled premise binds (`Σ_s w s · p s = U`) or
 `lam = 0` (everything fits); its value `Σ_s w' s · p s` equals the dual value at `lam`, so by weak duality it is the
@@ -2642,7 +2642,7 @@ theorem pooled_moved_sharp {ι : Type*} [Fintype ι] [Nonempty ι] (w w' : ι �
         · simp only [h1, h2, ↓reduceIte]; ring
     rw [this, hθE]; ring
 
-/-- **The moved mix, by the ratio alone (Proposition 11.8(2)).** For shares `w s > 0`, new shares `w' s ≥ 0` summing
+/-- **The moved mix, by the ratio alone (Proposition 11.2(2)).** For shares `w s > 0`, new shares `w' s ≥ 0` summing
 to `1`, rates `p s ∈ [0, 1]` with `Σ_s w s · p s ≤ U`:
 `Σ_s w' s · p s ≤ min 1 (U · max_s w' s / w s)`. -/
 theorem pooled_moved_ratio {ι : Type*} [Fintype ι] [Nonempty ι] (w w' p : ι → ℝ) (U : ℝ)
@@ -2668,7 +2668,7 @@ theorem pooled_moved_ratio {ι : Type*} [Fintype ι] [Nonempty ι] (w w' p : ι 
     simp only [h0, Finset.sum_const_zero, add_zero] at h
     linarith [mul_comm M U]
 
-/-- **The worked pooled records (Proposition 11.8, examples/design_screens.out part B).** (i) A site with `1/100` of
+/-- **The worked pooled records (Proposition 11.2, examples/design_screens.out part B).** (i) A site with `1/100` of
 the work and a rate of `2/100`, beside one with `99/100` and a rate of `0`, pools to `1/5000`. (ii) Moving all the work
 to the small site, every pair of rates in `[0, 1]` that pools to at most `1/5000` gives at most `1/50` there, and the
 rates `(2/100, 0)` give `1/50`. (iii) With three sites `(1/2, 3/10, 1/5)`, `U = 3/10` and the work moved to
@@ -2715,7 +2715,7 @@ theorem worked_pooled :
       linarith
   · rw [min_eq_right (by norm_num)]; norm_num
 
-/-! ### Proposition 11.9: the size of a harm -/
+/-! ### Proposition 11.11: the size of a harm -/
 
 /-- The envelope `Ū_k = min(1, U_1, …, U_k)`, with `Ū_0 = 1`. -/
 noncomputable def layerEnv (U : ℕ → ℝ) : ℕ → ℝ
@@ -2771,7 +2771,7 @@ theorem layer_tail_le_env (K : ℕ) (P U : ℕ → ℝ) (hP : ∀ k, 0 ≤ P k)
       linarith [hP k]
     exact le_min (le_trans hdrop (ih (by omega))) (htail (k + 1) (by omega) hk)
 
-/-- **The size of a harm (Proposition 11.9).** Let `Y ∈ {0, …, K}` have law `P` (nonnegative, summing to `1`), let
+/-- **The size of a harm (Proposition 11.11).** Let `Y ∈ {0, …, K}` have law `P` (nonnegative, summing to `1`), let
 `U k` bound `Pr(Y ≥ k)` for `k = 1, …, K`, and let `Ū_k = min(1, U_1, …, U_k)`. For every nondecreasing `g`,
 `E[g(Y)] = Σ_{k ≤ K} P k · g k ≤ g 0 + Σ_{k=1}^{K} (g k − g (k − 1)) · Ū_k` (the sum written over `k < K` with
 `k + 1` in place of `k`). -/
@@ -2789,7 +2789,7 @@ theorem layer_cake_le (K : ℕ) (P U g : ℕ → ℝ) (hP : ∀ k, 0 ≤ P k)
     exact mul_le_mul_of_nonneg_left (henv (k + 1) hk') (by linarith [hg (Nat.le_succ k)])
   linarith
 
-/-- **The size of a harm, attained (Proposition 11.9).** For bounds `U k ≥ 0` (`k ≥ 1`) the law
+/-- **The size of a harm, attained (Proposition 11.11).** For bounds `U k ≥ 0` (`k ≥ 1`) the law
 `Pr(Y = k) = Ū_k − Ū_{k+1}` (`Ū_{K+1} = 0`) on `{0, …, K}` is a law, has `Pr(Y ≥ k) = Ū_k ≤ U k` for `1 ≤ k ≤ K`, and
 for every `g` its mean `E[g(Y)]` equals `g 0 + Σ_{k=1}^{K} (g k − g (k − 1)) · Ū_k`. -/
 theorem layer_cake_attained (K : ℕ) (U g : ℕ → ℝ) (hU : ∀ k, 1 ≤ k → 0 ≤ U k) :
@@ -2842,7 +2842,7 @@ theorem layer_cake_attained (K : ℕ) (U g : ℕ → ℝ) (hU : ∀ k, 1 ≤ k �
 /-- The worked bounds `(1/100, 2/100, 1/1000)` at one, two and three people. -/
 noncomputable def sizeU (k : ℕ) : ℝ := if k = 1 then 1 / 100 else if k = 2 then 2 / 100 else 1 / 1000
 
-/-- **The worked envelope (Proposition 11.9, examples/design_screens.out part H).** For the bounds
+/-- **The worked envelope (Proposition 11.11, examples/design_screens.out part H).** For the bounds
 `(1/100, 2/100, 1/1000)` on `Pr(Y ≥ 1), Pr(Y ≥ 2), Pr(Y ≥ 3)`: summed as they stand they give `31/1000`; the envelope is
 `(1/100, 1/100, 1/1000)`, so every law on `{0, …, 3}` that meets the bounds has `E[Y] ≤ 21/1000`, and a law that meets
 them has `E[Y] = 21/1000`. -/
@@ -2875,7 +2875,7 @@ theorem worked_size_envelope :
     simp only [Nat.cast_zero, zero_add]
     exact hbound
 
-/-- **Two plans of equal chance (Proposition 11.9's example, examples/design_screens.out part H).** On
+/-- **Two plans of equal chance (Proposition 11.11's example, examples/design_screens.out part H).** On
 `{0, …, 100}`, one plan harms one person with chance `1/1000` and another harms `100` with chance `1/1000`. Both have
 `Pr(Y ≥ 1) = 1/1000`; `Pr(Y ≥ 10)` is `0` for the first and `1/1000` for the second; and the expected number reached
 is `1/1000` against `1/10`. -/

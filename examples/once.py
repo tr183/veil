@@ -77,7 +77,7 @@ def kl_n(x, p, d, b):
     return kl_bin(b, d) / kl_bern(p, x)
 
 # ---------------------------------------------------------------- the paper's levels
-delta = 1 / 1000                  # Appendix B
+delta = 1 / 1000                  # Section S1
 d_s = delta / 6                   # Section 10, the round, step 1: three bottleneck bounds, one class
 d_p1 = delta / (2 * 1 * 2)        # the first party to enter, delta/(2p(p+1)) (the same step)
 d_p100 = delta / (2 * 100 * 101)  # the 100th party

@@ -1,10 +1,10 @@
-"""Worked numbers for Proposition 5.3 (continued control), Proposition 13.9 (quorums that lose seats), service through
+"""Worked numbers for Proposition 5.3 (continued control), Proposition 12.11 (quorums that lose seats), service through
 a pause, and participation. Run: python3 -I continued.py
 
 NEW inputs, illustrative only:
   upgrade: allowance left 1/10, nothing outstanding; a decision that carries 1/25 in each of three rounds;
   rising bound: a decision of 10 rounds reserved at 9e-6 a round; the certified bound doubles after 5 rounds;
-  quorums: Section 13's 100 seats, two-thirds quorum (67), coalition of 32 seats (Proposition 13.6's example);
+  quorums: Section 12's 100 seats, two-thirds quorum (67), coalition of 32 seats (Proposition 12.8's example);
   fallback: capacity 10 units a round; two services that each need 6 in the same outage;
   participation: each provider gains 2 for every provider that adopts a safeguard; adopting costs the adopter 3.
 """
@@ -38,12 +38,12 @@ print(f"rising bound: reserved {float(reserved):.2e}, carried {float(carried):.2
 
 # ---------------------------------------------------------------- quorums that lose seats
 def live_after(N, Q, f, x):
-    """Proposition 13.9 part 1: live after any x losses with f withholding iff Q + x + f <= N."""
+    """Proposition 12.11 part 1: live after any x losses with f withholding iff Q + x + f <= N."""
     return Q + x + f <= N
 
 
 def seats_needed(f, x):
-    """Proposition 13.9 part 2: least N with a quorum that is safe against f and live after x losses."""
+    """Proposition 12.11 part 2: least N with a quorum that is safe against f and live after x losses."""
     return 3 * f + 2 * x + 1
 
 

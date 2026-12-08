@@ -6,7 +6,7 @@ the rate lambda, is found while the deposit is locked with chance p0 + (1-p0)(1-
 Paper inputs: lambda = 1/50, z = 1/20, p0 = 1/10.
 Illustration (not a measurement): a reporting channel that finds, each round, a share r of the evidence the
 regime's own checks have not yet found, independently of them, raises the surfacing rate to 1-(1-lambda)(1-r).
-Only a rate measured on planted evidence (bait, Section 7, after Proposition 7.13) may enter the certificate."""
+Only a rate measured on planted evidence (bait, Section 7, after Proposition 7.20) may enter the certificate."""
 from math import ceil, log
 
 lam0, z, p0 = 1 / 50, 1 / 20, 1 / 10

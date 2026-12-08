@@ -45,7 +45,7 @@ theorem capture_needs_units_needs_hz :
     ¬ ∀ (k c R z : ℕ) (h : Fin k → ℕ), (∀ i, h i ≤ c) → z ≤ k * c + R := by
   sorry
 
-/-- `six_units_short` needs the cap of `5`: at a cap of `6`, six units hold `38` with the room (Section 13). -/
+/-- `six_units_short` needs the cap of `5`: at a cap of `6`, six units hold `38` with the room (Section 12). -/
 theorem six_units_short_needs_hc :
     ¬ ∀ h : Fin 6 → ℕ, ∑ i, h i + 2 < 34 := by
   sorry

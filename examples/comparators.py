@@ -3,8 +3,8 @@
 Inputs: the worked example of Sections 7 and 10 (examples/worked.py, examples/round.py): n = 100, m = 6,
 gamma = 1/1000, s = 1/100, qbar = 6/100, d = 9/10, k = 2, a_t = 9e-5, records 90 at 1e-7 and 10 at 1e-5, u0 = 1e-5.
 Removal example (end of Section 7, examples/removal.py): w = 1.376e-4 a trial, kappa = 0.70, eta = 3.35e-5.
-Horizon example (Section 7, after Proposition 7.15): refusal 0.0199 a round. Flood example (Section 14,
-Proposition 14.1): Y0 = 50, Y1 = 16, Omega = 20, T = 1. Gamble example (Section 9.4, Propositions 9.8 and 9.9).
+Horizon example (Section 7, after Proposition 7.22): refusal 0.0199 a round. Flood example (Section 13,
+Proposition 13.1): Y0 = 50, Y1 = 16, Omega = 20, T = 1. Gamble example (Section 9.4, Propositions 9.8 and 9.9).
 Run: python3 -I comparators.py
 """
 from fractions import Fraction as F
@@ -91,7 +91,7 @@ for alpha in (F(1, 10), F(1)):
         print(f"  audit share {float(alpha):.1f}, power {float(ga):.2f}: kappa {float(kap):.3f} -> {float(kap+add):.4f};"
               f" one life's chance {float(r0):.3e} -> {float(r1):.3e} ({float(1 - r1/r0):.1%} lower)")
 
-print("\n== Lever 145: an urgent class taken first against a reserve (Proposition 14.1, network calculus)")
+print("\n== Lever 145: an urgent class taken first against a reserve (Proposition 13.1, network calculus)")
 Y0, Y1, Om, T = F(50), F(16), F(20), F(1)
 Y0u, Y1u = F(10), F(2)                                # an urgent part of the arrivals, inside Y0, Y1
 print(f"  all work first in, first out: wait <= {float(T + Y0/Om):.2f} rounds")

@@ -1,4 +1,4 @@
-"""Proposition 13.3 (grants made at once) in veil's terms. Run: python3 -I examples/grants.py
+"""Proposition 12.5 (grants made at once) in veil's terms. Run: python3 -I examples/grants.py
 
 State after concurrent grants from one recorded state: what each branch (grantor) has consumed since the checkpoint,
 a vector over branches. Merge: pointwise max (each branch only adds to its own entry; a branch's entry seen on two
@@ -8,8 +8,8 @@ paths is one entry, never added twice). This is a grow-only counter.
 Checks: (1) the merge-tree criterion (every merge tree safe iff leaves safe and merges of reachable safe states
 safe) on small instances by closure; (2) the divided rule is safe under every merge, the copied rule is not;
 (3) veil's numbers: allowance 1/10 free (examples/continued.py's upgrade), two grants of reach 3/50 each; the
-fallback of 10 units with two services of 6 (Section 13, "Service through a pause"); the quorum's margin for lost seats
-(N = 100, Q = 67, coalition 32: Q + x + f <= N gives x <= 1, Proposition 13.9 and its example) and two seats withdrawn at once.
+fallback of 10 units with two services of 6 (Section 12, "Service through a pause"); the quorum's margin for lost seats
+(N = 100, Q = 67, coalition 32: Q + x + f <= N gives x <= 1, Proposition 12.11 and its example) and two seats withdrawn at once.
 """
 from fractions import Fraction as F
 from itertools import product

@@ -21,7 +21,7 @@ All k assessors pass a compromised candidate (one adversarial lineage among nL):
   miss 0.20, floor 0.01, nL=10, k= 3: Prop 7.3 bound 0.0482; exact with one bad lineage 0.0274
   miss 0.20, floor 0.01, nL=10, k=10: Prop 7.3 bound 16.3698; exact with one bad lineage 0.0100
 
-Prop 14.7 example: share 1.0e-06 = 100 units without screening of the successor
+Prop 13.10 example: share 1.0e-06 = 100 units without screening of the successor
   successor screening that passes a compromised candidate with chance at most 0.50: share 2.0e-06 = 200 units at the same eps + eps_2 target
   successor screening that passes a compromised candidate with chance at most 0.10: share 1.0e-05 = 1000 units at the same eps + eps_2 target
   successor screening that passes a compromised candidate with chance at most 0.02: share 5.0e-05 = 5000 units at the same eps + eps_2 target

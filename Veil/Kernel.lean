@@ -1,10 +1,10 @@
 /-
-veil: the verified admission kernel, one hold for each party (Section 13). PROOFS, 4 December 2026.
+veil: the verified admission kernel, one hold for each party (Section 12). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Kernel_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
-Section 13, the verified admission kernel: a model of the kernel's state and events, with conservation of the allowance,
-the invariant, the cover, the hold and exit, and the seeded faults it refuses. Items 1 to 4 are those of Section 13's list.
+Section 12, the verified admission kernel: a model of the kernel's state and events, with conservation of the allowance,
+the invariant, the cover, the hold and exit, and the seeded faults it refuses. Items 1 to 4 are those of Section 12's list.
 This kernel keeps one Boolean `held p` for each party, set by a referral and cleared by a resolution, so `held_blocks`
 is about that bit: it is the hold of Section 9.4 only while at most one referral against the party is outstanding.
 `Veil.KernelCases` keeps the outstanding cases and states the general case.

@@ -15,7 +15,7 @@ namespace Veil.Panels3Controls
 
 open Veil.Panels3
 
-/-- **Control for Proposition 7.19: a certificate on `π_j` is moved by conduct on plants.** In the worked example the
+/-- **Control for Proposition 7.4: a certificate on `π_j` is moved by conduct on plants.** In the worked example the
 switch raises `π_2` from `π⁰_2 = 0.0176` to `0.0335`: `π_2 ≤ π⁰_2` fails once the adversarial seats pass plants, so a
 bound certified on `π_j` while they caught plants is not a bound on `π_j` after the switch. -/
 theorem p719_switch_moves_pi :
@@ -120,7 +120,7 @@ open Filter Topology
 
 open Veil.Panels3
 
-/-- **Control for Proposition 7.17: more authorizers need not mean less escape.** At `η = 1` and the worked inputs, a
+/-- **Control for Proposition 7.13: more authorizers need not mean less escape.** At `η = 1` and the worked inputs, a
 second authorizer raises the escape chance from `0.16246` to `0.3396`; so the escape of `s + (1 − s)ρ_A^k`
 (Proposition 7.1) cannot be carried to authorizers that know the panel. -/
 theorem know_second_raises :
@@ -131,12 +131,12 @@ theorem know_second_raises :
 theorem know_strict_needs_r : ¬ (knowPass 0 1 1 < knowPass 0 1 2) := by
   sorry
 
-/-- **Control for Proposition 7.18(b): concavity is needed.** For the convex, strictly increasing utility `exp`, at
+/-- **Control for Proposition 7.11(b): concavity is needed.** For the convex, strictly increasing utility `exp`, at
 `W = 0`, `x = 1`, `y = 0`, `T = (e − 1)/(e − e^(−1)) > 1/2 = (1 + y)/(1 + x)`. -/
 theorem fear_needs_concave : ¬ ∀ U : ℝ → ℝ, StrictMono U → fearT U 0 1 0 ≤ (1 + 0) / (1 + 1) := by
   sorry
 
-/-- **Control for Proposition 7.18(c): constant absolute risk aversion is needed.** Under logarithmic utility a
+/-- **Control for Proposition 7.11(c): constant absolute risk aversion is needed.** Under logarithmic utility a
 payment of `10` on every decision moves `T` from below `0.00815` to above `0.01025`. -/
 theorem fear_log_payment_moves : fearT Real.log 60 52 0 ≠ fearT Real.log 70 52 0 := by
   sorry

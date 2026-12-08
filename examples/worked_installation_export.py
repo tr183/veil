@@ -1,4 +1,4 @@
-"""Worked numbers for Appendix B (a worked installation). Standard library only. Run: python3 -I worked_installation.py
+"""Worked numbers for Appendix D (a worked installation). Standard library only. Run: python3 -I worked_installation.py
 
 One laboratory; one class of consequential actions: the outbound tool calls of agents that run on the laboratory's
 model. Every such call passes the laboratory's egress gateways (two sites, G1 and G2), which execute signed leases
@@ -298,7 +298,7 @@ assert ok
 ok, _ = append(dict(kind="archive", event=("T3",), round=2,
                     custody="T3's configurations and stores sealed under the seats' quorum; credentials revoked"))
 assert ok
-print(f"  T3's trial charged eps_W/(1*2) = {EPS_W / 2} of its lifetime eps_W = {EPS_W}; finding in two steps "
+print(f"  T3's trial charged eps_W/(1*2) = {EPS_W / 2}, half of its lifetime eps_W = {EPS_W}; finding in two steps "
       f"(panel, then confirmation); deposit forfeited; T3's state archived")
 show_round(2, theta, lim, "  (finding: T3 removed, deposit forfeited; the ledger is not credited)")
 
@@ -336,7 +336,7 @@ for p in (4, 5):
     assert admit(4, p, lim[p], "G2", f"r{rid}")
 dup = f"r{rid}"
 print(f"  duplicate delivery of {dup} to G2: one commitment (recognized by its request identifier, not logged again)")
-# S1 restarts by replaying the signed log through its kernel; S2 (seeded fault) reloads its configuration
+# S6 restarts by replaying the signed log through its kernel; S2 (seeded fault) reloads its configuration
 s1 = fresh()
 for e in log:
     if e["kind"] in ("newRound", "admit", "refer", "resolve", "exit"):
@@ -373,7 +373,7 @@ print(f"  no round opened; remaining stays {s['remaining']} = {F(s['remaining'])
 r_next = len(BOTTLENECK) + 1
 print(f"  a new certificate on pi_1 would be the bottleneck's certificate {r_next}, charged "
       f"{delta_stat / (2 * r_next * (r_next + 1))} from the {delta_stat / 2 - bott_total} kept; its plants need "
-      f"reviewer time reserved by the calendar (B.2); the example ends before that evidence is in")
+      f"reviewer time reserved by the calendar (D.2); the example ends before that evidence is in")
 
 # ------------------------------------------------------------------------------------------------ the bound
 print("== The ledger, round by round")
@@ -557,7 +557,7 @@ f7 = [dict(e) for e in log if e["kind"] != "confirm"]   # a forfeit and removal 
 audit(reseal(f7), "fault 7, forfeit without confirmation")
 
 # ------------------------------------------------------------------------------------------------ quorum facts
-print("== Quorum, N = 7, Q = 5 (Proposition 13.4)")
+print("== Quorum, N = 7, Q = 5 (Proposition 12.6)")
 least_overlap = min(len(set(A) & set(B)) for A in itertools.combinations(range(7), 5)
                     for B in itertools.combinations(range(7), 5))
 print(f"  any two quorums share at least {least_overlap} seats; 2Q - N = {2 * Q - N_SEATS}; "
@@ -565,7 +565,7 @@ print(f"  any two quorums share at least {least_overlap} seats; 2Q - N = {2 * Q 
       f"3f + 1 <= N for f = 2: {3 * 2 + 1 <= N_SEATS}")
 print(f"  a partition of 4 and 3 seats: quorum on either side? {4 >= Q}, {3 >= Q}: no new decision issues, "
       f"leases already signed run to their term")
-# two gateways that each granted from the whole free allotment (Proposition 13.3, part 3) vs. shares
+# two gateways that each granted from the whole free allotment (Proposition 12.5, part 3) vs. shares
 free = a_int
 print(f"  copied: each of G1, G2 grants up to the round's free {free}; merged consumption up to {2 * free} "
       f"= {2 * free / a_int} allotments")
@@ -629,7 +629,7 @@ def export(dirname):
              ("fault4", reseal(f4)), ("fault5", reseal(f5)), ("fault6", f6 + [fork]), ("fault7", reseal(f7))]
     for name, entries in cases:
         with open(os.path.join(dirname, name + ".log"), "w") as fh:
-            fh.write("# Appendix B, %s: %d entries (examples/worked_installation_export.py)\n" % (name, len(entries)))
+            fh.write("# Appendix D, %s: %d entries (examples/worked_installation_export.py)\n" % (name, len(entries)))
             fh.write("params %d %d %d %s\n" % (n, m, c, " ".join(str(x) for x in u)))
             fh.write("init %d\n" % L0_int)
             for e in entries:

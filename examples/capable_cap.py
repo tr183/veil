@@ -10,6 +10,8 @@ rho = q + (1 - q) * (1 - d)
 iota = s + (1 - s) * rho ** 2
 print('iota_2 =', float(iota))
 print('cap at gamma = 1, deliberate term only: a/(iota m) =', float(a / (iota * m)))
+U = 90 * F(1, 10**7) + 10 * F(1, 10**5)           # the records of Section 10's round
+print('cap at gamma = 1 with the records U =', float(U), ': a/(iota m + U) =', float(a / (iota * m + U)))
 e = F(29, 100)
 union = m * iota * e
 exact = 1 - (1 - iota * e) ** m

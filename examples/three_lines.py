@@ -1,9 +1,9 @@
 """Three lines of defense (creation, Sybil thresholds, removal) in veil's model: every number in
-Section 10's block "Three lines of defense" (Propositions 10.12-10.16, the costs and containment) comes from
+Section 10's block "Three lines of defense" (Propositions 10.18-10.22, the costs and containment) comes from
 this script; the exact and randomized checks are in examples/three_lines_checks.py.
 Run: python3 -I examples/three_lines.py
 
-Paper inputs (Sections 7, 10 and 13; examples/round.py, examples/removal.py):
+Paper inputs (Sections 7, 10 and 12; examples/round.py, examples/removal.py):
   gamma = 1/1000, s = 1/100, q = 6/100, d = 9/10, rho_A = 77/500, k = 2 authorizers, n = 100, m = 6, D = 1,
   a_t = 9/100000, records 90 at 1e-7 and 10 at 1e-5, room of 10 newcomers at u0 = 1e-5,
   removal: panels of at most 12 judges, trial cap 50, eps_W = 1/100, q_J = 1/4, s_J = 1e-4, pi_J = 423/500,
@@ -60,14 +60,14 @@ for label, th in (('theta = 1', F(1)), ('theta = cap', theta), ('theta = room le
     print(f'  {label}: eta = gamma*iota*theta = {sci(eta)}; race rho = eta/(eta+kappa) = {sci(eta / (eta + kappa))}; '
           f'first-attempt floor gamma*s*theta = {sci(gamma * s * th)}')
 
-print('\n== 1. Section 13 quorum: the Sybil threshold in units')
+print('\n== 1. Section 12 quorum: the Sybil threshold in units')
 Nseat, Q, capseat, Rseat = 100, 67, 5, 2
 z = min(2 * Q - Nseat, Nseat - Q + 1)
 mstar = next(uu for uu in range(0, 100) if uu * capseat + Rseat >= z)
 print(f'harmful level z = min(2Q - N, N - Q + 1) = {z}; seats of m = {m} units: {m * capseat + Rseat}; '
       f'least number of units at the harmful level m* = {mstar}; margin m* - m = {mstar - m} unit(s)')
 
-print('\n== 2. Dose channel: P(ever) <= rho_bar * E[units ever] (Proposition 10.12)')
+print('\n== 2. Dose channel: P(ever) <= rho_bar * E[units ever] (Proposition 10.18)')
 eta1 = gamma * iota * theta
 rho_bar = eta1 / (eta1 + kappa)
 for N0, B, label in ((5, F(0), 'five lives, no creation'),
@@ -76,7 +76,7 @@ for N0, B, label in ((5, F(0), 'five lives, no creation'),
     print(f'  {label}: bound {sci(rho_bar * (N0 + B))} at the cap theta* (rho_bar = {sci(rho_bar)})')
 print('  with rho_bar = 1 (a unit that is never eliminated), the bound is N0 + sum b: line 1 alone')
 
-print('\n== 3. Necessity of line 1: the first-attempt floor (Proposition 10.14)')
+print('\n== 3. Necessity of line 1: the first-attempt floor (Proposition 10.20)')
 # NEW: a new harmful unit enters through the room with chance beta a round and attempts at once.
 for beta in (F(1, 100), F(1, 1000), F(1, 10**4)):
     qfl = beta * gamma * s * ell
@@ -90,7 +90,7 @@ for beta0, r in ((F(1, 100), F(99, 100)), (F(1, 100), F(999, 1000))):
           f'dose bound rho_bar*(5 + sum b) at the room level = '
           f'{sci((gamma*iota*ell/(gamma*iota*ell+kappa)) * (5 + tot))}')
 
-print('\n== 4. A unit that persists, with a leak (Proposition 10.13)')
+print('\n== 4. A unit that persists, with a leak (Proposition 10.19)')
 for lam in (F(1), iota, F(1, 100), F(1, 1000)):
     fl_half = gamma * min(s, lam) * D / 2
     fl_add = gamma * min(s, lam) * D
@@ -109,7 +109,7 @@ for eps_a in (F(1, 10**4), F(1, 10**6)):
     print(f'  archive escape {eps_a} a round (NEW), potency gamma: floor {sci(qa)}; 1% at {rounds_to(qa, 0.01):,} rounds, '
           f'50% at {rounds_to(qa, 0.5):,}; with potency falling by 1% a round: lifetime <= {sci(qa / F(1, 100))}')
 
-print('\n== 5. Threshold channel (Proposition 10.15)')
+print('\n== 5. Threshold channel (Proposition 10.21)')
 def pois_tail(mu, j):
     """P(Poisson(mu) >= j), summed from j upward (no cancellation for small mu)."""
     if j <= 0:
@@ -230,7 +230,7 @@ for mst in (2, 7):
               f'{pi_:.2e} (independent Poisson); 50% at {rounds_to(pc, 0.5):,} rounds against '
               f'{rounds_to(pi_, 0.5):,}')
 
-print('\n== 6. Defense in depth per round (Proposition 10.16)')
+print('\n== 6. Defense in depth per round (Proposition 10.22)')
 for p in (F(1, 10), F(1, 100)):
     for sc in (F(0), F(1, 1000), F(1, 100)):
         joint = sc + (1 - sc) * p**3

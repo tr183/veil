@@ -1,26 +1,26 @@
 /-
 veil: hazards given the history on a general probability space, the three lines of defense composed, Poisson laws,
-and the printed numbers of Section 10 (Propositions 10.8, 10.12 to 10.16, and the text around them). PROOFS,
+and the printed numbers of Section 10 (Propositions 10.8, 10.18 to 10.22, and the text around them). PROOFS,
 5 December 2026.
 The definitions and statements are those of statements/ThreeLinesII_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build, the axiom audit and a
 replay.
-`Veil.Survival` and `Veil.Turnover` state Propositions 10.8, 10.14 and 10.15(c), (e) on a `Veil.Process`, with finitely
-many outcomes a round; `Veil.ThreeLines` states the analytic cores of Propositions 10.12 to 10.16. This module states
+`Veil.Survival` and `Veil.Turnover` state Propositions 10.8, 10.20 and 10.21(c), (e) on a `Veil.Process`, with finitely
+many outcomes a round; `Veil.ThreeLines` states the analytic cores of Propositions 10.18 to 10.22. This module states
 them on a general probability space: a filtration `ℱ` is the history, `G t` the event of a severe harm in round `t`, and
 the chance of a harm given the history is the conditional expectation of its indicator (`hazard`). Its parts: the floor
 of Proposition 10.8(a) and its varying form, and certainty from a divergent sum; Proposition 10.8(b) over all time;
 exact hazards, under which harm is certain exactly when their sum diverges; a floor in two stages (an entry or a joint
-failure, then a harm); Proposition 10.12 from the per-unit chance given the history at entry; Proposition 10.13(a), (b)
-and (d), 10.14, 10.15(a) (with the second Borel–Cantelli lemma for independent Poisson entries) and (c), and 10.16(b)
+failure, then a harm); Proposition 10.18 from the per-unit chance given the history at entry; Proposition 10.19(a), (b)
+and (d), 10.20, 10.21(a) (with the second Borel–Cantelli lemma for independent Poisson entries) and (c), and 10.22(b)
 (derived from independence given the absence of the common cause), (c) and the attainment in (a); `β_t ≤ b_t`;
-Poisson superposition, thinning and the stationary law `Poisson(b/τ)`; the bounds of 10.15(b) and (e) over all time and
+Poisson superposition, thinning and the stationary law `Poisson(b/τ)`; the bounds of 10.21(b) and (e) over all time and
 their tails; the chain rule under which the lines multiply; and the dependence of checks in series. The removal clause
-of Proposition 10.12 (`ρ̄ = max η/(η + κ)`, Proposition 7.12 on a `Veil.Process`) and the first inequality of 10.15(b)
+of Proposition 10.18 (`ρ̄ = max η/(η + κ)`, Proposition 7.19 on a `Veil.Process`) and the first inequality of 10.21(b)
 (thinning and superposition applied to the count process) are not composed here.
 The numbers: Section 10's installation text (the coverage thresholds, `H*`, partial coverage, the wrongful-finding
 rates, the service floor, evidence that grows with use) on the round of `Veil.Install.riskHazard2`, and the three lines'
-examples (Propositions 10.12 to 10.16, containment, costs to the honest, and the 188 returns of Section 15). Exact
+examples (Propositions 10.18 to 10.22, containment, costs to the honest, and the 188 returns of Section 14). Exact
 rationals by `norm_num` or `decide`; numbers that need `exp` or `log` by interval bounds; a crossing time `N` by a chance
 below the level at `N − 1` rounds and at or above it at `N`.
 -/
@@ -358,9 +358,9 @@ theorem two_stage_floor {m 𝒢 m0 : MeasurableSpace Ω} (μ : Measure Ω) [IsFi
   have h4 : c * (β * μ.real S) ≤ c * μ.real (En ∩ S) := mul_le_mul_of_nonneg_left h2 hc
   nlinarith
 
-/-! ## B. Proposition 10.12: units times the chance of each -/
+/-! ## B. Proposition 10.18: units times the chance of each -/
 
-/-- **Proposition 10.12 on a general probability space.** Number the harmful units in order of entry. Let `E j` be
+/-- **Proposition 10.18 on a general probability space.** Number the harmful units in order of entry. Let `E j` be
 the event that unit `j` exists, known to the history `𝒢 j` at its entry, and `H j ⊆ E j` the event that it ever harms.
 If, given the history at its entry, each unit harms with chance at most `ρ̄` (almost surely on `E j`), then the chance
 that some unit ever harms is at most `ρ̄` times the expected number of units, `E[∑_j 1{E j}] = E[N₀ + ∑_t B_t]`. The
@@ -384,9 +384,9 @@ theorem units_bound (μ : Measure Ω) [IsProbabilityMeasure μ] (𝒢 : ℕ → 
   rw [← hsum]
   exact Veil.ThreeLines.units_times_chance μ E H _ hj
 
-/-! ## C. Proposition 10.13: a unit that persists -/
+/-! ## C. Proposition 10.19: a unit that persists -/
 
-/-- **Proposition 10.13(a) on a general probability space.** Let a harmful unit be served `e t ∈ [0, D]` in round `t`
+/-- **Proposition 10.19(a) on a general probability space.** Let a harmful unit be served `e t ∈ [0, D]` in round `t`
 (any allocation, random or not), and let the round's chance of a severe harm given every history free of harm be at
 least that of the served route, `γ s e t`, and at least that of the refused route, `γ λ (D − e t)`. Then it is at least
 `γ min(s, λ) D / 2` on every such history; and if that floor is positive (and at most one, as a floor on a chance) a
@@ -405,7 +405,7 @@ theorem persist_floor (μ : Measure Ω) [IsProbabilityMeasure μ] (ℱ : Measure
       (max_le (h1 hω) (h2 hω))
   exact ⟨hf, fun hq0 hq1 => (harm_floor_const μ ℱ G hG _ hq0 hq1 hf).2.2⟩
 
-/-- **Proposition 10.13(a), additive form, on a general probability space.** Where the two routes' chances add, the
+/-- **Proposition 10.19(a), additive form, on a general probability space.** Where the two routes' chances add, the
 round's chance given every history free of harm is at least `γ min(s, λ) D`, and a positive floor makes harm
 certain. -/
 theorem persist_floor_additive (μ : Measure Ω) [IsProbabilityMeasure μ] (ℱ : MeasureTheory.Filtration ℕ m0)
@@ -420,7 +420,7 @@ theorem persist_floor_additive (μ : Measure Ω) [IsProbabilityMeasure μ] (ℱ 
     exact (Veil.ThreeLines.leak_floor_additive γ s lam D (e t ω) hγ hs hl (he0 t ω) (heD t ω)).trans (h1 hω)
   exact ⟨hf, fun hq0 hq1 => (harm_floor_const μ ℱ G hG _ hq0 hq1 hf).2.2⟩
 
-/-- **Proposition 10.13(b) on a general probability space.** Count rounds from the removal. If the leak's chance of a
+/-- **Proposition 10.19(b) on a general probability space.** Count rounds from the removal. If the leak's chance of a
 harm in the `t`-th round after it is at most `γ D λ' t` given every history free of harm, with `λ' t ≥ 0` summable,
 the chance of a harm after the removal is at most `min(1, γ D ∑ λ' t)`; and if the chance is at least `γ D λ'` with
 `0 < γ D λ' ≤ 1` in every round, a harm is certain. -/
@@ -436,7 +436,7 @@ theorem removal_leak (μ : Measure Ω) [IsProbabilityMeasure μ] (ℱ : MeasureT
   exact ceiling_lifetime μ ℱ G hG (fun t => γ * D * lam' t) (fun t => mul_nonneg (mul_nonneg hγ hD) (hl0 t))
     (hsum.mul_left _) hceil
 
-/-- **Proposition 10.13(d) on a general probability space, the archive.** If the archive's chance of a harm in round
+/-- **Proposition 10.19(d) on a general probability space, the archive.** If the archive's chance of a harm in round
 `t` given every history free of harm is at most `a t · g t` (release, then harm), with `a t g t ≥ 0` summable, its
 chance of a harm over all time is at most `min(1, ∑ a t g t)`; if it is at least `a t g t ≥ c` with `0 < c ≤ 1` in
 every round, a harm from the archive is certain. -/
@@ -451,9 +451,9 @@ theorem archive_bound (μ : Measure Ω) [IsProbabilityMeasure μ] (ℱ : Measure
   filter_upwards [hf t] with ω h hω
   exact (hc t).trans (h hω)
 
-/-! ## D. Proposition 10.14: the first attempt; Proposition 10.16(c): a joint failure with a floor -/
+/-! ## D. Proposition 10.20: the first attempt; Proposition 10.22(c): a joint failure with a floor -/
 
-/-- **Proposition 10.14 on a general probability space.** In round `t`, given the history `ℱ t`, let a harmful unit
+/-- **Proposition 10.20 on a general probability space.** In round `t`, given the history `ℱ t`, let a harmful unit
 enter (the event `En t`, known to a finer history `𝒢 t` with `ℱ t ≤ 𝒢 t`) with chance at least `β t` on every history
 free of harm, and given `𝒢 t` let its first attempt escape and harm with chance at least `γ t s t ℓ t ≥ 0` on the
 entry. With the floors `q t = β t γ t s t ℓ t ≤ 1`, the chance of no severe harm within `T` rounds is at most
@@ -482,7 +482,7 @@ theorem first_attempt_general (μ : Measure Ω) [IsProbabilityMeasure μ] (ℱ :
     exact survival_from μ G hGm 0 _ hq1 hset T
   · simpa using certain_from μ G hGm 0 _ hq0 hq1 hdiv hset
 
-/-- **Proposition 10.16(c) on a general probability space.** If, given every history free of harm, all three lines
+/-- **Proposition 10.22(c) on a general probability space.** If, given every history free of harm, all three lines
 fail together (the event `J t`, known to a finer history `𝒢 t`) with chance at least `s_c > 0` in each round, and a
 joint failure harms with chance at least `h > 0` given `𝒢 t`, with `s_c h ≤ 1`, a severe harm is certain. -/
 theorem common_cause_certain (μ : Measure Ω) [IsProbabilityMeasure μ] (ℱ : MeasureTheory.Filtration ℕ m0)
@@ -501,9 +501,9 @@ theorem common_cause_certain (μ : Measure Ω) [IsProbabilityMeasure μ] (ℱ : 
     exact (mul_pos hsc hh).ne' (by simpa using (summable_const_iff (sc * h)).mp hs)
   simpa using certain_from μ G hGm 0 (fun _ => sc * h) (fun _ => (mul_pos hsc hh).le) (fun _ => h1) hdiv hset
 
-/-! ## E. Proposition 10.15(a) and (c): entries after every round, batches -/
+/-! ## E. Proposition 10.21(a) and (c): entries after every round, batches -/
 
-/-- **Proposition 10.15(a), the last claim, on a general probability space.** If in every round `t` at least one
+/-- **Proposition 10.21(a), the last claim, on a general probability space.** If in every round `t` at least one
 harmful unit enters (the event `En t`, known after the round, on which the count `B t` of entries is at least one)
 with chance at least `β t ∈ [0, 1]` given every history, and `∑ β t = ∞`, then almost surely an entry comes after
 every round, so the total `∑_{t<T} B t` exceeds every number `m*`: for a patient coalition, whose count never falls,
@@ -550,7 +550,7 @@ theorem one_sub_exp_neg_ge (b : ℝ) (hb : 0 ≤ b) : b / (1 + b) ≤ 1 - Real.e
     rw [inv_mul_le_iff₀ he]; linarith
   nlinarith
 
-/-- **Proposition 10.15(a), its proof: `∑ b_t = ∞` gives `∑ (1 − e^{−b_t}) = ∞`.** For entry means `b t ≥ 0` with a
+/-- **Proposition 10.21(a), its proof: `∑ b_t = ∞` gives `∑ (1 − e^{−b_t}) = ∞`.** For entry means `b t ≥ 0` with a
 divergent sum, the chances `1 − e^{−b t}` of at least one Poisson entry also have a divergent sum. -/
 theorem one_sub_exp_not_summable (b : ℕ → ℝ) (hb : ∀ t, 0 ≤ b t) (hdiv : ¬ Summable b) :
     ¬ Summable (fun t => 1 - Real.exp (-b t)) := by
@@ -571,7 +571,7 @@ theorem one_sub_exp_not_summable (b : ℕ → ℝ) (hb : ∀ t, 0 ≤ b t) (hdiv
   have : b t / 2 ≤ b t / (1 + b t) := div_le_div_of_nonneg_left (hb t) hpos (by linarith)
   linarith
 
-/-- **Proposition 10.15(a), independent Poisson entries with `∑ b_t = ∞`.** If the events `{B t ≥ 1}` that at least
+/-- **Proposition 10.21(a), independent Poisson entries with `∑ b_t = ∞`.** If the events `{B t ≥ 1}` that at least
 one unit enters in round `t` are independent, with chances `1 − e^{−b t}` (Poisson entries of mean `b t ≥ 0`), and
 `∑ b t = ∞`, then almost surely units enter in infinitely many rounds (the second Borel–Cantelli lemma), so the total
 `∑_{t<T} B t` exceeds every `m*`: capture is certain. -/
@@ -609,7 +609,7 @@ theorem poisson_entries_capture_certain (μ : Measure Ω) [IsProbabilityMeasure 
     have : 1 ≤ B s ω := hs
     omega
 
-/-- **Proposition 10.15(c) on a general probability space.** Let a batch of `m*` units (the event `Bt t`, which
+/-- **Proposition 10.21(c) on a general probability space.** Let a batch of `m*` units (the event `Bt t`, which
 captures whatever the state) arrive in round `t` with chance at least `β t ∈ [0, 1]` given every history without a
 capture. Then the chance of no capture within `T` rounds is at most `∏_{t<T} (1 − β t)`, and a capture is certain if
 `∑ β t = ∞`. -/
@@ -702,10 +702,10 @@ theorem poi_thinning (x p : ℝ) (n : ℕ) :
   simp only [mul_pow, pow_add]
   ring
 
-/-- **Proposition 10.15(b), the stationary law.** With constant entries of mean `b` and seats that end with chance
+/-- **Proposition 10.21(b), the stationary law.** With constant entries of mean `b` and seats that end with chance
 `τ ∈ (0, 1]` a round: if the count present is Poisson`(b/τ)`, the count that keeps its seats (each independently with
 chance `1 − τ`) has the law `X`, and adding independent Poisson`(b)` entries gives the law Poisson`(b/τ)` again. So
-Poisson`(b/τ)` is stationary; the same holds with `κ` for `τ` (Section 10, after Proposition 10.14). -/
+Poisson`(b/τ)` is stationary; the same holds with `κ` for `τ` (Section 10, after Proposition 10.20). -/
 theorem poisson_stationary (b τ : ℝ) (hτ : τ ≠ 0) (n : ℕ) :
     let X : ℕ → ℝ := fun k => ∑' j, poi (b / τ) (k + j) * ((k + j).choose k : ℝ) * (1 - τ) ^ k * (1 - (1 - τ)) ^ j
     ∑ k ∈ range (n + 1), X k * poi b (n - k) = poi (b / τ) n := by
@@ -720,7 +720,7 @@ theorem poi_at_least_one (B : ℝ) : HasSum (fun k => poi B (k + 1)) (1 - Real.e
   have h := (hasSum_nat_add_iff' 1).mpr (poi_hasSum B)
   simpa [poi] using h
 
-/-! ## H. Proposition 10.15(b) and (e): the bounds over all time, and their tails -/
+/-! ## H. Proposition 10.21(b) and (e): the bounds over all time, and their tails -/
 
 /-- (helper) The Poisson tail `P(Poisson(μ) ≥ j) = ∑_i P(μ)(j + i)` is at most `μ^j / j!`. -/
 theorem poi_tail_le (x : ℝ) (hx : 0 ≤ x) (j : ℕ) : ∑' i, poi x (j + i) ≤ x ^ j / (j.factorial : ℝ) := by
@@ -730,7 +730,7 @@ theorem poi_tail_le (x : ℝ) (hx : 0 ≤ x) (j : ℕ) : ∑' i, poi x (j + i) �
   refine hs.tsum_le_of_sum_range_le (fun n => ?_)
   exact Veil.ThreeLines.poisson_tail_partial_le x hx j n
 
-/-- **Proposition 10.15(b), the two last inequalities assembled.** For `0 < τ ≤ 1`, `b ≥ 0`, `m* ≥ 1` and every
+/-- **Proposition 10.21(b), the two last inequalities assembled.** For `0 < τ ≤ 1`, `b ≥ 0`, `m* ≥ 1` and every
 `T`, `∑_{t<T} b t P(Poisson(μ_{t+1}) ≥ m* − 1) ≤ ∑_{t<T} b t^{m*} / ((m* − 1)! τ^{m*−1})`. If `∑ b t^{m*}` is finite,
 the per-round terms are summable with the same bound over all time, and their sum over the rounds after `t` (the bound
 on a capture after round `t`) tends to zero. The first inequality of (b), from Poisson thinning and superposition, is
@@ -772,7 +772,7 @@ theorem threshold_bound_assembled (τ : ℝ) (hτ0 : 0 < τ) (hτ1 : τ ≤ 1) (
   refine ⟨hsf, hsf.tsum_le_of_sum_range_le hbound, ?_⟩
   exact tendsto_sum_nat_add f
 
-/-- **Proposition 10.15(e), the tail.** From no harmful unit, with `τ ∈ [0, 1]`, `ε t ∈ [0, 1]` and `∑ ε t^{m*}`
+/-- **Proposition 10.21(e), the tail.** From no harmful unit, with `τ ∈ [0, 1]`, `ε t ∈ [0, 1]` and `∑ ε t^{m*}`
 finite, the chances `p_{t+1}^{m*}` (`Veil.Turnover.seatChance`) are summable with sum at most `∑ ε t^{m*}`, and the
 bound `C(n_L, m*) ∑_{r ≥ t} p_{r+1}^{m*}` on a capture after round `t` tends to zero. -/
 theorem turnover_tail (τ : ℝ) (hτ0 : 0 ≤ τ) (hτ1 : τ ≤ 1) (ε : ℕ → ℝ) (hε0 : ∀ t, 0 ≤ ε t)
@@ -791,9 +791,9 @@ theorem turnover_tail (τ : ℝ) (hτ0 : 0 ≤ τ) (hτ1 : τ ≤ 1) (ε : ℕ �
     (n.choose m : ℝ)
   simpa using h
 
-/-! ## I. Proposition 10.16: lines that fail together -/
+/-! ## I. Proposition 10.22: lines that fail together -/
 
-/-- **Proposition 10.16(a), attainment.** Nested failures, `F₃ ⊆ F₂ ⊆ F₁`, attain the Fréchet bound: all three fail
+/-- **Proposition 10.22(a), attainment.** Nested failures, `F₃ ⊆ F₂ ⊆ F₁`, attain the Fréchet bound: all three fail
 together with chance exactly `min_i p_i`. -/
 theorem nested_attains (μ : Measure Ω) (F₁ F₂ F₃ : Set Ω) (h32 : F₃ ⊆ F₂) (h21 : F₂ ⊆ F₁) :
     μ (F₁ ∩ F₂ ∩ F₃) = min (μ F₁) (min (μ F₂) (μ F₃)) := by
@@ -803,7 +803,7 @@ theorem nested_attains (μ : Measure Ω) (F₁ F₂ F₃ : Set Ω) (h32 : F₃ �
     · intro h; exact ⟨⟨h21 (h32 h), h32 h⟩, h⟩
   rw [he, min_eq_right (measure_mono h32), min_eq_right ((measure_mono h32).trans (measure_mono h21))]
 
-/-- **Proposition 10.16(b), the beta-factor form, derived.** Let a common cause `C` of chance `s_c` fail all three
+/-- **Proposition 10.22(b), the beta-factor form, derived.** Let a common cause `C` of chance `s_c` fail all three
 lines (`C ⊆ F i`), and let the lines fail outside it independently with chances `p' i`: under the chance given `Cᶜ`
 the events `F i` are independent with `Pr(F i | Cᶜ) = p' i`. Then by total probability over the common cause,
 `Pr(F₁ ∩ F₂ ∩ F₃) = s_c + (1 − s_c) ∏ p' i ≥ s_c`. -/
@@ -831,7 +831,7 @@ theorem beta_factor_derived (μ : Measure Ω) [IsProbabilityMeasure μ] (C : Set
   · rw [hsplit, h1, h2, h3, h4]
   · rw [hsplit, h1]; exact le_self_add
 
-/-- **When the lines multiply (Section 10, after Proposition 10.16).** If line 1 fails with chance at most `p₁`, line
+/-- **When the lines multiply (Section 10, after Proposition 10.22).** If line 1 fails with chance at most `p₁`, line
 2 fails given line 1's failure with chance at most `p₂` (`Pr(F₁ ∩ F₂) ≤ p₂ Pr(F₁)`), and line 3 given both with chance
 at most `p₃`, all three fail together with chance at most `p₁ p₂ p₃`, whatever else the dependence. -/
 theorem lines_multiply (μ : Measure Ω) (F₁ F₂ F₃ : Set Ω) (p₁ p₂ p₃ : ENNReal) (h1 : μ F₁ ≤ p₁)
@@ -1626,7 +1626,7 @@ theorem worked_service_floor :
   exact ⟨h1, fun φ => service_threshold _ _ _ φ h1, by norm_num [Rx, Ak, iotaK], by norm_num [Rx, Ak, iotaK], h2,
     fun φ => service_threshold _ _ _ φ h2, by norm_num [Rx, Ak, iotaK], by norm_num [Rx, Ak, iotaK]⟩
 
-/-! ## C4-58 to C4-60: evidence that grows with use (Proposition 10.11) -/
+/-! ## C4-58 to C4-60: evidence that grows with use (Proposition 10.16) -/
 
 /-- (helper) An upper bound on `exp r` from its Taylor polynomial, `|r| = q ≤ 1` (`Real.exp_bound`). -/
 theorem exp_le_of_taylor (r q d : ℝ) (n : ℕ) (hq : |r| = q) (hq1 : q ≤ 1) (hn : 0 < n)
@@ -1707,7 +1707,7 @@ theorem log1000_bounds : 6906 / 1000 ≤ Real.log 1000 ∧ Real.log 1000 ≤ 691
           pow_le_pow_left₀ (by norm_num) (le_exp_of_taylor _ (691 / 1000) _ 16 (by norm_num) (by norm_num)
             (by norm_num) (by norm_num [Finset.sum_range_succ, Nat.factorial])) 10
 
-/-- **Section 10, after Proposition 10.11: a record that grows with use.** One party served one unit a round, with
+/-- **Section 10, after Proposition 10.16: a record that grows with use.** One party served one unit a round, with
 no-record value `u_0 = 10⁻⁵` and one clean planted situation per unit served, certified at its share `δ/4 = 1/4000`
 of `δ = 1/1000` (`a = ln 4000`), has in round `t + 1` (a record of `t + 1` clean units) a certified own hazard
 `ū ≥ min(u_0, a/(t + 1 + a))` (Proposition 8.3(a); a smaller record only raises the bound). Summed, the certified own
@@ -1771,7 +1771,7 @@ theorem worked_own_hazard_grows (ub : ℕ → ℝ)
     push_cast at s1
     nlinarith
 
-/-- **Section 10, after Proposition 10.11: the honest share cannot be certified summable from refusals alone.**
+/-- **Section 10, after Proposition 10.16: the honest share cannot be certified summable from refusals alone.**
 Refusing a hundred units a round, every refusal followed and none seen to run elsewhere, the bound on `λ_H` valid at
 level `δ/6` (`L = ln(6/δ) = ln 6000`) in round `t + 1`, after `100 t` refusals followed, is at least
 `L/(100 t + L)` (Proposition 8.3(a)). The certified `λ_H U°` summed to `T` rounds is then at least `1.5 × 10⁻⁴`
@@ -1835,7 +1835,7 @@ theorem worked_honest_share_grows (lam : ℕ → ℝ)
   have m12 := mul_le_mul_of_nonneg_left d12 (show (0 : ℝ) ≤ L / 100 by linarith)
   refine ⟨by nlinarith, by nlinarith, by nlinarith, by nlinarith⟩
 
-/-- **Section 10, after Proposition 10.11(b): evidence that outgrows use, the two bounds.** By
+/-- **Section 10, after Proposition 10.16(b): evidence that outgrows use, the two bounds.** By
 `Veil.Install.quadratic_evidence_summable`, audits of refused work growing as `1,000 t²` keep the certified refusing
 channel (exposure `m γ + U` a round, `a = ln(1/δ) = ln 1000`) summed over all time at most
 `B₁ = (m γ + U) ln 1000 · (π²/6)/1000`, and plants growing as `866 t²` keep the certified deliberate escape
@@ -2222,14 +2222,14 @@ theorem prod_one_sub_bounds (T : ℕ) (a : ℕ → ℝ) (h0 : ∀ t, 0 ≤ a t) 
     · exact mul_le_mul ihl hl (Real.exp_pos _).le hP
     · exact mul_le_mul ihu hu (by linarith) (Real.exp_pos _).le
 
-/-! ### C4-61: the dose channel's worked bound (after Proposition 10.12) -/
+/-! ### C4-61: the dose channel's worked bound (after Proposition 10.18) -/
 
-/-- **Section 10, the dose channel worked (after Proposition 10.12).** In the round of `Veil.Worked.worked_round_cap`
+/-- **Section 10, the dose channel worked (after Proposition 10.18).** In the round of `Veil.Worked.worked_round_cap`
 the cap is `θ* = 1125000/3873413`, `0.2904` to four places; in the removal of `Veil.Panels.worked_removal` (twelve judges
 finding against at ten, `π_J = 423/500`, `s_J = 10⁻⁴`, every refusal referred) the catch `κ = (1 − ῑ)·g` is `0.698` to
 three places. At the cap the race gives `η = γ·ῑ·θ*` and `η/(η + κ) = 1.394 × 10⁻⁵` (one unit at the cap, no entries);
 five units and no entries give `5·η/(η + κ) = 6.97 × 10⁻⁵`; entries summing to `5` give `10·η/(η + κ) = 1.39 × 10⁻⁴`.
-Exact rationals (Proposition 10.12: the bound `ρ̄·E[N₀ + Σ B_t]`). -/
+Exact rationals (Proposition 10.18: the bound `ρ̄·E[N₀ + Σ B_t]`). -/
 theorem worked_dose_bound :
     let ι : ℝ := 836971 / 25000000
     let θ : ℝ := 1125000 / 3873413
@@ -2257,9 +2257,9 @@ theorem worked_dose_bound :
   rw [hκ, hη, hθ]
   norm_num
 
-/-! ### C4-62: a unit that persists (after Proposition 10.13) -/
+/-! ### C4-62: a unit that persists (after Proposition 10.19) -/
 
-/-- **Section 10, a unit that persists, worked (after Proposition 10.13).** With `γ = 1/1000`, `s = 1/100`, `D = 1`
+/-- **Section 10, a unit that persists, worked (after Proposition 10.19).** With `γ = 1/1000`, `s = 1/100`, `D = 1`
 and a leak `λ ≥ s`, the floor `½·γ·min(s, λ)·D` is `5 × 10⁻⁶` a round (`10⁻⁵` in the additive form). At that floor
 the chance `1 − (1 − q)^t` of a harm within `t` rounds first reaches `1%` at `t = 2,011` and `50%` at `t = 138,630`
 (below the level one round earlier, at or above it at the printed round). The additive form's `69,315` is
@@ -2284,7 +2284,7 @@ theorem worked_persist_floor :
     exact chance_lt _ _ _ _ 138629 (by norm_num) (log_one_sub_lo _ (by norm_num) (by norm_num) 2)
       log_half_bounds.2 (by norm_num [Finset.sum_range_succ])
 
-/-- **Section 10, leaks after removal and the archive, worked (after Proposition 10.13(b), (d)).** With
+/-- **Section 10, leaks after removal and the archive, worked (after Proposition 10.19(b), (d)).** With
 `γ = 1/1000` and `D = 1`, a leak after removal of `0.99^t` keeps the outside lifetime chance `γ·D·Σ_t λ'_t` within
 `0.1`, and one of `0.1·0.99^t` within `0.01`, although `0.1 > ῑ = 836971/25000000`, `0.0335` to four places; one of
 `0.999^t` gives `γ·D·Σ_t 0.999^t = 1`, so `min(1, ·)` is `1`: no bound. An archive releasing with chance `10⁻⁴` a
@@ -2316,9 +2316,9 @@ theorem worked_leaks_archive :
       (log_one_sub_hi _ (by norm_num) (by norm_num) 6) (by norm_num [Finset.sum_range_succ])
   · rw [tsum_mul_left, tsum_mul_left, g99]; norm_num
 
-/-! ### C4-63 and C4-64: the first attempt (after Proposition 10.14) -/
+/-! ### C4-63 and C4-64: the first attempt (after Proposition 10.20) -/
 
-/-- **Section 10, the first attempt worked (after Proposition 10.14).** In the round of `Veil.Worked.worked_round_cap`
+/-- **Section 10, the first attempt worked (after Proposition 10.20).** In the round of `Veil.Worked.worked_round_cap`
 with ten newcomers at `u₀ = 10⁻⁵`, the room level is `ℓ = a/(c·6 + U + 10·(c + u₀)) = 31250/258563`, `0.1209` to four
 places. With `β = 1/100`, the first-attempt floor `β·γ·s·ℓ` is `1/82740160`, `1.21 × 10⁻⁸` a round, and the chance of
 a harm within `t` rounds, `1 − (1 − q)^t`, first reaches `1%` at `831,567` rounds, `10%` at `8,717,546` and `50%` at
@@ -2354,10 +2354,10 @@ theorem worked_first_attempt (c U a : ℝ) (hc : c = 1 / 1000 * (1 / 100 + (1 - 
     exact chance_lt _ _ _ _ 57351108 (by norm_num) (log_one_sub_lo _ (by norm_num) (by norm_num) 2)
       log_half_bounds.2 (by norm_num [Finset.sum_range_succ])
 
-/-- **Section 10, summable entries at the room level (after Proposition 10.14).** With `β_t = 0.01·0.99^t` the
+/-- **Section 10, summable entries at the room level (after Proposition 10.20).** With `β_t = 0.01·0.99^t` the
 expected number of entries over all time is `Σ_t β_t = 1`, and with `β_t = 0.01·0.999^t` it is `10`. At the room level
 `ℓ = 31250/258563` the per-unit bound is `ρ_ℓ = η_ℓ/(η_ℓ + κ)` with `η_ℓ = γ·ῑ·ℓ` and `κ` as in `worked_dose_bound`;
-with five units at the start, Proposition 10.12's bound `ρ_ℓ·(5 + Σ_t β_t)` is `3.48 × 10⁻⁵` and `8.70 × 10⁻⁵`. -/
+with five units at the start, Proposition 10.18's bound `ρ_ℓ·(5 + Σ_t β_t)` is `3.48 × 10⁻⁵` and `8.70 × 10⁻⁵`. -/
 theorem worked_room_level_bound :
     let ι : ℝ := 836971 / 25000000
     let ℓ : ℝ := 31250 / 258563
@@ -2385,7 +2385,7 @@ theorem worked_room_level_bound :
   · rw [tsum_mul_left, tsum_geometric_of_lt_one (by norm_num) (by norm_num)]; norm_num
   · rw [hκ, hη]; norm_num
 
-/-- **Section 10, a mean is not a floor (after Proposition 10.14; `examples/entry_floor_mixture.py`).** One state,
+/-- **Section 10, a mean is not a floor (after Proposition 10.20; `examples/entry_floor_mixture.py`).** One state,
 drawn once, is active with chance `1/10`; when it is active one harmful unit enters in every round, attempts once and
 harms with chance `1/10`, independently, and none enters otherwise. The mean number of entries a round is
 `b_t = 1/10·1 + 9/10·0 = 1/10`; the chance of a harm within `n` rounds is `1/10·(1 − (9/10)^n) + 9/10·0`, and it tends
@@ -2399,9 +2399,9 @@ theorem worked_mixture :
   have h2 := ((tendsto_const_nhds (x := (1 : ℝ))).sub h).const_mul (1 / 10 : ℝ)
   simpa using h2
 
-/-! ### C4-66, C4-67, C4-68, C4-69: the threshold channel (after Proposition 10.15) -/
+/-! ### C4-66, C4-67, C4-68, C4-69: the threshold channel (after Proposition 10.21) -/
 
-/-- **Section 10, a patient coalition, worked (after Proposition 10.15(a)).** From `N₀ = m = 6` with `m* = 7` a single
+/-- **Section 10, a patient coalition, worked (after Proposition 10.21(a)).** From `N₀ = m = 6` with `m* = 7` a single
 entry captures, so for Poisson entries of total mean `B` the chance of a capture ever is `1 − e^{−B}`: at `B = 10⁻⁴`
 it lies in `[9.99 × 10⁻⁵, 10⁻⁴]` (printed `10⁻⁴`), and at `B = 1` it is `0.632` to three places. From `N₀ = 0` with
 `B = 1` the chance for independent (Poisson) entries is `P(Poisson(1) ≥ 7) = 1 − e^{−1}·Σ_{j<7} 1/j!`, `8.3 × 10⁻⁵`,
@@ -2436,7 +2436,7 @@ theorem worked_patient_capture :
       rw [inv_mul_eq_div, lt_div_iff₀ hpos]; linarith
     linarith
 
-/-- **Section 10, terms that end, worked: the mean time at `m* = 2` (after Proposition 10.15(b)).** Terms end with
+/-- **Section 10, terms that end, worked: the mean time at `m* = 2` (after Proposition 10.21(b)).** Terms end with
 chance `τ = 1/100` a round and entries are Poisson with mean `b = 1/100`; write `E = e^{−b}`. Below the threshold the
 count is `0` or `1`. From `0` the count stays at `0` if nothing enters (`E`) and goes to `1` if one enters (`b·E`);
 from `1` the unit keeps its seat (`1 − τ`) and nothing enters (`E`), or loses it (`τ`) and then nothing (`E`) or one
@@ -2469,7 +2469,7 @@ theorem worked_mean_time_ten_percent (T0 T1 : ℝ)
       mul_le_mul_of_nonneg_right hc hden.le
     nlinarith
 
-/-- **Section 10, terms that end, worked: the mean time at `m* = 2` and `b = 1/1000` (after Proposition 10.15(b)).**
+/-- **Section 10, terms that end, worked: the mean time at `m* = 2` and `b = 1/1000` (after Proposition 10.21(b)).**
 As in `worked_mean_time_ten_percent` with entries of mean `b = 1/1000` and `E = e^{−b}`: `T₀` lies in
 `[12045, 12055)`, which is the printed `12,050` to four figures (it is `12,050.7`, `12,051` to the nearest round). -/
 theorem worked_mean_time_one_permille (T0 T1 : ℝ)
@@ -2499,7 +2499,7 @@ theorem worked_mean_time_one_permille (T0 T1 : ℝ)
       mul_le_mul_of_nonneg_right hc hden.le
     nlinarith
 
-/-- **Section 10, entries that fall as `0.01/(t + 1)`, worked (after Proposition 10.15(b)).** At `m* = 1` the first
+/-- **Section 10, entries that fall as `0.01/(t + 1)`, worked (after Proposition 10.21(b)).** At `m* = 1` the first
 entry captures, so with independent Poisson entries of mean `b_t = 0.01/(t + 1)` the chance of a capture within `T`
 rounds is `1 − exp(−Σ_{t<T} b_t)`: `0.072`, `0.093` and `0.114` at `T = 10³, 10⁴, 10⁵` to three places. A patient
 coalition at `m* = 2` (no terms end) captures within `T` rounds exactly when the Poisson total of mean
@@ -2569,7 +2569,7 @@ theorem worked_falling_entries :
     have m2 := mul_le_mul_of_nonneg_right v (show (0 : ℝ) ≤ 1 + 120941 / 1000000 by norm_num)
     linarith
 
-/-- **Section 10, correlated entries, worked (after Proposition 10.15(c)).** At `m* = 7` and `b = 10⁻³`, a batch of
+/-- **Section 10, correlated entries, worked (after Proposition 10.21(c)).** At `m* = 7` and `b = 10⁻³`, a batch of
 `m*` units with chance `b/m* = 1/7000` given every past captures with chance `1.43 × 10⁻⁴` a round, and the chance of
 a capture within `t` rounds, `1 − (1 − 1/7000)^t`, first reaches `50%` at `4,852` rounds. Independent Poisson entries
 of mean `b` capture in a round from no unit only if seven enter, with chance
@@ -2613,9 +2613,9 @@ theorem worked_correlated_entries :
       norm_num [hb] at hup ⊢
       nlinarith
 
-/-! ### C4-71: turnover (after Proposition 10.15(e)) -/
+/-! ### C4-71: turnover (after Proposition 10.21(e)) -/
 
-/-- **Section 10, turnover with replacements that fall, worked (after Proposition 10.15(e)).** On `20` seats with
+/-- **Section 10, turnover with replacements that fall, worked (after Proposition 10.21(e)).** On `20` seats with
 terms that end at `τ = 1/100` and replacements harmful with chance `ε_t = 0.01/(t + 1)`, at `m* = 1` the first harmful
 replacement captures; from no harmful unit, each seat avoids one in round `t` with chance `1 − τ·ε_t`,
 independently, so the chance of a capture within `T` rounds is `1 − Π_{t<T}(1 − 10⁻⁴/(t + 1))^20`: `0.015`, `0.019`
@@ -2740,8 +2740,8 @@ theorem worked_turnover_falling :
 
 /-! ### C4-72, C4-73: lines that fail together; removal selects -/
 
-/-- **Section 10, lines that fail together, worked (after Proposition 10.16).** Three lines each failing with chance
-`1/10` outside the common cause fail together with chance `s_c + (1 − s_c)·(1/10)^3` (Proposition 10.16(b)):
+/-- **Section 10, lines that fail together, worked (after Proposition 10.22).** Three lines each failing with chance
+`1/10` outside the common cause fail together with chance `s_c + (1 − s_c)·(1/10)^3` (Proposition 10.22(b)):
 `10⁻³` with no common cause, `2.0 × 10⁻³` under one of `1/1000` and `1.10 × 10⁻²` under one of `1/100`; lines at
 `1/100` each rise from `10⁻⁶` to `1.0 × 10⁻³` under a common cause of `1/1000`. A common cause of `10⁻⁴` a round
 followed by harm with chance `1/10` is a floor of `10⁻⁵` (its `1,006` and `69,315` rounds are
@@ -2794,7 +2794,7 @@ theorem worked_removal_selects_share :
 removal has a lifetime chance of at most `Σ_t γ_t·ῑ·θ*`, `9.7 × 10⁻⁴`, and with entries at `1/100` a round that
 persist at the cap (`1 + t/100` units expected in round `t`) at most `Σ_t (1 + t/100)·γ_t·ῑ·θ*`, `1.9 × 10⁻³`. With
 `γ_t = γ/(t + 1)` the floor `γ_t·s·D` sums to `10⁻⁵·H_T` over `T` rounds, which grows without bound, and the chance
-of a harm within `10¹⁶` rounds is at least `1 − exp(−10⁻⁵·H_{10¹⁶})` (Proposition 10.14's bound), which is at least
+of a harm within `10¹⁶` rounds is at least `1 − exp(−10⁻⁵·H_{10¹⁶})` (Proposition 10.20's bound), which is at least
 `3.7 × 10⁻⁴`. -/
 theorem worked_containment :
     let ι : ℝ := 836971 / 25000000
@@ -2876,7 +2876,7 @@ theorem worked_successor_counts :
 
 /-! ### C4-78: weeding under exact mimicry -/
 
-/-- **Section 10, weeding units that wait, worked (after Proposition 10.15(d)).** At `1/100` a round under exact
+/-- **Section 10, weeding units that wait, worked (after Proposition 10.21(d)).** At `1/100` a round under exact
 mimicry an honest unit stays in place for `100` rounds with chance at most `(99/100)^100 = 0.36603` (to five places).
 That is at most `0.367` and above `0.366`: "at most 0.367" is the bound rounded up and true, while "at most 0.366"
 would be false. -/
@@ -2888,7 +2888,7 @@ theorem worked_weeding_honest :
 
 /-! ### C7-03: returns that spend the allowance -/
 
-/-- **Section 15.6, remedies: returns that spend the allowance, worked.** A deposit returned on appeal restores a life;
+/-- **Section 14.6, remedies: returns that spend the allowance, worked.** A deposit returned on appeal restores a life;
 in the worked example a life at `θ = 1` costs at most `η₁/(η₁ + κ)` with `η₁ = γ·ῑ` and `κ` as in `worked_dose_bound`,
 `4.798 × 10⁻⁵`, against the allowance `L = 9/1000`. `187` uncharged returns stay within `L` and `188` reach it:
 "about 188 such returns would spend the whole allowance" (`L/(η₁/(η₁ + κ))` is `187.58`). -/

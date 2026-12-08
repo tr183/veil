@@ -1,5 +1,5 @@
 /-
-veil: negative controls for `Veil.ThreeLinesII` (Propositions 10.8 and 10.12 to 10.16 on a general probability
+veil: negative controls for `Veil.ThreeLinesII` (Propositions 10.8 and 10.18 to 10.22 on a general probability
 space). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/ThreeLinesIIControls_Statements.lean, word for word. Helper
 lemmas carry docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build, the

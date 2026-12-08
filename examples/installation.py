@@ -223,6 +223,18 @@ for fout in (F(0), F(1)):
             else:
                 hi_ = mid
         print(f'  f_out = {fout}: the veto {label} exactly when lam_V < {fl(hi_, 5)}')
+    # where the least plan switches from refusing all to serving some (bisection on the served amount)
+    if fout == 0:
+        continue
+    lo_, hi_ = F(0), F(1, 100)
+    for _ in range(60):
+        mid = (lo_ + hi_) / 2
+        if sum(least(D, m, gamma, iota[2], [mid] * n, u, uo)[1]) == 0:
+            lo_ = mid
+        else:
+            hi_ = mid
+    print(f'  f_out = {fout}: the least plan refuses all exactly below lam_V = {fl(hi_, 5)} '
+          f'(serves {fl(sum(least(D, m, gamma, iota[2], [hi_] * n, u, uo)[1]), 3)} units just above)')
 
 uo0, Uo0 = EX[F(0)]
 uo1, Uo1 = EX[F(1)]

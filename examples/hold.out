@@ -76,7 +76,7 @@
   h = 0.10, kP = 5: P =  14356, G_P = 4.091e-03 (argmax theta 0.131), floor s*G_P = 4.09e-05, escape (any law) 0.003657; halts if the adversary's seats pass plants 0.712; floor q = 2.455e-07, worst case 1% at 40,946 rounds
   limit as kP and P grow (false halts held at h): grey and blind rounds no worse than ordinary ones, escape -> rho^3 = 0.003652
 
-== 7. What evidence certifies: the top moment counts plants (Proposition 7.10(c))
+== 7. What evidence certifies: the top moment counts plants (Proposition 7.17(c))
   delta_s = 1/6000, N = 100 independent draws, none passed: s-type bound 0.08332;  with P+1 plants a batch: P=3: 2.08e-02, P=10: 7.57e-03, P=30: 2.69e-03
   delta_s = 1/6000, N = 900 independent draws, none passed: s-type bound 0.00962;  with P+1 plants a batch: P=3: 2.40e-03, P=10: 8.75e-04, P=30: 3.10e-04
   delta_s = 1/8000, N = 100 independent draws, none passed: s-type bound 0.08595;  with P+1 plants a batch: P=3: 2.15e-02, P=10: 7.81e-03, P=30: 2.77e-03

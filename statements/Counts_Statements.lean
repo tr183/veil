@@ -1,11 +1,11 @@
 /-
-veil: what a recorded count counts (Proposition 13.3's merge; the quorum margin in units, Section 13 and Proposition 10.15). STATEMENTS, 4 December 2026.
+veil: what a recorded count counts (Proposition 12.5's merge; the quorum margin in units, Section 12 and Proposition 10.21). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Counts.lean` repeats every definition and statement word for word.
-A. The merge of Proposition 13.3 takes, for each grantor, the larger of two recorded counts. The larger count is the
+A. The merge of Proposition 12.5 takes, for each grantor, the larger of two recorded counts. The larger count is the
 number of distinct grants only when the grantor's grants form one ordered sequence and each record is a beginning of it.
 Two copies of one grantor that each make one grant record `1` and `1`; the larger is `1` and two grants were made.
 Counted by their identifiers, grants are counted once each under any merge, and shares that divide bound their number.
-The statements of `Veil.Levers` for Proposition 13.3 (`merges_safe_iff`, `divided_merges_safe`, `copied_merge_unsafe`)
+The statements of `Veil.Levers` for Proposition 12.5 (`merges_safe_iff`, `divided_merges_safe`, `copied_merge_unsafe`)
 are about the records and stay as they are.
 B. The quorum margin in units. With a threshold of `z` seats, at most `c` seats a unit and `R` seats of room, reaching
 the threshold needs at least `(z − R) / c` harmful units; that many units reach it only if they hold enough seats. In
@@ -21,7 +21,7 @@ namespace Veil.Counts
 
 /-- **One ordered writer: the larger count is the count of grants.** Let one grantor's grants be the distinct items
 `seq 0, seq 1, …` in order, and let two records hold its first `a` and its first `b` grants. The grants on either
-record number `max a b`: for a single ordered writer the merge of Proposition 13.3 counts every grant once. -/
+record number `max a b`: for a single ordered writer the merge of Proposition 12.5 counts every grant once. -/
 theorem prefix_union_card {α : Type} [DecidableEq α] (seq : ℕ → α) (hseq : Function.Injective seq) (a b : ℕ) :
     ((Finset.range a).image seq ∪ (Finset.range b).image seq).card = max a b := by
   sorry
@@ -56,7 +56,7 @@ theorem capture_needs_units (k c R z : ℕ) (h : Fin k → ℕ) (hc : ∀ i, h i
     z ≤ k * c + R := by
   sorry
 
-/-- **The worked margin (Proposition 13.6): six units cannot reach the threshold.** With a threshold of `34` seats, at
+/-- **The worked margin (Proposition 12.8): six units cannot reach the threshold.** With a threshold of `34` seats, at
 most `5` seats a unit and `2` seats of room, six harmful units hold at most `32` with the room. -/
 theorem six_units_short (h : Fin 6 → ℕ) (hc : ∀ i, h i ≤ 5) :
     ∑ i, h i + 2 < 34 := by

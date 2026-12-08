@@ -133,7 +133,7 @@ theorem ctl_sum_ite_const {β : Type*} [Fintype β] (p : β → Prop) [Decidable
     ∑ ω, (if p ω then c else 0) = ((Finset.univ.filter p).card : ℝ) * c := by
   rw [Finset.sum_ite, Finset.sum_const_zero, add_zero, Finset.sum_const, nsmul_eq_mul]
 
-/-- **Control for `first_draw_le`: executing a redraw breaks the bound (Proposition 7.8(1) against (2)).** Two draws
+/-- **Control for `first_draw_le`: executing a redraw breaks the bound (Proposition 7.15(1) against (2)).** Two draws
 that pass independently with chance `1/2` each; a protocol that executes any passing draw lets the attempt escape with
 chance `3/4`, above the first draw's `1/2`. -/
 theorem first_draw_needs_first :
@@ -252,7 +252,7 @@ theorem within_cap_needs_w_nonneg :
     (by intro _ _; simp [Veil.harmNext]) (by intro hh _; rw [ctl_catches_zero]; norm_num) 0
   norm_num [Veil.expTotal] at this
 
-/-- **Control for `wrongful_le_trials`: a cap per identity does not bound a life (Proposition 7.15(b)).** The nearby
+/-- **Control for `wrongful_le_trials`: a cap per identity does not bound a life (Proposition 7.22(b)).** The nearby
 claim that over a life, as within one identity, the chance of a wrongful finding is at most `w·J` is false. A party
 tried once a round, each time as a new identity that exits at its cap `J = 1`: outcomes `Bool` with chance `1/2` each,
 the trial finding wrongly on `true`, `w = 1/2`; within two rounds the chance is `3/4`, above `w·J = 1/2`. -/

@@ -14,7 +14,7 @@ open Veil Veil.Review5 Veil.Review7
 
 noncomputable section
 
-/-! ## Proposition 11.4(d): a stopping test on every stock -/
+/-! ## Proposition 11.5(d): a stopping test on every stock -/
 
 section Checks
 
@@ -36,7 +36,7 @@ theorem stopping_test_zero_threshold :
 
 end Checks
 
-/-! ## Proposition 10.22(b): the boundary `λ = ῑ` -/
+/-! ## Proposition 10.12(b): the boundary `λ = ῑ` -/
 
 section Baseline
 
@@ -60,7 +60,7 @@ theorem slack_boundary_full_service [Nonempty ι] (m : ℕ) (g ib d : ℝ) (lam 
 
 end Baseline
 
-/-! ## Proposition 13.15(5b): the warm start -/
+/-! ## Proposition 12.15(5b): the warm start -/
 
 /-- **The empty-start bound fails from a warm start** (control; `examples/standby_warm_start.py`): one marked
 incumbent, one marked and one unmarked eligible standby, `n = 1`, `j = 2`: chance `1/2`, while `C(1, 2) · … = 0`.
@@ -71,7 +71,7 @@ theorem warm_start_needed : (1 : ℝ) / 2 > (Nat.choose 1 2 : ℝ) * ((2 - 0 : �
   refine ⟨by norm_num [Nat.choose], ?_⟩
   simp [Finset.sum_range_succ, Finset.prod_Ico_eq_prod_range]
 
-/-! ## Proposition 11.11(1): one rule and one entitlement -/
+/-! ## Proposition 11.10(1): one rule and one entitlement -/
 
 /-- **Different entitlements or rules, different projections** (`examples/premise_boundaries.py`, part C): volume
 `1/2` under the rule `2x` projects `1` at entitlement `1` and `1/2` at entitlement `1/2`; volume `1` at entitlement
@@ -83,7 +83,7 @@ theorem proj_rule_matters :
   simp only [projNext]
   norm_num
 
-/-! ## Proposition 13.18(3): a separator without attestation -/
+/-! ## Proposition 12.18(3): a separator without attestation -/
 
 /-- **A separator without attestation**: one required route whose veto-capable visit shows `true`, a prohibited
 route with one veto-capable visit showing `false`; the minimal gate separates them, and the observation is a bit. -/
@@ -94,7 +94,7 @@ theorem separator_without_attestation :
   intro good P
   exact data_route_minimal good P ⟨⟨false, true⟩, by simp [P], rfl, by simp [good]⟩
 
-/-! ## Proposition S4.3(3): a resource capped at zero -/
+/-! ## Proposition S2.3(3): a resource capped at zero -/
 
 /-- **A resource capped at zero** (control): with `X̄ = 0`, `Ȳ = κ = 1` and `γ = (0, 0)` the bound holds on the box,
 while `γ_x ≥ κȲ` fails; `bilinear_one_coeff` needs `X̄ > 0`. -/

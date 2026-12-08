@@ -1,14 +1,14 @@
 /-
-veil: additions to the levers and to the zero record (Propositions 5.4, 7.10, 8.3 and 14.8). PROOFS, 4 December 2026.
+veil: additions to the levers and to the zero record (Propositions 5.4, 7.17, 8.3 and 13.11). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/LeversReferee_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 Each statement here adds to, and none replaces, a statement of `Veil.Levers` or `Veil.Evidence`: A. Proposition 5.5,
 part 3 (`Veil.Levers.local_check_insufficient`): the witness is also required to give the committed state an eligible
 action at no hazard, and a next state, the lost one, under every action; and every way of going on from the committed
-state is shown to pass through the lost state. B. Proposition 7.10(c) (`Veil.Levers.hold_top_moment`): the premise "the
+state is shown to pass through the lost state. B. Proposition 7.17(c) (`Veil.Levers.hold_top_moment`): the premise "the
 same weight for every plant" is derived from exchangeability of the plants, and the last sentence of (c), the bound
-divided by `P + 1`, is stated. C. Proposition 14.8 (`Veil.Levers.screening_le`): the product step on a finite outcome
+divided by `P + 1`, is stated. C. Proposition 13.11 (`Veil.Levers.screening_le`): the product step on a finite outcome
 space, where the pass chance is the one given compromise; and a control in which the unconditional pass rate is put in
 its place. D. Proposition 8.3(a) (`Veil.Evidence.zero_record_bound_records`): the same rule read on draws that share one
 cause certifies `1 - δ` and not `1 - δ ^ (1 / N)`: the count `N` is of independent draws.
@@ -113,7 +113,7 @@ theorem local_check_v2_met_by_dead_end :
     simp [restrict] at hne
   · intro a; simp
 
-/-! ## B. The top moment under a hold (Proposition 7.10(c)) -/
+/-! ## B. The top moment under a hold (Proposition 7.17(c)) -/
 
 variable {Ω : Type} [Fintype Ω]
 
@@ -165,7 +165,7 @@ theorem exactly_eq_sum (w : Ω → ℝ) {P : ℕ} (pass : Fin (P + 1) → Ω →
     rw [hi]
     exact Finset.card_singleton i
 
-/-- **Plants drawn alike have the same weight of passing alone (Proposition 7.10(c), "drawn alike").** Suppose the
+/-- **Plants drawn alike have the same weight of passing alone (Proposition 7.17(c), "drawn alike").** Suppose the
 batch's plants are exchangeable: for every plant `i` there is a relabeling `φ i` of the outcomes that keeps every
 weight and swaps the roles of plant `0` and plant `i` (plant `j` passes in `φ i o` exactly when plant `swap 0 i j`
 passes in `o`). Then "plant `i` passes and no other passes" has the same weight for every `i`: the premise `hsame` of
@@ -200,7 +200,7 @@ theorem alone_same_of_exchangeable (w : Ω → ℝ) (P : ℕ) (pass : Fin (P + 1
   · rw [if_pos ((key i o).mpr h), if_pos h, hw]
   · rw [if_neg (fun h' => h ((key i o).mp h')), if_neg h]
 
-/-- **The top moment under a hold, from exchangeability (Proposition 7.10(c)).** With exchangeable plants, the weight
+/-- **The top moment under a hold, from exchangeability (Proposition 7.17(c)).** With exchangeable plants, the weight
 of "plant `0` passes its panel and none of the `P` others passes", which is `π^(P)_k` when `k_P = k` (a plant's panel
 is then `k` seats drawn as a request's are), is the weight of "exactly one plant passes" divided by `P + 1`. -/
 theorem hold_top_moment_exchangeable (w : Ω → ℝ) (P : ℕ) (pass : Fin (P + 1) → Ω → Bool)
@@ -215,7 +215,7 @@ theorem hold_top_moment_exchangeable (w : Ω → ℝ) (P : ℕ) (pass : Fin (P +
   have hp : (P : ℝ) + 1 ≠ 0 := by positivity
   field_simp
 
-/-- **A bound on "exactly one passes", divided by `P + 1`, bounds the top moment (Proposition 7.10(c), last
+/-- **A bound on "exactly one passes", divided by `P + 1`, bounds the top moment (Proposition 7.17(c), last
 sentence).** Under the premise of `Veil.Levers.hold_top_moment`, if the chance that exactly one plant of a batch
 passes is at most `U` (a bound from the draws of Proposition 8.3), the top moment is at most `U / (P + 1)`. -/
 theorem hold_top_moment_bound (w : Ω → ℝ) (P : ℕ) (pass : Fin (P + 1) → Ω → Bool)
@@ -241,12 +241,12 @@ theorem hold_top_moment_needs_alike :
   · rw [exactly_eq_sum, Fin.sum_univ_two]
     simp [aloneWeight, Fin.forall_fin_two]
 
-/-! ## C. Screening (Proposition 14.8): the pass chance is the one given compromise -/
+/-! ## C. Screening (Proposition 13.11): the pass chance is the one given compromise -/
 
 /-- The weight of an event on a finite outcome space with weights `w`. -/
 def prob (w : Ω → ℝ) (E : Ω → Prop) : ℝ := ∑ o ∈ univ.filter E, w o
 
-/-- **Screening, on events (Proposition 14.8, the product step).** `C o` says the candidate is compromised and `A o`
+/-- **Screening, on events (Proposition 13.11, the product step).** `C o` says the candidate is compromised and `A o`
 that every assessor passes it. If the candidate is compromised with chance at most `ε`, and a compromised candidate
 is passed by all assessors with chance at most `B` (the chance of `A` given `C`, written without a division), then
 it is compromised and admitted with chance at most `ε * B`. -/

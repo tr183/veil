@@ -1,4 +1,4 @@
-"""The pilot of the enforcement point (supplement Section S3), replayed through the native kernel. Standard library only.
+"""The pilot of the enforcement point (supplement Section S1), replayed through the native kernel. Standard library only.
 
     python3 -I examples/pilot_kernel_replay.py EXE WORLDS [OUT.json]
 

@@ -1,6 +1,6 @@
 1. Ten seats, one adversarial, every round blind, batteries of two distinct seats
    chance that both seats pass a plant, pi_2 = 4/5 = 0.8; chance of a blind round s = 1
-   Appendix D, item 1 claims s <= pi_A: 1 <= 4/5 is False
+   Section S3, item 1 claims s <= pi_A: 1 <= 4/5 is False
    Proposition 7.3(b): qbar_2 = 1/(10 - 2 + 1) = 1/9; pi_2/(1 - qbar_2)^2 = 81/80 = 1.0125 >= 1: True
    the gap does not close with more plants: pi_2 is the chance itself, not an estimate of it
 

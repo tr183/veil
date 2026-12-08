@@ -1,4 +1,4 @@
-"""Sample sizes for Appendix D, item 1, when the plant battery is drawn by the bottleneck's rule (Proposition 7.3(b)).
+"""Sample sizes for Section S3, item 1, when the plant battery is drawn by the bottleneck's rule (Proposition 7.3(b)).
 Run: python3 -I sample_sizes_mixed.py [reps]      (needs numpy; output sample_sizes_mixed.out)
      python3 -I sample_sizes_mixed.py 2000 fine   (the 90% line on a finer grid; sample_sizes_mixed_fine.out)
 Extends examples/sample_sizes.py, section 3, and examples/burden_math.py, section 5; it replaces neither.

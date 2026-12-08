@@ -1,11 +1,11 @@
 /-
-veil: wrongful findings over an honest party's life (Proposition 7.15(b), Section 7; branches, Section 15.4). STATEMENTS, 4 December 2026.
+veil: wrongful findings over an honest party's life (Proposition 7.22(b), Section 7; branches, Section 14.4). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Lifetime.lean` repeats every definition and statement word for word.
 The model is `Veil.Removal`'s tree: at each history (newest outcome first) a nonnegative `law` on the next round's
 outcome, which may depend on everything seen. An outcome records the trials the honest party faces in that round (`nt`,
 over whichever identity it holds then) and whether a wrongful finding is made against it (`found`). The cap, exit at the
 cap and return as a newcomer are part of the law, so a statement that holds for every law holds whatever the cap.
-Proposition 7.15(a) and (c) are in the package (`Veil.tail_antitone`, `expected_charge_le`,
+Proposition 7.22(a) and (c) are in the package (`Veil.tail_antitone`, `expected_charge_le`,
 `Veil.binomial_lower_tail_tendsto_zero`).
 -/
 import Veil.Removal
@@ -18,7 +18,7 @@ open Veil
 
 variable {α : Type} [Fintype α]
 
-/-- **Proposition 7.15(b).** If in every reachable round the chance of a wrongful finding is at most `w` times the
+/-- **Proposition 7.22(b).** If in every reachable round the chance of a wrongful finding is at most `w` times the
 expected number of trials in that round, given the past (each trial finds against the party wrongly with chance at most
 `w` given the past, summed over the round's trials), then over the party's first `t` rounds the chance of a wrongful
 finding is at most `w·E[N_t]`, with `N_t` the trials in those rounds over all the identities it holds in turn, whatever
@@ -43,7 +43,7 @@ theorem lifetime_rate (law : List α → α → ℝ) (found : List α → α →
     firstHarm law found t [] ≤ w * ∑ i ∈ Finset.range t, r i := by
   sorry
 
-/-- **Branches, worked (Section 15.4).** A charge to a branch is a charge to each member. At a trial's wrongful chance
+/-- **Branches, worked (Section 14.4).** A charge to a branch is a charge to each member. At a trial's wrongful chance
 `w = 1.376 × 10⁻⁴`, a branch of ten is charged wrongly with chance at most `10·w`, which is `1.4 × 10⁻³` (as is the
 chance `1 − (1 − w)^10` with independent members), and a branch of fifty with `50·w`, which is `6.9 × 10⁻³` (as is
 `1 − (1 − w)^50`); so `ε_W = 1/100` allows the first seven such trials (`7·10·w ≤ ε_W < 8·10·w`) and the second one

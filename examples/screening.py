@@ -6,7 +6,7 @@ Run: python3 -I screening.py      (standard library; exact fractions)
    choose which honest requests are referred. Inputs: eps_W = 1/100 and Jbar = 50 trials (Section 7, removal worked example).
 2. The catch chance kappa = (1 - iota) pi_A g (Section 7, "Removal on incrimination") when interception and the panel's
    power are not independent across kinds of attempt: the product of marginals against the joint chance, and the least-incriminating class.
-3. The wrongful-finding budget eps_W* = w J_beta(T) (cf. Proposition 7.15(a)) when adversarial seats refuse at will:
+3. The wrongful-finding budget eps_W* = w J_beta(T) (cf. Proposition 7.22(a)) when adversarial seats refuse at will:
    the refusal chance of an honest request rises from 0.0199 to 0.1340 (k = 2), as the paper's own framing window uses
    (Section 7, removal worked example: 2,513 rounds, or 373 when adversarial authorizers frame; 50/0.1340 = 373), and w rises by the selection of section 1.
 """
@@ -54,7 +54,7 @@ print(f' per kind, end to end: obvious {f(kinds["obvious"][1] * kinds["obvious"]
 print(' The product can be above or below the joint chance; planted attempts run through interception, referral and'
       ' trial measure kappa per class directly, with no independence between the stages.')
 
-print('\n== 3. The wrongful-finding budget eps_W* = w J_beta(T) (cf. Proposition 7.15(a)), when seats refuse at will')
+print('\n== 3. The wrongful-finding budget eps_W* = w J_beta(T) (cf. Proposition 7.22(a)), when seats refuse at will')
 from math import exp, lgamma, log, log1p
 
 

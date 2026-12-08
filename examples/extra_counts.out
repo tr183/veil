@@ -13,4 +13,4 @@
    piH = 0.01, Jbar = 50: 43,494 cases, window 251,256 rounds, 5.777 rounds per case
    in closed form, rounds per case ~ epsW/(ln(1/delta_s) psi piH): 0.0578 (piH = 1), 5.776 (piH = 1/100)
 
-3. D.2 break-even: M/(mP (1 - s) kappa') = 1.4332 rounds (kappa' = 0.7048; the paper's M/(mP kappa) = 1.4332)
+3. S3.2 break-even: M/(mP (1 - s) kappa') = 1.4332 rounds (kappa' = 0.7048; the paper's M/(mP kappa) = 1.4332)

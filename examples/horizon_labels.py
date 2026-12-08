@@ -140,7 +140,7 @@ print(f"     1 - (1-q)^t with q as in B: 1% at {first_t(q_dis, targets[0]):,} (s
 print("(iii) an illustration under a stated hazard law: a hazard of exactly q in every round gives exactly 1 - (1-q)^t,")
 print(f"     so q = {q_dis} gives 1% at {first_t(q_dis, targets[0]):,}, 10% at {first_t(q_dis, targets[1]):,}, 50% at {first_t(q_dis, targets[2]):,}")
 
-print("\n== D. The hold of Proposition 7.10: the certificate's floor against a lower bound")
+print("\n== D. The hold of Proposition 7.17: the certificate's floor against a lower bound")
 qb, th0 = F(6, 100), F(1, 10)
 
 
@@ -170,8 +170,8 @@ for k, kP, P in ((2, 2, 3), (3, 2, 3), (3, 3, 126)):
     q_cert = q0 * Gp
     q_blind = q_dis * blind
     print(f"k = {k}, k_P = {kP}, P = {P}: G_P = {Gp:.5f} at theta = {arg:.3f}")
-    print(f"  certified floor gamma s G_P m D = {q_cert:.3e}: no certificate of Proposition 7.10 charges full service less,")
-    print(f"    so the allowance L pays for at most L/(gamma s G_P m D) = {float(L) / q_cert:,.0f} rounds of it (150 without the hold)")
+    print(f"  certified floor gamma s G_P m D = {q_cert:.3e}: no certificate of Proposition 7.17 charges full service less,")
+    print(f"    so the allowance L pays for at most L/(gamma s G_P m D) = {math.floor(L / q_cert):,} rounds of it (150 without the hold)")
     print(f"  exhibited world, worst for the hold (states at theta = {arg:.3f} with chance s; the adversary's seats pass its")
     print(f"    attempts and refuse plants; harms that never coincide): hazard at least {q_cert:.3e} a round,")
     print(f"    1% at {t_float(q_cert, 0.01):,}, 10% at {t_float(q_cert, 0.1):,}, 50% at {t_float(q_cert, 0.5):,} rounds")

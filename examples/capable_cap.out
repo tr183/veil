@@ -1,3 +1,4 @@
 iota_2 = 0.03347884
 cap at gamma = 1, deliberate term only: a/(iota m) = 0.0004480441974692074
+cap at gamma = 1 with the records U = 0.000109 : a/(iota m + U) = 0.0004478012065157663
 six parties at exposure 0.290, gamma = 1: union bound 0.0583; independent attempts 0.0569

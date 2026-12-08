@@ -1,11 +1,11 @@
-"""Math that reduces the experimental burden: numerical checks (Appendix D).
+"""Math that reduces the experimental burden: numerical checks (Section S3).
 Run: python3 -I burden_math.py   (needs numpy and scipy)
 
-1. Proposition D.1 (the ledger with cover given the controller's information): in the worked example, an adversary
+1. Proposition S3.1 (the ledger with cover given the controller's information): in the worked example, an adversary
    that foresees blind rounds breaks the premise "given every history" on the histories where it knows the round is
    blind, yet its chance of a harm stays within the allotments; exact, with blind rounds independent and with
    persistent spells (a two-state Markov chain).
-2. Proposition D.2 (removal without the foresight premise): exact dynamic program for one front at a time that sees
+2. Proposition S3.2 (removal without the foresight premise): exact dynamic program for one front at a time that sees
    whether each round is blind, with M lives; its value against the paper's lives bound (which needs the premise) and
    against the robust bound T s gamma theta + M eta'/kappa' (which does not). Then the worked example's common level.
 3. Sequential certification by a betting e-process: it reproduces the paper's zero-failure count, it holds its level
@@ -29,7 +29,7 @@ def sec(t):
     print('\n' + '=' * 8, t)
 
 
-# ------------------------------------------------------------------------------------------------ 1. D.1
+# ------------------------------------------------------------------------------------------------ 1. S3.1
 sec('1. Ledger with foresight of blind rounds (worked example, k = 2, U = 0, ledger-only cap)')
 theta = a / (c2 * m)
 gt = g * theta
@@ -57,7 +57,7 @@ for p11 in (0.5, 0.9, 0.99):
         v = v @ P
     print(f'   persistent spells p11 = {p11}: P(harm within {T}) = {1 - v.sum():.5f} <= sum of allotments {T * a:.4f}')
 
-# ------------------------------------------------------------------------------------------------ 2. D.2
+# ------------------------------------------------------------------------------------------------ 2. S3.2
 sec('2. Removal against an adversary that foresees blind rounds: exact dynamic program, one front at a time')
 
 

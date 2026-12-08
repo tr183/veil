@@ -1,4 +1,4 @@
-"""The held batch against its rivals, completed (Proposition 7.10, lever 136).
+"""The held batch against its rivals, completed (Proposition 7.17, lever 136).
 
 Run: python3 -I hold_rival.py      (standard library only)
 
@@ -44,7 +44,7 @@ def nohalt(theta, kP, P):
 
 def g_j(theta, k, kP, P, j):
     """An attempt drawn up to j times in one state theta (re-drawn when its batch halts) takes effect:
-    pass^k * (1 - halt^j). j = 1 is g_P of Proposition 7.10(b)."""
+    pass^k * (1 - halt^j). j = 1 is g_P of Proposition 7.17(b)."""
     h = 1 - nohalt(theta, kP, P)
     return passk(theta, k) * (1 - h ** j)
 

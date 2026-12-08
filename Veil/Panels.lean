@@ -3,11 +3,11 @@ veil: panels, plants and terms (Section 7). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Panels_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
-What is here: Propositions 7.3 (draws without replacement, in the moments of distinct seats), 7.6 (a certificate holds
-at its load), 7.8 (drawing again) and 7.9 (terms); Proposition 7.15 as a statement about a process (part (b), and the
+What is here: Propositions 7.3 (draws without replacement, in the moments of distinct seats), 7.12 (a certificate holds
+at its load), 7.15 (drawing again) and 7.16 (terms); Proposition 7.22 as a statement about a process (part (b), and the
 steps of (a) and (c) from chances given the past); the unnumbered claims of Section 7 that are in no other module; and
-the arithmetic of Section 7's worked examples that has a closed form. Propositions 7.4, 7.5, 7.10 and 7.14 are stated in
-`Veil.Levers`, and 7.12 and 7.13 in `Veil.Removal` and `Veil.Guarantee`; only the worked numbers that follow them are
+the arithmetic of Section 7's worked examples that has a closed form. Propositions 7.5, 7.10, 7.17 and 7.21 are stated in
+`Veil.Levers`, and 7.19 and 7.20 in `Veil.Removal` and `Veil.Guarantee`; only the worked numbers that follow them are
 stated here.
 Model of a panel. Seats are `Fin N`. In a round state `ω` (of a finite type, weight `w ω ≥ 0`) the answers of all seats
 on a planted item form a pattern `σ : Fin N → Bool` (`true`: passes) with law `Q ω`, any joint law: no independence or
@@ -15,8 +15,8 @@ exchangeability among seats is assumed. Honest seats pass a deliberate attempt a
 the honest seats' answers on the attempt; adversarial seats (the set `Adv ω`) pass every attempt of their side and
 answer plants as the pattern says, that is, as they like. A panel of `k` distinct seats is drawn uniformly,
 independently of the request and of the answers. Chances are real numbers; no probability theory is formalized.
-Histories and `harmWithin` (Propositions 7.9 and 7.15) are those of `Veil.Ledger`; the expected total over rounds and
-the count along a history (Proposition 7.15) are `Veil.expTotal` and `Veil.catchesAlong` of `Veil.Removal`.
+Histories and `harmWithin` (Propositions 7.16 and 7.22) are those of `Veil.Ledger`; the expected total over rounds and
+the count along a history (Proposition 7.22) are `Veil.expTotal` and `Veil.catchesAlong` of `Veil.Removal`.
 -/
 import Veil.Ledger
 import Veil.Removal
@@ -115,7 +115,7 @@ theorem pass_le_gap (q' qbar θ θr a Δ : ℝ) (hq0 : 0 ≤ q') (hq1 : q' ≤ 1
   nlinarith [mul_le_mul_of_nonneg_left hθr (sub_nonneg.2 hq1), mul_nonneg hq0 hΔ, mul_nonneg hq0 ha]
 
 /-- **The share per seat (Section 7).** If the adversary holds at most `bound` of the `N'` seats left after the
-requester's own are excluded (by Proposition 13.6, `bound = Σ_j m_j·c_j + R_N`, `Veil.seats_le`), a seat drawn uniformly
+requester's own are excluded (by Proposition 12.8, `bound = Σ_j m_j·c_j + R_N`, `Veil.seats_le`), a seat drawn uniformly
 from them is adversarial with chance at most `bound/N'`, the share `q̄`. -/
 theorem seat_draw_share (N' : ℕ) (Adv : Finset (Fin N')) (bound : ℝ) (hA : (Adv.card : ℝ) ≤ bound) :
     ∑ i : Fin N', (if i ∈ Adv then (1 : ℝ) / N' else 0) ≤ bound / N' := by
@@ -747,7 +747,7 @@ theorem unit_share_eq (a U c : ℕ) (hc : 0 < c) :
   have hc' : (c : ℝ) ≠ 0 := by positivity
   rw [Nat.cast_mul, Nat.cast_mul, mul_div_mul_right _ _ hc']
 
-/-- **The worked numbers after Proposition 7.4 (Section 7).** Nineteen units of five seats, six of them adversarial,
+/-- **The worked numbers after Proposition 7.5 (Section 7).** Nineteen units of five seats, six of them adversarial,
 `s = 1/100`, honest members missing with chance `1/10` and refusing an honest request with chance `1/100`. Drawing three
 distinct units (one seat each) an attempt escapes with chance `0.0554`, against `0.0640` for three seats drawn from the
 `95` (to four decimals). The target `0.015` needs five units (fewer fail) and six seats (fewer fail), and at those sizes
@@ -785,7 +785,7 @@ theorem worked_units :
 chance `1/10`, plants are passed with chance `π_1 = 47/500` (`0.094`) when the adversarial ones catch them all, and
 `q̄ + π_1 = 77/500` is the `ρ_A` used. An honest miss of `2/10` on real attempts against `1/10` on plants is the gap
 `Δ = 47/500`, and the escape chance at two authorizers is then `0.071` against `0.033` (to three decimals), more than
-double. With the caps of Section 13's example the share is `(6·5 + 2)/100 = 32/100`. The most seats a two-thirds quorum
+double. With the caps of Section 12's example the share is `(6·5 + 2)/100 = 32/100`. The most seats a two-thirds quorum
 among `100` tolerates is `33` (`3f + 1 ≤ 100`); with one state holding them, `ρ_A ≤ 33/100 + (67/100)/10 = 397/1000`;
 two authorizers give an escape chance of `0.166`; the target `0.015` needs six; and with `f = 1/100` an honest action is
 then refused by at least one of six with chance up to `0.915`. -/
@@ -844,7 +844,7 @@ theorem worked_freeze :
     constructor <;> intro h <;> linarith
   · rw [div_lt_iff₀ hb]
 
-/-! ## Classes and loads: the rule for classes and Proposition 7.6 -/
+/-! ## Classes and loads: the rule for classes and Proposition 7.12 -/
 
 /-- **Bounds for two classes do not bound their intersection (Section 7).** For every level `b > 0` there are three
 requests with weights and pass chances, and two classes `A` and `B`, such that the mean pass chance is at most `b` on
@@ -871,7 +871,7 @@ theorem class_intersection (b : ℝ) (hb0 : 0 < b) :
     subst hi
     simp
 
-/-- **The largest bound is used (Section 7, and Proposition 7.6(2)).** The adversary chooses the class (or the band of
+/-- **The largest bound is used (Section 7, and Proposition 7.12(2)).** The adversary chooses the class (or the band of
 load) of its attempt, at random if it likes, with chances `x`; in class `i` the escape chance can reach its bound `β i`.
 A number `c` bounds the escape chance against every such choice exactly when it is at least the largest bound. -/
 theorem worst_choice_iff {ι : Type*} [Fintype ι] [Nonempty ι] (β : ι → ℝ) (c : ℝ) :
@@ -892,7 +892,7 @@ theorem worst_choice_iff {ι : Type*} [Fintype ι] [Nonempty ι] (β : ι → �
       _ ≤ c := hc
 
 open Classical in
-/-- **Proposition 7.6(1), a certificate holds at its load (Section 7).** Round states `ω` have weights `w ω` and a load
+/-- **Proposition 7.12(1), a certificate holds at its load (Section 7).** Round states `ω` have weights `w ω` and a load
 `load ω`; the authorizers' behavior in each state is any admissible element of `β`, and `allPass b` is the chance that
 all `k` authorizers pass under behavior `b`; behavior `b₁` (every authorizer passes) is admissible and has
 `allPass b₁ = 1`. Plants run only in rounds whose load lies in `Λ`, so the law `rec θ` of every record of the plants
@@ -926,7 +926,7 @@ theorem uncertified_outside {Ω R β : Type*} [Fintype Ω] (w load : Ω → ℝ)
   rw [hnum, div_self (ne_of_gt hpos), hr] at key
   exact key
 
-/-- **Proposition 7.6(3), a change moves the load of every class (Section 7).** The seats of a pool check classes
+/-- **Proposition 7.12(3), a change moves the load of every class (Section 7).** The seats of a pool check classes
 `c`; class `c` brings `n c` requests, each reviewed by `k c` seats at seat-time `τ` a review, and the seats have
 seat-time `S > 0`. The load, `Σ_c n c·k c·τ/S`, is one number for all the classes. Changing the number of reviews
 in class `c₀` to `k'` moves it by `n c₀·(k' − k c₀)·τ/S`, and raises it when `n c₀ > 0`, `τ > 0` and `k' > k c₀`; at the
@@ -954,7 +954,7 @@ theorem load_change {C : Type*} [Fintype C] [DecidableEq C] (n k : C → ℝ) (�
   have : 0 < n c₀ * (k' - k c₀) * τ / S := div_pos (mul_pos (mul_pos hn (sub_pos.2 hk)) hτ) hS
   linarith
 
-/-- **The worked numbers after Proposition 7.6 (Section 7).** A third authorizer on the half of every party's exposure
+/-- **The worked numbers after Proposition 7.12 (Section 7).** A third authorizer on the half of every party's exposure
 that lies in one class raises the reviews per unit of exposure from `2` to `(3 + 2)/2`, the load by a quarter. Until
 plants have been run at the new load the certificate charges every class on those seats at `ῑ = 1`: at the common cap
 `θ*` that is `γ·m·θ*·(1 − ῑ)` more than before, `1.7·10⁻³`, which is `18.7` allotments `a = 9·10⁻⁵`. -/
@@ -964,9 +964,9 @@ theorem worked_load :
       |1 / 1000 * 6 * capAt iota2 * (1 - iota2) / (9 / 100000) - 187 / 10| ≤ 5 / 100 := by
   norm_num [capAt, iota2, recU, abs_le]
 
-/-! ## Search outside the bottleneck (Proposition 7.7): the worked numbers -/
+/-! ## Search outside the bottleneck (Proposition 7.14): the worked numbers -/
 
-/-- **The worked numbers of Proposition 7.7 (Section 7).** At two authorizers (`ῑ = 0.0335`) the least number of
+/-- **The worked numbers of Proposition 7.14 (Section 7).** At two authorizers (`ῑ = 0.0335`) the least number of
 candidates that yields one passing a copy with chance at least `0.95` is `88`, and with chance `0.99` it is `136`; at
 three (`ῑ = 0.0136`), `219` and `336` (`Veil.lock_iff`). Against an exact copy the deliberate term is `1/ῑ = 29.9` times
 its certified value, and six parties attempting every round at the common cap, each attempt chosen on the copy, harm
@@ -1001,9 +1001,9 @@ theorem worked_search :
     · rw [show 335 = 67 * 5 by norm_num, pow_mul]
       norm_num [iota3]
 
-/-! ## Proposition 7.8, drawing again -/
+/-! ## Proposition 7.15, drawing again -/
 
-/-- **Proposition 7.8(1), the exact form (Section 7).** Let `r + 1` draws pass the checks independently, draw `i` with
+/-- **Proposition 7.15(1), the exact form (Section 7).** Let `r + 1` draws pass the checks independently, draw `i` with
 chance `p i`, and let the protocol execute a passing draw whenever one passes (the least suspect of those that pass).
 The attempt escapes with chance `1 − Π_i (1 − p i)`. -/
 theorem redraw_escape_eq (r : ℕ) (p : Fin (r + 1) → ℝ) :
@@ -1029,7 +1029,7 @@ theorem redraw_escape_eq (r : ℕ) (p : Fin (r + 1) → ℝ) :
       indepLaw p ω - (if ∃ i, ω i = true then 0 else indepLaw p ω) := fun ω => by split_ifs <;> ring
   rw [Finset.sum_congr rfl (fun ω _ => hsplit ω), Finset.sum_sub_distrib, htot, hnone]
 
-/-- **Proposition 7.8(1), the bound (Section 7).** If every draw passes with chance at most `ῑ ≤ 1`, that protocol lets
+/-- **Proposition 7.15(1), the bound (Section 7).** If every draw passes with chance at most `ῑ ≤ 1`, that protocol lets
 an attempt escape with chance at most `1 − (1 − ῑ)^(r + 1)`, and with exactly that chance when every draw passes with
 chance `ῑ`. -/
 theorem redraw_escape_le (r : ℕ) (p : Fin (r + 1) → ℝ) (ι : ℝ) (hp : ∀ i, p i ≤ ι) (hι : ι ≤ 1) :
@@ -1044,7 +1044,7 @@ theorem redraw_escape_le (r : ℕ) (p : Fin (r + 1) → ℝ) (ι : ℝ) (hp : �
   · rw [redraw_escape_eq]
     simp
 
-/-- **Proposition 7.8(2), redraws as evidence only (Section 7).** The passes of the first draw and of `r` redraws have
+/-- **Proposition 7.15(2), redraws as evidence only (Section 7).** The passes of the first draw and of `r` redraws have
 any joint law `P`. If the protocol executes the first draw when it passes and never a redraw (an escape needs the first
 draw to pass), and the first draw passes with chance at most `ῑ`, an attempt escapes with chance at most `ῑ`, whatever
 the redraws are. -/
@@ -1060,16 +1060,16 @@ theorem first_draw_le (r : ℕ) (P : (Fin (r + 1) → Bool) → ℝ) (esc : (Fin
     · exact hP ω
     · exact le_rfl
 
-/-- **The worked numbers of Proposition 7.8 (Section 7).** With `ῑ = 0.0335` (two authorizers) and two redraws,
+/-- **The worked numbers of Proposition 7.15 (Section 7).** With `ῑ = 0.0335` (two authorizers) and two redraws,
 executing the least suspect passing draw lets an attempt escape with chance `1 − (1 − ῑ)^3`, which is `0.0971`, `2.9`
 times `ῑ`. -/
 theorem worked_redraw :
     |1 - (1 - iota2) ^ 3 - 971 / 10000| ≤ 1 / 20000 ∧ |(1 - (1 - iota2) ^ 3) / iota2 - 29 / 10| ≤ 5 / 100 := by
   norm_num [iota2, abs_le]
 
-/-! ## Proposition 7.9, terms -/
+/-! ## Proposition 7.16, terms -/
 
-/-- **Proposition 7.9(a), leaked by the end of a term (Section 7).** Rounds follow a process of `Veil.Ledger`;
+/-- **Proposition 7.16(a), leaked by the end of a term (Section 7).** Rounds follow a process of `Veil.Ledger`;
 `leak h x` says that the configuration leaks in the round that extends history `h` by `x`. If at every reachable history
 at which it has not leaked it leaks in the next round with chance at most `ℓ ≤ 1`, then from every such history it has
 leaked within `T` rounds with chance at most `p_ℓ = 1 − (1 − ℓ)^T`, and `p_ℓ ≤ ℓ·T` (Bernoulli's inequality). -/
@@ -1115,7 +1115,7 @@ theorem leak_by_term_le {α : Type} [Fintype α] (P : Veil.Process α) (leak : L
     rw [← sub_eq_add_neg] at this
     linarith
 
-/-- **Proposition 7.9(b), what a term certifies (Section 7).** Outcomes `ω` of a finite space have chances `P ω` summing
+/-- **Proposition 7.16(b), what a term certifies (Section 7).** Outcomes `ω` of a finite space have chances `P ω` summing
 to one; `leaked ω` says that the configuration had leaked when it judged the attempt, `pass ω` that the attempt passed.
 If it had leaked with chance at most `p_ℓ`, and an attempt it judged unleaked passed with chance at most `ῑ ≤ 1` given
 that (a leaked one may pass with any chance up to `1`), the attempt passes with chance at most `p_ℓ + (1 − p_ℓ)·ῑ`. -/
@@ -1140,7 +1140,7 @@ theorem term_pass_le {Ω : Type*} [Fintype Ω] (P : Ω → ℝ) (leaked pass : �
   rw [hc] at hclean
   nlinarith [mul_le_mul_of_nonneg_right hleak (sub_nonneg.2 hι1)]
 
-/-- **The worked numbers of Proposition 7.9 (Section 7).** In Section 10's round at two authorizers the certificate uses
+/-- **The worked numbers of Proposition 7.16 (Section 7).** In Section 10's round at two authorizers the certificate uses
 `ῑ' = p_ℓ + (1 − p_ℓ)·ῑ` with `p_ℓ = 1 − (1 − ℓ)^(T_c)`, and the common cap is `a/(γ·ῑ'·m + U)`. At `ℓ = 10⁻⁴` a round,
 terms of `10`, `100`, `1,000` and `10,000` rounds give the caps `0.2851`, `0.2448`, `0.1044` and `0.0226` (to four
 decimals); at `ℓ = 10⁻³` terms ten times shorter, `1`, `10`, `100` and `1,000`, give the same caps. -/
@@ -1252,7 +1252,7 @@ theorem worked_batches :
     · rw [show 894 = 149 * 6 by norm_num, pow_mul]
       norm_num
 
-/-- **The closed-form numbers after Proposition 7.10 (Section 7).** With `q̄ = 6/100`, three plants a batch on panels of
+/-- **The closed-form numbers after Proposition 7.17 (Section 7).** With `q̄ = 6/100`, three plants a batch on panels of
 two seats: a fully blind round escapes only when every plant's panel holds an adversarial seat, with chance
 `(1 − (94/100)^2)^3 = 0.0016`; outside blind rounds (honest seats pass `1/10`) a batch halts with chance
 `1 − (1 − ((1 − q̄)/10)^2)^3 = 0.026`, and up to `1 − (1 − ρ_A^2)^3 = 0.069` when adversarial seats pass plants. With
@@ -1312,7 +1312,7 @@ theorem correlated_judges_attain (n τ : ℕ) (q : ℝ) (hτ : 1 ≤ τ) (hτn :
 
 /-- **The trials a dependence-free budget allows (Section 7).** If each trial's wrongful chance is at most `n·q_J/τ`
 (`Veil.panel_markov`) and the lifetime budget `ε_W` is kept by the union bound, `J` trials fit exactly when
-`J ≤ ε_W·τ/(n·q_J)`: the cap of Proposition 7.11 with `n·q_J/τ` in place of `s_J`. -/
+`J ≤ ε_W·τ/(n·q_J)`: the cap of Proposition 7.18 with `n·q_J/τ` in place of `s_J`. -/
 theorem markov_trials (εW n q τ : ℝ) (J : ℕ) (hn : 0 < n) (hq : 0 < q) (hτ : 0 < τ) :
     J * (n * q / τ) ≤ εW ↔ (J : ℝ) ≤ εW * τ / (n * q) := by
   rw [← mul_div_assoc, div_le_iff₀ hτ, le_div_iff₀ (mul_pos hn hq)]
@@ -1356,9 +1356,9 @@ theorem worked_states :
   dsimp only
   norm_num [abs_le]
 
-/-! ## A bypass closed when found (Proposition 7.14): the worked numbers -/
+/-! ## A bypass closed when found (Proposition 7.21): the worked numbers -/
 
-/-- **The worked numbers of Proposition 7.14 (Section 7).** Six parties use a bypass at the common cap `θ*`, so
+/-- **The worked numbers of Proposition 7.21 (Section 7).** Six parties use a bypass at the common cap `θ*`, so
 `η_b = γ·m·θ*`, which is `1.74·10⁻³` a round. Never closed, the use harms within `100` rounds with chance `0.160` and
 within `1,000` with `0.825`. With `κ_b = (1 − η_b)·ω_b` and the bound `η_b/(η_b + κ_b) + ℓ_b·η_b`: at `ω_b = 1/2`,
 `ℓ_b = 1` it is `5.2·10⁻³`, `0.58` of `L = 9/1000`, and `192` times less than `1`; at `ω_b = 9/10`, `ℓ_b = 0`,
@@ -1485,7 +1485,7 @@ theorem worked_unbounded :
       (by norm_num [rate, Finset.sum_range_succ]) (by norm_num)
       (by norm_num [rate, Finset.sum_range_succ]) (by norm_num [rate, Finset.sum_range_succ])
 
-/-! ## Wrongful findings over an unbounded life (Proposition 7.15) -/
+/-! ## Wrongful findings over an unbounded life (Proposition 7.22) -/
 
 /-- (definition) The chance, from history `h`, that fewer than `J` of the next `t` rounds of the process `P` refer the
 party to trial; `refer h x` says that the round extending `h` by the outcome `x` refers it. -/
@@ -1598,7 +1598,7 @@ theorem blind_binomial_lower_tail_tendsto_zero (r : ℝ) (hr0 : 0 < r) (hr1 : r 
     tendsto_finsetSum (Finset.range J) (fun j _ => blind_binomial_term_tendsto_zero r hr0 hr1 j)
   simpa only [Finset.sum_const_zero] using hsum
 
-/-- **Proposition 7.15(b), wrongful findings over a life (Section 7).** Rounds follow a process of `Veil.Ledger`. In the
+/-- **Proposition 7.22(b), wrongful findings over a life (Section 7).** Rounds follow a process of `Veil.Ledger`. In the
 round that extends history `h` by `x` an honest party faces `trials h x` trials, over all the identities it holds in
 turn (one that exits at its cap and returns as a newcomer is the same party), and `wrong h x` says that one of them
 finds against it. If at every reachable history the chance of a wrongful finding in the next round is at most `w` times
@@ -1641,7 +1641,7 @@ theorem wrongful_le_trials {α : Type} [Fintype α] (P : Veil.Process α) (wrong
           rfl
       _ ≤ _ := by linarith [hw h hR]
 
-/-- **Proposition 7.15(a), within one identity (Section 7).** As in `wrongful_le_trials`, for the trials of one identity
+/-- **Proposition 7.22(a), within one identity (Section 7).** As in `wrongful_le_trials`, for the trials of one identity
 with trial cap `J`: if the trials counted along every reachable history (`Veil.catchesAlong`) are at most `J`, the
 chance of a wrongful finding within the first `t` rounds is at most `w` times the expected number of trials in them
 (`w·E[min(N, J)]`, the count stopping at the cap), and for `w ≥ 0` that is at most `w·J`. -/
@@ -1657,7 +1657,7 @@ theorem wrongful_within_cap {α : Type} [Fintype α] (P : Veil.Process α) (wron
   simp only [Veil.catchesAlong, sub_zero] at hE
   exact mul_le_mul_of_nonneg_left hE hw0
 
-/-- **Proposition 7.15(c), from chances given the past to independent trials (Section 7).** If at every reachable
+/-- **Proposition 7.22(c), from chances given the past to independent trials (Section 7).** If at every reachable
 history the next round refers the party with chance at least `r ≥ 0`, then from every reachable history the chance that
 fewer than `J` of the next `t` rounds refer it is at most the chance of fewer than `J` successes in `t` independent
 trials of chance `r`, `Σ_{j < J} C(t, j)·r^j·(1 − r)^(t − j)`. -/
@@ -1722,7 +1722,7 @@ theorem fewer_le_binomial {α : Type} [Fintype α] (P : Veil.Process α) (refer 
       rw [hpas]
       nlinarith [mul_le_mul_of_nonneg_left hR' (sub_nonneg.2 hab)]
 
-/-- **Proposition 7.15(c), every finite cap is reached (Section 7).** If at every reachable history the next round
+/-- **Proposition 7.22(c), every finite cap is reached (Section 7).** If at every reachable history the next round
 refers the party with chance at least `r > 0`, then for every cap `J` the chance that fewer than `J` of the first `t`
 rounds refer it tends to `0` as `t` grows: the party reaches its cap with chance one. -/
 theorem reaches_every_cap {α : Type} [Fintype α] (P : Veil.Process α) (refer : List α → α → Bool) (r : ℝ)

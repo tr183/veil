@@ -78,7 +78,7 @@ theorem rates_do_not_bound_needs_hKr :
   rw [hF] at this
   norm_num at this
 
-/-! ### Proposition 13.10 -/
+/-! ### Proposition 12.16 -/
 
 /-- Feasibility is not service: in the worked example (three parties demanding `4`, `m = 1`, `c = 3`, `u p = 1`,
 allotment `12`) the cap `1` passes the kernel's check and is not owed. -/
@@ -109,7 +109,7 @@ theorem owed_iff_needs_hK :
   revert this
   decide
 
-/-! ### Proposition 13.11 -/
+/-! ### Proposition 12.17 -/
 
 /-- Under the step test no bound on the fall holds: for no `B` do all versions passing it by ordinary approval stay
 within `B` of `95`. -/
@@ -137,7 +137,7 @@ theorem settlement_total_needs_hG :
   have := h (-1) (fun _ => 0) 0 (fun i h1 h2 _ => by omega)
   norm_num at this
 
-/-! ### Proposition S5.5 -/
+/-! ### Proposition S3.6 -/
 
 /-- A higher rate among applicants does not give higher access: in the worked example's second group, the rate rises
 from `40/50` to `18/20` while access falls from `40/50` to `18/50`. -/

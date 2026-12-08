@@ -70,7 +70,7 @@
  deliberate term: by mimicry the record says nothing about who is adversarial, so the gain there is 0; with approximate mimicry (total variation tau, Veil.mimicry_tv) a policy refusing the flagged tenth meets an adversarial party with chance at most 1/10 + tau, so its gain on that term is at most tau times the per-party effect gamma(iota - lamA) = 3.348e-05 at lamA = 0 (k = 2), and of the opposite sign when lamA > iota.
  Scale: the deliberate term of serving one adversarial unit, gamma iota = 3.348e-05, against the own-term targeting gain above: severe-harm differences of order 1e-6 per unit are not measurable (arith.py section 6), so the four cells are run on displacement and proxy incidents, not on severe harm.
 
-== 8. Displacement over generations (Proposition 13.8, examples/bottleneck.py)
+== 8. Displacement over generations (Proposition 12.10, examples/bottleneck.py)
  share 0.05, edge 0.1: crossing time 30.89, first whole generation 31
  share 0.05, edge 0.3: crossing time 11.22, first whole generation 12
  If refused work flowing to an outsider raised its edge from 10% to 30% a generation, its catch-up would move from the thirty-first generation to the twelfth: a per-round lamA misses this channel.

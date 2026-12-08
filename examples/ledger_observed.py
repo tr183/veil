@@ -1,4 +1,4 @@
-"""Corollary 5.2 against Proposition D.1 (the conditioning information changes). Exact fractions.
+"""Corollary 5.2 against Proposition S3.1 (the conditioning information changes). Exact fractions.
 Run: python3 -I ledger_observed.py
 
 1. A hidden certificate bit, in the paper's terms: the bottleneck's observation is constant; after round one the
@@ -11,7 +11,7 @@ Run: python3 -I ledger_observed.py
         spend:        a_0 + ... + a_{T-1} <= L0 on every observed path.
    Claim: P(harm within T) <= P(certificates fail within T) + L0.
    (Cover in Corollary 5.2's first form conditions on the certificate flag as well, which the bottleneck does not see.)
-3. Proposition D.1's round with the certificate's indicator inside the expectation.
+3. Proposition S3.1's round with the certificate's indicator inside the expectation.
 4. "Each authorizer passes with chance at most rho" does not give rho^k: two verdicts that agree.
 """
 from fractions import Fraction as F
@@ -127,7 +127,7 @@ for trial in range(200):
 print(f'   {n2} more with a certificate event that is not nested (it may hold again after failing; the joint cover is'
       f' asked wherever it holds, the failure term counts the first failure): the bound holds in every one')
 
-print('\n3. Proposition D.1\'s round with the certificate\'s indicator')
+print('\n3. Proposition S3.1\'s round with the certificate\'s indicator')
 viol = 0
 for trial in range(2000):
     N = rnd.randint(2, 6)

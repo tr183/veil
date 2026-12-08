@@ -13,7 +13,7 @@
     p0 = 0.0180: th* = 0.0010
     p0 = 0.0189: th* = 0.0000  (frozen)
     p0 = 0.0200: th* = -0.0013  (frozen)
-    the same seat with a cost of refusal y = 1 (Section 7, before Proposition 7.5) at p0 = 1/100: th* = 0.0312
+    the same seat with a cost of refusal y = 1 (Section 7, before Proposition 7.10) at p0 = 1/100: th* = 0.0312
 (4) the first position under a freeze (Proposition 10.7(d), round of Section 10, k = 2):
     serve all: H = 3.0987e-04; refuse all: H = lambda * 6.1090e-03; switch at lambda = 0.0507
     lambda = 0.01: refuse all / serve all = 0.197

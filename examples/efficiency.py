@@ -5,7 +5,7 @@ Run: python3 -I examples/efficiency.py > examples/efficiency.out
 Efficiency is read as the halving time D of the compute needed for a fixed capability: 8 months, with a 90% confidence
 interval of about 2 to 22 months, for language models on WikiText and Penn Treebank, 2012-2023 (Ho et al., NeurIPS 2024,
 the published version; the arXiv abstract of 2403.05812 gives a 95% interval of about 5 to 14 months). A round is a day
-and a year 365.25 days, as in Appendix B and examples/harm_floor_trend.py. The Section 8 inputs are those of Section 8's
+and a year 365.25 days, as in Appendix D and examples/harm_floor_trend.py. The Section 8 inputs are those of Section 8's
 worked example and examples/generations_charge.py: L = 9/1000, the harm floor 3/5,000,000 per unit of work, the charge at
 two authorizers kappa_2 = 3873413/1250000000000 per unit of work, full service 100 a round. Section 8's inputs are exact
 fractions; every power with a fractional exponent, and every result built on one, is floating point.

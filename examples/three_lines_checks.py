@@ -1,18 +1,18 @@
-"""Exact and randomized checks of Propositions 10.12-10.16 (Section 10, "Three lines of defense").
+"""Exact and randomized checks of Propositions 10.18-10.22 (Section 10, "Three lines of defense").
 Run: python3 -I examples/three_lines_checks.py
 
-A. Proposition 10.12 (units times per-unit chance) and 10.14 (first-attempt floor), exactly, with fractions:
+A. Proposition 10.18 (units times per-unit chance) and 10.20 (first-attempt floor), exactly, with fractions:
    each round a new harmful unit enters with chance beta (at most one a round); every unit present attempts in every
    round, independently given the round: it harms with chance eta, is caught (and eliminated) with chance kappa,
    otherwise goes on. Exact P(harm within T) by dynamic programming over the number of units present.
-   Claims: P <= eta/(eta+kappa) * (N0 + beta*T)        (10.12 with the race bound per unit)
-           P >= 1 - (1 - beta*eta)^T                    (10.14, the first-attempt floor; here the entry round's attempt)
+   Claims: P <= eta/(eta+kappa) * (N0 + beta*T)        (10.18 with the race bound per unit)
+           P >= 1 - (1 - beta*eta)^T                    (10.20, the first-attempt floor; here the entry round's attempt)
    and, for a unit that is never caught (kappa = 0), P >= 1 - (1-eta)^(T) once a unit is present.
-B. Proposition 10.15(b): the threshold bound sum_t b_t P(Poisson(mu_{t+1}) >= m*-1) against the exact crossing chance
+B. Proposition 10.21(b): the threshold bound sum_t b_t P(Poisson(mu_{t+1}) >= m*-1) against the exact crossing chance
    of the chain N_{t+1} = Thin_{1-tau}(N_t) + Poisson(b_t), for random creation sequences (floats, exact chain).
-C. Proposition 10.15(c): the correlated creation law B in {0, m*} meets E[B] = b and crosses with chance b/m* a round.
-D. Proposition 10.13: max(gamma*s*e, gamma*lam*(D-e)) >= gamma*min(s,lam)*D/2 for e in [0, D] (exact, random).
-E. Proposition 10.16: P(all fail) under the beta-factor form lies between the Frechet bounds, random instances.
+C. Proposition 10.21(c): the correlated creation law B in {0, m*} meets E[B] = b and crosses with chance b/m* a round.
+D. Proposition 10.19: max(gamma*s*e, gamma*lam*(D-e)) >= gamma*min(s,lam)*D/2 for e in [0, D] (exact, random).
+E. Proposition 10.22: P(all fail) under the beta-factor form lies between the Frechet bounds, random instances.
 """
 from fractions import Fraction as F
 from math import comb, exp, factorial
@@ -50,7 +50,7 @@ def exact_harm(N0, beta, eta, kap, T):
         nharm = sum(dist.values())
     return 1 - nharm
 
-print('== A. Propositions 10.12 and 10.14, exact, random instances')
+print('== A. Propositions 10.18 and 10.20, exact, random instances')
 worst_up, worst_lo, n_ok = F(0), None, 0
 for trial in range(60):
     N0 = rng.randint(0, 3)
@@ -79,9 +79,9 @@ print(f'never caught (kappa = 0), eta = 1/100: 300 rounds {float(P2):.4f} = 1-(9
 # constant creation, quick removal: the first-attempt floor makes harm certain in the long run (floats here)
 P3 = exact_harm(0, 0.5, 0.01, 0.9, 400)
 print(f'constant creation 1/2 a round, eta = 1/100, kappa = 9/10: 400 rounds {float(P3):.4f} '
-      f'(floor bound {float(1 - (1 - F(1,2)*F(1,100))**400):.4f}); the upper bound 10.12 is then {float(F(1,100)/(F(91,100)) * 200):.2f}')
+      f'(floor bound {float(1 - (1 - F(1,2)*F(1,100))**400):.4f}); the upper bound 10.18 is then {float(F(1,100)/(F(91,100)) * 200):.2f}')
 
-print('\n== B. Proposition 10.15(b), threshold with turnover, random creation sequences')
+print('\n== B. Proposition 10.21(b), threshold with turnover, random creation sequences')
 def pois_pmf(mu, i):
     return exp(-mu) * mu**i / factorial(i)
 def pois_tail(mu, j):
@@ -158,7 +158,7 @@ for trial in range(300):
     assert ex >= lo - 1e-12, (T, tau, mst, ex, lo)
 print('300 of 300 random instances: exact crossing chance >= 1 - prod_t (1 - P(Poisson(b_t) >= m*)), even with tau = 1')
 
-print('\n== C. Proposition 10.15(c), correlated creation')
+print('\n== C. Proposition 10.21(c), correlated creation')
 for mst in (2, 3, 7):
     for b in (F(1, 1000), F(1, 10)):
         pm = b / mst
@@ -167,7 +167,7 @@ for mst in (2, 3, 7):
         print(f'  m* = {mst}, b = {b}: law B = m* with chance {pm}, else 0: mean {mean}; crossing chance a round {pm} '
               f'whatever the state and whatever tau')
 
-print('\n== D. Proposition 10.13, the leak floor, exact random instances')
+print('\n== D. Proposition 10.19, the leak floor, exact random instances')
 cnt = 0
 for trial in range(2000):
     gam = F(rng.randint(1, 100), 1000)
@@ -182,7 +182,7 @@ for trial in range(2000):
     cnt += 1
 print(f'{cnt} of 2000: max(gamma s e, gamma lam (D-e)) >= gamma min(s,lam) D/2, and the sum >= gamma min(s,lam) D')
 
-print('\n== E. Proposition 10.16, beta-factor form within the Frechet bounds')
+print('\n== E. Proposition 10.22, beta-factor form within the Frechet bounds')
 cnt = 0
 for trial in range(2000):
     sc = F(rng.randint(0, 100), 1000)
@@ -196,7 +196,7 @@ for trial in range(2000):
     cnt += 1
 print(f'{cnt} of 2000: s_c <= joint <= min(marginals), joint >= Frechet lower bound')
 
-print('\n== F. The two Poisson facts used in the proof of Proposition 10.15(b)')
+print('\n== F. The two Poisson facts used in the proof of Proposition 10.21(b)')
 cnt = 0
 for trial in range(2000):
     mu = rng.random() * rng.choice([0.01, 0.1, 1.0, 5.0])

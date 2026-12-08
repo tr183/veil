@@ -2,16 +2,16 @@
 
 Run: python3 -I examples/wrongful_findings.py > examples/wrongful_findings.out
 
-Extends examples/panels.py (Proposition 7.11), examples/horizon.py (Proposition 7.15) and sim/check4_findings.py
-(Appendix B, "Findings", part (d)). an outside instances are rebuilt from the paper's formulas.
+Extends examples/panels.py (Proposition 7.18), examples/horizon.py (Proposition 7.22) and sim/check4_findings.py
+(Section S1, "Findings", part (d)). an outside instances are rebuilt from the paper's formulas.
 
-1. Proposition 7.11(1): a floor s_J on each trial's wrongful chance gives a NECESSARY
+1. Proposition 7.18(1): a floor s_J on each trial's wrongful chance gives a NECESSARY
    limit J <= eps_W/s_J on the trials a union-bound budget can cover. It does not make that many trials safe: the
    count a budget covers is floor(eps_W/w), with w an upper certificate on the chosen panel's wrongful chance.
-2. Proposition 7.11(2) and Appendix B: the floor 1 - (1 - s_J)^J on the lifetime chance needs
+2. Proposition 7.18(2) and Section S1: the floor 1 - (1 - s_J)^J on the lifetime chance needs
    trials that are independent, or a floor that holds given every history with no wrongful finding so far. A cause
    drawn once gives s_J at every trial and s_J ever.
-3. Proposition 7.15(b): the bound w E[N_t] holds whatever the cap, but the count N_t is
+3. Proposition 7.22(b): the bound w E[N_t] holds whatever the cap, but the count N_t is
    the count under the rule in force. If a party that exits at its cap is out for d rounds before it can be referred
    again, E[N_t] depends on the cap.
 """
@@ -30,12 +30,12 @@ def ok(cond, what):
 
 
 # ---------------------------------------------------------------------------------------------------------------- 1
-print('== 1. Proposition 7.11(1): a floor is a necessary limit, an upper certificate a sufficient one')
+print('== 1. Proposition 7.18(1): a floor is a necessary limit, an upper certificate a sufficient one')
 sJ, epsW = F(1, 1000), F(1, 100)
 J = epsW / sJ
 ok(J == 10, 'the maximal count of the earlier text')
 p = F(2, 1000)                                   # each trial's actual wrongful chance
-ok(p >= sJ, 'premise of Proposition 7.11: each trial\'s wrongful chance is at least s_J')
+ok(p >= sJ, 'premise of Proposition 7.18: each trial\'s wrongful chance is at least s_J')
 life = 1 - (1 - p) ** 10                         # ten independent trials
 ok(life > epsW, 'the lifetime chance exceeds the budget')
 print(f' s_J = {sJ}, eps_W = {epsW}: the earlier text allows floor(eps_W/s_J) = {J} trials. Ten independent trials, each '
@@ -76,12 +76,13 @@ k_first = next(k for k in range(1, 200) if epsW // (sJ + (1 - sJ) * qJ ** k) == 
 ok(all(epsW // (sJ + (1 - sJ) * qJ ** k) <= 9999 for k in range(1, 400)), 'never 10,000')
 ok(sJ + (1 - sJ) * qJ ** 10 <= 2 * sJ, 'a panel of 10 is within a charge of 2 s_J')
 ok(epsW // (2 * sJ) == 5000, '5,000 trials at a charge of 2 s_J')
-print(f'    eps_W/s_J = {epsW / sJ:,} is not reached by any panel: the most is 9,999, from k = {k_first} on. The '
+assert (epsW / sJ).denominator == 1  # an integer, so int() prints it exactly on any Python 3
+print(f'    eps_W/s_J = {int(epsW / sJ):,} is not reached by any panel: the most is 9,999, from k = {k_first} on. The '
       f'paper\'s 5,000 trials at a charge of 2 s_J before panels of 10 stand: w_10 <= 2 s_J.')
 
 
 # ---------------------------------------------------------------------------------------------------------------- 2
-print('\n== 2. Proposition 7.11(2) and Appendix B: the product floor needs a law across trials')
+print('\n== 2. Proposition 7.18(2) and Section S1: the product floor needs a law across trials')
 p = F(1, 10 ** 4)
 for Jn in (1, 10, 1000, 10 ** 6):
     # a cause drawn once (chance p): if present, every trial of the party is wrong; if absent, none is
@@ -91,7 +92,7 @@ for Jn in (1, 10, 1000, 10 ** 6):
     ok(marg == p and ever == p and (ever < indep or Jn == 1), 'persistent cause')
     print(f' a cause drawn once with chance {p}: every one of J = {Jn:,} trials is wrong with chance {p}, and the '
           f'lifetime chance is {p}; independent trials at the same chance give 1 - (1 - s_J)^J = {float(indep):.6f}')
-ok(abs(float(1 - (1 - p) ** 1000) - 0.0952) < 5e-5, 'Appendix B\'s 0.095 is the independent-trials value')
+ok(abs(float(1 - (1 - p) ** 1000) - 0.0952) < 5e-5, 'Section S1\'s 0.095 is the independent-trials value')
 
 
 def survival(law, wrong, T, h=()):
@@ -127,7 +128,7 @@ print(f' {cnt} random history-dependent trial processes whose wrongful chance is
 
 
 # ---------------------------------------------------------------------------------------------------------------- 3
-print('\n== 3. Proposition 7.15(b): the number of trials is the number under the rule in force')
+print('\n== 3. Proposition 7.22(b): the number of trials is the number under the rule in force')
 
 
 def on_rounds(J, d, t):

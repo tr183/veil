@@ -1,6 +1,6 @@
 """Requalification on a calendar (levers 1 and 11). Run: python3 -I requalify.py
 
-A configuration changes under the bounded, logged rule of Section 13; a rise in its hazard may come with no change the
+A configuration changes under the bounded, logged rule of Section 12; a rise in its hazard may come with no change the
 measure of change sees (mimicry in time, Section 11). If each qualification of the whole system, held every T_q rounds
 whatever has changed, finds such a rise with chance at least d_q given the past, the rise stays unseen beyond j
 qualifications with chance at most (1 - d_q)^j, so beyond j*T_q rounds after it began plus at most T_q. The least j with

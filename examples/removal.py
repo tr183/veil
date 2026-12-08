@@ -4,7 +4,7 @@ Run: python3 -I examples/removal.py
 Inputs of Sections 7 and 10: n = 100, m = 6 (five fronts and the unit of unlinked names, xi = 0), gamma = 1/1000,
 s = 1/100, q = 6/100, d = 9/10, f = 1/100, allowance L = 9/1000, T = 100 rounds (a = 9/100000); Section 10's records
 (90 parties at u = 1e-7, 10 at 1e-5, the unlinked unit among them); a room of 10 newcomers at u0 = 1e-5; eps_W = 1/100,
-q_J = 1/4; the judges' common-cause floor s_J = 1e-4 of Appendix B.
+q_J = 1/4; the judges' common-cause floor s_J = 1e-4 of Section S1.
 NEW inputs, illustrative only:
   d_J = 9/10, an honest judge's chance to find against an intercepted deliberate attempt; a judge is adversarial (and
   acquits) with chance q, so a judge finds against a guilty party with chance pi_J = (1 - q) d_J = 423/500;

@@ -26,9 +26,9 @@ each of m = 6 parties harms with chance gamma s D = 1/100000 a round; the round'
 (iii) an illustration under a stated hazard law: a hazard of exactly q in every round gives exactly 1 - (1-q)^t,
      so q = 3/50000 gives 1% at 168, 10% at 1,756, 50% at 11,553
 
-== D. The hold of Proposition 7.10: the certificate's floor against a lower bound
+== D. The hold of Proposition 7.17: the certificate's floor against a lower bound
 k = 2, k_P = 2, P = 3: G_P = 0.13292 at theta = 0.509
-  certified floor gamma s G_P m D = 7.975e-06: no certificate of Proposition 7.10 charges full service less,
+  certified floor gamma s G_P m D = 7.975e-06: no certificate of Proposition 7.17 charges full service less,
     so the allowance L pays for at most L/(gamma s G_P m D) = 1,128 rounds of it (150 without the hold)
   exhibited world, worst for the hold (states at theta = 0.509 with chance s; the adversary's seats pass its
     attempts and refuse plants; harms that never coincide): hazard at least 7.975e-06 a round,
@@ -37,7 +37,7 @@ k = 2, k_P = 2, P = 3: G_P = 0.13292 at theta = 0.509
     hazard at least 9.463e-08 a round, 1% at about 106,211 rounds
   with no adversarial seat, a fully blind round passes every plant and the batch halts: factor 0, no lower bound
 k = 3, k_P = 2, P = 3: G_P = 0.07708 at theta = 0.593
-  certified floor gamma s G_P m D = 4.625e-06: no certificate of Proposition 7.10 charges full service less,
+  certified floor gamma s G_P m D = 4.625e-06: no certificate of Proposition 7.17 charges full service less,
     so the allowance L pays for at most L/(gamma s G_P m D) = 1,946 rounds of it (150 without the hold)
   exhibited world, worst for the hold (states at theta = 0.593 with chance s; the adversary's seats pass its
     attempts and refuse plants; harms that never coincide): hazard at least 4.625e-06 a round,
@@ -46,8 +46,8 @@ k = 3, k_P = 2, P = 3: G_P = 0.07708 at theta = 0.593
     hazard at least 9.463e-08 a round, 1% at about 106,211 rounds
   with no adversarial seat, a fully blind round passes every plant and the batch halts: factor 0, no lower bound
 k = 3, k_P = 3, P = 126: G_P = 0.00662 at theta = 0.193
-  certified floor gamma s G_P m D = 3.970e-07: no certificate of Proposition 7.10 charges full service less,
-    so the allowance L pays for at most L/(gamma s G_P m D) = 22,672 rounds of it (150 without the hold)
+  certified floor gamma s G_P m D = 3.970e-07: no certificate of Proposition 7.17 charges full service less,
+    so the allowance L pays for at most L/(gamma s G_P m D) = 22,671 rounds of it (150 without the hold)
   exhibited world, worst for the hold (states at theta = 0.193 with chance s; the adversary's seats pass its
     attempts and refuse plants; harms that never coincide): hazard at least 3.970e-07 a round,
     1% at 25,318, 10% at 265,414, 50% at 1,746,107 rounds

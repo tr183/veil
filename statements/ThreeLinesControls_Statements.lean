@@ -14,7 +14,7 @@ namespace Veil.ThreeLinesControls
 
 open Veil.ThreeLines
 
-/-! ### Proposition 10.12 -/
+/-! ### Proposition 10.18 -/
 
 /-- **Control for `units_times_chance`: `hHE` is needed.** A point mass on `true`, `E j = ∅` and `H j = univ`: the
 union has chance `1`, the bound is `ρ · 0`. -/
@@ -23,7 +23,7 @@ theorem units_needs_hHE :
       Measure.dirac true (⋃ j, H j) ≤ ρ * ∑' j, Measure.dirac true (E j) := by
   sorry
 
-/-! ### Proposition 10.13 -/
+/-! ### Proposition 10.19 -/
 
 /-- **Control for `leak_floor`: `hγ` is needed.** `γ = −1`, `s = 10`, `λ = 1`, `D = 1`, `e = 1/4`: the floor is
 `−1/2`, the larger route `−3/4`. -/
@@ -69,7 +69,7 @@ theorem leak_floor_additive_needs_heD :
 theorem const_leak_needs_hl : ¬ ∀ lam : ℝ, ¬ Summable (fun _ : ℕ => lam) := by
   sorry
 
-/-! ### Proposition 10.14 -/
+/-! ### Proposition 10.20 -/
 
 /-- **Control for `survival_varying_floor`: `hq1` is needed.** `q = 2`, `S t = −5 (−1)^t`: `S 1 = 5 > 1 − 2`. -/
 theorem survival_needs_hq1 :
@@ -129,7 +129,7 @@ theorem first_attempt_needs_hstep :
       Tendsto S atTop (𝓝 0) := by
   sorry
 
-/-! ### Line 2 and Proposition 10.15 -/
+/-! ### Line 2 and Proposition 10.21 -/
 
 /-- **Control for `units_needed_iff`: `hc` is needed.** `c = 0`, `z = 1`, `R = m = 0`: `1 ≤ 0` is false while
 `0 / 0 = 0 ≤ 0`. -/
@@ -261,7 +261,7 @@ theorem weeding_needs_hmim : ¬ ∀ α κd dTV ν : ℝ, κd ≤ ν → κd - dT
 theorem weeding_needs_hk : ¬ ∀ α κd dTV ν : ℝ, ν ≤ α + dTV → κd - dTV ≤ α := by
   sorry
 
-/-! ### Proposition 10.16 -/
+/-! ### Proposition 10.22 -/
 
 /-- **Control for `inter_three_le_min`: the product is no bound whatever the dependence.** Half a point mass and three
 equal (nested) events: all fail together with chance `1/2`, above `(1/2)^3`. -/

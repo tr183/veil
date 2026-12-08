@@ -17,7 +17,7 @@ D. Proposition 9.7 on the law of the round in which evidence surfaces: the hidde
 E. Section 9.4's gamble example, and the unseen route.
 F. Section 11's numbers: records, insurance, capital multiples, potency, removal without the foresight premise,
    memory, cumulative exposure, evidence allocation, the repeated burden, and the coverage thresholds behind
-   Appendix A; the least bound over registered rivals.
+   Appendix B; the least bound over registered rivals.
 G. The items closed in the second commit: the pooled-reward optima for forty and eighty candidates, solved exactly and
    certified by a primal and a dual point (`examples/pooled_lp_exact.py`); the case of Kaufmann, Cappé and Garivier's
    lower bound that Section 11 uses, a clean record cannot certify early; and Section 4's complexity claims in a
@@ -273,7 +273,7 @@ theorem silence_only_blocks {α : Type} [DecidableEq α] (S H H' : Finset α) (Q
   sorry
 
 /-- **Proposition 9.6(2c), the recomputed quorum.** If the quorum `Q'` were recomputed over the seats left after the
-silent seats `H` (`N − h` of them), Proposition 13.4 would apply to those seats: a coalition `C` among them blocks every
+silent seats `H` (`N − h` of them), Proposition 12.6 would apply to those seats: a coalition `C` among them blocks every
 entry exactly when `N − h + 1 ≤ |C| + Q'`, and when `|C| + (N − h) < 2Q'` any two sets of at least `Q'` voting seats
 share a seat outside the coalition. -/
 theorem recomputed_quorum {α : Type} [DecidableEq α] (S H C : Finset α) (Q' : ℕ) (hH : H ⊆ S)
@@ -336,7 +336,7 @@ theorem worked_pool_feedback :
 
 /-- **The feedback in the other three cases (Section 9.4).** (a) One seat per party (`A = 6`, `H = 94`, `k = 2`) with
 referral that reads evidence (`π_H = 1/100`): from `6/100` the feedback settles at `q̄ = 0.0604` (no fixed point in
-`[6/100, lo)`, one in `[lo, lo + 10⁻⁸]`), against `0.0600`. (b) The pool of Section 13 (`A = 32` adversarial of `95`
+`[6/100, lo)`, one in `[lo, lo + 10⁻⁸]`), against `0.0600`. (b) The pool of Section 12 (`A = 32` adversarial of `95`
 seats, `H = 63`, `k = 6`), every refusal referred: from `32/95 = 0.3368` it settles at `q̄ = 0.753`, where the target
 escape `0.015` needs `22` authorizers (`21` do not), against `6` at `32/95` (`5` do not). (c) The same pool with
 referral that reads evidence: it settles at `q̄ = 0.347`. -/
@@ -481,7 +481,7 @@ theorem worked_potency_six :
       1 - (1 - (836971 / 25000000 : ℝ) * (29 / 100)) ^ 6 ≤ 6 * (836971 / 25000000) * (29 / 100) := by
   sorry
 
-/-- **Removal without the foresight premise, worked (Section 11, Proposition S5.2).** With the panels of Section 7
+/-- **Removal without the foresight premise, worked (Section 11, Proposition S3.2).** With the panels of Section 7
 (power `g = (1 − 10⁻⁴)·P(Bin(12, 423/500) ≥ 10)`), `k = 2`, `T = 100`, `L = 9/1000`, `γ = 1/1000`, `s = 1/100`,
 `m = 6`, `ρ_A = 77/500`, records `U = 109·10⁻⁶` and five lives: the common level with removal under the foresight
 premise, `L/(T(γῑ + U) + 5γῑ/((1 − ῑ)g))`, is `0.621`; without it, charging the blind part of every round,
@@ -545,7 +545,7 @@ theorem worked_evidence_allocation :
     (60 ≤ 100 ∧ 20 ≤ 80 ∧ 60 ≤ 65) ∧ (80 < 100 ∧ 65 < 80) ∧ 80 - 65 = 15 ∧ 60 - 20 = 40 := by
   sorry
 
-/-- **The least bound over the registered rivals (Section 11; Section S6.2).** For any bounds on a set of rivals that
+/-- **The least bound over the registered rivals (Section 11; Section S5.2).** For any bounds on a set of rivals that
 could have been run, the least bound over a nonempty registered subset is never below the least over all; with exact
 chances `80`, `90` and `40` per million, registering the first two selects `80`, twice the omitted `40`. -/
 theorem least_over_registered {ι : Type} (all reg : Finset ι) (hsub : reg ⊆ all) (hne : reg.Nonempty)
@@ -585,7 +585,7 @@ theorem worked_repeat_burden :
       lawLosses false 2 = 0 ∧ lawLosses true 2 = 1 / 20000 ∧ (1 / 20000 : ℝ) * 10 ^ 6 = 50 := by
   sorry
 
-/-- **The coverage thresholds behind Appendix A (Section 10).** A report of `100` rounds within `1/100`, with
+/-- **The coverage thresholds behind Appendix B (Section 10).** A report of `100` rounds within `1/100`, with
 `δ = 1/1000`, needs a hazard of at most `(1/100 − δ)/100 = 9·10⁻⁵` a round. A veto that lets the share `λ_V` of refused
 work run outside has hazard `λ_V·(mγ + U°)` (`m = 6`, `γ = 1/1000`); it meets the report exactly when `λ_V` is at most
 `9·10⁻⁵/(mγ + U°)`: `0.01473` with `U° = U = 109·10⁻⁶` (`f_out = 0`) and `0.0008482` with `U° = U + nγ`, `n = 100`

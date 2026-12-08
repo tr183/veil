@@ -56,7 +56,7 @@ least number of lineages with the cap within 5% of theta*, m_L = 1, r = 1: L = 1
 least number of lineages with the cap within 10% of theta*, m_L = 1, r = 2: L = 183 (cap 0.2614)
 least number of lineages with the cap within 5% of theta*, m_L = 1, r = 2: L = 386 (cap 0.2759)
 
-=== F. Terms for check configurations (Proposition 7.9), k = 2, Section 10's round
+=== F. Terms for check configurations (Proposition 7.16), k = 2, Section 10's round
 iota at k = 2: 0.03347884 ; cap 0.2904
 leak chance 1e-04/round, term    10 rounds: leaked by the end <= 0.0010 (l*T = 0.0010); escape 0.0344; cap 0.2851; work 28.51
 leak chance 1e-04/round, term   100 rounds: leaked by the end <= 0.0100 (l*T = 0.0100); escape 0.0431; cap 0.2448; work 24.48

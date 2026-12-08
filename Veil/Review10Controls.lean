@@ -1,5 +1,5 @@
 /-
-veil: negative controls for `Veil.Review10` and Proposition 7.13(3). PROOFS, 5 December 2026.
+veil: negative controls for `Veil.Review10` and Proposition 7.20(3). PROOFS, 5 December 2026.
 The statements are those of statements/Review10Controls_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
 `sorry`. The proofs are checked here: the word-for-word check, a build, the axiom audit and a replay.
@@ -42,7 +42,7 @@ theorem coin_forfeited : ∀ h : List (Fin 2), h ≠ [] → ∃ y : Fin 2, ∀ c
     · obtain ⟨y, hy⟩ := ih h0
       exact ⟨y, fun c => by simp [forfeited, coinCaught, h0, hy c]⟩
 
-/-- **A bound on the deposits forfeited does not give Proposition 7.13(3) (control).** Two deposits whose identities
+/-- **A bound on the deposits forfeited does not give Proposition 7.20(3) (control).** Two deposits whose identities
 act in one round, a fair coin deciding which one harms and which is caught: each meets the premise of the race with
 `η = κ = 1/2` at every history while its deposit is not forfeited, at most one deposit is forfeited at any reachable
 history, and yet a harm comes with chance `1`, above one forfeit times `η/(η + κ) = 1/2`. Part 3 counts the deposit

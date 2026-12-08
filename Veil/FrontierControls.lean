@@ -109,7 +109,7 @@ theorem worked_lower_needs_low_outside (c : ℝ) (hc : c = 1 / 1000 * (1 / 100 +
 
 end PartB
 
-/-! ## Part C. Changes counted from the settlement: how many approvals are needed (Proposition 13.11) -/
+/-! ## Part C. Changes counted from the settlement: how many approvals are needed (Proposition 12.17) -/
 
 section PartC
 
@@ -133,7 +133,7 @@ theorem every_step_settled_needs_fall :
 
 end PartC
 
-/-! ## Part D. The slack frontier, a schedule of service, welfare and weights (Propositions 10.18, 10.20, 10.21) -/
+/-! ## Part D. The slack frontier, a schedule of service, welfare and weights (Propositions 10.11, 10.14, 10.15) -/
 
 section PartD
 
@@ -222,7 +222,7 @@ theorem weighted_value_needs_c_pos :
 
 end PartD
 
-/-! ## Part E. What a floor costs in hazard (Proposition 10.19) -/
+/-! ## Part E. What a floor costs in hazard (Proposition 10.13) -/
 
 section PartE
 
@@ -261,7 +261,7 @@ theorem floor_bound_needs_least_plan :
 
 end PartE
 
-/-! ## Part F. Leftover numbers of Sections 7, 13 and 14 (rebuild tails, majority panel, the move box, delayed review, the hold) -/
+/-! ## Part F. Leftover numbers of Sections 7, 12 and 13 (rebuild tails, majority panel, the move box, delayed review, the hold) -/
 
 section PartF
 

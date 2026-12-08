@@ -15,7 +15,7 @@
    law C: honest miss at the load of r = 1/2: 0.126562, of r = 1: 0.156250
       inside the pool at r = 1/2: escape of a request with the third authorizer 0.015675, without 0.041710; difference -0.026035
       the change at its full extent against the plan in force: 0.035567 - 0.033479 = +0.002088 (raises the hazard)
-   laws A and B give the same miss chance at every load up to that of r = 1/2: True; so every record of a trial at shares up to 1/2 has the same law under both (Proposition 7.6(1)), and the full change
+   laws A and B give the same miss chance at every load up to that of r = 1/2: True; so every record of a trial at shares up to 1/2 has the same law under both (Proposition 7.12(1)), and the full change
    lowers the hazard under A (-0.009932) and raises it under B (+0.014516)
    the full change raises the hazard once the honest miss chance at its load exceeds 0.1478 (examples/spillover.py, part B: 0.1478, eta = 1.75)
 

@@ -1,6 +1,6 @@
 /-
 veil: the guarantee's routes, the least-hazard rule's numbers, and the statements added on 5 December (Sections 5, 7,
-10 and 15; supplement Sections S4 to S6). STATEMENTS, 5 December 2026.
+10 and 14; supplement Sections S2, S3 and S5). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Guarantee2.lean` repeats every definition and statement word for
 word. Its helper lemmas are not stated here. This file was made from the proof file by replacing each proof with
 `sorry`.
@@ -174,15 +174,15 @@ theorem strata_cover_estimated {Z : Type} [Fintype Z] (wstar : Z → ℝ) (W : S
     ∑ z, wstar z * pz z ≤ a := by
   sorry
 
-/-! ## E. Proposition 7.9(b), the term charged once -/
+/-! ## E. Proposition 7.16(b), the term charged once -/
 
 section Term
 
 variable {Ω : Type} [Fintype Ω]
 
-/-- **Proposition 7.9(b), the term charged once, first form.** A finite space of outcomes with chances `P`; the term
+/-- **Proposition 7.16(b), the term charged once, first form.** A finite space of outcomes with chances `P`; the term
 has rounds `t : Fin T`; `A t` is the event that the configuration has leaked by round `t`, of chance at most `p_ℓ`
-(Proposition 7.9(a)); `e t` is the exposure the configuration judges in round `t`, submitted by any rule, nonnegative and
+(Proposition 7.16(a)); `e t` is the exposure the configuration judges in round `t`, submitted by any rule, nonnegative and
 at most `ē t`, fixed when the term begins; `H t` is a severe harm through those attempts. The premise, given the
 history and whether it has leaked, is stated in integrated form: the chance of `H t` with `A t` is at most `γ` times
 the mean exposure on `A t`, and without it at most `γ·ῑ` times the mean exposure off `A t`, with `0 ≤ ῑ ≤ 1`. Then a
@@ -198,7 +198,7 @@ theorem term_harm_le {T : ℕ} (P : Ω → ℝ) (hP0 : ∀ ω, 0 ≤ P ω) (hP1 
     ∑ ω, (if ∃ t, H t ω then P ω else 0) ≤ γ * (pl + (1 - pl) * ι) * ∑ t, ebar t := by
   sorry
 
-/-- **Proposition 7.9(b), the term charged once, second form.** As in `term_harm_le`, over `T + 1` rounds, but with only
+/-- **Proposition 7.16(b), the term charged once, second form.** As in `term_harm_le`, over `T + 1` rounds, but with only
 the term's total bounded in advance, `Σ_t e t ≤ Ē` on every outcome, and with the leak lasting (`A s ⊆ A t` for
 `s ≤ t`) and the last round's leak of chance at most `p_ℓ`. Then a severe harm in the term has chance at most
 `γ·ῑ·E[Σ_t e t] + γ·(1 − ῑ)·p_ℓ·Ē`: the leak is charged once, on the most the term can judge. (`ῑ ≥ 0` is not
@@ -218,9 +218,9 @@ theorem term_harm_le_total {T : ℕ} (P : Ω → ℝ) (hP0 : ∀ ω, 0 ≤ P ω)
 
 end Term
 
-/-! ## F. Proposition 7.6(2)(ii), the envelope over the vector of class loads -/
+/-! ## F. Proposition 7.12(2)(ii), the envelope over the vector of class loads -/
 
-/-- **Proposition 7.6(2)(ii), the envelope over the vector of class loads.** Let the pass chance `f` change by at most
+/-- **Proposition 7.12(2)(ii), the envelope over the vector of class loads.** Let the pass chance `f` change by at most
 `ϑ ≥ 0` per unit of the sum of the classes' differences in load (the `ℓ¹` distance of the vectors of class loads),
 and let bounds `U j` at the tested vectors `xs j` hold together. Then at every vector of loads `x` the pass chance is at
 most `U j + ϑ·Σ_c |x c − xs j c|` for every `j`. -/
@@ -266,23 +266,23 @@ ten-seat example with one adversarial seat, panels drawn apart, the chance is `(
 theorem worked_batch : (1 - 883 / 1000 : ℝ) ^ 10 < 1 / 10 ^ 9 ∧ (0 : ℝ) < (1 / 5) ^ 10 := by
   sorry
 
-/-! ## I. Proposition S5.2, the degenerate case -/
+/-! ## I. Proposition S3.2, the degenerate case -/
 
-/-- **Proposition S5.2, the gap of the denominators.** For `κ' ≠ 0`, with `ῑ = s̄ + (1 − s̄)·ρ_A^k`,
+/-- **Proposition S3.2, the gap of the denominators.** For `κ' ≠ 0`, with `ῑ = s̄ + (1 − s̄)·ρ_A^k`,
 `T·D_0 − (T·(D_R + γ s̄ m_P) + M γ ρ_A^k/κ') = (γ ρ_A^k/κ')·(T m_P (1 − s̄) κ' − M)`. -/
 theorem robust_denominator_gap (T DR γ sbar ρ κ M mP : ℝ) (k : ℕ) (hκ : κ ≠ 0) :
     T * (DR + γ * (sbar + (1 - sbar) * ρ ^ k) * mP) - (T * (DR + γ * sbar * mP) + M * γ * ρ ^ k / κ) =
       γ * ρ ^ k / κ * (T * mP * (1 - sbar) * κ - M) := by
   sorry
 
-/-- **Proposition S5.2, the degenerate case.** If `γ·ρ_A^k = 0`, removal's level and the ledger-only level are equal,
+/-- **Proposition S3.2, the degenerate case.** If `γ·ρ_A^k = 0`, removal's level and the ledger-only level are equal,
 whatever `M` is. -/
 theorem robust_level_eq_of_zero (L T DR γ sbar ρ κ M mP : ℝ) (k : ℕ) (h0 : γ * ρ ^ k = 0) :
     L / (T * (DR + γ * (sbar + (1 - sbar) * ρ ^ k) * mP)) =
       L / (T * (DR + γ * sbar * mP) + M * γ * ρ ^ k / κ) := by
   sorry
 
-/-- **Proposition S5.2, the worked degenerate case (`examples/removal_breakeven.py`).** With
+/-- **Proposition S3.2, the worked degenerate case (`examples/removal_breakeven.py`).** With
 `k = T = m_P = L = γ = D_R = κ' = M = 1`, `s̄ = 1/2` and `ρ_A = 0`, both levels are `2/3`, while the test
 `M ≤ T m_P (1 − s̄) κ'` reads `1 ≤ 1/2`, false. -/
 theorem robust_level_zero_rho_worked :
@@ -291,14 +291,14 @@ theorem robust_level_zero_rho_worked :
       ¬ ((1 : ℝ) ≤ 1 * 1 * (1 - 1 / 2) * 1) := by
   sorry
 
-/-! ## J. Proposition S4.1, the marginal costs of a cut -/
+/-! ## J. Proposition S2.1, the marginal costs of a cut -/
 
 section Cuts
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
 open Veil.Tiers in
-/-- **Proposition S4.1, a cut above the `m`-th largest exposure.** Lowering a party's exposure from above the `m`-th
+/-- **Proposition S2.1, a cut above the `m`-th largest exposure.** Lowering a party's exposure from above the `m`-th
 largest exposure `v`, not below `v`, saves `c + u_p` a unit. -/
 theorem hazard_lower_top (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι) (hv : IsMth m e v)
     (hδ : 0 ≤ δ) (hpv : v ≤ e p - δ) :
@@ -306,7 +306,7 @@ theorem hazard_lower_top (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p 
   sorry
 
 open Veil.Tiers in
-/-- **Proposition S4.1, a cut below the `m`-th largest exposure.** Lowering a party's exposure from below the `m`-th
+/-- **Proposition S2.1, a cut below the `m`-th largest exposure.** Lowering a party's exposure from below the `m`-th
 largest exposure `v` saves `u_p` a unit. -/
 theorem hazard_lower_below (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι) (hv : IsMth m e v)
     (hp : e p < v) (hδ : 0 ≤ δ) :
@@ -314,7 +314,7 @@ theorem hazard_lower_below (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (
   sorry
 
 open Veil.Tiers in
-/-- **Proposition S4.1, a cut at a tie with a party left out.** If a party is at the `m`-th largest exposure `v` and
+/-- **Proposition S2.1, a cut at a tie with a party left out.** If a party is at the `m`-th largest exposure `v` and
 more than `m` parties are at or above `v`, lowering it saves `u_p` a unit, by any amount: another party at `v` takes
 the place it frees. -/
 theorem hazard_lower_tie_spare (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι) (hv : IsMth m e v)
@@ -323,7 +323,7 @@ theorem hazard_lower_tie_spare (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : �
   sorry
 
 open Veil.Tiers in
-/-- **Proposition S4.1, a cut at a tie with every party at `v` among the `m` largest.** If a party is at the `m`-th
+/-- **Proposition S2.1, a cut at a tie with every party at `v` among the `m` largest.** If a party is at the `m`-th
 largest exposure `v`, exactly `m` parties are at or above `v`, and every party below `v` is at most `v − δ`, lowering
 it by `δ` saves `c + u_p` a unit. (That `v` is then the `m`-th largest exposure follows.) -/
 theorem hazard_lower_tie_tight (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι)
@@ -334,9 +334,9 @@ theorem hazard_lower_tie_tight (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : �
 
 end Cuts
 
-/-! ## K. Sections S6.3 and S6.4: the value on a finite menu and on a continuum -/
+/-! ## K. Sections S5.3 and S5.4: the value on a finite menu and on a continuum -/
 
-/-- **Section S6.4, the value on a finite menu.** On a finite nonempty menu of configurations with certified bounds
+/-- **Section S5.4, the value on a finite menu.** On a finite nonempty menu of configurations with certified bounds
 `0 ≤ P i < 1` and nonnegative service values `B i`, there is a worth `V₀` such that, for every worth `V ≥ V₀` of a
 surviving world, every configuration that maximizes `(1 − P)·(V + B)` has the least bound. -/
 theorem finite_menu_least_attained {κ : Type} [Fintype κ] [Nonempty κ] (P B : κ → ℝ)
@@ -344,13 +344,13 @@ theorem finite_menu_least_attained {κ : Type} [Fintype κ] [Nonempty κ] (P B :
     ∃ V₀ : ℝ, ∀ V ≥ V₀, ∀ i, (∀ j, (1 - P j) * (V + B j) ≤ (1 - P i) * (V + B i)) → ∀ j, P i ≤ P j := by
   sorry
 
-/-- **Section S6.4, the continuum.** With `P(x) = x²` and `B(x) = x` for `0 ≤ x ≤ 1/2`, for every worth `V ≥ 0` some
+/-- **Section S5.4, the continuum.** With `P(x) = x²` and `B(x) = x` for `0 ≤ x ≤ 1/2`, for every worth `V ≥ 0` some
 configuration beats the one of least bound (`x = 0`): the least bound is never taken. -/
 theorem continuum_least_not_attained (V : ℝ) (hV : 0 ≤ V) :
     ∃ x ∈ Set.Icc (0 : ℝ) (1 / 2), (1 - 0 ^ 2) * (V + 0) < (1 - x ^ 2) * (V + x) := by
   sorry
 
-/-- **Section S6.4, the switches of the value over the menu's rows (`examples/menu_value_switch.py`,
+/-- **Section S5.4, the switches of the value over the menu's rows (`examples/menu_value_switch.py`,
 `examples/menu_value_all_rows.py`).** With the bounds per million and the service per 100 arrivals of the table
 (simpler configuration `140, 96`; narrower permissions `98, 95`; stake-backed restriction `92, 92`; both measures
 `103, 90`), the value `(1 − P)(V + B)` ranks the simpler configuration above narrower permissions exactly while
@@ -365,7 +365,7 @@ theorem menu_switches :
       (23711185 / 1000 : ℝ) ≤ 497935 / 21 ∧ (497935 / 21 : ℝ) < 23711195 / 1000 := by
   sorry
 
-/-- **Section S6.3, the menu's numbers (`examples/menu_choice.py`).** Per million: the simpler configuration's total
+/-- **Section S5.3, the menu's numbers (`examples/menu_choice.py`).** Per million: the simpler configuration's total
 `80 + 60 = 140` exceeds the tolerance `100`; a stake-backed repeat charge qualifies at most at `100 − 60 = 40`, half of
 `80`; a repeat charge of `32` gives `92`; with the other charges at `75` the total is `107` and the repeat charge would
 need to be at most `25`; the admitted laws give `60 + (9/20)·80 = 96` and `75 + (1/4)·80 = 95`, and the worse of each,
@@ -377,13 +377,13 @@ theorem worked_menu_choice :
       (75 + 9 / 20 * 80 : ℝ) = 111 ∧ (∀ x : ℝ, 32 + x < 98 ↔ x < 66) ∧ (∀ x : ℝ, 32 + x ≤ 100 ↔ x ≤ 68) := by
   sorry
 
-/-! ## L. Section S5: the matched pairs' least p-value, and Proposition S5.4(3) -/
+/-! ## L. Section S3: the matched pairs' least p-value, and Proposition S3.5(3) -/
 
 /-- (definition) The signed pair differences under the assignment `τ`: `d i` where the change went to the first unit
 of pair `i`, `−d i` where it went to the second. -/
 def signed {K : ℕ} (τ : Fin K → Bool) (d : Fin K → ℝ) : Fin K → ℝ := fun i => if τ i then d i else -d i
 
-/-- **Section S5, the least p-value of matched pairs.** `K` matched pairs are each assigned by their own fair draw, so
+/-- **Section S3, the least p-value of matched pairs.** `K` matched pairs are each assigned by their own fair draw, so
 each of the `2^K` assignments has chance `1/2^K`; `T` is a statistic of the signed pair differences unchanged in size
 when every sign is flipped; the exact two-sided p-value of the observed assignment `σ` is the share of assignments whose
 `|T|` is at least the observed one. If `K' ≥ 1` pairs have a nonzero difference, the p-value is at least `2/2^K'`: the
@@ -394,7 +394,7 @@ theorem pair_least_p {K : ℕ} (d : Fin K → ℝ) (T : (Fin K → ℝ) → ℝ)
       ((Finset.univ.filter fun τ : Fin K → Bool => |T (signed σ d)| ≤ |T (signed τ d)|).card : ℝ) / 2 ^ K := by
   sorry
 
-/-- **Section S5, the design's law is what the test uses (`examples/pair_law.py`).** Two pairs with equal differences,
+/-- **Section S3, the design's law is what the test uses (`examples/pair_law.py`).** Two pairs with equal differences,
 assigned together with chances `1/100` on each of the two patterns that agree and `49/100` on each of the two that
 differ: each pair is assigned fairly, but the exact two-sided p-value of the extreme pattern (both changes to the first
 unit), computed under this law with the sum of the signed differences, is `1/50`, below `2/2^2 = 1/2`. -/
@@ -407,7 +407,7 @@ theorem pair_dependent_law_below :
       (1 / 50 : ℝ) < 2 / 2 ^ 2 := by
   sorry
 
-/-- **Proposition S5.4(3), a change that never moves the load.** Let the load `ℓ(σ)` not fall as the share `σ` rises
+/-- **Proposition S3.5(3), a change that never moves the load.** Let the load `ℓ(σ)` not fall as the share `σ` rises
 on `[0, 1]`, with `ℓ(0) = ℓ(1)`, and let a request's escape chance depend on the assignment only through its own arm and
 the load (`esc arm load`). Then at every share `σ ∈ [0, 1]` the contrast inside the pool is the difference between the
 change at its full extent and the plan in force. -/
@@ -508,13 +508,13 @@ theorem worked_afford :
       0 + 1 * 9 < 6905 ∧ 6896 + 1 * 9 = 6905 ∧ 6905 ≤ 0 + 800 * 9 := by
   sorry
 
-/-! ## O. Proposition S5.6, findings by rank among honest controls -/
+/-! ## O. Proposition S3.3, findings by rank among honest controls -/
 
 section Ranks
 
 variable {n : ℕ}
 
-/-- **Proposition S5.6(1), the rank is uniform.** The configuration (item `0`) and `n` honest controls have ranks
+/-- **Proposition S3.3(1), the rank is uniform.** The configuration (item `0`) and `n` honest controls have ranks
 given by a permutation `σ` of `Fin (n + 1)` (item ↦ rank), drawn with law `w`; exchangeable statistics with no ties
 make the law unchanged when the items are relabeled (`w (σ * π) = w σ`). Then every rank `r` is the configuration's
 with chance exactly `1/(n + 1)`. -/
@@ -523,7 +523,7 @@ theorem rank_uniform (w : Equiv.Perm (Fin (n + 1)) → ℝ) (hw1 : ∑ σ, w σ 
     ∑ σ, (if σ 0 = r then w σ else 0) = 1 / (n + 1) := by
   sorry
 
-/-- **Proposition S5.6(1), rules that read the ranks.** A rule that finds against the configuration when its rank lies
+/-- **Proposition S3.3(1), rules that read the ranks.** A rule that finds against the configuration when its rank lies
 in a set `R` does so wrongly with chance `|R|/(n + 1)`: `1/(n + 1)` when it must exceed every control (`R` the top
 rank), `j/(n + 1)` for the top `j`; and if that chance is positive it is at least `1/(n + 1)`. -/
 theorem rank_rule (w : Equiv.Perm (Fin (n + 1)) → ℝ) (hw1 : ∑ σ, w σ = 1)
@@ -532,7 +532,7 @@ theorem rank_rule (w : Equiv.Perm (Fin (n + 1)) → ℝ) (hw1 : ∑ σ, w σ = 1
       (0 < ∑ σ, (if σ 0 ∈ R then w σ else 0) → 1 / (n + 1) ≤ ∑ σ, (if σ 0 ∈ R then w σ else 0)) := by
   sorry
 
-/-- **Proposition S5.6(2), many trials.** On a finite space, if each of `J` trials finds wrongly with chance at most
+/-- **Proposition S3.3(2), many trials.** On a finite space, if each of `J` trials finds wrongly with chance at most
 `1/(n + 1)`, at least one does with chance at most `J/(n + 1)`, whatever the dependence; and for `ε > 0` that is at most
 `ε` exactly when `n ≥ J/ε − 1`. -/
 theorem rank_trials {Ω : Type} [Fintype Ω] {J : ℕ} (P : Ω → ℝ) (hP0 : ∀ ω, 0 ≤ P ω)
@@ -542,7 +542,7 @@ theorem rank_trials {Ω : Type} [Fintype Ω] {J : ℕ} (P : Ω → ℝ) (hP0 : �
       ((J : ℝ) / (n + 1) ≤ ε ↔ (J : ℝ) / ε - 1 ≤ n) := by
   sorry
 
-/-- **Proposition S5.6(3), the law of the largest of `n` uniforms.** Under the law of `n` independent uniforms on
+/-- **Proposition S3.3(3), the law of the largest of `n` uniforms.** Under the law of `n` independent uniforms on
 `[0, 1]` (the volume of the unit cube, which is `1`), all of them lie below `1 − t` with chance `(1 − t)^n` (for
 `0 ≤ t ≤ 1`; `ofReal` reads a negative length as `0`): the chance that a fresh honest configuration is found against, `1 − F(M)`, exceeds `t` with chance
 `(1 − t)^n`. -/
@@ -554,7 +554,7 @@ theorem uniform_max_law (t : ℝ) :
 
 end Ranks
 
-/-! ## P. The worked rounds of the least-hazard rule (Section 10 and Table 15.1) -/
+/-! ## P. The worked rounds of the least-hazard rule (Section 10 and Table 14.1) -/
 
 section WorkedRoutes
 
@@ -575,7 +575,7 @@ theorem worked_three_numbers :
         ∑ p, ![1, 1 / 5] p * (0 : ℝ) * (1 - ![1, 0] p) = 1 / 5 := by
   sorry
 
-/-- **Table 15.1, term 1: a least plan can refuse a party with no own hazard inside (`examples/guarantee_routes.py`,
+/-- **Table 14.1, term 1: a least plan can refuse a party with no own hazard inside (`examples/guarantee_routes.py`,
 part 4).** Demands `(1, 1)`, `m = n = 2`, `γ = 1/10`, `ῑ = 1/5`, outside shares `1` and `1/10`, outside hazards `0` and
 `1/100`, no own hazard inside: `H_λ(e) = 111/1000 − (2/25)·e₁ + (9/1000)·e₂` on the box, so `(1, 0)` is the only least
 plan; its charge is `1/50`, and the common cap at that allotment, `(1/50)/(2·(1/10)(1/5)) = 1/2`, would serve the

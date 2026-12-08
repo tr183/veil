@@ -2,10 +2,10 @@
    constant eta = 1/10, kappa = 3/10: 200 attempts give 0.250000 against 0.250000
    race_ge: 2,000 random sequences, exact
 2. lives_le and lives_le_mul: 150 random adaptive trees, exact; largest value/bound 0.9549
-3. k = 2, r = 0.7219: worst adversary with 5 fronts 2.3988e-04 (attacks with 1); 5 eta/(eta+kappa) = 2.3990e-04, 1-(kappa/(eta+kappa))^5 = 2.3988e-04, 5 eta/kappa = 2.3991e-04
+3. k = 2, r = 0.7219157351794228: worst adversary with 5 fronts 2.3987e-04 (attacks with 1); 5 eta/(eta+kappa) = 2.3990e-04, 1-(kappa/(eta+kappa))^5 = 2.3987e-04, 5 eta/kappa = 2.3991e-04
 3. k = 2, r = 0.1: worst adversary with 5 fronts 1.7301e-03 (attacks with 1); 5 eta/(eta+kappa) = 1.7313e-03, 1-(kappa/(eta+kappa))^5 = 1.7301e-03, 5 eta/kappa = 1.7319e-03
 3. k = 2, r = 0.01: worst adversary with 5 fronts 1.7141e-02 (attacks with 1); 5 eta/(eta+kappa) = 1.7259e-02, 1-(kappa/(eta+kappa))^5 = 1.7141e-02, 5 eta/kappa = 1.7319e-02
-3. k = 3, r = 0.7219: worst adversary with 5 fronts 9.5601e-05 (attacks with 1); 5 eta/(eta+kappa) = 9.5605e-05, 1-(kappa/(eta+kappa))^5 = 9.5601e-05, 5 eta/kappa = 9.5607e-05
+3. k = 3, r = 0.7219157351794228: worst adversary with 5 fronts 9.5599e-05 (attacks with 1); 5 eta/(eta+kappa) = 9.5603e-05, 1-(kappa/(eta+kappa))^5 = 9.5599e-05, 5 eta/kappa = 9.5605e-05
 3. k = 3, r = 0.1: worst adversary with 5 fronts 6.8990e-04 (attacks with 1); 5 eta/(eta+kappa) = 6.9009e-04, 1-(kappa/(eta+kappa))^5 = 6.8990e-04, 5 eta/kappa = 6.9018e-04
 3. k = 3, r = 0.01: worst adversary with 5 fronts 6.8734e-03 (attacks with 1); 5 eta/(eta+kappa) = 6.8923e-03, 1-(kappa/(eta+kappa))^5 = 6.8734e-03, 5 eta/kappa = 6.9018e-03
    300 random parameter sets (s <= 1/5, any pass chance, potency and r; 1 to 6 fronts): the worst adversary stays within M eta/(eta+kappa) in all

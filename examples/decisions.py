@@ -1,9 +1,9 @@
-"""Decision relevance of the empirical premises (Appendix D). Run: python3 -I decisions.py
+"""Decision relevance of the empirical premises (Section S3). Run: python3 -I decisions.py
 
 For each branch the paper recommends conditionally (removal on a channel, windows that outlast the horizon, full service
 by authorizers or by a deposit, tightening, seats below the harmful level, share limits for a successor, and the
 least number of authorizers), this script
-  1. computes the branch's statistic at the worked example's inputs (Sections 7, 9, 10, 13, 14 and
+  1. computes the branch's statistic at the worked example's inputs (Sections 7, 9, 10, 12, 13 and
      examples/*.py), and the switching value;
   2. for each numeric premise the branch depends on, holding the others at the worked values, finds the interval of the
      premise over which the branch does not change (scan on a log grid over [x/1000, 1000 x] clipped to the premise's
@@ -25,19 +25,19 @@ W = dict(
     n=100,           # Section 10 worked example
     a=9e-5,          # Section 10 worked example: allotment (9/1000)/100
     D=1.0,           # demand (Section 10 worked example)
-    epsW=0.01,       # Section 7, "Wrongful findings" and Proposition 7.11
-    qJ=0.25,         # Section 7, "Wrongful findings" and Proposition 7.11
+    epsW=0.01,       # Section 7, "Wrongful findings" and Proposition 7.18
+    qJ=0.25,         # Section 7, "Wrongful findings" and Proposition 7.18
     dJ=0.9,          # examples/removal.py; piJ = (1 - q) dJ = 423/500 (Section 7, removal worked example)
-    sJ=1e-4,         # removal example (examples/removal.py), Appendix B
+    sJ=1e-4,         # removal example (examples/removal.py), Section S1
     piA=1.0,         # every refusal referred (Section 7, removal worked example)
     piH=1.0,
     M=5,             # lives (examples/removal.py)
     mP=5,            # priced fronts
-    T=100,           # horizon (Section 7 worked example; Appendix B)
+    T=100,           # horizon (Section 7 worked example; Section S1)
     Kmax=12,         # panels of at most twelve judges (Section 7, removal worked example)
 )
 U_SEC10 = 90 * 1e-7 + 10 * 1e-5   # Section 10's records (Section 10 worked example)
-L_ALLOW = 9e-3                    # L = eps - delta (Appendix B)
+L_ALLOW = 9e-3                    # L = eps - delta (Section S1)
 
 
 def rho(q, miss):
@@ -271,13 +271,13 @@ def main():
         hs = h1 + (1 - ph) * (h1 - h2) / ph
         print(f'   at phi2 = {ph}: tightening pays only while hout < {hs:.3g} (worked hout 5e-6)')
 
-    # ---- B7: seats (Propositions 13.4 and 13.6, and the example after 13.6)
+    # ---- B7: seats (Propositions 12.6 and 12.8, and the example after 12.8)
     print('\n== B7: a coalition of m units at a cap of c seats each plus a room R_N stays below the harmful level z = 34')
     for c in (5, 6):
         mmax = (34 - 1 - 2) // c
         print(f'   cap {c}: m <= {mmax} units (worked m = 6) -> {"inside" if 6 <= mmax else "CROSSES"} ; at 10x m = 60 the cap must be <= {(34 - 1 - 2) // 60}')
 
-    # ---- B8: share limits for a successor's inputs (Proposition 14.7 and its example)
+    # ---- B8: share limits for a successor's inputs (Proposition 13.10 and its example)
     eps2, d, Min = 0.01, 0.99, 1e8
     print('\n== B8: allowed share (mq + psi) <= eps2 (n_eps + 1)/((1 - d) M_in); eps2 = 1/100, d = 99/100, M_in = 1e8')
     for ne1 in (10, 100, 250, 1000, 10 ** 6):

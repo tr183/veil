@@ -11,7 +11,7 @@
  per kind, end to end: obvious 0.9405, subtle 0.1: the subtle kind governs (Section 10, the conditions after Proposition 10.5), at 0.1
  The product can be above or below the joint chance; planted attempts run through interception, referral and trial measure kappa per class directly, with no independence between the stages.
 
-== 3. The wrongful-finding budget eps_W* = w J_beta(T) (cf. Proposition 7.15(a)), when seats refuse at will
+== 3. The wrongful-finding budget eps_W* = w J_beta(T) (cf. Proposition 7.22(a)), when seats refuse at will
  k = 2: refusal chance of an honest request 0.0199 (Section 7) against 0.1340 with adversarial seats refusing (per-seat 0.0694, as the worked example of Section 7 uses)
    T =    100: J_beta    7 ->    25; eps_W* at w = 1.376e-4: 0.000963 -> 0.00344; at the selected-class w = 1e-3: 0.025
    T =  1,000: J_beta   35 ->   168; eps_W* at w = 1.376e-4: 0.00482 -> 0.0231; at the selected-class w = 1e-3: 0.168

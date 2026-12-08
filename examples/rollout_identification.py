@@ -1,10 +1,10 @@
-"""Whether a trial inside one pool identifies a change (Proposition D.4), in the paper's own
+"""Whether a trial inside one pool identifies a change (Proposition S3.5), in the paper's own
 model. Exact fractions. Run: python3 -I rollout_identification.py
 
 1. A two-law example: baseline harm chance 1/50 a request; at rollout share r shared waiting adds r/50 to
    every request and the safeguard takes 1/100 off each protected one; a second law takes a further 3/200 off at
    full coverage only.
-2. The same in the paper's model (Section 7, after Proposition 7.6; examples/spillover.py, part B). Worked round:
+2. The same in the paper's model (Section 7, after Proposition 7.12; examples/spillover.py, part B). Worked round:
    s = 1/100, qbar = 6/100, two authorizers, honest miss chance 1/10 at the present load l0. A change adds a third
    authorizer to the half of every party's exposure that lies in one class. Applied to a share r of that class's
    requests it raises the load on the shared seats to l0 (1 + r/4). The escape chance of a request with k
@@ -76,7 +76,7 @@ for name, law in laws.items():
           f' {float(full - base):+.6f} ({"lowers" if full < base else "raises"} the hazard)')
 agree = all(laws['A'](load(F(i, 100))) == laws['B'](load(F(i, 100))) for i in range(0, 51))
 print(f'   laws A and B give the same miss chance at every load up to that of r = 1/2: {agree}; so every record of a'
-      f' trial at shares up to 1/2 has the same law under both (Proposition 7.6(1)), and the full change')
+      f' trial at shares up to 1/2 has the same law under both (Proposition 7.12(1)), and the full change')
 print(f'   lowers the hazard under A ({float(h(F(1), laws["A"](load(F(1)))) - base):+.6f}) and raises it under B'
       f' ({float(h(F(1), laws["B"](load(F(1)))) - base):+.6f})')
 # the honest miss at the full load above which the full change raises the hazard

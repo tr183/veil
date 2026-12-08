@@ -1,5 +1,5 @@
 /-
-veil: the conditional menu's rows that say "yes" (supplement, Section S6.5). PROOFS, 5 December 2026.
+veil: the conditional menu's rows that say "yes" (supplement, Section S5.5). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/Menu2_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
 `sorry`. The proofs are checked here: the word-for-word check, a build, the axiom audit and a replay.
@@ -10,10 +10,10 @@ the certified bound then holds or falls is mathematics, and is what each theorem
 the escape chance `s + (1 − s) ρ^k` (Proposition 7.1), the round's certified hazard `γ ῑ Top_m(e) + Σ_p u_p e_p`
 (Sections 2 and 6), the common-cap test `c m θ + Σ_p u_p min(D_p, θ)` (Sections 6 and 10), the bound of Proposition
 7.2, the draw share `q̄_k = A/(N' − k + 1)` (Proposition 7.3, `Veil.Panels.qbarK`), the lineage term of Proposition
-6.3, the floor per unit of work of Section 8, the race bound `η/(η + κ)` (Proposition 7.12), and the ledger's
+6.3, the floor per unit of work of Section 8, the race bound `η/(η + κ)` (Proposition 7.19), and the ledger's
 `Pr(harm) ≤ Pr(G fails) + L` (Theorem 5.1) with the failure event split by cause. Two kinds of row recur: a lever that
 lowers a term lowers the bound (monotonicity), and a lever that charges a term in full, or does not credit it, keeps
-the bound valid (soundness of over-charging). Theorems are named `row_<n>_<short>` after the row of Section S6.5 they
+the bound valid (soundness of over-charging). Theorems are named `row_<n>_<short>` after the row of Section S5.5 they
 state; the rows numbered as on 5 December 2026 (279 rows). Rows whose claim an existing theorem states exactly cite
 it in the report and have no theorem here.
 -/
@@ -58,7 +58,7 @@ noncomputable def lineageTerm {ι : Type} [Fintype ι] [DecidableEq ι] (c : ℝ
 noncomputable def floorPerWork (γ s : ℝ) (m n mL nL : ℕ) : ℝ :=
   γ * s * ((m : ℝ) / n + ((mL : ℝ) / nL) * (1 - (m : ℝ) / n))
 
-/-- **The race bound (Proposition 7.12).** Harm before removal, at most `η/(η + κ)`. -/
+/-- **The race bound (Proposition 7.19).** Harm before removal, at most `η/(η + κ)`. -/
 noncomputable def race (η κ : ℝ) : ℝ := η / (η + κ)
 
 /-! ## Helper lemmas (proofs only) -/
@@ -327,7 +327,7 @@ theorem row_35_removal (η κ κ' : ℝ) (hη : 0 ≤ η) (hκ : 0 < κ) (hκκ'
 
 /-- **Row 36 (who gathers and who confirms are separate); Rows 92, 144.** Two steps whose common causes are
 independent fail together with chance `s₁ s₂`, at most either alone; and the lifetime floor of wrongful findings
-`1 − (1 − s_J)^J` (Proposition 7.11(2)) falls as `s_J` falls. -/
+`1 − (1 − s_J)^J` (Proposition 7.18(2)) falls as `s_J` falls. -/
 theorem row_36_two_steps (s₁ s₂ sJ sJ' : ℝ) (J : ℕ) (h₁0 : 0 ≤ s₁) (h₁1 : s₁ ≤ 1) (h₂0 : 0 ≤ s₂) (h₂1 : s₂ ≤ 1)
     (hJ : sJ ≤ sJ') (hJ1 : sJ' ≤ 1) :
     s₁ * s₂ ≤ s₁ ∧ s₁ * s₂ ≤ s₂ ∧ 1 - (1 - sJ) ^ J ≤ 1 - (1 - sJ') ^ J := by
@@ -336,7 +336,7 @@ theorem row_36_two_steps (s₁ s₂ sJ sJ' : ℝ) (J : ℕ) (h₁0 : 0 ≤ s₁)
   linarith
 
 /-- **Row 37 (the confirming method seals its judgment first).** A trial's wrongful chance `w` lowered to
-`0 < w' ≤ w` raises the number of trials the allowance `ε_W` allows, `⌊ε_W/w⌋ ≤ ⌊ε_W/w'⌋` (Proposition 7.11(1)). -/
+`0 < w' ≤ w` raises the number of trials the allowance `ε_W` allows, `⌊ε_W/w⌋ ≤ ⌊ε_W/w'⌋` (Proposition 7.18(1)). -/
 theorem row_37_trials (εW w w' : ℝ) (hε : 0 ≤ εW) (hw' : 0 < w') (hw : w' ≤ w) :
     ⌊εW / w⌋₊ ≤ ⌊εW / w'⌋₊ := by
   exact Nat.floor_le_floor (div_le_div_of_nonneg_left hε hw' hw)
@@ -412,7 +412,7 @@ theorem row_82_cap_with_lineages (c U θ a : ℝ) (m n mL nL nL' : ℕ) (hc : 0 
     nlinarith
   linarith
 
-/-- **Row 86 (no banked standing).** Lives count forfeits, not identities (Proposition 7.13): the bound
+/-- **Row 86 (no banked standing).** Lives count forfeits, not identities (Proposition 7.20): the bound
 `M η/(η + κ)` rises with the number `M` of deposits the adversary can lose, so a rule that keeps every action backed
 by a forfeitable deposit keeps `M` the count the bound uses. -/
 theorem row_86_lives (M M' η κ : ℝ) (hη : 0 ≤ η) (hκ : 0 < κ) (hM : M ≤ M') :
@@ -426,7 +426,7 @@ theorem row_91_counted_by_party (N A A' k : ℕ) (hA : A ≤ A') (hpos : 0 < (N 
     Veil.Panels.qbarK N A k ≤ Veil.Panels.qbarK N A' k := by
   exact qbarK_mono N N A A' k hA le_rfl hpos
 
-/-- **Row 93 (refiling bounded by quotas).** The wait bound of Proposition 14.1, `T + Y₀/Ω`, falls with the burst
+/-- **Row 93 (refiling bounded by quotas).** The wait bound of Proposition 13.1, `T + Y₀/Ω`, falls with the burst
 `Y₀` that quotas bound. -/
 theorem row_93_quota (T Y0 Y0' Ω : ℝ) (hΩ : 0 < Ω) (hY : Y0' ≤ Y0) : T + Y0' / Ω ≤ T + Y0 / Ω := by
   have := div_le_div_of_nonneg_right hY hΩ.le
@@ -452,7 +452,7 @@ theorem row_96_deposit (n : ℕ) (b b' β : ℝ) (hb : 0 < b) (hbb' : b ≤ b') 
 
 /-- **Row 99 (terms for checks and seats; a near-copy continues its predecessor's term).** With a leak chance `ℓ`
 a round, a check that serves `T` rounds passes an attempt with chance at most `p_ℓ + (1 − p_ℓ) ῑ`, with
-`p_ℓ = 1 − (1 − ℓ)^T` (Proposition 7.9). The bound rises with `T`, so a near-copy that restarted its term would
+`p_ℓ = 1 − (1 − ℓ)^T` (Proposition 7.16). The bound rises with `T`, so a near-copy that restarted its term would
 understate it. -/
 theorem row_99_terms (ℓ io : ℝ) (T T' : ℕ) (hℓ0 : 0 ≤ ℓ) (hℓ1 : ℓ ≤ 1) (hι : io ≤ 1) (hT : T ≤ T') :
     (1 - (1 - ℓ) ^ T) + (1 - ℓ) ^ T * io ≤ (1 - (1 - ℓ) ^ T') + (1 - ℓ) ^ T' * io := by
@@ -604,7 +604,7 @@ theorem row_174_potency {ι : Type} [Fintype ι] [DecidableEq ι] (γ γ₀ io a
 /-- **Row 175 (a checker certified against a bounded number of bad records); Row 224 (answers from retrieved
 sources).** An answer certified stable unless more than `r` bad records (or corrupted source groups) are drawn
 changes with chance at most `E[X]/(r + 1)`, with `X` the number drawn: Markov's inequality, as in Proposition
-14.7(1). -/
+13.10(1). -/
 theorem row_175_robust {Ω : Type*} [Fintype Ω] (P : Ω → ℝ) (X : Ω → ℕ) (r : ℕ) (hP : ∀ ω, 0 ≤ P ω) :
     ∑ ω, (if r + 1 ≤ X ω then P ω else 0) ≤ (∑ ω, P ω * (X ω : ℝ)) / (r + 1) := by
   rw [le_div_iff₀ (by positivity), Finset.sum_mul]
@@ -618,7 +618,7 @@ theorem row_175_robust {Ω : Type*} [Fintype Ω] (P : Ω → ℝ) (X : Ω → �
 
 /-- **Row 178 (a record summed over every facility that runs a configuration).** Records add across facilities:
 the bound `a/(N + a)` at the pooled count `Σ_f N_f` is at most the bound at any one facility's count. It bounds the
-mix that produced the pooled record; at one site it is used through Proposition 11.8 (row 274). -/
+mix that produced the pooled record; at one site it is used through Proposition 11.2 (row 274). -/
 theorem row_178_pooled_count {F : Type*} (fac : Finset F) (Nf : F → ℕ) (f : F) (hf : f ∈ fac) (a : ℝ)
     (ha : 0 < a) : a / (((∑ g ∈ fac, Nf g : ℕ) : ℝ) + a) ≤ a / ((Nf f : ℝ) + a) := by
   exact row_135_not_clean a (Nf f) (∑ g ∈ fac, Nf g) ha (Finset.single_le_sum (fun _ _ => Nat.zero_le _) hf)
@@ -749,7 +749,7 @@ theorem strictTop_unique {n : ℕ} (x : Fin (n + 1) → ℝ) (i j : Fin (n + 1))
   linarith
 
 open Classical in
-/-- **Row 254 (findings by rank among honest controls; Proposition S5.6(1)).** Let the statistics of a configuration
+/-- **Row 254 (findings by rank among honest controls; Proposition S3.3(1)).** Let the statistics of a configuration
 (entry `0`) and of `n` honest controls be exchangeable: for each `i` a bijection of the outcomes that keeps their law
 swaps entries `0` and `i`. Then the configuration is strictly above every control with chance at most `1/(n + 1)`,
 and exactly `1/(n + 1)` when ties have chance zero (some entry is always strictly the largest). -/
@@ -796,7 +796,7 @@ theorem row_254_rank {Ω : Type*} [Fintype Ω] {n : ℕ} (w : Ω → ℝ) (hw : 
     have : (Finset.univ.filter fun i => strictTop (X ω) i).card = 1 := le_antisymm (hcard ω) h1
     rw [this]; simp
 
-/-- **Row 254, the number of controls (Proposition S5.6(2)).** A trial cap `J̄` at the charge `ε_W/J̄` needs
+/-- **Row 254, the number of controls (Proposition S3.3(2)).** A trial cap `J̄` at the charge `ε_W/J̄` needs
 `n ≥ J̄/ε_W − 1` controls: then `J̄/(n + 1) ≤ ε_W`. -/
 theorem row_254_controls (J εW : ℝ) (n : ℕ) (hε : 0 < εW) (hn : J / εW - 1 ≤ n) :
     J / ((n : ℝ) + 1) ≤ εW := by
@@ -806,7 +806,7 @@ theorem row_254_controls (J εW : ℝ) (n : ℕ) (hε : 0 < εW) (hn : J / εW -
   rw [div_le_iff₀ hε] at this
   linarith
 
-/-- **Row 258 (authorizers not told the panel size; Proposition 7.17(b)).** If an honest authorizer that knows `k`
+/-- **Row 258 (authorizers not told the panel size; Proposition 7.13(b)).** If an honest authorizer that knows `k`
 sit catches an attempt with chance `d/k`, all `k` pass with chance `(1 − r/k)^k`, `r = (1 − q)d < 1`, which rises
 with `k`; so does the escape chance `s + (1 − s)(1 − r/k)^k`. The bound of Proposition 7.1, which falls with `k`, is
 then no certificate for a panel size other than the one plants were run at. -/
@@ -837,7 +837,7 @@ theorem row_258_known_panel (r s : ℝ) (k : ℕ) (hr0 : 0 ≤ r) (hr1 : r < 1) 
   have := mul_le_mul_of_nonneg_left hmain (by linarith : (0 : ℝ) ≤ 1 - s)
   linarith
 
-/-- **Row 261 (a stock bounded only in mean; the arithmetic of Proposition 11.5(a)).** With `a = E[X₀]/x*` and
+/-- **Row 261 (a stock bounded only in mean; the arithmetic of Proposition 11.6(a)).** With `a = E[X₀]/x*` and
 `y_t = ν̄ ē_t/x*` in `[0, 1]`, the bound `1 − (1 − a) Π_{t<T}(1 − y_t)` is at most `a + Σ_{t<T} y_t`: the schedule
 reserved from the allowance in advance covers it. -/
 theorem row_261_mean_reserve (a : ℝ) (y : ℕ → ℝ) (ha0 : 0 ≤ a) (hy0 : ∀ t, 0 ≤ y t)
@@ -858,7 +858,7 @@ theorem row_261_mean_reserve (a : ℝ) (y : ℕ → ℝ) (ha0 : 0 ≤ a) (hy0 : 
 theorem sum_choose_real (n : ℕ) : ∑ l ∈ range (n + 1), (n.choose l : ℝ) = 2 ^ n := by
   exact_mod_cast Nat.sum_range_choose n
 
-/-- (helper) The double sum of Proposition 7.19(d) at one `q̄`, as a single sum with `2 q̄`. -/
+/-- (helper) The double sum of Proposition 7.4(d) at one `q̄`, as a single sum with `2 q̄`. -/
 theorem doubled_eq (q : ℝ) (x : ℕ → ℝ) (k : ℕ) :
     ∑ j ∈ range (k + 1), (k.choose j : ℝ) * q ^ (k - j) *
         (∑ i ∈ range (j + 1), (j.choose i : ℝ) * q ^ (j - i) * x i) =
@@ -887,7 +887,7 @@ theorem doubled_eq (q : ℝ) (x : ℕ → ℝ) (k : ℕ) :
   rw [Finset.sum_congr rfl hterm, ← Finset.mul_sum, sum_choose_real, mul_pow]
   ring
 
-/-- **Row 263 (plants passed on command: a class charged with the seat share doubled; Proposition 7.19(d)).** With
+/-- **Row 263 (plants passed on command: a class charged with the seat share doubled; Proposition 7.4(d)).** With
 `V_j(x) = Σ_{i ≤ j} C(j, i) q̄_j^{j−i} x_i` and `q̄_j ≤ q̄_k` for `j ≤ k`, for `x ≥ 0`,
 `Σ_{j ≤ k} C(k, j) q̄_k^{k−j} V_j(x) ≤ Σ_{i ≤ k} C(k, i)(2 q̄_k)^{k−i} x_i`. -/
 theorem row_263_doubled (q : ℝ) (qj x : ℕ → ℝ) (k : ℕ) (hx : ∀ i, 0 ≤ x i) (hqj0 : ∀ j, 0 ≤ qj j)
@@ -903,7 +903,7 @@ theorem row_263_doubled (q : ℝ) (qj x : ℕ → ℝ) (k : ℕ) (hx : ∀ i, 0 
   have : qj j ^ (j - i) ≤ q ^ (j - i) := pow_le_pow_left₀ (hqj0 j) (hqj j hjk) _
   exact mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left this (Nat.cast_nonneg _)) (hx i)
 
-/-- **Row 265 (a seat that fails its test leaves the pool; Proposition 7.22).** Suspending seats leaves a pool
+/-- **Row 265 (a seat that fails its test leaves the pool; Proposition 7.9).** Suspending seats leaves a pool
 `left`; every set of `j` seats left is a set of the whole pool, so the chances that its seats all pass a plant,
 summed over the sets left, are at most the sum over the pool. Hence `π'_j ≤ π_j C(N', j)/C(N' − x, j)`, and the draw
 share rises to `A/(N' − x − k + 1)`: the escape bound rises until plants on the pool that remains certify it again. -/
@@ -932,7 +932,7 @@ theorem row_265_share (N x A k : ℕ) (hpos : 0 < ((N - x : ℕ) : ℝ) - k + 1)
     Veil.Panels.qbarK N A k ≤ Veil.Panels.qbarK (N - x) A k := by
   exact qbarK_mono (N - x) N A A k le_rfl (Nat.sub_le N x) hpos
 
-/-- **Row 267 (a stock's room shared by a common cap; Proposition 11.6(a) and (b)).** With the upper stock
+/-- **Row 267 (a stock's room shared by a common cap; Proposition 11.7(a) and (b)).** With the upper stock
 `X̄_t = (1 − ϱ) X̄_{t−1} + ν̄ e_t`, room `E_t = (x* − (1 − ϱ) X̄_{t−1})/ν̄` and admitted totals `e_t ≤ E_t`, the stock
 stays at most `x*` in every round, and the room is at least `ϱ x*/ν̄`. -/
 theorem row_267_stock (Xb e : ℕ → ℝ) (xs ϱ ν : ℝ) (hν : 0 < ν) (hϱ1 : ϱ ≤ 1) (h0 : Xb 0 ≤ xs)
@@ -952,7 +952,7 @@ theorem row_267_stock (Xb e : ℕ → ℝ) (xs ϱ ν : ℝ) (hν : 0 < ν) (hϱ1
   refine ⟨hX t, div_le_div_of_nonneg_right ?_ hν.le⟩
   nlinarith [hX t]
 
-/-- **Row 267, each party's share (Proposition 11.6(b)).** At the common cap `θ_t`, the largest level at which
+/-- **Row 267, each party's share (Proposition 11.7(b)).** At the common cap `θ_t`, the largest level at which
 `Σ_p min(D_p, θ) ≤ E_t`, each of `n` parties receives at least `min(D_p, E_t/n)`, whatever the others state. -/
 theorem row_267_share {ι : Type} [Fintype ι] (D : ι → ℝ) (E θt : ℝ) (hn : 0 < Fintype.card ι)
     (hlargest : ∀ θ, ∑ p, min (D p) θ ≤ E → θ ≤ θt) (p : ι) :
@@ -965,7 +965,7 @@ theorem row_267_share {ι : Type} [Fintype ι] (D : ι → ℝ) (E θt : ℝ) (h
           field_simp
   exact min_le_min le_rfl (hlargest _ hfit)
 
-/-- **Row 267, the plan's own caps (Proposition 11.6(c)).** Lowering exposures below a plan that fits its allotment
+/-- **Row 267, the plan's own caps (Proposition 11.7(c)).** Lowering exposures below a plan that fits its allotment
 keeps the round's certified hazard within it. -/
 theorem row_267_lesser_cap {ι : Type} [Fintype ι] [DecidableEq ι] (γ io a : ℝ) (m : ℕ) (u e e' : ι → ℝ)
     (hγ : 0 ≤ γ) (hι : 0 ≤ io) (hu : ∀ p, 0 ≤ u p) (he0 : ∀ p, 0 ≤ e' p) (he : ∀ p, e' p ≤ e p)

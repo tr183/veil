@@ -1,5 +1,5 @@
 """Levers 33, 34, 39, 40: a reusable bypass closed when one of its uses is found after the fact.
-Numbers for Proposition 7.14 (a bypass closed when found). Run: python3 -I bypass.py
+Numbers for Proposition 7.21 (a bypass closed when found). Run: python3 -I bypass.py
 
 Inputs are veil's worked example (Section 7 and Section 10's round, as examples/round.py):
 n = 100, m = 6, gamma = 1/1000, s = 1/100, q = 6/100, d = 9/10, k = 2, a = (9/1000)/100,
@@ -29,7 +29,7 @@ print("iota (k=2) =", float(iota), "; common cap theta* =", round(float(cap), 4)
 print("eta_b = gamma*m*theta* =", f"{float(eta):.4e}", "a round of use")
 
 unclosed_T = 1 - (1 - eta) ** T
-print(f"never closed: harm within {T} rounds {float(unclosed_T):.4f} (paper, Prop 7.7: 0.160); "
+print(f"never closed: harm within {T} rounds {float(unclosed_T):.4f} (paper, Prop 7.14: 0.160); "
       "over all time the chance tends to 1")
 assert round(float(unclosed_T), 3) == 0.160
 for R in (1000, 10000):
@@ -47,7 +47,7 @@ def exact_delay(eta, omega, D):
     return rho_ + (1 - rho_) * (1 - (1 - eta) ** D)
 
 
-print("\nProposition 7.14 bound eta/(eta+kappa) + D*eta, kappa = (1-eta)*omega, against L = 0.009:")
+print("\nProposition 7.21 bound eta/(eta+kappa) + D*eta, kappa = (1-eta)*omega, against L = 0.009:")
 print(" omega   D   bound        exact(const)  bound/L   factor below 'charged in delta at 1'")
 for omega in (F(1, 100), F(1, 20), F(1, 10), F(1, 2), F(9, 10)):
     for D in (0, 1, 5):

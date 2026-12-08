@@ -31,7 +31,7 @@ theorem survival_floor_needs_q_le_one :
       apply le_of_eq
       ring
 
-/-- **Proposition 14.6 cannot drop both `0 < p` and `0 ≤ r`** (`Veil.Streamline.plants_iff_no_hp0` keeps `0 ≤ r`,
+/-- **Proposition 13.8 cannot drop both `0 < p` and `0 ≤ r`** (`Veil.Streamline.plants_iff_no_hp0` keeps `0 ≤ r`,
 `Veil.plants_iff_no_hr0` keeps `0 < p`). With `p = −1`, `r = −3`, `g = e = 0` and `L = 1`, the "chance" that an
 unrecognized case is planted is `2`, so the wrong decision is worth `−2 < 0`, but the threshold `0` is not below `p`. -/
 theorem plants_iff_needs_p_pos_or_r_nonneg :
@@ -42,7 +42,7 @@ theorem plants_iff_needs_p_pos_or_r_nonneg :
   have h := H (-1) (-3) 0 0 1 (by norm_num) (by norm_num) le_rfl le_rfl (by norm_num)
   norm_num [Veil.plantPosterior] at h
 
-/-- **Proposition 14.1's wait needs admitted work never negative** (`Veil.Streamline.wait_le_no_hc_hY1_hT` keeps
+/-- **Proposition 13.1's wait needs admitted work never negative** (`Veil.Streamline.wait_le_no_hc_hY1_hT` keeps
 `ha`). Without it the statement is false: the counterexample of `Veil.wait_le_false` (admissions `1, −1, 0, …`, no
 review) meets every remaining premise. -/
 theorem wait_le_needs_ha : ¬ (∀ (a c Q : ℕ → ℝ) (Y0 Y1 Ω T : ℝ),

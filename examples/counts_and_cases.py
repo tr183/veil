@@ -2,14 +2,14 @@
 
 Run: python3 -I examples/counts_and_cases.py > examples/counts_and_cases.out
 
-Extends examples/grants.py (Proposition 13.3), the quorum-margin lines of examples/three_lines.py (Propositions 10.15
-and 13.6) and the seeded faults of the draft kernel (Section 13, "A verified admission kernel"). The
+Extends examples/grants.py (Proposition 12.5), the quorum-margin lines of examples/three_lines.py (Propositions 10.21
+and 12.8) and the seeded faults of the draft kernel (Section 12, "A verified admission kernel"). The
 instances are built in the paper's terms.
 
-1. Proposition 13.3: a merge that takes, for each grantor, the larger record counts what was
+1. Proposition 12.5: a merge that takes, for each grantor, the larger record counts what was
    consumed only if each grantor's record is written in one sequence. Two copies of one grantor that each let one
    distinct effect through both record 1; the merged record is 1 and two effects occurred.
-2. Propositions 10.15 and 13.6: seven units at the cap reach the harmful level; a seventh
+2. Propositions 10.21 and 12.8: seven units at the cap reach the harmful level; a seventh
    unit that holds one seat does not. "m* harmful units hold seats" is necessary for a capture, and sufficient when
    their seats reach z - R_N.
 3. The draft kernel: one Boolean hold per party. With two referrals
@@ -30,7 +30,7 @@ def ok(cond, what):
 
 
 # ---------------------------------------------------------------------------------------------------------------- 1
-print('== 1. Proposition 13.3: what a merged counter counts')
+print('== 1. Proposition 12.5: what a merged counter counts')
 # the earlier text's model: a state records, for each grantor, what it has consumed; a merge takes the larger record.
 left = {'g': 1}          # copy 1 of grantor g let effect x through
 right = {'g': 1}         # copy 2 of grantor g, apart from copy 1, let effect y through
@@ -42,7 +42,7 @@ b_g = 1
 ok(merged['g'] <= b_g < len(effects), 'the merged record keeps the bound b_g = 1 while the effects break it')
 print(f' one grantor with share b = {b_g}, copied to two enforcement points that grant apart: each lets one distinct '
       f'effect through and records 1; the merge records max(1, 1) = {merged["g"]} <= b, and {len(effects)} effects '
-      f'occurred. Proposition 13.3(2) holds of the records; the effects exceed the share.')
+      f'occurred. Proposition 12.5(2) holds of the records; the effects exceed the share.')
 
 
 def run_trial(n_grantors, writers_per, share, steps):
@@ -114,7 +114,7 @@ print(' merging by the union of effect identifiers reports the two effects of th
 
 
 # ---------------------------------------------------------------------------------------------------------------- 2
-print('\n== 2. Seats behind a count of units (Propositions 10.15 and 13.6)')
+print('\n== 2. Seats behind a count of units (Propositions 10.21 and 12.8)')
 z, cap, room = 34, 5, 2
 mstar = next(k for k in range(100) if k * cap + room >= z)
 ok(mstar == 7 and 6 * cap + room == 32 < z <= 7 * cap + room, 'm* = 7; six units and the room hold 32')

@@ -1,15 +1,15 @@
-"""Proposition 14.4, parts 1 and 4: the unit of a "review"; the switch threshold.
+"""Proposition 13.6, parts 1 and 4: the unit of a "review"; the switch threshold.
 Run: python3 -I exchange_units.py > exchange_units.out     (standard library only; exact fractions)
 
 Extends examples/spillover.py, parts D and E (it would be added there as parts D2 and E2; their numbers are unchanged).
 
 Sections
  1. A bundled example: a review bought for a whole class costs as many slots as the class has requests.
- 2. Brute force: unit slots (Proposition 14.4, part 1), bundles of unequal size, and the priced test
+ 2. Brute force: unit slots (Proposition 13.6, part 1), bundles of unequal size, and the priced test
     (Lean statement priced_allocation_le).
  3. Part 4: the three thresholds on the paper's box, with shared and with separate inputs; a ratio of 9.
  4. Part 4: separate inputs are sufficient for the two tests to agree, not necessary (an example v_a, v_b).
- 5. The direction of the worked sentence after Proposition 14.4.
+ 5. The direction of the worked sentence after Proposition 13.6.
 """
 from fractions import Fraction as F
 from itertools import product

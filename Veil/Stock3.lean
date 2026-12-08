@@ -1,17 +1,17 @@
 /-
-veil: W19, stocks of harm, third module (Section 11: Proposition 11.4(f) as restated with a charge per admission for
-effects that land late, and Proposition 11.8(3), sites and ages together). PROOFS, 5 December 2026.
+veil: W19, stocks of harm, third module (Section 11: Proposition 11.5(f) as restated with a charge per admission for
+effects that land late, and Proposition 11.2(3), sites and ages together). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/Stock3_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
 `sorry` and leaving the helper lemmas out. The proofs are checked here: the word-for-word check, a build, the axiom
 audit and a replay.
-Built on `Veil.Stock2` (release 22): its weights `coupledW` and `coupled_weights` (Proposition 11.4(a)), the example
-`coupledAbarEx`, `coupledNEx`, `coupledBEx`, `coupledXEx`, the register `regU`, `regR` of Proposition 11.1(d), the
-rise `window_rise_le` of Proposition 11.7 and the moved mix `pooled_moved_sharp` of Proposition 11.8(2) are used, not
+Built on `Veil.Stock2` (release 22): its weights `coupledW` and `coupled_weights` (Proposition 11.5(a)), the example
+`coupledAbarEx`, `coupledNEx`, `coupledBEx`, `coupledXEx`, the register `regU`, `regR` of Proposition 11.4(d), the
+rise `window_rise_le` of Proposition 11.1 and the moved mix `pooled_moved_sharp` of Proposition 11.2(2) are used, not
 restated. Rounds as in `Veil.Stock2`: the step from `t` to `t + 1` admits `e t`; what of step `s`'s admission lands in
 step `j` (adds to the stock at `j + 1`) is `L s j`, zero outside the steps `s … s + Δ s`. So an admission of step `s`
 seen at round `u` is `u − 1 − s` steps old, and the paper's `C(u − s; Δ_s)` is `delayCharge … (Δ s) (u − 1 − s)` here.
-The weighted register of the last sentence of 11.4(f) is release 28's `Veil.Final.coupled_register_keeps_below`.
+The weighted register of the last sentence of 11.5(f) is release 28's `Veil.Final.coupled_register_keeps_below`.
 -/
 
 import Mathlib
@@ -24,20 +24,20 @@ namespace Veil.Stock3
 
 open Veil.Stock2
 
-/-! ## Proposition 11.4(f): effects that land later, charged per admission -/
+/-! ## Proposition 11.5(f): effects that land later, charged per admission -/
 
 section Delay
 
 variable {ι : Type*} [Fintype ι] [DecidableEq ι]
 
-/-- **The per-admission charge `C_i(k; Δ)` (Proposition 11.4(f)).** The most one unit of exposure admitted `k` steps
+/-- **The per-admission charge `C_i(k; Δ)` (Proposition 11.5(f)).** The most one unit of exposure admitted `k` steps
 before can add to stock `i`, its effects landing over the lags `max(0, k − Δ) … k`:
 `Σ_m bbar m · max_{max(0,k−Δ) ≤ j ≤ k} (Abar ^ j) i m`. -/
 noncomputable def delayCharge (Abar : Matrix ι ι ℝ) (bbar : ι → ℝ) (Δ k : ℕ) (i : ι) : ℝ :=
   ∑ m, bbar m * (Finset.Icc (k - Δ) k).sup' (Finset.nonempty_Icc.mpr (Nat.sub_le k Δ))
     (fun j => (Abar ^ j) i m)
 
-/-- **The gate's bound `P u` (Proposition 11.4(f)).** The start's orbit `Abar ^ u X0bar` plus every admission before
+/-- **The gate's bound `P u` (Proposition 11.5(f)).** The start's orbit `Abar ^ u X0bar` plus every admission before
 round `u` at its charge: the step `s` admits `e s` with latest landing step `s + Δ s`, and at round `u` it is
 `u − 1 − s` steps old. -/
 noncomputable def delayBound (Abar : Matrix ι ι ℝ) (bbar X0bar : ι → ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ) (u : ℕ) (i : ι) :
@@ -115,7 +115,7 @@ theorem landed_le (L : ℕ → ℕ → ι → ℝ) (Δ : ℕ → ℕ) (e : ℕ �
     (fun s j h => by simp [hLwin s j h]) (fun s => by rw [mul_comm]; exact hLsum s m) n
   linarith [mul_comm (bbar m) (e s)]
 
-/-- **The bound tracks the stocks (Proposition 11.4(f)).** Let the stocks follow `X (t + 1) = A t X t + y t` with
+/-- **The bound tracks the stocks (Proposition 11.5(f)).** Let the stocks follow `X (t + 1) = A t X t + y t` with
 `0 ≤ A t ≤ Abar` entrywise and `y t = Σ_{s ≤ t} L s t` what lands in step `t`, where the exposure `e s ≥ 0` admitted
 in step `s` lands `L s j ≥ 0` in step `j`, zero outside the steps `s … s + Δ s`, at most `e s · bbar` in all, split
 in any way; and let `0 ≤ X 0 ≤ X0bar`. Then `0 ≤ X t ≤ P t` in every round, for every stock, on every path. -/
@@ -169,7 +169,7 @@ theorem delay_tracks (A : ℕ → Matrix ι ι ℝ) (Abar : Matrix ι ι ℝ) (b
     _ ≤ M * (e s * bbar m) := mul_le_mul_of_nonneg_left (landed_le L Δ e bbar hL0 hLwin hLsum s m t) hM0
     _ = e s * (bbar m * M) := by ring
 
-/-- **Exactness: the bound is attained (Proposition 11.4(f)).** For any admissions `e s ≥ 0` with latest steps
+/-- **Exactness: the bound is attained (Proposition 11.5(f)).** For any admissions `e s ≥ 0` with latest steps
 `s + Δ s`, any round `u` and any stock `i`, there are landings within the windows, landing exactly `e s · bbar` in
 all, such that the path from `X 0 = X0bar` with the rates at their bounds, `A t = Abar` in every step, has
 `X u i = P u i`. Each admission `s < u` lands each component `m` whole in the step whose lag maximizes
@@ -232,7 +232,7 @@ theorem delay_attained (Abar : Matrix ι ι ℝ) (bbar X0bar : ι → ℝ) (e : 
       have := Finset.mem_Icc.mp (hJmem s m); omega
     rw [this]; ring
 
-/-- **The gate keeps every stock below its threshold (Proposition 11.4(f)).** The record at step `t` is the
+/-- **The gate keeps every stock below its threshold (Proposition 11.5(f)).** The record at step `t` is the
 admissions up to `t`, `e s` for `s ≤ t`. Let the start's orbit stay below the thresholds, `Abar ^ k X0bar ≤ xstar`
 for every `k`, and let every positive admission at step `t` have been made only if, with it counted,
 `P u ≤ xstar` for every round `u ≥ t + 1` (a refusal, `e t = 0`, changes nothing). Then `P u ≤ xstar` in every round,
@@ -272,7 +272,7 @@ theorem delay_gate_keeps_below (Abar : Matrix ι ι ℝ) (bbar X0bar xstar : ι 
     rw [Finset.sum_eq_zero fun s hs => by rw [hz s hs, zero_mul], add_zero]
     exact horbit u i
 
-/-- **The gate of Proposition 11.4(f) on every path.** With the premises of `delay_tracks` and of
+/-- **The gate of Proposition 11.5(f) on every path.** With the premises of `delay_tracks` and of
 `delay_gate_keeps_below`: `0 ≤ X t i ≤ P t i ≤ xstar i` in every round, for every stock. -/
 theorem delay_gate_path (A : ℕ → Matrix ι ι ℝ) (Abar : Matrix ι ι ℝ) (bbar X0bar xstar : ι → ℝ)
     (X y : ℕ → ι → ℝ) (L : ℕ → ℕ → ι → ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ)
@@ -291,7 +291,7 @@ theorem delay_gate_path (A : ℕ → Matrix ι ι ℝ) (Abar : Matrix ι ι ℝ)
   have h1 := delay_tracks A Abar bbar X0bar X y L e Δ hA hX0 hL0 hLwin hLsum hy hstep t i
   exact ⟨h1.1, h1.2, delay_gate_keeps_below Abar bbar X0bar xstar e Δ he horbit hgate t i⟩
 
-/-- **A refusal is forced (Proposition 11.4(f)).** If the record `e` (with the round's exposure counted) has
+/-- **A refusal is forced (Proposition 11.5(f)).** If the record `e` (with the round's exposure counted) has
 `P u i > xstar i` for some round `u`, then some path within the bounds takes stock `i` above its threshold in round
 `u`: the start at `X0bar`, the rates at their bounds, and landings within the windows. So a gate that is sound for
 every path when the start is known only to lie below `X0bar` refuses exactly what this gate refuses. -/
@@ -407,7 +407,7 @@ theorem delayCharge_weighted (N Abar : Matrix ι ι ℝ) (bbar : ι → ℝ) (hN
         exact_mod_cast this
     _ = ((Δ : ℝ) + 1) * (1 - ρ) ^ (k - Δ) * ∑ i, coupledW N i * bbar i := by ring
 
-/-- **The tail bound that makes the check finite (Proposition 11.4(f)).** With `N (1 − Abar) = 1`, `N, Abar ≥ 0`,
+/-- **The tail bound that makes the check finite (Proposition 11.5(f)).** With `N (1 − Abar) = 1`, `N, Abar ≥ 0`,
 `0 ≤ ρ`, `ρ · w j ≤ 1` (as `ρ = 1 / max_i w_i`), `bbar, X0bar ≥ 0` and admissions `e s ≥ 0`:
 `w' P u ≤ (1 − ρ) ^ u w' X0bar + Σ_{s < u} (Δ s + 1) (1 − ρ) ^ (u − 1 − s − Δ s) (w' bbar) e s`, the exponent cut at
 `0` (natural subtraction), so the bound holds in every round, and once `u ≥ s + Δ s + 1` for every admission it is
@@ -450,7 +450,7 @@ noncomputable def delayTail (N : Matrix ι ι ℝ) (bbar X0bar : ι → ℝ) (e 
   (1 - ρ) ^ u * ∑ i, coupledW N i * X0bar i
     + ∑ s ∈ Finset.range u, ((Δ s : ℝ) + 1) * (1 - ρ) ^ (u - 1 - s - Δ s) * (∑ i, coupledW N i * bbar i) * e s
 
-/-- **The check is finite (Proposition 11.4(f)).** Let the record hold admissions before step `n` only. Once the
+/-- **The check is finite (Proposition 11.5(f)).** Let the record hold admissions before step `n` only. Once the
 tail bound is at most `ystar` (with `ystar ≤ w i · xstar i` for every `i`, as `ystar = min_i w_i x*_i` is) at some
 round `u0 ≥ n`, every later round `u ≥ u0` has `P u ≤ xstar`: no round after the first at which the bound is at most
 `ystar` need be checked. -/
@@ -500,7 +500,7 @@ theorem delay_check_finite (N Abar : Matrix ι ι ℝ) (bbar X0bar xstar : ι �
   exact le_of_mul_le_mul_left hfin (lt_of_lt_of_le zero_lt_one (hw.1 i))
 
 omit [DecidableEq ι] in
-/-- **The check ends (Proposition 11.4(f)).** With `ρ > 0`, a record of admissions before step `n` and `ystar > 0`,
+/-- **The check ends (Proposition 11.5(f)).** With `ρ > 0`, a record of admissions before step `n` and `ystar > 0`,
 the tail bound falls below `ystar` at some round `u0 ≥ n`; with `delay_check_finite`, the gate's check over every
 later round is a check over the rounds before `u0`. -/
 theorem delay_check_ends (N : Matrix ι ι ℝ) (bbar X0bar : ι → ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ) (ρ ystar : ℝ) (n : ℕ)
@@ -536,11 +536,11 @@ theorem delay_check_ends (N : Matrix ι ι ℝ) (bbar X0bar : ι → ℝ) (e : �
 
 /-! ### A constant exposure from empty -/
 
-/-- **`G_i(D) = Σ_{k ≥ 0} C_i(k; D)` (Proposition 11.4(f)).** -/
+/-- **`G_i(D) = Σ_{k ≥ 0} C_i(k; D)` (Proposition 11.5(f)).** -/
 noncomputable def delayG (Abar : Matrix ι ι ℝ) (bbar : ι → ℝ) (D : ℕ) (i : ι) : ℝ :=
   ∑' k, delayCharge Abar bbar D k i
 
-/-- **Every `G_i(D)` is finite (Proposition 11.4(f)).** With `ρ > 0` and the premises of (a), the charges are
+/-- **Every `G_i(D)` is finite (Proposition 11.5(f)).** With `ρ > 0` and the premises of (a), the charges are
 summable. -/
 theorem delayCharge_summable (N Abar : Matrix ι ι ℝ) (bbar : ι → ℝ) (ρ : ℝ) (D : ℕ) (i : ι)
     (hN : ∀ i j, 0 ≤ N i j) (hA : ∀ i j, 0 ≤ Abar i j) (hinv : N * (1 - Abar) = 1) (hρ0 : 0 < ρ)
@@ -569,7 +569,7 @@ theorem delayBound_empty (Abar : Matrix ι ι ℝ) (bbar : ι → ℝ) (e : ℕ 
       = ∑ s ∈ Finset.range u, e s * delayCharge Abar bbar D (u - 1 - s) i := by
   simp [delayBound]
 
-/-- **A constant exposure from empty is admitted forever when `e G(D) ≤ xstar` (Proposition 11.4(f)).** From
+/-- **A constant exposure from empty is admitted forever when `e G(D) ≤ xstar` (Proposition 11.5(f)).** From
 `X0bar = 0` with every delay `D`, if `e · G_i(D) ≤ xstar i` for every stock, then any record of admissions
 `0 ≤ e' s ≤ e` (in particular the constant `e` admitted in steps `0 … t`, for every `t`) has `P u ≤ xstar` in every
 round: the gate never refuses `e`. -/
@@ -591,7 +591,7 @@ theorem delay_constant_admitted (N Abar : Matrix ι ι ℝ) (bbar xstar : ι →
           ((delayCharge_summable N Abar bbar ρ D i hN hA hinv hρ0 hρw hb).sum_le_tsum _ fun k _ => hC k) he
     _ ≤ xstar i := hG i
 
-/-- **Admitted forever exactly when `e G(D) ≤ xstar` (Proposition 11.4(f)).** From `X0bar = 0` with every delay
+/-- **Admitted forever exactly when `e G(D) ≤ xstar` (Proposition 11.5(f)).** From `X0bar = 0` with every delay
 `D`, the gate admits a constant `e ≥ 0` in every round — with the constant admitted in steps `0 … t` counted,
 `P u ≤ xstar` for every `t` and `u` — exactly when `e · G_i(D) ≤ xstar i` for every stock `i`. -/
 theorem delay_constant_iff (N Abar : Matrix ι ι ℝ) (bbar xstar : ι → ℝ) (e ρ : ℝ) (D : ℕ)
@@ -619,7 +619,7 @@ theorem delay_constant_iff (N Abar : Matrix ι ι ℝ) (bbar xstar : ι → ℝ)
     exact delay_constant_admitted N Abar bbar xstar e ρ D hN hA hinv hρ0 hρw hb he hG _ fun s => by
       split_ifs <;> simp [he]
 
-/-- **No sound gate admits more (Proposition 11.4(f)).** If `e · G_i(D) > xstar i` for some stock `i`, there are a
+/-- **No sound gate admits more (Proposition 11.5(f)).** If `e · G_i(D) > xstar i` for some stock `i`, there are a
 round `K` and landings within the windows of delay `D` (each of the admissions of `e` in steps `0 … K − 1` landing
 `e · bbar` in all) such that the path from empty with the rates at their bounds takes stock `i` above its threshold
 in round `K`. So any gate that is sound for every path within the bounds refuses `e` by round `K`. -/
@@ -693,7 +693,7 @@ theorem pow_mulVec_hasSum (N Abar : Matrix ι ι ℝ) (v : ι → ℝ) (ρ : ℝ
   simp only [this]
   simpa using (tendsto_const_nhds (x := (N *ᵥ v) i)).sub htend
 
-/-- **With no delay the charge is the orbit of (d) (Proposition 11.4(f)).** `C(k; 0) = Abar ^ k bbar`, so `P u` is
+/-- **With no delay the charge is the orbit of (d) (Proposition 11.5(f)).** `C(k; 0) = Abar ^ k bbar`, so `P u` is
 the orbit checked in (d), and `G(0) = N bbar`, the bound of (b). -/
 theorem delay_zero (N Abar : Matrix ι ι ℝ) (bbar : ι → ℝ) (ρ : ℝ) (hN : ∀ i j, 0 ≤ N i j)
     (hA : ∀ i j, 0 ≤ Abar i j) (hinv : N * (1 - Abar) = 1) (hρ0 : 0 < ρ) (hρw : ∀ j, ρ * coupledW N j ≤ 1)
@@ -754,7 +754,7 @@ theorem slidingMax_unimodal_eq (h : ℕ → ℝ) (p D : ℕ) (hup : ∀ j < p, h
   · refine le_antisymm (Finset.sup'_le _ _ fun j hj => ?_) (Finset.le_sup' h (Finset.mem_Icc.mpr ⟨le_rfl, by omega⟩))
     exact mdown (k - D) j (by omega) (Finset.mem_Icc.mp hj).1
 
-/-- **A response that rises and then falls (Proposition 11.4(f), the example's formula).** For a nonnegative
+/-- **A response that rises and then falls (Proposition 11.5(f), the example's formula).** For a nonnegative
 summable `h` that rises to its peak at `p` and falls after it, the sliding maxima over windows of `D + 1` lags are
 summable and `Σ_k max_{max(0,k−D) ≤ j ≤ k} h j = Σ_j h j + D · h p`: the peak repeats for `D` more rounds. -/
 theorem slidingMax_unimodal (h : ℕ → ℝ) (p D : ℕ) (hs : Summable h)
@@ -799,7 +799,7 @@ section Fold
 
 variable {ι : Type*} [Fintype ι] [DecidableEq ι]
 
-/-- **Folding is sound (Proposition 11.4(f), the text after it).** `C(Δ + k; Δ) ≤ Abar ^ k C(Δ; Δ)` entrywise, since
+/-- **Folding is sound (Proposition 11.5(f), the text after it).** `C(Δ + k; Δ) ≤ Abar ^ k C(Δ; Δ)` entrywise, since
 `Abar ^ k ≥ 0` and a sum of maxima is at least the maximum of the sum: an admission may be charged `Abar ^ k C(Δ; Δ)`
 in the `k`-th round after its latest one, and so folded into a vector upper stock. -/
 theorem delay_fold_le (Abar : Matrix ι ι ℝ) (bbar : ι → ℝ) (Δ k : ℕ) (hA : ∀ i j, 0 ≤ Abar i j)
@@ -832,7 +832,7 @@ noncomputable def foldBound (Abar : Matrix ι ι ℝ) (bbar X0bar : ι → ℝ) 
     ℝ :=
   ((Abar ^ u) *ᵥ X0bar) i + ∑ s ∈ Finset.range u, e s * foldCharge Abar bbar (Δ s) (u - 1 - s) i
 
-/-- **The folded gate is sound (Proposition 11.4(f), the text after it).** Every folded charge is at least the
+/-- **The folded gate is sound (Proposition 11.5(f), the text after it).** Every folded charge is at least the
 charge, so `P u ≤` the folded bound, and a gate that admits only while the folded bound stays below `xstar` keeps
 `P` below it too (and so, by `delay_tracks`, every stock on every path). -/
 theorem delay_fold_sound (Abar : Matrix ι ι ℝ) (bbar X0bar : ι → ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ)
@@ -846,7 +846,7 @@ theorem delay_fold_sound (Abar : Matrix ι ι ℝ) (bbar X0bar : ι → ℝ) (e 
   · have := delay_fold_le Abar bbar (Δ s) (u - 1 - s - Δ s) hA hb i
     rwa [show Δ s + (u - 1 - s - Δ s) = u - 1 - s by omega] at this
 
-/-- **The folded gate's constant rate (Proposition 11.4(f), the text after it).** With `ρ > 0`, the folded charges
+/-- **The folded gate's constant rate (Proposition 11.5(f), the text after it).** With `ρ > 0`, the folded charges
 sum to `Σ_{k < D} C_i(k; D) + (N C(D; D))_i`. -/
 theorem fold_hasSum (N Abar : Matrix ι ι ℝ) (bbar : ι → ℝ) (ρ : ℝ) (D : ℕ) (i : ι)
     (hN : ∀ i j, 0 ≤ N i j) (hA : ∀ i j, 0 ≤ Abar i j) (hinv : N * (1 - Abar) = 1) (hρ0 : 0 < ρ)
@@ -872,7 +872,7 @@ theorem fold_hasSum (N Abar : Matrix ι ι ℝ) (bbar : ι → ℝ) (ρ : ℝ) (
   rw [← hasSum_nat_add_iff' D, h4, add_sub_cancel_left]
   exact h2
 
-/-- **The folded gate admits a constant forever exactly at its rate (Proposition 11.4(f), the text after it).** From
+/-- **The folded gate admits a constant forever exactly at its rate (Proposition 11.5(f), the text after it).** From
 `X0bar = 0` with every delay `D` and `ρ > 0`, the folded gate admits a constant `e ≥ 0` in every round exactly when
 `e · (Σ_{k < D} C_i(k; D) + (N C(D; D))_i) ≤ xstar i` for every stock. -/
 theorem fold_constant_iff (N Abar : Matrix ι ι ℝ) (bbar xstar : ι → ℝ) (e ρ : ℝ) (D : ℕ)
@@ -931,7 +931,7 @@ theorem unit_pow (a : ℝ) (k : ℕ) (i j : Unit) : ((Matrix.of fun _ _ : Unit =
   | zero => simp
   | succ k ih => rw [pow_succ, Matrix.mul_apply, Fintype.sum_unique, ih, Matrix.of_apply, pow_succ]
 
-/-- **One stock: the charge is the whole dose until the latest round and its decay after (Proposition 11.4(f), the
+/-- **One stock: the charge is the whole dose until the latest round and its decay after (Proposition 11.5(f), the
 text after it).** With `Abar = 1 − r_lo` and `bbar = g_hi`, `C(k; Δ) = g_hi (1 − r_lo) ^ (k − Δ)` (the exponent cut
 at `0`). -/
 theorem scalar_charge (r_lo g_hi : ℝ) (hr0 : 0 ≤ r_lo) (hr1 : r_lo ≤ 1) (Δ k : ℕ) (i : Unit) :
@@ -974,10 +974,10 @@ theorem regU_closed (r_lo g_hi U0 : ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ) (t
     rw [Finset.sum_congr rfl hsplit, Finset.sum_add_distrib, ← Finset.mul_sum, hlast]
     ring
 
-/-- **With one stock the gate of (f) is the register of Proposition 11.1(d) (Proposition 11.4(f), the text after
+/-- **With one stock the gate of (f) is the register of Proposition 11.4(d) (Proposition 11.5(f), the text after
 it).** For `ι = Unit`, `Abar = 1 − r_lo`, `bbar = g_hi` and `X0bar = U0`, the bound is the register:
 `P t = U t + R t` (`Veil.Stock2.regU`, `regR`). Since `U + R` does not rise without admissions
-(`Veil.Stock2.register_noninc`), checking `u = t` suffices, which is the gate of 11.1(d). -/
+(`Veil.Stock2.register_noninc`), checking `u = t` suffices, which is the gate of 11.4(d). -/
 theorem scalar_is_register (r_lo g_hi U0 : ℝ) (e : ℕ → ℝ) (Δ : ℕ → ℕ) (t : ℕ) (hr0 : 0 ≤ r_lo) (hr1 : r_lo ≤ 1) :
     delayBound (Matrix.of fun _ _ : Unit => 1 - r_lo) (fun _ => g_hi) (fun _ => U0) e Δ t ()
       = regU r_lo g_hi U0 e Δ t + regR g_hi e Δ t := by
@@ -995,7 +995,7 @@ theorem scalar_is_register (r_lo g_hi U0 : ℝ) (e : ℕ → ℝ) (Δ : ℕ → 
   · simp only [h, ↓reduceIte, show t ≤ s + Δ s by omega, mul_zero, zero_add]
     rw [show t - 1 - s - Δ s = 0 by omega]; ring
 
-/-- **One stock: the most any sound gate sustains (Proposition 11.4(f), the text after it).** With `0 < r_lo ≤ 1`,
+/-- **One stock: the most any sound gate sustains (Proposition 11.5(f), the text after it).** With `0 < r_lo ≤ 1`,
 `g_hi > 0` and every delay `D`, `G(D) = g_hi (D + 1 / r_lo)`, so a constant `e ≥ 0` is admitted forever from empty
 (and is the most a sound gate sustains, by `delay_constant_iff` and `delay_no_sound_gate`) exactly when
 `e ≤ r_lo · xstar / (g_hi (1 + r_lo D))`. -/
@@ -1069,7 +1069,7 @@ theorem ex_charge (D k : ℕ) :
 theorem ex_ratio (j : ℕ) : (93 / 100 : ℝ) ^ j = (97 / 100) ^ j * (93 / 97) ^ j := by
   rw [← mul_pow]; norm_num
 
-/-- **The example's responses (Proposition 11.4(f), the text after it).** `Abar ^ j bbar = (h_1(j), h_2(j))`; the
+/-- **The example's responses (Proposition 11.5(f), the text after it).** `Abar ^ j bbar = (h_1(j), h_2(j))`; the
 first falls from `1/10`; the second is `0` at `j = 0`, rises to its peak at `j = 21` and falls after it (strictly on
 both sides of the peak). -/
 theorem worked_delay_responses :
@@ -1128,11 +1128,11 @@ theorem ex_G (D : ℕ) :
     simp only [(ex_charge D _).2]
     rw [(slidingMax_unimodal exH2 21 D ex_hasSum.2.summable hu2 hd2).2, ex_hasSum.2.tsum_eq]
 
-/-- **The example's rates with effects up to three rounds late (Proposition 11.4(f), the text after it).**
+/-- **The example's rates with effects up to three rounds late (Proposition 11.5(f), the text after it).**
 `G_1(3) = 50/21 + 3/10 = 563/210`; `G_2(3) = 20/21 + 3 h_2(21)`, between `0.99875` and `0.99885` (printed
 `0.9988`); a constant `e ≥ 0` is admitted forever from empty (`delay_constant_iff`), and some path passes a threshold
 otherwise (`delay_no_sound_gate`), exactly when `e ≤ 210/563`; `210/563` is `0.373` to three places; the weighted
-register (Proposition 11.1(d) on `w'X` with recovery `3/100`, potency `10/3`, threshold `50/3`, delay `3`) sustains
+register (Proposition 11.4(d) on `w'X` with recovery `3/100`, potency `10/3`, threshold `50/3`, delay `3`) sustains
 `(3/100)(50/3)/((10/3)(1 + 3 · 3/100)) = 15/109`, `0.138` to three places (`scalar_rate`); and the ratio is `2.71`
 to two places. -/
 theorem worked_delay_rates :
@@ -1170,7 +1170,7 @@ theorem worked_delay_rates :
             mul_le_mul h hb hb0 (by norm_num)
         _ ≤ 1 / 2 := by norm_num
 
-/-- **Immediate effects in the example (Proposition 11.4(f) with `D = 0`, the text after it).** `G(0) = N bbar =
+/-- **Immediate effects in the example (Proposition 11.5(f) with `D = 0`, the text after it).** `G(0) = N bbar =
 (50/21, 20/21)`, a constant `e ≥ 0` is admitted forever exactly when `e ≤ 21/50 = 0.42`, the weighted gate's
 `0.15 = 3/20` (`Veil.Stock2.worked_coupled_example`), and the ratio is `2.8`. -/
 theorem worked_delay_immediate :
@@ -1185,7 +1185,7 @@ theorem worked_delay_immediate :
   · intro h; linarith [h.1]
   · intro h; constructor <;> linarith
 
-/-- **Folding in the example (Proposition 11.4(f), the text after it).** With every delay `3`, the folded charges
+/-- **Folding in the example (Proposition 11.5(f), the text after it).** With every delay `3`, the folded charges
 sum to `G'_1 = 3/10 + 50/21 + (200/21) h_2(3)` and `G'_2 = h_2(1) + h_2(2) + 20/21 + (500/21) h_2(3)`; the folded
 gate admits a constant `e ≥ 0` forever exactly when `e ≤ 1/G'_1` (`fold_constant_iff`), which lies between `0.36596`
 and `0.36597` (printed `0.366`), below the `210/563` of the gate of (f). -/
@@ -1252,7 +1252,7 @@ theorem worked_delay_fold :
         + 500 / 21 * (((97 / 100 : ℝ) ^ 3 - (93 / 100) ^ 3) / 20) := by norm_num
     nlinarith
 
-/-- **The schedules enumerated (the text after Proposition 11.4).** Each of `T` admissions with delay `3` has four
+/-- **The schedules enumerated (the text after Proposition 11.5).** Each of `T` admissions with delay `3` has four
 landing rounds, so the whole-admission schedules over horizons `1` to `6` number `4 + 16 + … + 4096 = 5,460`. The
 enumeration itself is a finite check of `delay_tracks` and `delay_attained`, which hold for every schedule and every
 split. -/
@@ -1260,7 +1260,7 @@ theorem worked_schedule_count : ∑ T ∈ Finset.Icc 1 6, 4 ^ T = 5460 ∧ 4 ^ 6
 
 end Worked
 
-/-! ## Proposition 11.8(3): sites and ages together -/
+/-! ## Proposition 11.2(3): sites and ages together -/
 
 section Aged
 
@@ -1275,7 +1275,7 @@ noncomputable def agedCost (w : ι → ℤ → ℝ) (S : Finset ℤ) (t : ℤ) (
 def agedFeasible (w : ι → ℤ → ℝ) (S : Finset ℤ) (t : ℤ) (d : ι → ℝ) (U : ℝ) : Set (ι → ℝ) :=
   {q | (∀ s, 0 ≤ q s ∧ q s ≤ 1) ∧ agedCost w S t d q ≤ U}
 
-/-- **`Q*` of Proposition 11.8(3)**: the largest `Σ_s w' s · q s` over the feasible set. -/
+/-- **`Q*` of Proposition 11.2(3)**: the largest `Σ_s w' s · q s` over the feasible set. -/
 noncomputable def agedQ (w : ι → ℤ → ℝ) (S : Finset ℤ) (t : ℤ) (d : ι → ℝ) (U : ℝ) (w' : ι → ℝ) : ℝ :=
   sSup ((fun q => ∑ s, w' s * q s) '' agedFeasible w S t d U)
 
@@ -1304,7 +1304,7 @@ theorem aged_next_feasible (w : ι → ℤ → ℝ) (S : Finset ℤ) (t : ℤ) (
   rw [e1, e2, show τ + (t + 1 - τ) = t + 1 by ring] at h
   exact max_le (hp s τ).1 (by linarith)
 
-/-- **The bound (Proposition 11.8(3)).** Let rates `p s τ ∈ [0, 1]` rise by at most `d s` a round at each site, and
+/-- **The bound (Proposition 11.2(3)).** Let rates `p s τ ∈ [0, 1]` rise by at most `d s` a round at each site, and
 let the aged pooled record have `Σ_{s, τ ∈ S} w s τ · p s τ ≤ U` over past rounds `τ ≤ t` with weights `w s τ ≥ 0`.
 Then the next round's rates are feasible for the program, so under any shares `w'`,
 `Σ_s w' s · p s (t + 1) ≤ Q*`. -/
@@ -1368,7 +1368,7 @@ theorem agedRamp_props (q d : ℝ) (t : ℤ) (hq : 0 ≤ q ∧ q ≤ 1) (hd : 0 
       linarith
     · linarith
 
-/-- **The bound is attained (Proposition 11.8(3)).** With `d ≥ 0`, past rounds `τ ≤ t` and `U ≥ 0`, the
+/-- **The bound is attained (Proposition 11.2(3)).** With `d ≥ 0`, past rounds `τ ≤ t` and `U ≥ 0`, the
 program has a maximizer `q`, and the truncated ramps `p s τ = max(0, q s − d s (t + 1 − τ))` for `τ ≤ t + 1` (and
 `q s` after) lie in `[0, 1]`, rise by at most `d s` a round, have aged pooled record at most `U`, and are `q s` in
 round `t + 1`: so `Σ_s w' s · p s (t + 1) = Q*`. -/
@@ -1394,10 +1394,10 @@ theorem aged_attained (w : ι → ℤ → ℝ) (S : Finset ℤ) (t : ℤ) (d : �
 theorem aged_age_nonneg (t τ : ℤ) (h : τ ≤ t) : (0 : ℝ) ≤ ((t + 1 - τ : ℤ) : ℝ) := by
   exact_mod_cast (show (0 : ℤ) ≤ t + 1 - τ by linarith)
 
-/-- **All the work at one site is Proposition 11.7(1) (Proposition 11.8(3)).** With all the work of round `t + 1` at
+/-- **All the work at one site is Proposition 11.1(1) (Proposition 11.2(3)).** With all the work of round `t + 1` at
 site `s₀` (shares `w' = 1` at `s₀`, `0` elsewhere), `W = Σ_τ w s₀ τ > 0`, `d ≥ 0` and past rounds `τ ≤ t`, the
 program's values are exactly the `x ∈ [0, 1]` with `Σ_τ (w s₀ τ / W) · max(0, x − d s₀ (t + 1 − τ)) ≤ U / W`: the set
-whose largest element is the bound `q*` of Proposition 11.7(1) for the site's own weights `w s₀ τ / W` (summing to
+whose largest element is the bound `q*` of Proposition 11.1(1) for the site's own weights `w s₀ τ / W` (summing to
 `1`) and the bound `U / W` of part 1. So `Q*` is that `q*`. -/
 theorem aged_one_site [DecidableEq ι] (w : ι → ℤ → ℝ) (S : Finset ℤ) (t : ℤ) (d : ι → ℝ) (U : ℝ) (s₀ : ι)
     (hw : ∀ s τ, 0 ≤ w s τ) (hd : ∀ s, 0 ≤ d s) (hS : ∀ τ ∈ S, τ ≤ t) (hW : 0 < ∑ τ ∈ S, w s₀ τ) :
@@ -1441,9 +1441,9 @@ theorem aged_one_site [DecidableEq ι] (w : ι → ℤ → ℝ) (S : Finset ℤ)
   refine ⟨hset, ?_, by rw [agedQ, hset]⟩
   rw [← Finset.sum_div, div_self hW.ne']
 
-/-- **No drift is part 2 (Proposition 11.8(3)).** With every `d s = 0`, the program is part 2's: its values are
+/-- **No drift is part 2 (Proposition 11.2(3)).** With every `d s = 0`, the program is part 2's: its values are
 `Σ_s w' s · q s` over `q ∈ [0, 1]` with `Σ_s W s · q s ≤ U`, where `W s = Σ_τ w s τ`; with `W s > 0`, `w' ≥ 0` and
-`U ≥ 0`, `Q*` is the value of the greedy vector of Proposition 11.8(2) (`Veil.Stock2.pooled_moved_sharp`). -/
+`U ≥ 0`, `Q*` is the value of the greedy vector of Proposition 11.2(2) (`Veil.Stock2.pooled_moved_sharp`). -/
 theorem aged_no_drift [Nonempty ι] (w : ι → ℤ → ℝ) (S : Finset ℤ) (t : ℤ) (U : ℝ) (w' : ι → ℝ)
     (hW : ∀ s, 0 < ∑ τ ∈ S, w s τ) (hw' : ∀ s, 0 ≤ w' s) (hU : 0 ≤ U) :
     agedFeasible w S t (fun _ => 0) U = {q | (∀ s, 0 ≤ q s ∧ q s ≤ 1) ∧ ∑ s, (∑ τ ∈ S, w s τ) * q s ≤ U} ∧
@@ -1469,7 +1469,7 @@ theorem aged_no_drift [Nonempty ι] (w : ι → ℤ → ℝ) (S : Finset ℤ) (t
     exact ⟨⟨p, ⟨hp, hpool⟩, rfl⟩, by rintro _ ⟨q, ⟨hq, hqU⟩, rfl⟩; exact hopt q hq hqU⟩
   exact hG.csSup_eq
 
-/-- **The closed bound (Proposition 11.8(3)).** With shares `w' ≥ 0` summing to `1`, `W s = Σ_τ w s τ > 0`, `w ≥ 0`,
+/-- **The closed bound (Proposition 11.2(3)).** With shares `w' ≥ 0` summing to `1`, `W s = Σ_τ w s τ > 0`, `w ≥ 0`,
 `d ≥ 0`, past rounds `τ ≤ t` and `U ≥ 0`:
 `Q* ≤ min(1, (U + Σ_{s,τ} w s τ · d s · (t + 1 − τ)) · max_s w' s / W s)`. -/
 theorem aged_closed [Nonempty ι] (w : ι → ℤ → ℝ) (S : Finset ℤ) (t : ℤ) (d : ι → ℝ) (U : ℝ) (w' : ι → ℝ)
@@ -1522,7 +1522,7 @@ theorem fail_cost (q : Fin 2 → ℝ) :
   rw [Fin.sum_univ_two, Finset.sum_pair (by norm_num), Finset.sum_pair (by norm_num)]
   norm_num
 
-/-- **The worked failover (Proposition 11.8(3), the text after it).** Two sites of equal weight, the record at `A`
+/-- **The worked failover (Proposition 11.2(3), the text after it).** Two sites of equal weight, the record at `A`
 one round old and at `B` ten rounds old, `U = 1/100`, a rise of at most `1/100` a round at each site. All the work
 moved to `B` may carry `Q* = 3/25 = 0.12`, attained by past rates `0` at `A` and `1/50` at `B` (pooled mean exactly
 `1/100`); `B`'s bound `1/50` of part 1 carried by the pooled mean age `11/2` gives `3/40 = 0.075`, below what is
@@ -1570,7 +1570,7 @@ end Aged
 
 section Worked2
 
-/-- **The paths that bind differ by stock (Proposition 11.4(f), the example).** For every delay `D`, the most a
+/-- **The paths that bind differ by stock (Proposition 11.5(f), the example).** For every delay `D`, the most a
 unit admitted `k` steps earlier can add to the first stock is `h_1(k − D)`: its maximizing landing is at the smallest
 lag of the window, the dose landed as late as it can. For the second it is `h_2(k)` while `k ≤ 21`, the dose landed at
 once (lag `k`, a recent dose), and `h_2(k − D)` once `k ≥ 21 + D`, landed as late as it can (an older dose); in
@@ -1696,7 +1696,7 @@ theorem ex_run (e : ℝ) (he : 0 ≤ e) (he2 : e ≤ 1 / 2) (n : ℕ)
     have : s ≤ n := by have := Finset.mem_range.mp hs; omega
     simp [this]
 
-/-- **The first refusals in the example (Proposition 11.4(f), the text after it).** With every delay `3`, from
+/-- **The first refusals in the example (Proposition 11.5(f), the text after it).** With every delay `3`, from
 empty, a constant request of `0.38` is admitted in the first `118` rounds (each record keeps `P ≤ xstar` in every
 round) and refused in round `119`, where admitting it would put `P` on the first stock between `1.00015` and `1.00025`
 (printed `1.0002`), above its threshold `1`; the path within the bounds that lands each admission where it adds most
@@ -1738,7 +1738,7 @@ theorem worked_delay_first_refusal :
   · rw [x0, b2, s160]; norm_num
   · rw [x0, c2, s77]; norm_num
 
-/-- **Without a gate, the stock goes to `1.0002` (Proposition 11.4(f), the text after it).** With every delay `3`,
+/-- **Without a gate, the stock goes to `1.0002` (Proposition 11.5(f), the text after it).** With every delay `3`,
 `0.38` admitted in each of the `119` steps `0 … 118` and nothing after, there are landings within the windows,
 each admission landing `0.38 · bbar` in all, landed where it adds most to the first stock, such that the path from
 empty with `A = Abar` in every step has its first stock above its threshold `1` in round `119`, between `1.00015`

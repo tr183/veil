@@ -4,7 +4,7 @@ PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Stock_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
 `sorry`. The proofs are checked here: the word-for-word check, a build, the axiom audit and a replay.
-The model (Proposition 11.1): a stock `S : ℕ → ℝ`, one value for each round, with
+The model (Proposition 11.4): a stock `S : ℕ → ℝ`, one value for each round, with
 `S (t + 1) = (1 − r t) · S t + g t · e t`: a recovery rate `r t ∈ [r_lo, 1]`, a potency `0 ≤ g t ≤ g_hi`, an exposure
 `e t ≥ 0`, and `S 0 ≥ 0`. The rates and potencies are not observed, only their bounds. The gate tracks an upper stock
 `U` with `U 0 ≥ S 0` and `U (t + 1) = (1 − r_lo) · U t + g_hi · e t`, and admits a round's request only when
@@ -140,7 +140,7 @@ theorem gateU_bounds (r_lo g_hi sStar U0 : ℝ) (req : ℕ → ℝ) (h0 : 0 ≤ 
     · exact ⟨add_nonneg hm (mul_nonneg hg (hreq (t + 1))), h⟩
     · exact ⟨hm, le_trans hle ih.2⟩
 
-/-- **The gate, run (Proposition 11.1(a)).** For any nonnegative requests, a stock whose round `t + 1` adds
+/-- **The gate, run (Proposition 11.4(a)).** For any nonnegative requests, a stock whose round `t + 1` adds
 `g t · gateAdm … t`, what the gate admits, with recovery `r t ∈ [r_lo, 1]`, `0 ≤ r_lo`, potency `g t ∈ [0, g_hi]` and
 `0 ≤ S 0 ≤ U0 ≤ sStar`, satisfies `0 ≤ S t ≤ gateU … t ≤ sStar` in every round. -/
 theorem gate_run_keeps_below (S r g req : ℕ → ℝ) (r_lo g_hi sStar U0 : ℝ)
@@ -177,7 +177,7 @@ theorem free_closed (r g e : ℝ) (V : ℕ → ℝ) (hr : r ≠ 0) (hV : ∀ n, 
 
 /-! ### Steady exposure -/
 
-/-- **Steady exposure (Proposition 11.1(b)).** Let `0 < r_lo ≤ 1`, `g_hi > 0` and `sStar ≥ 0`. (a) A constant
+/-- **Steady exposure (Proposition 11.4(b)).** Let `0 < r_lo ≤ 1`, `g_hi > 0` and `sStar ≥ 0`. (a) A constant
 exposure `e ≤ r_lo · sStar / g_hi` passes the gate's condition in every round, forever, from any upper stock that
 starts at most `sStar`. (b) A constant exposure `e > r_lo · sStar / g_hi`, admitted from an upper stock that starts at
 `0`, is refused at a first round: there is a round `t` whose condition fails while the condition held in every round
@@ -379,7 +379,7 @@ theorem before_bound (S : ℕ → ℝ) (v a : ℝ) (τ d : ℕ) (hv : 0 ≤ v)
     have h2 : v * ((t - (τ - 1) : ℕ) : ℝ) ≤ v * ((d : ℝ) + 1) := mul_le_mul_of_nonneg_left hn' hv
     linarith
 
-/-- **One path under a detector (Proposition 11.1(c), on a path).** Let the stock rise by at most `v ≥ 0` a round and
+/-- **One path under a detector (Proposition 11.4(c), on a path).** Let the stock rise by at most `v ≥ 0` a round and
 start at most the alarm level `xa`. The detector's alarm is raised at the end of round `A` (`A = ⊤`: never); after it
 no exposure is admitted, but effects already committed may still raise the stock, by at most `R ≥ 0` above its value
 at the cutoff (`R = 0`: nothing in flight). If the alarm comes in time, by the end of round `τ + ℓ` whenever `τ` is the
@@ -415,7 +415,7 @@ theorem alarm_path (X : ℕ → ℝ) (A : ℕ∞) (v xa xStar R : ℝ) (ℓ : �
     have := hex t
     linarith
 
-/-- **The chance of passing the threshold (Proposition 11.1(c)).** On any measure space of outcomes `ω` (a
+/-- **The chance of passing the threshold (Proposition 11.4(c)).** On any measure space of outcomes `ω` (a
 probability space in the paper's use), let every path `X ω` rise by at most `v ≥ 0` a round, start at most `xa`, and
 after its alarm `A ω` rise by at most `R ≥ 0` above its value at the cutoff (effects already committed), with
 `xa + v · (ℓ + 1) + R ≤ xStar`. If the outcomes on which the alarm comes late (the stock first exceeds `xa` in some

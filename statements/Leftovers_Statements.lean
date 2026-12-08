@@ -1,8 +1,8 @@
 /-
-veil: W20, the leftovers of the statistics of certification and of release 20 (the removal counts of Section S5's
-measurement 6, the judges' error at which removal stops paying and the shape of the two levels in Section S5, the
-Neyman-Pearson step of the power minima in Section 7, the menu table of Section S6.4, Proposition S4.1 at a zero floor
-and with unbounded demand, Propositions S5.1 and S5.2 in a finite model with an adaptive adversary, the race summed
+veil: W20, the leftovers of the statistics of certification and of release 20 (the removal counts of Section S3's
+measurement 6, the judges' error at which removal stops paying and the shape of the two levels in Section S3, the
+Neyman-Pearson step of the power minima in Section 7, the menu table of Section S5.4, Proposition S2.1 at a zero floor
+and with unbounded demand, Propositions S3.1 and S3.2 in a finite model with an adaptive adversary, the race summed
 over its chains and the confidence level's existence from a compact set of plans in Section 10). STATEMENTS, 5 December
 2026.
 Every proof here is `sorry`. The proof file `Veil/Leftovers.lean` repeats every statement word for word; its helper
@@ -31,7 +31,7 @@ open Veil.MeasuredIII
 
 noncomputable section
 
-/-! ## Item C7-57: the cases a red team needs to certify the removal chance (Section S5, measurement 6)
+/-! ## Item C7-57: the cases a red team needs to certify the removal chance (Section S3, measurement 6)
 
 `examples/extra_counts.py`, part 1. Removal beats the ledger in the worked example only if the removal chance `r` of the
 least incriminating class is at least `M/(T m_P (1 − ι₂)) = 250000/24163029 ≈ 0.01035`. A red team runs `n` guilty
@@ -81,7 +81,7 @@ For each count `n` from `1` to `3,579`, the datum `u` is the largest count of re
 (`n` itself when none certifies). It does not depend on the true chance, so one list serves `18/25`, `1/10` and `1/50`.
 The data are those of `examples/extra_counts_exact.py`. -/
 
-/-- **Measurement 6 of Section S5, the cases a red team needs (`examples/extra_counts.py`).** With the need
+/-- **Measurement 6 of Section S3, the cases a red team needs (`examples/extra_counts.py`).** With the need
 `r ≥ M/(T m_P (1 − ι₂)) = 250000/24163029` certified by the KL lower confidence bound at `δ_s = 1/6000`, and power
 `0.8`: at a true removal chance `1/10`, `101` cases suffice and no fewer do; at `1/50`, `3,580` cases suffice and no
 fewer do, and the script's `3,645` suffices too but is not the least. -/
@@ -107,7 +107,7 @@ noncomputable section
 
 open Veil.Panels3 (binTail thrTail thrTail_eq_zero thrTail_mem thrTail_mono thrTail_antitone)
 
-/-! ## Part B. The two levels of supplement Section S5 ("Which inputs move a decision"; `examples/decisions.py`,
+/-! ## Part B. The two levels of supplement Section S3 ("Which inputs move a decision"; `examples/decisions.py`,
 `examples/sensitivity.py`, `examples/sensitivity_bounds.py`)
 
 The judges' panel is the most powerful threshold panel of at most `K` judges (find at `t` or more of `k`) whose wrongful
@@ -156,7 +156,7 @@ def levelRemoval (L T γ M U : ℝ) (K : ℕ) (epsW s q miss qJ dJ sJ piA : ℝ)
 
 /-! ### B7-57: the shape of the two levels -/
 
-/-- **The ledger-only level falls as `s`, `q` or the miss chance rises (supplement Section S5, after the bins;
+/-- **The ledger-only level falls as `s`, `q` or the miss chance rises (supplement Section S3, after the bins;
 `examples/sensitivity_bounds.py`, part D).** For chances in `[0, 1]`, `L ≥ 0`, `T > 0`, `γ ≥ 0`, `m ≥ 0` and records
 `U > 0`. The level has no argument for `f`, the honest refusal chance: `f` enters it nowhere. -/
 theorem levelLedger_antitone {L T γ m U s s' q q' mi mi' : ℝ} (hL : 0 ≤ L) (hT : 0 < T) (hγ : 0 ≤ γ) (hm : 0 ≤ m)
@@ -165,7 +165,7 @@ theorem levelLedger_antitone {L T γ m U s s' q q' mi mi' : ℝ} (hL : 0 ≤ L) 
     levelLedger L T γ m U s' q' mi' ≤ levelLedger L T γ m U s q mi := by
   sorry
 
-/-- **The level with removal falls as `s`, `q` or the miss chance rises (supplement Section S5, after the bins).** For
+/-- **The level with removal falls as `s`, `q` or the miss chance rises (supplement Section S3, after the bins).** For
 chances in `[0, 1]`, `L, M, π_A ≥ 0`, `T > 0`, `γ ≥ 0`, `U > 0` and any panel limit `K` and budget `ε_W`. `q` enters
 twice: through `ῑ_2` and through the judges' pass chance `π_J = (1 − q) d_J`. The level has no argument for `f`. -/
 theorem levelRemoval_antitone_s_q_miss {L T γ M U : ℝ} {K : ℕ} {epsW s s' q q' mi mi' qJ dJ sJ piA : ℝ}
@@ -176,7 +176,7 @@ theorem levelRemoval_antitone_s_q_miss {L T γ M U : ℝ} {K : ℕ} {epsW s s' q
     levelRemoval L T γ M U K epsW s' q' mi' qJ dJ sJ piA ≤ levelRemoval L T γ M U K epsW s q mi qJ dJ sJ piA := by
   sorry
 
-/-- **The level with removal rises with the judges' power `d_J` and the referral chance `π_A` (supplement Section S5,
+/-- **The level with removal rises with the judges' power `d_J` and the referral chance `π_A` (supplement Section S3,
 after the bins).** For `d_J ≤ d_J'` in `[0, 1]`, `0 ≤ π_A ≤ π_A'`, `q ∈ [0, 1]` and `ῑ_2 ≤ 1`. The ledger-only level has
 no argument for either. -/
 theorem levelRemoval_monotone_dJ_piA {L T γ M U : ℝ} {K : ℕ} {epsW s q mi qJ dJ dJ' sJ piA piA' : ℝ}
@@ -186,7 +186,7 @@ theorem levelRemoval_monotone_dJ_piA {L T γ M U : ℝ} {K : ℕ} {epsW s q mi q
     levelRemoval L T γ M U K epsW s q mi qJ dJ sJ piA ≤ levelRemoval L T γ M U K epsW s q mi qJ dJ' sJ piA' := by
   sorry
 
-/-- **Between changes of the trial cap, the level with removal falls as `s_J` rises (supplement Section S5, after the
+/-- **Between changes of the trial cap, the level with removal falls as `s_J` rises (supplement Section S3, after the
 bins).** For `s_J ≤ s_J' ≤ 1` with the same cap `⌊ε_W/(2 s_J)⌋ = ⌊ε_W/(2 s_J')⌋`; across a change of the cap the
 budget per trial `ε_W/J̄` jumps and the level can rise. -/
 theorem levelRemoval_antitone_sJ {L T γ M U : ℝ} {K : ℕ} {epsW s q mi qJ dJ sJ sJ' piA : ℝ}
@@ -214,12 +214,12 @@ only on twelve has wrongful chance `s_J + (1 − s_J) q_J^12`, at most the per-t
 `s_J = 1/10000` exactly when `q_J^12 ≤ 1/9999`. -/
 def qJStar : ℝ := (1 / 9999 : ℝ) ^ ((12 : ℝ)⁻¹)
 
-/-- **`q_J* = 0.464` (supplement Section S5, "Which inputs move a decision"; `examples/decisions.out`, `0.4642`).**
+/-- **`q_J* = 0.464` (supplement Section S3, "Which inputs move a decision"; `examples/decisions.out`, `0.4642`).**
 `0.4641 < q_J* < 0.4642`, and `q_J*^12 = 1/9999`. -/
 theorem qJStar_bounds : 0.4641 < qJStar ∧ qJStar < 0.4642 ∧ qJStar ^ 12 = 1 / 9999 := by
   sorry
 
-/-- **Removal against the ledger as the judges' wrongful chance moves (supplement Section S5, "Which inputs move a
+/-- **Removal against the ledger as the judges' wrongful chance moves (supplement Section S3, "Which inputs move a
 decision"; `examples/decisions.py`, branch B1).** At the worked values (`s = 1/100`, `q = 6/100`, miss `1/10`,
 `d_J = 9/10`, `s_J = 1/10000`, `π_A = 1`, `ε_W = 1/100`, panels of at most `12` judges, `T = 100`, `m_P = 5`, `M = 5`),
 for every `q_J ∈ [0, 1]`: removal beats the ledger alone, `M ≤ T m_P κ`, exactly when `q_J ≤ q_J* ≈ 0.4642`. So
@@ -229,7 +229,7 @@ theorem removal_beats_iff_qJ (qJ : ℝ) (h0 : 0 ≤ qJ) (h1 : qJ ≤ 1) :
       qJ ≤ qJStar := by
   sorry
 
-/-- **The other inputs plants measure do not move the decision within a factor of ten (supplement Section S5, "Which
+/-- **The other inputs plants measure do not move the decision within a factor of ten (supplement Section S3, "Which
 inputs move a decision"; `examples/decisions.out`, branch B1).** Holding the others at the worked values, removal beats
 the ledger alone (`M ≤ T m_P κ`) at every `s ∈ [0, 10/109]`, every `q ∈ [0, 30/77]`, every miss chance in
 `[0, 10/19]`, every `π_A ∈ [1/10, 1]` and every `s_J ∈ [1/99991, 10/10009]`; each interval contains the script's range
@@ -247,7 +247,7 @@ theorem removal_beats_other_inputs :
       (5 : ℝ) ≤ 100 * 5 * kappaR 12 (1 / 100) (1 / 100) (6 / 100) (1 / 10) (1 / 4) (9 / 10) sJ 1) := by
   sorry
 
-/-- **The judges' power `d_J` moves the decision within a factor of ten too (supplement Section S5, "Which inputs move
+/-- **The judges' power `d_J` moves the decision within a factor of ten too (supplement Section S3, "Which inputs move
 a decision"; `examples/decisions.out`, branch B1, `dJ` unchanged on `[0.4942, 1]`).** Holding the others at the worked
 values (`q_J = 1/4`), removal beats the ledger alone for every `d_J ∈ [0.4943, 1]` and not for any `d_J ∈ [0, 0.4941]`;
 in particular not at `d_J = 9/19`, the lower end of the range "a tenth of the worked odds" (`9/10` has odds `9`). -/
@@ -350,9 +350,9 @@ theorem np_below_stays_below {p x0 δ β : ℝ} (hp0 : 0 ≤ p) (hpx : p ≤ x0)
     ∀ n ≤ n0, npPower n x0 δ p < β ∧ Veil.MeasuredIII.testPower n x0 δ p < β := by
   sorry
 
-/-! ## C2. The table of two rules on one menu (supplement Section S6.4) -/
+/-! ## C2. The table of two rules on one menu (supplement Section S5.4) -/
 
-/-- (definition) The rows of the table of Section S6.4, as (repeat charge, other charges, service, review), the
+/-- (definition) The rows of the table of Section S5.4, as (repeat charge, other charges, service, review), the
 charges per million, the service in useful completions per 100 arrivals and the review in reviewer-minutes per 100
 arrivals: `0` the simpler configuration, `1` narrower permissions, `2` the stake-backed re-entry restriction,
 `3` both measures. -/
@@ -370,7 +370,7 @@ level `90`, review within the budget `100`. -/
 def menuMeets (i : Fin 4) : Bool :=
   decide (menuTotal i ≤ 100) && decide (90 ≤ (menuRow i).2.2.1) && decide ((menuRow i).2.2.2 ≤ 100)
 
-/-- **Section S6.4, the table and the two rules (`examples/menu_choice.py`).** The totals are `140, 98, 92, 103`;
+/-- **Section S5.4, the table and the two rules (`examples/menu_choice.py`).** The totals are `140, 98, 92, 103`;
 narrower permissions and the stake-backed restriction meet all three requirements and the other two rows exceed the
 tolerance; all four are within the review budget. The least-hazard rule takes the stake-backed restriction: its
 bound `92` is the least of the four, strictly, and it meets the service level. The tolerance-then-service rule takes
@@ -388,7 +388,7 @@ theorem worked_menu_table :
       menuTotal 2 ≤ 100 := by
   sorry
 
-/-! ## C3. Proposition S4.1 at a zero floor, and unbounded demand (supplement Section S4.1) -/
+/-! ## C3. Proposition S2.1 at a zero floor, and unbounded demand (supplement Proposition S2.1) -/
 
 section Tiers
 
@@ -396,7 +396,7 @@ open Veil.Tiers
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
-/-- **Proposition S4.1 at a zero floor.** Under the premises of `Veil.Tiers.three_tiers`, let the floor be `φ = 0`.
+/-- **Proposition S2.1 at a zero floor.** Under the premises of `Veil.Tiers.three_tiers`, let the floor be `φ = 0`.
 Then there are a hazard price `λ > 0`, `t₂ = α/λ` and the `m`-th largest exposure `v` such that the three tiers hold
 as in `three_tiers`, and, when the common level `ℓ = max φ v` is positive, the floor satisfies
 `ϖ + α·n_F ≤ λ·U_F`, with `n_F` and `U_F` the number and the sum of `u p` of the floor-tier parties (`u p > t₂`) whose
@@ -418,7 +418,7 @@ theorem three_tiers_zero_floor (m : ℕ) (c a ϖ α φ : ℝ) (u D e : ι → �
           lam * ∑ p ∈ Finset.univ.filter (fun p => t₂ < u p ∧ φ < D p), u p) := by
   sorry
 
-/-- **A demand above `a/c` is never reached (supplement Section S4.1, "unbounded demand").** With `c > 0`, every
+/-- **A demand above `a/c` is never reached (supplement Proposition S2.1, "unbounded demand").** With `c > 0`, every
 `u p ≥ 0` and `0 < m ≤ n`, every exposure `e ≥ 0` within the allotment `a` has `e p ≤ a/c` for every party: a single
 party's exposure is among the adversary's `m` largest. So a demand above `a/c` never binds; it acts as an unbounded
 demand. -/
@@ -426,9 +426,9 @@ theorem exposure_le_allot (m : ℕ) (c a : ℝ) (u e : ι → ℝ) (hc : 0 < c) 
     (hm : m ≤ Fintype.card ι) (he0 : ∀ p, 0 ≤ e p) (he : hazard m c u e ≤ a) (p : ι) : e p ≤ a / c := by
   sorry
 
-/-- **With unbounded demand the program of Proposition S4.1 is that of Proposition 10.2.** Let `c > 0`, every
+/-- **With unbounded demand the program of Proposition S2.1 is that of Proposition 10.2.** Let `c > 0`, every
 `u p ≥ 0`, `0 < m ≤ n`, and every demand above `a/c`. For a feasible `e` (`e ≥ 0`, within the allotment): (1) its
-floor of Proposition S4.1 (the largest `ψ` with `min (D p) ψ ≤ e p` for every `p`) is its least exposure; and
+floor of Proposition S2.1 (the largest `ψ` with `min (D p) ψ ≤ e p` for every `p`) is its least exposure; and
 (2) `e` maximizes `ϖ·ψ + α·Σ_p e' p` over every feasible `e'` with demand `D` and every level `ψ` of `e'` exactly when
 it maximizes it over every `e' ≥ 0` within the allotment and every `ψ ≤ min_p e' p`, the program of
 Proposition 10.2 (where demand does not bind). -/
@@ -442,7 +442,7 @@ theorem unbounded_demand_same_program (m : ℕ) (c a ϖ α φ : ℝ) (u D e : ι
           ∀ ψ : ℝ, (∀ p, min (D p) ψ ≤ e' p) → ϖ * ψ + α * ∑ p, e' p ≤ ϖ * φ + α * ∑ p, e p)) := by
   sorry
 
-/-- **With unbounded demand the full tier is empty (supplement Section S4.1).** Under the premises of
+/-- **With unbounded demand the full tier is empty (supplement Proposition S2.1).** Under the premises of
 `Veil.Tiers.three_tiers`, with every demand above `a/c` in place of the binding allotment and nonnegative demands:
 there are a hazard price `λ > 0`, `t₂ = α/λ` and the `m`-th largest exposure `v` such that no party has
 `u p < t₂ − c` (the full tier is empty), every party with `u p > t₂` is served the floor `φ`, which is the least
@@ -473,13 +473,13 @@ open Veil
 
 noncomputable section
 
-/-! ## Proposition S5.1 in a finite model: the union over positions and the product of verdicts derived -/
+/-! ## Proposition S3.1 in a finite model: the union over positions and the product of verdicts derived -/
 
 section ForesightFinite
 
 variable {ι Ω K : Type} [Fintype ι] [DecidableEq ι] [Fintype Ω] [Fintype K] [DecidableEq K]
 
-/-- **Proposition S5.1, one round, in a finite model.** Given what the controller has observed, the round's outcome `ω`
+/-- **Proposition S3.1, one round, in a finite model.** Given what the controller has observed, the round's outcome `ω`
 has weights `P` summing to one. Its state and whatever the adversary knows form `kn ω` (any finite type): whether the
 round is blind, whether the certificates hold, the set `A` of the adversary's positions (at most `m` where the
 certificates hold), and its attempts `att`, any function of what it knows. Each position `p` has `k` verdicts
@@ -524,7 +524,7 @@ def obsRound (P : Process α) (obs : α → β) (t : ℕ) (o : List β) (F : Lis
   ∑ f : Fin t → α, ∑ x, if (List.ofFn f).map obs = o then
     Veil.Measured.mass P (List.ofFn f) * P.law (List.ofFn f) x * F (List.ofFn f) x else 0
 
-/-- **Proposition S5.1 over time, in a finite model, with Corollary 5.2's second form.** The world is a process on a
+/-- **Proposition S3.1 over time, in a finite model, with Corollary 5.2's second form.** The world is a process on a
 finite alphabet; the bottleneck sees the image of each outcome under `obs`. In the round after a world history `h`,
 `kn h x` is the round's state and whatever the adversary knows (any finite type), and the premises of
 `foresight_round_finite` hold given each observed history `o` of every length `t` (written with `obsRound`, the joint
@@ -564,13 +564,13 @@ theorem foresight_ledger_finite (P : Process α) (obs : α → β) (harm : List 
 
 end ForesightOverTime
 
-/-! ## Proposition S5.2 in a finite model: the per-attempt premises and the linearity step derived -/
+/-! ## Proposition S3.2 in a finite model: the per-attempt premises and the linearity step derived -/
 
 section RemovalFinite
 
 variable {α β S : Type} [Fintype α] [DecidableEq β] [Fintype S] [DecidableEq S]
 
-/-- **Proposition S5.2 in a finite model (removal without the premise).** The world is a process on a finite alphabet,
+/-- **Proposition S3.2 in a finite model (removal without the premise).** The world is a process on a finite alphabet,
 seen by the controller through `obs`. The round after the history `h` with outcome `x` has the state `st h x`, which the
 adversary knows (blind or not by `blindS`); each of the units `j` attempts (`att h σ j`) as any function of the past and
 the state, at most `m_P` of them in any state; a unit harms (`hit`) only if it attempts, and is removed (`rem`). Given

@@ -1,19 +1,19 @@
 /-
-veil: Section 7's newer propositions, Sections 13 and 14's relief, fallbacks and attacks (wave 2, package W10).
+veil: Section 7's newer propositions, Sections 12 and 13's relief, fallbacks and attacks (wave 2, package W10).
 STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Panels3.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here. This file was made from the proof file by replacing each
 proof with `sorry`.
-What is here: Propositions 7.16 (seats drawn by weight, one for a unit), 7.17 (authorizers who know the panel),
-7.18 (a seat that fears loss), 7.19 (plants passed on command: certificates on `π⁰`, the anytime-valid bound, the
-closing test, the doubled share), 7.20 (a panel that acts on `k − r` of `k`), 7.21 (a seat's rate on planted legitimate
-requests), 7.22 (a pool after suspensions), Proposition 7.4's main claim for every panel size, the hold's feasibility
-condition; Propositions 13.12 to 13.17 (relief owed by a date, a fallback chosen on what the outage shows, reviewer
-slots matched to deadlines); Propositions 14.10, 14.11 and 14.13 to 14.17; Group K's count of double signers and
-Group J's Appendix B slack; and the worked numbers that follow each.
+What is here: Propositions 7.6 (seats drawn by weight, one for a unit), 7.13 (authorizers who know the panel),
+7.11 (a seat that fears loss), 7.4 (plants passed on command: certificates on `π⁰`, the anytime-valid bound, the
+closing test, the doubled share), 7.7 (a panel that acts on `k − r` of `k`), 7.8 (a seat's rate on planted legitimate
+requests), 7.9 (a pool after suspensions), Proposition 7.5's main claim for every panel size, the hold's feasibility
+condition; Propositions 12.2, 12.3 and 12.12 to 12.15 (relief owed by a date, a fallback chosen on what the outage shows, reviewer
+slots matched to deadlines); Propositions 13.9, 13.12 and 13.3, 13.13 and 13.15 to 13.17; Group K's count of double signers and
+Group J's Appendix D slack; and the worked numbers that follow each.
 Model. Panels as in `Veil.Panels` (any joint law of the seats' answers in each round state, finitely many states);
 streams of plants, requests and members as processes of `Veil.Ledger` (histories newest first, laws given the past),
-on which Ville's inequality is `Veil.Guarantee.ville_first_crossing`; one result (Proposition 14.14) on a probability
+on which Ville's inequality is `Veil.Guarantee.ville_first_crossing`; one result (Proposition 13.13) on a probability
 measure. Chances are real numbers; numbers needing exp, log or real powers are pinned by interval bounds.
 -/
 import Veil.Panels
@@ -31,25 +31,25 @@ namespace Veil.Panels3
 
 open Veil.Panels (plantPass plantMoment attemptPass qbarK weight_le count_subsets)
 
-/-! ## Propositions 7.19 and 7.22: certificates on what conduct on plants cannot move -/
+/-! ## Propositions 7.4 and 7.9: certificates on what conduct on plants cannot move -/
 
 /-- (definition) The chance that every seat of the set `S` is honest (outside `Adv`) and passes a planted item whose
-answers have the law `Q`: the per-state quantity behind `π⁰_j` of Proposition 7.19. -/
+answers have the law `Q`: the per-state quantity behind `π⁰_j` of Proposition 7.4. -/
 noncomputable def plantPass0 {N : ℕ} (Q : (Fin N → Bool) → ℝ) (Adv S : Finset (Fin N)) : ℝ :=
   if Disjoint S Adv then plantPass Q S else 0
 
-/-- (definition) The moment `π⁰_j` of Proposition 7.19: the chance that `j` distinct seats, drawn uniformly without
+/-- (definition) The moment `π⁰_j` of Proposition 7.4: the chance that `j` distinct seats, drawn uniformly without
 replacement from the `N` seats, are all honest and all pass a planted item, averaged over the round states. -/
 noncomputable def plantMoment0 {Ω : Type*} [Fintype Ω] (N j : ℕ) (w : Ω → ℝ) (Q : Ω → (Fin N → Bool) → ℝ)
     (Adv : Ω → Finset (Fin N)) : ℝ :=
   ∑ ω, w ω * ((∑ S ∈ (Finset.univ : Finset (Fin N)).powersetCard j, plantPass0 (Q ω) (Adv ω) S) /
     (N.choose j : ℝ))
 
-/-- (definition) The envelope `V_j(x) = Σ_{i ≤ j} C(j, i)·q̄^(j − i)·x_i` of Proposition 7.19. -/
+/-- (definition) The envelope `V_j(x) = Σ_{i ≤ j} C(j, i)·q̄^(j − i)·x_i` of Proposition 7.4. -/
 noncomputable def envV (qb : ℝ) (j : ℕ) (x : ℕ → ℝ) : ℝ :=
   ∑ i ∈ Finset.range (j + 1), (j.choose i : ℝ) * qb ^ (j - i) * x i
 
-/-- (definition) The moment `π_j` on a sub-pool `R` of the seats (Proposition 7.22): the chance that `j` distinct
+/-- (definition) The moment `π_j` on a sub-pool `R` of the seats (Proposition 7.9): the chance that `j` distinct
 seats drawn uniformly without replacement from `R` all pass a planted item, averaged over the round states. -/
 noncomputable def poolMoment {Ω : Type*} [Fintype Ω] {N : ℕ} (R : Finset (Fin N)) (j : ℕ) (w : Ω → ℝ)
     (Q : Ω → (Fin N → Bool) → ℝ) : ℝ :=
@@ -67,14 +67,14 @@ noncomputable def poolAttempt {Ω : Type*} [Fintype Ω] {N : ℕ} (R : Finset (F
   ∑ ω, w ω * ((∑ S ∈ R.powersetCard k,
       ∑ σ, Q ω σ * (if ∀ i ∈ S, i ∉ Adv ω → σ i = true then 1 else 0)) / (R.card.choose k : ℝ))
 
-/-- **Proposition 7.19(a), first inequality.** Seats that are all honest and all pass all pass: `π⁰_j ≤ π_j`, whatever
+/-- **Proposition 7.4(a), first inequality.** Seats that are all honest and all pass all pass: `π⁰_j ≤ π_j`, whatever
 the adversarial seats answer on plants (their answers are coordinates of the arbitrary law `Q`). -/
 theorem p719_pi0_le_pi {Ω : Type*} [Fintype Ω] (N j : ℕ) (w : Ω → ℝ) (Q : Ω → (Fin N → Bool) → ℝ)
     (Adv : Ω → Finset (Fin N)) (hw : ∀ ω, 0 ≤ w ω) (hQ : ∀ ω σ, 0 ≤ Q ω σ) :
     plantMoment0 N j w Q Adv ≤ plantMoment N j w Q := by
   sorry
 
-/-- **Proposition 7.19(a), second inequality.** Under the premises of Proposition 7.3 (`Veil.Panels.draws_le`: any
+/-- **Proposition 7.4(a), second inequality.** Under the premises of Proposition 7.3 (`Veil.Panels.draws_le`: any
 joint law of the seats' answers in each state, at most `A` adversarial seats, `j ≤ N`), and whatever the adversarial
 seats do on plants, `π_j ≤ V_j(π⁰) = Σ_{i ≤ j} C(j, i)·q̄_j^(j − i)·π⁰_i` with `q̄_j = A/(N − j + 1)`. -/
 theorem p719_pi_le_env {Ω : Type*} [Fintype Ω] (N A j : ℕ) (w : Ω → ℝ) (Q : Ω → (Fin N → Bool) → ℝ)
@@ -83,7 +83,7 @@ theorem p719_pi_le_env {Ω : Type*} [Fintype Ω] (N A j : ℕ) (w : Ω → ℝ) 
     plantMoment N j w Q ≤ envV (qbarK N A j) j (fun i => plantMoment0 N i w Q Adv) := by
   sorry
 
-/-- **Proposition 7.19(a), the bound of Proposition 7.3(a) with `π⁰_j`.** Under the premises of
+/-- **Proposition 7.4(a), the bound of Proposition 7.3(a) with `π⁰_j`.** Under the premises of
 `Veil.Panels.draws_le`, all `k` seats of the panel pass a deliberate attempt with chance at most
 `Σ_{j ≤ k} C(k, j)·q̄_k^(k − j)·π⁰_j`, whatever the adversarial seats do on plants. -/
 theorem p719_attempt_le_pi0 {Ω : Type*} [Fintype Ω] (N A k : ℕ) (w : Ω → ℝ) (Q : Ω → (Fin N → Bool) → ℝ)
@@ -93,7 +93,7 @@ theorem p719_attempt_le_pi0 {Ω : Type*} [Fintype Ω] (N A k : ℕ) (w : Ω → 
       ∑ j ∈ Finset.range (k + 1), (k.choose j : ℝ) * qbarK N A k ^ (k - j) * plantMoment0 N j w Q Adv := by
   sorry
 
-/-- **Proposition 7.19, what no conduct on plants moves.** `π⁰_j` depends only on the honest seats' answers: two laws
+/-- **Proposition 7.4, what no conduct on plants moves.** `π⁰_j` depends only on the honest seats' answers: two laws
 that give every set of honest seats the same chance of all passing (however the adversarial seats answer) have the
 same `π⁰_j`. -/
 theorem p719_pi0_conduct_free {Ω : Type*} [Fintype Ω] (N j : ℕ) (w : Ω → ℝ) (Q Q' : Ω → (Fin N → Bool) → ℝ)
@@ -102,20 +102,20 @@ theorem p719_pi0_conduct_free {Ω : Type*} [Fintype Ω] (N j : ℕ) (w : Ω → 
     plantMoment0 N j w Q Adv = plantMoment0 N j w Q' Adv := by
   sorry
 
-/-- **Proposition 7.19(c), the step "since `V_j` has nonnegative coefficients".** `V_j` rises with each `x_i`: valid
+/-- **Proposition 7.4(c), the step "since `V_j` has nonnegative coefficients".** `V_j` rises with each `x_i`: valid
 bounds `U ≥ π⁰` give `V_j(π⁰) ≤ V_j(U)`. -/
 theorem p719_envV_mono_x (qb : ℝ) (hq : 0 ≤ qb) (j : ℕ) (x x' : ℕ → ℝ) (h : ∀ i, x i ≤ x' i) :
     envV qb j x ≤ envV qb j x' := by
   sorry
 
-/-- **Proposition 7.19(d), the identity.** `Σ_{j ≤ k} C(k, j)·a^(k − j)·V_j^a(x) = Σ_{i ≤ k} C(k, i)·(2a)^(k − i)·x_i`,
+/-- **Proposition 7.4(d), the identity.** `Σ_{j ≤ k} C(k, j)·a^(k − j)·V_j^a(x) = Σ_{i ≤ k} C(k, i)·(2a)^(k − i)·x_i`,
 `V^a` the envelope at the share `a`. -/
 theorem p719_env_identity (k : ℕ) (a : ℝ) (x : ℕ → ℝ) :
     ∑ j ∈ Finset.range (k + 1), (k.choose j : ℝ) * a ^ (k - j) * envV a j x =
       ∑ i ∈ Finset.range (k + 1), (k.choose i : ℝ) * (2 * a) ^ (k - i) * x i := by
   sorry
 
-/-- **Proposition 7.19(d).** For `x ≥ 0` and shares `q_j` with `0 ≤ q_j ≤ b` for `j ≤ k` (in the paper
+/-- **Proposition 7.4(d).** For `x ≥ 0` and shares `q_j` with `0 ≤ q_j ≤ b` for `j ≤ k` (in the paper
 `q_j = q̄_j ≤ q̄_k = b`, `p719_qbarK_mono`):
 `Σ_{j ≤ k} C(k, j)·b^(k − j)·V_j(x) ≤ Σ_{i ≤ k} C(k, i)·(2b)^(k − i)·x_i`, `V_j` taken at `q_j`. -/
 theorem p719_env_double (k : ℕ) (q : ℕ → ℝ) (b : ℝ) (hq0 : ∀ j ≤ k, 0 ≤ q j) (hqb : ∀ j ≤ k, q j ≤ b)
@@ -124,32 +124,32 @@ theorem p719_env_double (k : ℕ) (q : ℕ → ℝ) (b : ℝ) (hq0 : ∀ j ≤ k
       ∑ i ∈ Finset.range (k + 1), (k.choose i : ℝ) * (2 * b) ^ (k - i) * x i := by
   sorry
 
-/-- **Proposition 7.19(d), at the paper's shares.** With `q̄_j = A/(N − j + 1)` and `k ≤ N`, the class charged at
+/-- **Proposition 7.4(d), at the paper's shares.** With `q̄_j = A/(N − j + 1)` and `k ≤ N`, the class charged at
 `Σ_i C(k, i)·(2q̄_k)^(k − i)·U_i` covers `Σ_j C(k, j)·q̄_k^(k − j)·V_j(U)` for `U ≥ 0`. -/
 theorem p719_env_double_qbar (N A k : ℕ) (hk : k ≤ N) (x : ℕ → ℝ) (hx : ∀ i, 0 ≤ x i) :
     ∑ j ∈ Finset.range (k + 1), (k.choose j : ℝ) * qbarK N A k ^ (k - j) * envV (qbarK N A j) j x ≤
       ∑ i ∈ Finset.range (k + 1), (k.choose i : ℝ) * (2 * qbarK N A k) ^ (k - i) * x i := by
   sorry
 
-/-! ### Proposition 7.19(b) and (c): the anytime-valid bound and the closing test, on the tree of `Veil.Ledger` -/
+/-! ### Proposition 7.4(b) and (c): the anytime-valid bound and the closing test, on the tree of `Veil.Ledger` -/
 
 section Bet
 
 variable {α : Type}
 
-/-- (definition) The betting process of Proposition 7.19(b): `M_n(x) = Π_{i ≤ n} (1 + λ_i·(x − Y_i))` along a history
+/-- (definition) The betting process of Proposition 7.4(b): `M_n(x) = Π_{i ≤ n} (1 + λ_i·(x − Y_i))` along a history
 (newest plant first), the score `Y h y` of the plant that extends `h` by `y`, and `λ h` chosen on the past `h`. -/
 noncomputable def betM (Y : List α → α → ℝ) (lam : List α → ℝ) (x : ℝ) : List α → ℝ
   | [] => 1
   | y :: h => betM Y lam x h * (1 + lam h * (x - Y h y))
 
-/-- (definition) The bound `U_n = min(1, inf{x : M_i(x) ≥ 1/δ for some i ≤ n})` of Proposition 7.19(b), the infimum
+/-- (definition) The bound `U_n = min(1, inf{x : M_i(x) ≥ 1/δ for some i ≤ n})` of Proposition 7.4(b), the infimum
 taken over `x ∈ [0, 1]` and over the prefixes in time (suffixes of the list) of the history; the `1` stands for the
 infimum of the empty set. -/
 noncomputable def betU (Y : List α → α → ℝ) (lam : List α → ℝ) (δ : ℝ) (h : List α) : ℝ :=
   sInf ({1} ∪ {x : ℝ | 0 ≤ x ∧ x ≤ 1 ∧ ∃ h', h' <:+ h ∧ 1 / δ ≤ betM Y lam x h'})
 
-/-- **Proposition 7.19(b), Ville's inequality.** Let each plant's score `Y ∈ [0, 1]` have, given the past, mean at
+/-- **Proposition 7.4(b), Ville's inequality.** Let each plant's score `Y ∈ [0, 1]` have, given the past, mean at
 least `π⁰ ∈ [0, 1]` (the chance that `j` distinct seats among those drawn all pass is at least the chance that they are
 all honest and all pass, which is `π⁰_j` under the premise of (b)), and let each `λ ∈ [0, 1]` be chosen on the past.
 Then `M_n(π⁰)` reaches `1/δ` within any number of plants with chance at most `δ`. -/
@@ -159,7 +159,7 @@ theorem p719_bet_ville [Fintype α] (P : Veil.Process α) (Y : List α → α �
     Veil.harmWithin P (fun h y => decide (1 / δ ≤ betM Y lam p0 (y :: h))) n [] ≤ δ := by
   sorry
 
-/-- **Proposition 7.19(b), the deterministic part: off the event.** If `M_i(π⁰) < 1/δ` at every prefix of the history,
+/-- **Proposition 7.4(b), the deterministic part: off the event.** If `M_i(π⁰) < 1/δ` at every prefix of the history,
 `U ≥ π⁰`: every value rejected exceeds `π⁰`, since `M(x)` rises with `x`. -/
 theorem p719_betU_ge (Y : List α → α → ℝ) (lam : List α → ℝ) (hY : ∀ h y, 0 ≤ Y h y ∧ Y h y ≤ 1)
     (hlam : ∀ h, 0 ≤ lam h ∧ lam h ≤ 1) (δ p0 : ℝ) (hp1 : p0 ≤ 1) (h : List α)
@@ -167,7 +167,7 @@ theorem p719_betU_ge (Y : List α → α → ℝ) (lam : List α → ℝ) (hY : 
     p0 ≤ betU Y lam δ h := by
   sorry
 
-/-- **Proposition 7.19(b), the deterministic part: `U_n` never rises.** The values rejected only accumulate along the
+/-- **Proposition 7.4(b), the deterministic part: `U_n` never rises.** The values rejected only accumulate along the
 history. -/
 theorem p719_betU_anti (Y : List α → α → ℝ) (lam : List α → ℝ) (δ : ℝ) (h h₂ : List α) (hsuf : h <:+ h₂) :
     betU Y lam δ h₂ ≤ betU Y lam δ h := by
@@ -182,7 +182,7 @@ theorem p719_harm_le_cross [Fintype α] (P : Veil.Process α) (M : List α → �
       Veil.harmWithin P harm n h ≤ Veil.harmWithin P (fun h y => decide (c ≤ M (y :: h))) n h := by
   sorry
 
-/-- **Proposition 7.19(b).** Under the premises of `p719_bet_ville`, with `0 < δ`, the bound `U_n` falls below `π⁰` at
+/-- **Proposition 7.4(b).** Under the premises of `p719_bet_ville`, with `0 < δ`, the bound `U_n` falls below `π⁰` at
 some plant within any horizon with chance at most `δ`: `U_n ≥ π⁰` for every `n` except with chance at most `δ`. -/
 theorem p719_cert_valid [Fintype α] (P : Veil.Process α) (Y : List α → α → ℝ) (lam : List α → ℝ) (p0 δ : ℝ)
     (hδ : 0 < δ) (hY : ∀ h y, 0 ≤ Y h y ∧ Y h y ≤ 1) (hlam : ∀ h, 0 ≤ lam h ∧ lam h ≤ 1) (hp0 : 0 ≤ p0)
@@ -190,13 +190,13 @@ theorem p719_cert_valid [Fintype α] (P : Veil.Process α) (Y : List α → α �
     Veil.harmWithin P (fun h y => decide (betU Y lam δ (y :: h) < p0)) n [] ≤ δ := by
   sorry
 
-/-- (definition) The closing test of Proposition 7.19(c): `Π_i (1 + λ'_i·(Y_i − v_i))`, `v_i = V_j(U)` before plant
+/-- (definition) The closing test of Proposition 7.4(c): `Π_i (1 + λ'_i·(Y_i − v_i))`, `v_i = V_j(U)` before plant
 `i`, stopped (factor `1`) from the first plant before which the held bounds are not valid (`valid h = false`). -/
 noncomputable def closeM (Y : List α → α → ℝ) (lam v : List α → ℝ) (valid : List α → Bool) : List α → ℝ
   | [] => 1
   | y :: h => closeM Y lam v valid h * (if valid h then 1 + lam h * (Y h y - v h) else 1)
 
-/-- **Proposition 7.19(c).** Let scores `Y ≥ 0`, values `v` and `λ'` with `λ' ≥ 0` and `λ'·v ≤ 1` (`λ' ∈ [0, 1/v]`) be chosen on the past, and let each
+/-- **Proposition 7.4(c).** Let scores `Y ≥ 0`, values `v` and `λ'` with `λ' ≥ 0` and `λ'·v ≤ 1` (`λ' ∈ [0, 1/v]`) be chosen on the past, and let each
 plant's mean score be at most `v` whenever the bounds held before it are valid (by (a) and
 `p719_envV_mono_x`, its chance is at most `V_j(π⁰) ≤ V_j(U)`). Then the test reaches `1/α` while the bounds hold, within
 any number of plants, with chance at most `α`. -/
@@ -209,9 +209,9 @@ theorem p719_close_ville [Fintype α] (P : Veil.Process α) (Y : List α → α 
 
 end Bet
 
-/-! ### Proposition 7.22: a pool after suspensions -/
+/-! ### Proposition 7.9: a pool after suspensions -/
 
-/-- **Proposition 7.22, the moments.** For seats `R` left after suspensions (any set, fixed before the round's state
+/-- **Proposition 7.9, the moments.** For seats `R` left after suspensions (any set, fixed before the round's state
 is drawn, so that the state's law `w` is the one the plants were certified under), the chance that `j` distinct seats
 of `R` all pass a plant is at most `π_j·C(N, j)/C(|R|, j)`. -/
 theorem p722_pool_le {Ω : Type*} [Fintype Ω] (N j : ℕ) (w : Ω → ℝ) (Q : Ω → (Fin N → Bool) → ℝ)
@@ -219,14 +219,14 @@ theorem p722_pool_le {Ω : Type*} [Fintype Ω] (N j : ℕ) (w : Ω → ℝ) (Q :
     poolMoment R j w Q ≤ plantMoment N j w Q * ((N.choose j : ℝ) / (R.card.choose j : ℝ)) := by
   sorry
 
-/-- **Proposition 7.22, the moments with `π⁰`.** The same with `π⁰_j` of Proposition 7.19. -/
+/-- **Proposition 7.9, the moments with `π⁰`.** The same with `π⁰_j` of Proposition 7.4. -/
 theorem p722_pool0_le {Ω : Type*} [Fintype Ω] (N j : ℕ) (w : Ω → ℝ) (Q : Ω → (Fin N → Bool) → ℝ)
     (Adv : Ω → Finset (Fin N)) (R : Finset (Fin N)) (hw : ∀ ω, 0 ≤ w ω) (hQ : ∀ ω σ, 0 ≤ Q ω σ)
     (hj : j ≤ R.card) :
     poolMoment0 R j w Q Adv ≤ plantMoment0 N j w Q Adv * ((N.choose j : ℝ) / (R.card.choose j : ℝ)) := by
   sorry
 
-/-- **Proposition 7.22, the escape bound.** Under the premises of Proposition 7.3, with the weights and each state's law
+/-- **Proposition 7.9, the escape bound.** Under the premises of Proposition 7.3, with the weights and each state's law
 summing to one, at most `A` adversarial seats, panels of `k ≤ |R|` drawn from the seats `R` left after suspensions:
 an attempt passes with chance at most
 `Σ_{j ≤ k} C(k, j)·q̄'_k^(k − j)·min(1, π_j·C(N, j)/C(|R|, j))`, `q̄'_k = A/(|R| − k + 1)`. -/
@@ -238,16 +238,16 @@ theorem p722_escape_le {Ω : Type*} [Fintype Ω] (N A k : ℕ) (w : Ω → ℝ) 
         min 1 (plantMoment N j w Q * ((N.choose j : ℝ) / (R.card.choose j : ℝ))) := by
   sorry
 
-/-! ### Proposition 7.16: seats drawn by weight, one for a unit -/
+/-! ### Proposition 7.6: seats drawn by weight, one for a unit -/
 
-/-- **Proposition 7.16(a), the seats left.** If the units already drawn (`D`) each hold at most `c` seats, at least
+/-- **Proposition 7.6(a), the seats left.** If the units already drawn (`D`) each hold at most `c` seats, at least
 `N' − |D|·c` seats belong to units not yet on the panel. -/
 theorem p716_remaining_card {N' : ℕ} {ι : Type*} [DecidableEq ι] (unit : Fin N' → ι) (c : ℕ) (D : Finset ι)
     (hc : ∀ u ∈ D, (Finset.univ.filter (fun i => unit i = u)).card ≤ c) :
     N' - D.card * c ≤ (Finset.univ.filter (fun i => unit i ∉ D)).card := by
   sorry
 
-/-- **Proposition 7.16(a).** Let the pool hold `N'` seats in units of at most `c` seats, at most `A` of the seats the
+/-- **Proposition 7.6(a).** Let the pool hold `N'` seats in units of at most `c` seats, at most `A` of the seats the
 adversary's, and let `j − 1 = |D|` units be on the panel with `(j − 1)·c < N'`. A seat drawn uniformly among the seats of
 units not yet on the panel, whatever was drawn or decided before, is the adversary's with chance at most
 `q_j = min(1, A/(N' − (j − 1)·c))`. -/
@@ -269,14 +269,14 @@ noncomputable def allPass [Fintype α] (P : Veil.Process α) (pass : List α →
   | 0, _ => 1
   | n + 1, h => ∑ x, P.law h x * (if pass h x then allPass P pass n (x :: h) else 0)
 
-/-- **Proposition 7.16(b), multiplying the conditional chances.** If, given every history of `j` members, the next
+/-- **Proposition 7.6(b), multiplying the conditional chances.** If, given every history of `j` members, the next
 member passes with chance at most `b_j ≥ 0`, all `n` pass with chance at most the product. -/
 theorem p716_allPass_le [Fintype α] (P : Veil.Process α) (pass : List α → α → Bool) (b : ℕ → ℝ)
     (hb : ∀ i, 0 ≤ b i) (hstep : ∀ h, ∑ x, P.law h x * (if pass h x then 1 else 0) ≤ b h.length) :
     ∀ n h, allPass P pass n h ≤ ∏ i ∈ Finset.range n, b (h.length + i) := by
   sorry
 
-/-- **Proposition 7.16(b), one member.** If a member is the adversary's with chance at most `q` given the past, and an
+/-- **Proposition 7.6(b), one member.** If a member is the adversary's with chance at most `q` given the past, and an
 honest one passes with chance at most `t ≤ 1` given the past (and given that it is honest), the member passes with
 chance at most `q + (1 − q)·t`. -/
 theorem p716_step_le [Fintype α] (P : Veil.Process α) (adv pass : List α → α → Bool) (h : List α) (q t : ℝ)
@@ -288,12 +288,12 @@ theorem p716_step_le [Fintype α] (P : Veil.Process α) (adv pass : List α → 
 
 end Seq
 
-/-- (definition) The bound of Proposition 7.16(b) without blind rounds: `Π_{j=1}^{k} (q_j + (1 − q_j)·t)` with
+/-- (definition) The bound of Proposition 7.6(b) without blind rounds: `Π_{j=1}^{k} (q_j + (1 − q_j)·t)` with
 `q_j = min(1, A/(N' − (j − 1)·c))`. -/
 noncomputable def p716Bound (N' A c : ℕ) (t : ℝ) (k : ℕ) : ℝ :=
   ∏ j ∈ Finset.range k, (min 1 ((A : ℝ) / ((N' : ℝ) - j * c)) + (1 - min 1 ((A : ℝ) / ((N' : ℝ) - j * c))) * t)
 
-/-- **Proposition 7.16(b).** Let a panel of `k` members be drawn one at a time (a `Veil.Process` whose outcomes are the
+/-- **Proposition 7.6(b).** Let a panel of `k` members be drawn one at a time (a `Veil.Process` whose outcomes are the
 member drawn and its verdict), with `q_j` of (a) bounding, given the past, the chance that the `j`-th member is the
 adversary's (as `p716_member_share` gives for the draw by weight with units of at most `c` seats), adversarial units
 passing every attempt, and honest units passing with chance at most `t ∈ [0, 1]` given the past. With blind rounds of
@@ -307,7 +307,7 @@ theorem p716_escape_le {α : Type} [Fintype α] (P : Veil.Process α) (adv pass 
     s + (1 - s) * allPass P pass k [] ≤ s + (1 - s) * p716Bound N' A c t k := by
   sorry
 
-/-! ### The hold's feasibility condition (Section 7, after Proposition 7.10) -/
+/-! ### The hold's feasibility condition (Section 7, after Proposition 7.17) -/
 
 /-- (definition) The chance that a batch of `P` plants, each passing its panel of `k_P` seats independently with chance
 `x^(k_P)`, halts: `1 − (1 − x^(k_P))^P`. -/
@@ -328,7 +328,7 @@ theorem p719_halt_mono (x : ℝ) (hx0 : 0 ≤ x) (hx1 : x ≤ 1) (P P' : ℕ) (h
 
 /-! ### Worked numbers -/
 
-/-- **Proposition 7.19, the switch attains the envelope (independent draws, Proposition 7.2).** With blind rounds of
+/-- **Proposition 7.4, the switch attains the envelope (independent draws, Proposition 7.2).** With blind rounds of
 chance `s` in which honest seats pass, a share `q` of adversarial seats and honest seats passing with chance `θ`
 otherwise, `π⁰_i = s(1 − q)^i + (1 − s)((1 − q)θ)^i`; adversarial seats that pass every plant make
 `π_j = s + (1 − s)(q + (1 − q)θ)^j`, which is exactly `V_j(π⁰)` at the share `q`, for every `j`. -/
@@ -337,7 +337,7 @@ theorem p719_switch_attains (s q θ : ℝ) (j : ℕ) :
       s + (1 - s) * (q + (1 - q) * θ) ^ j := by
   sorry
 
-/-- **Proposition 7.19, the worked numbers** (`examples/plants_on_command.py`; `s = 1/100`, `q = 6/100`, honest seats
+/-- **Proposition 7.4, the worked numbers** (`examples/plants_on_command.py`; `s = 1/100`, `q = 6/100`, honest seats
 passing `1/10` outside blind rounds, independent draws): `π_2 = 0.0176` while the adversarial seats catch every plant
 and `0.0335 = V_2` once they pass every plant; the bound from `π⁰` meets `0.015` at three authorizers (`0.013616`) and
 not at two; at twice the share it meets it at four (`0.0147`) and not at three. -/
@@ -357,7 +357,7 @@ theorem p719_worked :
         (1 - 1 / 100) * (2 * (6 / 100) + (1 - 6 / 100) * (1 / 10)) ^ 3 := by
   sorry
 
-/-- (definition) The bound of Proposition 7.22 in Section 13's model of `examples/seat_tests.py`: `π_j` of the pool of
+/-- (definition) The bound of Proposition 7.9 in Section 12's model of `examples/seat_tests.py`: `π_j` of the pool of
 `N` seats, `A` adversarial, honest seats passing `1/10` outside blind rounds of chance `1/100`, is
 `C(N − A, j)/C(N, j)·(s + (1 − s)t^j)`; after `x` suspensions the bound is
 `Σ_j C(k, j)·(A/(N − x − k + 1))^(k − j)·min(1, π_j·C(N, j)/C(N − x, j))`. -/
@@ -366,7 +366,7 @@ noncomputable def p722Worked (N A k x : ℕ) : ℝ :=
     min 1 (((N - A).choose j : ℝ) / (N.choose j : ℝ) * (1 / 100 + (1 - 1 / 100) * (1 / 10) ^ j) *
       ((N.choose j : ℝ) / ((N - x).choose j : ℝ)))
 
-/-- **Proposition 7.22, the worked numbers** (`examples/seat_tests.py`). At seven seats in Section 13's pool
+/-- **Proposition 7.9, the worked numbers** (`examples/seat_tests.py`). At seven seats in Section 12's pool
 (`32` of `95` adversarial) the bound is `0.0137` before suspensions, `0.01475` after one (printed `0.0148`: it is
 `0.014747`, which rounds to `0.0147`) and `0.0220` after six; with `6` of `100` adversarial and panels of three,
 `0.0137` before and `0.0166` after six. -/
@@ -378,7 +378,7 @@ theorem p722_worked :
     ((0.01655 : ℝ) ≤ p722Worked 100 6 3 6 ∧ p722Worked 100 6 3 6 < 0.01665) := by
   sorry
 
-/-- **Proposition 7.16, the worked numbers** (`examples/weighted_units.py`). Section 13's caps (`100` seats, `32` the
+/-- **Proposition 7.6, the worked numbers** (`examples/weighted_units.py`). Section 12's caps (`100` seats, `32` the
 adversary's, units of at most `5`, honest units passing `1/10`, `s = 0`): the bound (b) is `0.0133` at five members,
 below the target `0.015`, and above it at four. Eleven honest units of `7476` seats and `89` adversarial units of `176`
 (`N' = 97900`, `A = 15664`, `c = 7476`), `t = 2/5`, `k = 10`: independent draws at the share `0.16` give `9.0×10⁻⁴`,
@@ -397,7 +397,7 @@ theorem p716_worked :
 In the worked round (`q̄ = 6/100`, honest seats passing `1/10`, `ρ_A = 77/500`): three plants on panels of two halt a
 batch through honest seats with chance `0.026`, and through adversarial seats that pass plants with chance up to
 `0.069`; `126` plants on panels of three keep honest halts below one in ten, and adversarial seats can raise them to
-`0.37`. In Section 13's pool (`ρ_A = 383/950 = 0.4032`, `32` of `95` adversarial): `126` plants on panels of three let
+`0.37`. In Section 12's pool (`ρ_A = 383/950 = 0.4032`, `32` of `95` adversarial): `126` plants on panels of three let
 the adversary halt all but `2×10⁻⁴` of batches; at `h̄ = 1/10` panels of three carry one plant and panels of six carry
 `24`, and a blind round then gives itself away with chance `0.29` and `0.88`; with plant panels drawn without
 replacement, adversarial seats alone halt `0.99` of batches of `126` at panels of three and `0.76` at four. -/
@@ -425,7 +425,7 @@ end Veil.Panels3
 namespace Veil.Panels3
 open Finset
 
-/-! ## Proposition 7.4 for every panel size: distinct units against seats
+/-! ## Proposition 7.5 for every panel size: distinct units against seats
 
 Seats are `Fin U × Fin c`: `U` units of `c` seats each (the premise of equal units, as in
 `Veil.PanelsII.unit_pair_le_seat_pair`, whose statement this generalizes from `k = 2` to every `k ≤ U`). -/
@@ -444,7 +444,7 @@ noncomputable def unitkW (U k j : ℕ) : ℝ := 1 / (((U - j).choose (k - j) : �
 def unitkSwap {U c : ℕ} (u u' : Fin U) : Fin U × Fin c ↪ Fin U × Fin c :=
   (Equiv.swap u u').toEmbedding.prodMap (Function.Embedding.refl (Fin c))
 
-/-- **Proposition 7.4, the main claim, for every panel size `k ≤ U` (Section 7).** Let each of `U` units hold
+/-- **Proposition 7.5, the main claim, for every panel size `k ≤ U` (Section 7).** Let each of `U` units hold
 `c ≥ 1` seats (`Fin U × Fin c`), and let honest unit `u` miss an attempt with chance `t u ≥ 0`, independently of other
 units, so that a panel of distinct units `S` lets the attempt escape (outside blind rounds) with chance
 `Π_{u ∈ S} t u`, while on a panel of seats `S` the seats of one unit all miss with chance at least `t_u^r` when `r` of
@@ -458,7 +458,7 @@ theorem unitk_le_seat {U c k : ℕ} (hk : k ≤ U) (hc : 1 ≤ c) (t : Fin U →
       (∑ S ∈ (univ : Finset (Fin U × Fin c)).powersetCard k, esc S) / ((U * c).choose k : ℝ) := by
   sorry
 
-/-- **Proposition 7.4 with blind rounds (Section 7).** With blind rounds of chance `s ≤ 1` passing both panels, the
+/-- **Proposition 7.5 with blind rounds (Section 7).** With blind rounds of chance `s ≤ 1` passing both panels, the
 unit panel's escape chance `s + (1 − s)·(average over unit panels)` is at most the seat panel's
 `s + (1 − s)·(average over seat panels)`. -/
 theorem unitk_escape_le {U c k : ℕ} (hk : k ≤ U) (hc : 1 ≤ c) (t : Fin U → ℝ) (ht : ∀ u, 0 ≤ t u)
@@ -475,7 +475,7 @@ namespace Veil.Panels3
 
 open Veil.Panels (indepLaw)
 
-/-! ## Proposition 7.20 (a panel that acts on `k − r` of `k`) -/
+/-! ## Proposition 7.7 (a panel that acts on `k − r` of `k`) -/
 
 /-- (definition) The number of draws that succeed in the pattern `ω`, as an integer. -/
 def thrCount {n : ℕ} (ω : Fin n → Bool) : ℤ := ∑ i, if ω i = true then 1 else 0
@@ -490,19 +490,19 @@ noncomputable def thrTail : (n : ℕ) → (Fin n → ℝ) → ℤ → ℝ
 it is `1` for `x ≤ 0`. -/
 noncomputable def binTail (n : ℕ) (t : ℝ) (x : ℤ) : ℝ := thrTail n (fun _ => t) x
 
-/-- **`B` is a chance (Proposition 7.20, the definition of `B_n(p, x)`).** `thrTail n p x` is the chance, under the law
+/-- **`B` is a chance (Proposition 7.7, the definition of `B_n(p, x)`).** `thrTail n p x` is the chance, under the law
 `indepLaw p` of `n` independent draws, that at least `x` of them succeed. -/
 theorem thrTail_eq_indep : ∀ (n : ℕ) (p : Fin n → ℝ) (x : ℤ),
     thrTail n p x = ∑ ω, indepLaw p ω * (if x ≤ thrCount ω then 1 else 0) := by
   sorry
 
-/-- **Raising any one chance cannot lower the chance that at least a given number succeed (Proposition 7.20, proof
+/-- **Raising any one chance cannot lower the chance that at least a given number succeed (Proposition 7.7, proof
 of (a)).** For chances `p ≤ p'` in `[0, 1]`, `thrTail n p x ≤ thrTail n p' x`. -/
 theorem thrTail_mono : ∀ (n : ℕ) (p p' : Fin n → ℝ) (x : ℤ), (∀ i, 0 ≤ p i) → (∀ i, p i ≤ p' i) →
     (∀ i, p' i ≤ 1) → thrTail n p x ≤ thrTail n p' x := by
   sorry
 
-/-- **A binomial count of `n + 1` trials is at most one more than a count of `n` (Proposition 7.20, proof of (a)).**
+/-- **A binomial count of `n + 1` trials is at most one more than a count of `n` (Proposition 7.7, proof of (a)).**
 `B_{n+1}(t, x + 1) ≤ B_n(t, x)` for `t ∈ [0, 1]`. -/
 theorem binTail_step (n : ℕ) (t : ℝ) (x : ℤ) (t0 : 0 ≤ t) (t1 : t ≤ 1) :
     binTail (n + 1) t (x + 1) ≤ binTail n t x := by
@@ -512,7 +512,7 @@ theorem binTail_step (n : ℕ) (t : ℝ) (x : ℤ) (t0 : 0 ≤ t) (t1 : t ≤ 1)
 theorem binTail_self (t : ℝ) : ∀ n : ℕ, binTail n t n = t ^ n := by
   sorry
 
-/-- **The bound per panel rises with the adversary's seats on it (Proposition 7.20, proof of (a): `g(a) ≤ g(a+1)`).**
+/-- **The bound per panel rises with the adversary's seats on it (Proposition 7.7, proof of (a): `g(a) ≤ g(a+1)`).**
 For `t ∈ [0, 1]` and any integer `m`, `a ↦ B_{k − a}(t, m − a)` does not fall on `a ≤ k`. -/
 theorem binTail_shift_mono (k : ℕ) (t : ℝ) (m : ℤ) (t0 : 0 ≤ t) (t1 : t ≤ 1) (a : ℕ) :
     ∀ b : ℕ, a ≤ b → b ≤ k → binTail (k - a) t (m - a) ≤ binTail (k - b) t (m - b) := by
@@ -529,7 +529,7 @@ theorem thr_card_inter_eq {N : ℕ} (B : Finset (Fin N)) (k a : ℕ) (hak : a �
       B.card.choose a * (N - B.card).choose (k - a) := by
   sorry
 
-/-- **The panel's adversarial count is hypergeometric (Proposition 7.20, `h(a)`).** Averaged over the `k`-sets of
+/-- **The panel's adversarial count is hypergeometric (Proposition 7.7, `h(a)`).** Averaged over the `k`-sets of
 `N` seats drawn uniformly, a function `G` of the number of seats of `B` on the panel has mean
 `Σ_{a ≤ k} h(a)·G(a)`, with `h` taken at `A = |B|`. -/
 theorem thr_avg_eq {N : ℕ} (B : Finset (Fin N)) (k : ℕ) (hk : k ≤ N) (G : ℕ → ℝ) :
@@ -537,7 +537,7 @@ theorem thr_avg_eq {N : ℕ} (B : Finset (Fin N)) (k : ℕ) (hk : k ≤ N) (G : 
       ∑ a ∈ Finset.range (k + 1), hyp N B.card k a * G a := by
   sorry
 
-/-- **Relabelling raises the count (Proposition 7.20, proof of (a)).** With `A' ≤ A` adversarial seats in the pool,
+/-- **Relabelling raises the count (Proposition 7.7, proof of (a)).** With `A' ≤ A` adversarial seats in the pool,
 the mean over the uniform draw of a function `G` of the adversarial count, `G` not falling on `[0, k]`, is at most
 its mean `Σ_a h(a)·G(a)` when exactly `A` of the `N` seats are the adversary's. -/
 theorem thr_avg_le {N : ℕ} (Adv : Finset (Fin N)) (A k : ℕ) (hA : Adv.card ≤ A) (hAN : A ≤ N) (hk : k ≤ N)
@@ -560,7 +560,7 @@ noncomputable def thrEscape {Ω : Type*} [Fintype Ω] (N k r : ℕ) (w : Ω → 
   ∑ ω, w ω * (if blind ω = true then 1 else
     (∑ S ∈ (Finset.univ : Finset (Fin N)).powersetCard k, thrPanelPass k r (Adv ω) S (p ω S)) / (N.choose k : ℝ))
 
-/-- **Proposition 7.20(a) (a panel that acts on `k − r` of `k`).** Let a panel of `k ≤ N` seats be drawn uniformly
+/-- **Proposition 7.7(a) (a panel that acts on `k − r` of `k`).** Let a panel of `k ≤ N` seats be drawn uniformly
 without replacement from `N` eligible seats, independently of the request, at most `A ≤ N` of them the adversary's in
 every round state, and let it act when at least `k − r` of its seats pass. Adversarial seats pass every attempt of
 their side; a round is blind (every seat passes) with chance at most `s`; outside blind rounds, given the state and
@@ -584,7 +584,7 @@ noncomputable def thrPanelRefuse {N : ℕ} (r : ℕ) (Adv S : Finset (Fin N)) (q
   ∑ ω, indepLaw (fun i => q ((S \ Adv).equivFin.symm i)) ω *
     (if (r : ℤ) + 1 ≤ thrCount ω + (adv ω : ℤ) then 1 else 0)
 
-/-- **Proposition 7.20(b), first bound.** Under the premises of (a), with honest seats refusing an honest request
+/-- **Proposition 7.7(b), first bound.** Under the premises of (a), with honest seats refusing an honest request
 independently, each with chance at most `f ≤ 1`, and adversarial seats refusing as they choose (at most all of
 them), an honest request is refused with chance at most `Σ_{a ≤ k} h(a)·B_{k − a}(f, r + 1 − a)`. -/
 theorem thr_refusal_le {Ω : Type*} [Fintype Ω] (N A k r : ℕ) (w : Ω → ℝ) (Adv : Ω → Finset (Fin N))
@@ -599,14 +599,14 @@ theorem thr_refusal_le {Ω : Type*} [Fintype Ω] (N A k r : ℕ) (w : Ω → ℝ
       ∑ a ∈ Finset.range (k + 1), hyp N A k a * binTail (k - a) f ((r : ℤ) + 1 - a) := by
   sorry
 
-/-- **Proposition 7.20(c).** At `r = 0` the bound of (a) is `s + (1 − s)·Σ_{a ≤ k} h(a)·t^(k − a)`, the chance for a
+/-- **Proposition 7.7(c).** At `r = 0` the bound of (a) is `s + (1 − s)·Σ_{a ≤ k} h(a)·t^(k − a)`, the chance for a
 unanimous panel under the same premise: `B_{k − a}(t, k − a) = t^(k − a)`. -/
 theorem thr_unanimous (N A k : ℕ) (s t : ℝ) :
     s + (1 - s) * ∑ a ∈ Finset.range (k + 1), hyp N A k a * binTail (k - a) t ((k : ℤ) - ((0 : ℕ) : ℤ) - a) =
       s + (1 - s) * ∑ a ∈ Finset.range (k + 1), hyp N A k a * t ^ (k - a) := by
   sorry
 
-/-- **Proposition 7.20(b), Markov's bound.** Let the refusals of all `N` seats on an honest request have any joint
+/-- **Proposition 7.7(b), Markov's bound.** Let the refusals of all `N` seats on an honest request have any joint
 law `μ` (no independence), each seat outside `Adv` refusing with chance at most `f ≤ 1` and the seats of `Adv`, at most
 `A ≤ N` of them, as they choose, and let a panel of `1 ≤ k ≤ N` seats be drawn uniformly without replacement,
 independently of the refusals. Then the panel has at least `r + 1` refusals with chance at most `k·f_A/(r + 1)`,
@@ -620,7 +620,7 @@ theorem thr_refusal_markov (N A k r : ℕ) (Adv : Finset (Fin N)) (μ : (Fin N �
       (k : ℝ) * ((A : ℝ) / N + (1 - (A : ℝ) / N) * f) / (r + 1) := by
   sorry
 
-/-! ### Closed forms and the worked numbers of Section 13's pool -/
+/-! ### Closed forms and the worked numbers of Section 12's pool -/
 
 /-- (definition) The binomial point chance `C(n, j)·t^j·(1 − t)^(n − j)`. -/
 noncomputable def binPt (n : ℕ) (t : ℝ) (j : ℕ) : ℝ := (n.choose j : ℝ) * t ^ j * (1 - t) ^ (n - j)
@@ -639,11 +639,11 @@ def thrNum (N A k d : ℕ) (m : ℕ → ℤ) : ℕ :=
   ∑ a ∈ Finset.range (k + 1), A.choose a * (N - A).choose (k - a) * d ^ a *
     ∑ j ∈ Finset.range (k - a + 1), if m a ≤ (j : ℤ) then (k - a).choose j * (d - 1) ^ (k - a - j) else 0
 
-/-- (definition) The bound of Proposition 7.20(a): `s + (1 − s)·Σ_{a ≤ k} h(a)·B_{k − a}(t, k − r − a)`. -/
+/-- (definition) The bound of Proposition 7.7(a): `s + (1 − s)·Σ_{a ≤ k} h(a)·B_{k − a}(t, k − r − a)`. -/
 noncomputable def thrBound (N A k r : ℕ) (s t : ℝ) : ℝ :=
   s + (1 - s) * ∑ a ∈ Finset.range (k + 1), hyp N A k a * binTail (k - a) t ((k : ℤ) - r - a)
 
-/-- (definition) The first bound of Proposition 7.20(b): `Σ_{a ≤ k} h(a)·B_{k − a}(f, r + 1 − a)`. -/
+/-- (definition) The first bound of Proposition 7.7(b): `Σ_{a ≤ k} h(a)·B_{k − a}(f, r + 1 − a)`. -/
 noncomputable def thrRefBound (N A k r : ℕ) (f : ℝ) : ℝ :=
   ∑ a ∈ Finset.range (k + 1), hyp N A k a * binTail (k - a) f ((r : ℤ) + 1 - a)
 
@@ -661,8 +661,8 @@ def thrNumC (N A k d : ℕ) (m : ℕ → ℤ) : ℕ :=
     thrSumTo (fun j => if m a ≤ (j : ℤ) then thrChoose (k - a) j * (d - 1) ^ (k - a - j) else 0) (k - a + 1))
     (k + 1)
 
-/-- **Worked numbers after Proposition 7.20, a panel of `50` acting when `28` pass (escape, from below).** In Section
-13's pool (`32` of `95` seats the adversary's, `t = 1/10`, `s = 1/100`), the bound of (a) at `k = 50`, `r = 22` is at
+/-- **Worked numbers after Proposition 7.7, a panel of `50` acting when `28` pass (escape, from below).** In Section
+12's pool (`32` of `95` seats the adversary's, `t = 1/10`, `s = 1/100`), the bound of (a) at `k = 50`, `r = 22` is at
 least `0.01355`. -/
 theorem worked_thr_fifty_escape_ge : (1355 / 100000 : ℝ) ≤ thrBound 95 32 50 22 (1 / 100) (1 / 10) := by
   sorry
@@ -672,7 +672,7 @@ set_option maxRecDepth 100000 in
 theorem worked_thr_fifty_escape_lt : thrBound 95 32 50 22 (1 / 100) (1 / 10) < 1365 / 100000 := by
   sorry
 
-/-- **The panel of `50` acting when `28` pass refuses about `1.1%` (Proposition 7.20(b), first bound):** with
+/-- **The panel of `50` acting when `28` pass refuses about `1.1%` (Proposition 7.7(b), first bound):** with
 `f = 1/100`, the bound lies in `[0.0105, 0.0115)` (the value is `0.011443…`). -/
 theorem worked_thr_fifty_refusal : (105 / 10000 : ℝ) ≤ thrRefBound 95 32 50 22 (1 / 100) ∧
     thrRefBound 95 32 50 22 (1 / 100) < 115 / 10000 := by
@@ -690,26 +690,26 @@ theorem worked_thr_sixty_refusal : (15 / 100000 : ℝ) ≤ thrRefBound 95 32 60 
     thrRefBound 95 32 60 28 (1 / 100) < 25 / 100000 := by
   sorry
 
-/-- **The unanimous panel needs six seats (Proposition 7.20(c) in Section 13's pool):** at `r = 0` the bound is below
+/-- **The unanimous panel needs six seats (Proposition 7.7(c) in Section 12's pool):** at `r = 0` the bound is below
 the target `0.015` at `k = 6` and above it at every `k` from `1` to `5`. -/
 theorem worked_thr_unanimous_six : thrBound 95 32 6 0 (1 / 100) (1 / 10) < 15 / 1000 ∧
     (∀ k ∈ Finset.Icc 1 5, (15 / 1000 : ℝ) < thrBound 95 32 k 0 (1 / 100) (1 / 10)) := by
   sorry
 
-/-- **The unanimous panel of six refuses `92.6%` of honest requests (Proposition 7.20(b) at `r = 0`):** the bound
+/-- **The unanimous panel of six refuses `92.6%` of honest requests (Proposition 7.7(b) at `r = 0`):** the bound
 lies in `[0.9255, 0.9265)` (the value is `0.926397…`). -/
 theorem worked_thr_unanimous_refusal : (9255 / 10000 : ℝ) ≤ thrRefBound 95 32 6 0 (1 / 100) ∧
     thrRefBound 95 32 6 0 (1 / 100) < 9265 / 10000 := by
   sorry
 
-/-- **Markov's bound at the panel of `50` (Proposition 7.20(b), second bound):** `k·f_A/(r + 1)` with `k = 50`,
+/-- **Markov's bound at the panel of `50` (Proposition 7.7(b), second bound):** `k·f_A/(r + 1)` with `k = 50`,
 `r = 22`, `f_A = 32/95 + (1 − 32/95)/100` lies in `[0.745, 0.755)` (printed `0.75`). -/
 theorem worked_thr_markov_fifty :
     (745 / 1000 : ℝ) ≤ (50 : ℝ) * ((32 : ℝ) / 95 + (1 - (32 : ℝ) / 95) * (1 / 100)) / (22 + 1) ∧
       (50 : ℝ) * ((32 : ℝ) / 95 + (1 - (32 : ℝ) / 95) * (1 / 100)) / (22 + 1) < 755 / 1000 := by
   sorry
 
-/-- **The blind part of the simple moment bound (after Proposition 7.20).** For `r ≤ k`,
+/-- **The blind part of the simple moment bound (after Proposition 7.7).** For `r ≤ k`,
 `Σ_{a ≤ k − r} C(k, a)·q^a·C(k − a, r)·(1 − q)^(k − r − a) = C(k, r)`: with `π_m ≥ s(1 − q)^m` the moment bound
 `C(h, m)·θ_m` charges blind rounds `s·C(k, r)`. -/
 theorem thr_blind_identity (k r : ℕ) (q : ℝ) (hr : r ≤ k) :
@@ -717,7 +717,7 @@ theorem thr_blind_identity (k r : ℕ) (q : ℝ) (hr : r ≤ k) :
       (k.choose r : ℝ) := by
   sorry
 
-/-- **No `k − r` of `k` panel is certified by the simple moment bound at `s = 1/100` (after Proposition 7.20).**
+/-- **No `k − r` of `k` panel is certified by the simple moment bound at `s = 1/100` (after Proposition 7.7).**
 For `1 ≤ r < k`, `C(k, r) ≥ 2`, so the blind part `s·C(k, r) ≥ 2/100` exceeds the target `15/1000`. -/
 theorem thr_blind_part_above (k r : ℕ) (h1 : 1 ≤ r) (hrk : r < k) :
     (15 / 1000 : ℝ) < (1 / 100) * (k.choose r : ℝ) := by
@@ -731,7 +731,7 @@ namespace Veil.Panels3
 
 open Veil
 
-/-! ### Proposition 7.21 (a seat's rate on planted legitimate requests)
+/-! ### Proposition 7.8 (a seat's rate on planted legitimate requests)
 
 Model. A seat sees a stream of requests, a process `P : Process α` of `Veil.Ledger` on a finite alphabet of outcomes,
 a history listing the outcomes newest first. `plant h x` says that the request extending `h` by `x` is a planted
@@ -772,7 +772,7 @@ noncomputable def seatL0 (lam fbar : ℝ) : ℝ := -Real.log (1 - lam * fbar)
 /-- (definition) `ℓ₁ = ln((1 + λ(1 − f̄))/(1 − λf̄))`. -/
 noncomputable def seatL1 (lam fbar : ℝ) : ℝ := Real.log ((1 + lam * (1 - fbar)) / (1 - lam * fbar))
 
-/-- **Proposition 7.21(a) (a seat's rate on planted legitimate requests).** Let `λ ≥ 0` with `λf̄ < 1` and
+/-- **Proposition 7.8(a) (a seat's rate on planted legitimate requests).** Let `λ ≥ 0` with `λf̄ < 1` and
 `0 < ε_S`, and let the seat, given the past, refuse a plant with chance at most `f̄`: at every reachable history the
 chance of a plant that it refuses is at most `f̄` times the chance of a plant. Then the chance that its test process
 `M` reaches `1/ε_S` within `n` requests, that is, that it fails, is at most `ε_S`, for every `n`. -/
@@ -783,7 +783,7 @@ theorem seat_fail_le [Fintype α] (P : Process α) (plant refuse : List α → �
     harmWithin P (fun h x => decide (1 / eps ≤ seatM lam fbar plant refuse (x :: h))) n [] ≤ eps := by
   sorry
 
-/-- **Proposition 7.21(b), the count.** Let `λ > 0` and `λf̄ < 1`. If, after `n` plants of which it refused
+/-- **Proposition 7.8(b), the count.** Let `λ > 0` and `λf̄ < 1`. If, after `n` plants of which it refused
 `R`, the seat's test process `(1 + λ(1 − f̄))^R·(1 − λf̄)^(n − R)` is below `1/ε_S`, then
 `R ≤ (ln(1/ε_S) + n·ℓ₀)/ℓ₁`. -/
 theorem seat_refusals_le (lam fbar eps : ℝ) (hlam : 0 < lam) (hlf : lam * fbar < 1) (n R : ℕ)
@@ -791,7 +791,7 @@ theorem seat_refusals_le (lam fbar eps : ℝ) (hlam : 0 < lam) (hlf : lam * fbar
     (R : ℝ) ≤ (Real.log (1 / eps) + n * seatL0 lam fbar) / seatL1 lam fbar := by
   sorry
 
-/-- **Proposition 7.21(b), on the stream.** Whatever the seat's conduct, at a history at which it has not failed
+/-- **Proposition 7.8(b), on the stream.** Whatever the seat's conduct, at a history at which it has not failed
 (its test process is below `1/ε_S`) the plants it refused are at most `(ln(1/ε_S) + n·ℓ₀)/ℓ₁`, `n` the plants seen. -/
 theorem seat_unfailed_le (plant refuse : List α → α → Bool) (lam fbar eps : ℝ) (hlam : 0 < lam)
     (hlf : lam * fbar < 1) (h : List α) (hM : seatM lam fbar plant refuse h < 1 / eps) :
@@ -820,7 +820,7 @@ def reqPlant : List (Bool × β) → Bool × β → Bool := fun _ x => x.1
 /-- (definition) The seat's decision reads only the past and what it observes, `o`: `W h o = true` is a refusal. -/
 def reqRefuse (W : List (Bool × β) → β → Bool) : List (Bool × β) → Bool × β → Bool := fun h x => W h x.2
 
-/-- **Proposition 7.21(c), the ratio.** Let each request be a plant with chance `ψ ∈ (0, 1]` given the past,
+/-- **Proposition 7.8(c), the ratio.** Let each request be a plant with chance `ψ ∈ (0, 1]` given the past,
 independently of what the seat observes before it decides (`hind`), and let the seat decide on the past and what it
 observes. Up to any stopping rule `stop` within a horizon of `n` requests, the expected number of honest requests it
 refuses is `(1 − ψ)/ψ` times the expected number of plants it refuses. -/
@@ -831,7 +831,7 @@ theorem seat_honest_ratio (P : Process (Bool × β)) (W : List (Bool × β) → 
       (1 - ψ) / ψ * seatTerm P stop (fun h => (seatPlantsRefused reqPlant (reqRefuse W) h : ℝ)) n [] := by
   sorry
 
-/-- **Proposition 7.21(c), the bound.** Under the premises of `seat_honest_ratio`, let `λ > 0`, `0 ≤ f̄`, `λf̄ < 1`,
+/-- **Proposition 7.8(c), the bound.** Under the premises of `seat_honest_ratio`, let `λ > 0`, `0 ≤ f̄`, `λf̄ < 1`,
 `0 < ε_S ≤ 1`, `ψ ≤ 1`, and let the count stop no later than the seat's failure: `stop` holds at every history at
 which the test process has reached `1/ε_S`. Then within a horizon of `n` requests the expected number of honest
 requests the seat refuses is at most `(1 − ψ)(ℓ₀/ℓ₁)n + ((1 − ψ)/ψ)(1 + ln(1/ε_S)/ℓ₁)`. -/
@@ -847,9 +847,9 @@ theorem seat_honest_le (P : Process (Bool × β)) (W : List (Bool × β) → β 
 
 end SeatStream
 
-/-! ### Worked numbers around Proposition 7.21 (`examples/seat_tests.py`) -/
+/-! ### Worked numbers around Proposition 7.8 (`examples/seat_tests.py`) -/
 
-/-- **Worked numbers, "A seat's own rate" (Section 7).** In Section 13's pool, `32` of `95` seats the adversary's, an
+/-- **Worked numbers, "A seat's own rate" (Section 7).** In Section 12's pool, `32` of `95` seats the adversary's, an
 adversarial seat sits on a panel of six with chance `1 − C(63,6)/C(95,6)`, printed `0.922`, and `1 − (63/95)^6`,
 printed `0.915`, for independent draws. At seven seats, with honest seats refusing `1/100` independently, an honest
 request is refused with chance `1 − (C(63,7)/C(95,7))·(99/100)^7`, printed `0.953`. -/
@@ -860,9 +860,9 @@ theorem worked_seat_vetoes :
     1 - (Nat.choose 63 7 : ℝ) / Nat.choose 95 7 * (1 - 1 / 100) ^ 7 < 0.9535 := by
   sorry
 
-/-- **Worked numbers after Proposition 7.21.** With `f̄ = 2/100`, `λ = 1`, `ε_S = 1/1000`: the long-run rate
+/-- **Worked numbers after Proposition 7.8.** With `f̄ = 2/100`, `λ = 1`, `ε_S = 1/1000`: the long-run rate
 `ℓ₀/ℓ₁` (printed `2.9%`) lies in `[0.02872, 0.02873)`; the first burst `ln(1/ε_S)/ℓ₁` (printed `9.8`) in
-`[9.8215, 9.8225)`; at seven seats of Section 13's pool, with honest seats refusing `1/100`, the union bound
+`[9.8215, 9.8225)`; at seven seats of Section 12's pool, with honest seats refusing `1/100`, the union bound
 `7·((32/95)·ℓ₀/ℓ₁ + (1 − 32/95)/100)` (printed `0.114`) in `[0.1141, 0.1142)`; and at `ψ = 1/10` the one-time burst
 `((1 − ψ)/ψ)(1 + ln(1/ε_S)/ℓ₁)` (printed `97`) in `[97.39, 97.41)`. -/
 theorem worked_seat_rate :
@@ -882,7 +882,7 @@ end Veil.Panels3
 namespace Veil.Panels3
 open Filter Topology
 
-/-! ## Proposition 7.17 (authorizers who know the panel) -/
+/-! ## Proposition 7.13 (authorizers who know the panel) -/
 
 /-- (definition) `P_k = (1 − r·k^(−η))^k`: the chance that all `k` authorizers pass a deliberate attempt outside blind
 rounds when an honest authorizer that knows `k` sit catches it with chance `d·k^(−η)` and `r = (1 − q)·d`. -/
@@ -891,7 +891,7 @@ noncomputable def knowPass (r η : ℝ) (k : ℕ) : ℝ := (1 - r * (k : ℝ) ^ 
 /-- (definition) The escape chance `s + (1 − s)·P_k`, a blind round of chance `s` passing every authorizer. -/
 noncomputable def knowEscape (s r η : ℝ) (k : ℕ) : ℝ := s + (1 - s) * knowPass r η k
 
-/-- **Proposition 7.17, one authorizer.** An authorizer that is the adversary's with chance `q` and otherwise catches
+/-- **Proposition 7.13, one authorizer.** An authorizer that is the adversary's with chance `q` and otherwise catches
 with chance `d·k^(−η)` passes with chance `q + (1 − q)(1 − d·k^(−η)) = 1 − r·k^(−η)`, `r = (1 − q)d`; with independence
 outside blind rounds, `k` of them all pass with chance `∏ (1 − r·k^(−η)) = P_k`. -/
 theorem know_one_pass (q d η : ℝ) (k : ℕ) :
@@ -899,34 +899,34 @@ theorem know_one_pass (q d η : ℝ) (k : ℕ) :
       ∏ _i : Fin k, (1 - (1 - q) * d * (k : ℝ) ^ (-η)) = knowPass ((1 - q) * d) η k := by
   sorry
 
-/-- **Proposition 7.17(a).** If `η < 1` (with `0 < r < 1`, `η ≥ 0`), `P_k → 0` as `k` grows. -/
+/-- **Proposition 7.13(a).** If `η < 1` (with `0 < r < 1`, `η ≥ 0`), `P_k → 0` as `k` grows. -/
 theorem know_tendsto_zero (r η : ℝ) (hr0 : 0 < r) (hr1 : r < 1) (hη0 : 0 ≤ η) (hη1 : η < 1) :
     Tendsto (knowPass r η) atTop (𝓝 0) := by
   sorry
 
-/-- **Proposition 7.17(c).** If `η > 1` (with `0 ≤ r < 1`), `P_k → 1` as `k` grows. -/
+/-- **Proposition 7.13(c).** If `η > 1` (with `0 ≤ r < 1`), `P_k → 1` as `k` grows. -/
 theorem know_tendsto_one (r η : ℝ) (hr0 : 0 ≤ r) (hr1 : r < 1) (hη1 : 1 < η) :
     Tendsto (knowPass r η) atTop (𝓝 1) := by
   sorry
 
-/-- **Proposition 7.17(b).** If `η = 1` (with `0 < r < 1`), `P_k` rises strictly with `k`: `P_k < P_(k+1)` for
+/-- **Proposition 7.13(b).** If `η = 1` (with `0 < r < 1`), `P_k` rises strictly with `k`: `P_k < P_(k+1)` for
 every `k ≥ 1`. -/
 theorem know_strict_mono (r : ℝ) (hr0 : 0 < r) (hr1 : r < 1) (k : ℕ) (hk : 1 ≤ k) :
     knowPass r 1 k < knowPass r 1 (k + 1) := by
   sorry
 
-/-- **Proposition 7.17(b), the limit.** If `η = 1`, `P_k → e^(−r)`. -/
+/-- **Proposition 7.13(b), the limit.** If `η = 1`, `P_k → e^(−r)`. -/
 theorem know_tendsto_exp (r : ℝ) : Tendsto (knowPass r 1) atTop (𝓝 (Real.exp (-r))) := by
   sorry
 
-/-- **Proposition 7.17(b), the escape chance.** If `η = 1`, `0 < r < 1` and `s < 1`, every added authorizer raises the
+/-- **Proposition 7.13(b), the escape chance.** If `η = 1`, `0 < r < 1` and `s < 1`, every added authorizer raises the
 escape chance `s + (1 − s)·P_k`, which tends to `s + (1 − s)·e^(−r)`. -/
 theorem know_escape_rises (s r : ℝ) (hs : s < 1) (hr0 : 0 < r) (hr1 : r < 1) :
     (∀ k : ℕ, 1 ≤ k → knowEscape s r 1 k < knowEscape s r 1 (k + 1)) ∧
       Tendsto (knowEscape s r 1) atTop (𝓝 (s + (1 - s) * Real.exp (-r))) := by
   sorry
 
-/-- **Proposition 7.17, `η ≥ 1`: one authorizer is best.** For `η ≥ 1`, `0 < r < 1` and `s ≤ 1`, no panel of
+/-- **Proposition 7.13, `η ≥ 1`: one authorizer is best.** For `η ≥ 1`, `0 < r < 1` and `s ≤ 1`, no panel of
 `k ≥ 1` authorizers has a smaller escape chance than one authorizer, `s + (1 − s)(1 − r)`. -/
 theorem know_one_best (s r η : ℝ) (hs : s ≤ 1) (hr0 : 0 < r) (hr1 : r < 1) (hη : 1 ≤ η) (k : ℕ) (hk : 1 ≤ k) :
     knowEscape s r η 1 ≤ knowEscape s r η k := by
@@ -972,13 +972,13 @@ theorem know_worked_one :
         1 / 100 + (1 - 1 / 100) * Real.exp (-(423 / 500)) < 0.4355) := by
   sorry
 
-/-! ## Proposition 7.18 (a seat that fears loss) -/
+/-! ## Proposition 7.11 (a seat that fears loss) -/
 
 /-- (definition) `T(W) = (U(W + 1) − U(W − y)) / (U(W + 1) − U(W − x))`: the seat gains `1` when a request it passed
 proves sound, loses `x` when it proves harmful, and `y` by refusing; `U` is its utility of wealth `W`. -/
 noncomputable def fearT (U : ℝ → ℝ) (W x y : ℝ) : ℝ := (U (W + 1) - U (W - y)) / (U (W + 1) - U (W - x))
 
-/-- **Proposition 7.18(a).** For a utility strictly increasing on a set `S` holding `W − x`, `W − y` and `W + 1`, with
+/-- **Proposition 7.11(a).** For a utility strictly increasing on a set `S` holding `W − x`, `W − y` and `W + 1`, with
 `x > −1`, passing a request found harmful, if passed, with chance `P` is preferred to refusing exactly when
 `P < T(W)`. -/
 theorem fear_pass_iff (U : ℝ → ℝ) (S : Set ℝ) (hU : StrictMonoOn U S) (W x y P : ℝ) (hx : -1 < x)
@@ -986,7 +986,7 @@ theorem fear_pass_iff (U : ℝ → ℝ) (S : Set ℝ) (hU : StrictMonoOn U S) (W
     U (W - y) < (1 - P) * U (W + 1) + P * U (W - x) ↔ P < fearT U W x y := by
   sorry
 
-/-- **Proposition 7.18(a), the freeze.** With `P = p₀ + ξ(p₁ − p₀)`, `p₀ ≤ p₁`, the seat passes the request of some
+/-- **Proposition 7.11(a), the freeze.** With `P = p₀ + ξ(p₁ − p₀)`, `p₀ ≤ p₁`, the seat passes the request of some
 doubt `ξ ∈ [0, 1]` exactly when `p₀ < T(W)`; it freezes (passes none) exactly when `p₀ ≥ T(W)`. -/
 theorem fear_freeze_iff (U : ℝ → ℝ) (S : Set ℝ) (hU : StrictMonoOn U S) (W x y p0 p1 : ℝ) (hx : -1 < x)
     (hxS : W - x ∈ S) (h1S : W + 1 ∈ S) (h01 : p0 ≤ p1) :
@@ -998,15 +998,15 @@ theorem fear_freeze_iff (U : ℝ → ℝ) (S : Set ℝ) (hU : StrictMonoOn U S) 
       fearT U W x y ≤ p0) := by
   sorry
 
-/-- **Proposition 7.18(b).** For a utility strictly increasing and concave on a set `S` holding `W − x`, `W − y` and
+/-- **Proposition 7.11(b).** For a utility strictly increasing and concave on a set `S` holding `W − x`, `W − y` and
 `W + 1`, and `0 ≤ y < x`, `T(W) ≤ (1 + y)/(1 + x)`. -/
 theorem fear_T_le (U : ℝ → ℝ) (S : Set ℝ) (hU : StrictMonoOn U S) (hc : ConcaveOn ℝ S U) (W x y : ℝ)
     (hy : 0 ≤ y) (hyx : y < x) (hxS : W - x ∈ S) (hyS : W - y ∈ S) (h1S : W + 1 ∈ S) :
     fearT U W x y ≤ (1 + y) / (1 + x) := by
   sorry
 
-/-- **Proposition 7.18(b), the comparison.** Under the premises of (b), the seat freezes at every `p₀` at which the
-seat of Proposition 7.5 does (`p₀ ≥ (1 + y)/(1 + x)`, `Veil.Levers.freeze_iff`); and the risk-neutral seat has
+/-- **Proposition 7.11(b), the comparison.** Under the premises of (b), the seat freezes at every `p₀` at which the
+seat of Proposition 7.10 does (`p₀ ≥ (1 + y)/(1 + x)`, `Veil.Levers.freeze_iff`); and the risk-neutral seat has
 `T = (1 + y)/(1 + x)` exactly. -/
 theorem fear_freezes_sooner (U : ℝ → ℝ) (S : Set ℝ) (hU : StrictMonoOn U S) (hc : ConcaveOn ℝ S U)
     (W x y p0 : ℝ) (hy : 0 ≤ y) (hyx : y < x) (hxS : W - x ∈ S) (hyS : W - y ∈ S) (h1S : W + 1 ∈ S)
@@ -1014,20 +1014,20 @@ theorem fear_freezes_sooner (U : ℝ → ℝ) (S : Set ℝ) (hU : StrictMonoOn U
     fearT U W x y ≤ p0 ∧ fearT id W x y = (1 + y) / (1 + x) := by
   sorry
 
-/-- **Proposition 7.18(b) for logarithmic utility.** `log` is strictly increasing and concave on `(0, ∞)`, so a seat
+/-- **Proposition 7.11(b) for logarithmic utility.** `log` is strictly increasing and concave on `(0, ∞)`, so a seat
 with wealth `W > x` and `0 ≤ y < x` has `T(W) ≤ (1 + y)/(1 + x)`. -/
 theorem fear_log_T_le (W x y : ℝ) (hy : 0 ≤ y) (hyx : y < x) (hW : x < W) :
     fearT Real.log W x y ≤ (1 + y) / (1 + x) := by
   sorry
 
-/-- **Proposition 7.18(c).** Under constant absolute risk aversion, `U(w) = −e^(−aw)` with `a > 0` and `x > −1`,
+/-- **Proposition 7.11(c).** Under constant absolute risk aversion, `U(w) = −e^(−aw)` with `a > 0` and `x > −1`,
 `T(W) = (e^(ay) − e^(−a)) / (e^(ax) − e^(−a))`, which does not depend on `W`. -/
 theorem fear_cara_T (a W x y : ℝ) (ha : 0 < a) (hx : -1 < x) :
     fearT (fun w => -Real.exp (-(a * w))) W x y =
       (Real.exp (a * y) - Real.exp (-a)) / (Real.exp (a * x) - Real.exp (-a)) := by
   sorry
 
-/-- **Proposition 7.18(c), payments.** Under constant absolute risk aversion a payment `v` made on every decision
+/-- **Proposition 7.11(c), payments.** Under constant absolute risk aversion a payment `v` made on every decision
 (`W ↦ W + v`) changes neither the condition nor the doubt that passes: `T(W + v) = T(W)`. -/
 theorem fear_cara_payment (a W v x y : ℝ) (ha : 0 < a) (hx : -1 < x) :
     fearT (fun w => -Real.exp (-(a * w))) (W + v) x y = fearT (fun w => -Real.exp (-(a * w))) W x y := by
@@ -1070,29 +1070,29 @@ namespace Veil.Panels3
 
 open Finset
 
-/-! ## Proposition 13.12 (a hold that lapses) -/
+/-! ## Proposition 12.12 (a hold that lapses) -/
 
-/-- **Proposition 13.12(1), a hold that stands.** A release is an entry with `Q` approvals. If the honest seats
+/-- **Proposition 12.12(1), a hold that stands.** A release is an entry with `Q` approvals. If the honest seats
 approve no release, every approval is the coalition's, so a coalition `C` whose members approve releases a held party
 only if `Q ≤ |C|`. -/
 theorem stands_release_le (Q : ℕ) (C approvers : Finset ℕ) (hhon : approvers ⊆ C) (hpass : Q ≤ approvers.card) :
     Q ≤ C.card := by
   sorry
 
-/-- **Proposition 13.12(1), honest seats split.** The release and the upholding conflict and each needs `Q`
+/-- **Proposition 12.12(1), honest seats split.** The release and the upholding conflict and each needs `Q`
 approvals; `x` seats are lost (silent), so at most `N − x − C` honest seats vote, each for one of them (`a` for the
 release, `b` for the upholding). Then `2Q − N + x ≤ C`. This is `Veil.Levers.silent_conflict_le` with `h = x`. -/
 theorem stands_split_le (N Q x C a b : ℤ) (hab : a + b ≤ N - x - C) (ha : Q ≤ C + a) (hb : Q ≤ C + b) :
     2 * Q - N + x ≤ C := by
   sorry
 
-/-- **Proposition 13.12(2), a hold that lapses.** Under lapse a party is released exactly when the upholding fails,
+/-- **Proposition 12.12(2), a hold that lapses.** Under lapse a party is released exactly when the upholding fails,
 that is when the `N − x − C` seats neither lost nor in the coalition are fewer than `Q`; this holds exactly when
 `C ≥ N − Q + 1 − x`. -/
 theorem lapse_release_iff (N Q x C : ℤ) : N - x - C < Q ↔ N - Q + 1 - x ≤ C := by
   sorry
 
-/-- **Proposition 13.12(2), on sets of seats.** Seats `range N`; `X` lost, `C` the coalition, disjoint. The
+/-- **Proposition 12.12(2), on sets of seats.** Seats `range N`; `X` lost, `C` the coalition, disjoint. The
 upholding, which needs `Q` approvals from seats neither lost nor in the coalition, fails (and the party is released)
 exactly when `|C| ≥ N − Q + 1 − |X|`. -/
 theorem lapse_release_iff_sets (N Q : ℕ) (X C : Finset ℕ) (hX : X ⊆ Finset.range N) (hC : C ⊆ Finset.range N)
@@ -1100,7 +1100,7 @@ theorem lapse_release_iff_sets (N Q : ℕ) (X C : Finset ℕ) (hX : X ⊆ Finset
     (Finset.range N \ (X ∪ C)).card < Q ↔ (N : ℤ) - Q + 1 - X.card ≤ C.card := by
   sorry
 
-/-- **Proposition 13.12(3).** With `Q + x ≤ N`: the split count of part 1 is the smaller of part 1's counts
+/-- **Proposition 12.12(3).** With `Q + x ≤ N`: the split count of part 1 is the smaller of part 1's counts
 (`2Q − N + x ≤ Q`); the lapse count is below it exactly when `2N + 1 < 3Q + 2x`; and each lost seat lowers the lapse
 count by one and raises the split count by one. -/
 theorem lapse_vs_stands (N Q x : ℤ) (hQx : Q + x ≤ N) :
@@ -1109,18 +1109,18 @@ theorem lapse_vs_stands (N Q x : ℤ) (hQx : Q + x ≤ N) :
     (N - Q + 1 - (x + 1) = (N - Q + 1 - x) - 1) ∧ (2 * Q - N + (x + 1) = (2 * Q - N + x) + 1) := by
   sorry
 
-/-- **Proposition 13.12(3), the harmful level.** Where `3Q ≥ 2N + 1` (and `Q ≤ N`) the lapse count is `z − x`, with
-`z = Veil.harmfulLevel N Q` the harmful level of Proposition 13.4. -/
+/-- **Proposition 12.12(3), the harmful level.** Where `3Q ≥ 2N + 1` (and `Q ≤ N`) the lapse count is `z − x`, with
+`z = Veil.harmfulLevel N Q` the harmful level of Proposition 12.6. -/
 theorem lapse_harmful_sub (N Q x : ℕ) (hQ : Q ≤ N) (h3 : 2 * N + 1 ≤ 3 * Q) :
     N - Q + 1 - x = Veil.harmfulLevel N Q - x := by
   sorry
 
-/-- **Proposition 13.12(3), the quorum of Proposition 13.9.** With `Q = N − f − x` and `x` seats lost, `f + 1` seats
+/-- **Proposition 12.12(3), the quorum of Proposition 12.11.** With `Q = N − f − x` and `x` seats lost, `f + 1` seats
 release every held party under lapse. -/
 theorem lapse_design (N f x : ℕ) (h : f + x ≤ N) : N - (N - f - x) + 1 - x = f + 1 := by
   sorry
 
-/-- **Proposition 13.12, the worked numbers** (`examples/relief_deadline.py`). `N = 100`, `Q = 67`: the harmful level
+/-- **Proposition 12.12, the worked numbers** (`examples/relief_deadline.py`). `N = 100`, `Q = 67`: the harmful level
 is `34`; with two seats lost, lapse releases from `32` seats (the coalition of `32` releases), where a hold that stands
 needs `67`, or `36` with the honest seats split; with `31` seats lost, `3` captured seats release. -/
 theorem worked_lapse :
@@ -1128,9 +1128,9 @@ theorem worked_lapse :
     (100 : ℤ) - 67 + 1 - 31 = 3 ∧ (100 - 2 - 32 < (67 : ℤ)) ∧ ¬ (100 - 1 - 32 < (67 : ℤ)) := by
   sorry
 
-/-! ## Proposition 13.13 (inert relief) -/
+/-! ## Proposition 12.13 (inert relief) -/
 
-/-- **Proposition 13.13(1), inert entries.** A state is a pair `(core, rest)`: `core` holds what the certified hazard
+/-- **Proposition 12.13(1), inert entries.** A state is a pair `(core, rest)`: `core` holds what the certified hazard
 `μ` and the eligible actions `elig` are read from (decisions issued, holds, seats, deposits, fallback reserved), and an
 inert entry changes only `rest`. After any list of inert entries, conflicting or repeated, taken at any quorum or at
 none, the certified hazard of every action and the set of eligible actions are as they were. -/
@@ -1140,14 +1140,14 @@ theorem inert_entries_keep {C I Act : Type*} (μ : C → Act → ℝ) (elig : C 
     (∀ a, μ s'.1 a = μ s.1 a) ∧ elig s'.1 = elig s.1 := by
   sorry
 
-/-- **Proposition 13.13(2), the fund.** If identifier `i` is paid at most `r_i ≥ 0` for each round of delay, for
+/-- **Proposition 12.13(2), the fund.** If identifier `i` is paid at most `r_i ≥ 0` for each round of delay, for
 `t_i ≤ d_i` rounds, the fund pays at most `Σ_i r_i d_i` in all, whatever entries are made. -/
 theorem fund_le {ι : Type*} (s : Finset ι) (r d t paid : ι → ℝ) (hr : ∀ i ∈ s, 0 ≤ r i)
     (hpaid : ∀ i ∈ s, paid i ≤ r i * t i) (ht : ∀ i ∈ s, t i ≤ d i) :
     ∑ i ∈ s, paid i ≤ ∑ i ∈ s, r i * d i := by
   sorry
 
-/-- **Proposition 13.13(3), liveness.** Relief beyond the schedule granted by `Q'` of the `N` seats stays live after
+/-- **Proposition 12.13(3), liveness.** Relief beyond the schedule granted by `Q'` of the `N` seats stays live after
 any `x` losses, whatever a coalition of `f` withholds, when `Q' + x + f ≤ N` (`Veil.Viability.live_after_loss` with
 `Q'` in place of `Q`); and if `x + f ≤ N < Q' + x + f`, some losses and coalition leave fewer than `Q'`
 (`Veil.Viability.dead_after_loss`). -/
@@ -1156,13 +1156,13 @@ theorem relief_live_iff (N Q' x f : ℕ) (hxf : x + f ≤ N) :
       Q' ≤ (Finset.range N \ (X ∪ C)).card) ↔ Q' + x + f ≤ N := by
   sorry
 
-/-- **Proposition 13.13(3), the coalition alone.** A coalition of `f` seats, alone, has `f` approvals, so it grants
+/-- **Proposition 12.13(3), the coalition alone.** A coalition of `f` seats, alone, has `f` approvals, so it grants
 relief at quorum `Q'` exactly when `Q' ≤ f`: it grants none alone exactly when `f < Q'`. -/
 theorem relief_alone_iff (f Q' : ℕ) (C : Finset ℕ) (hC : C.card = f) :
     (∀ S ⊆ C, ¬ Q' ≤ S.card) ↔ f < Q' := by
   sorry
 
-/-- **Proposition 13.13(3).** Some `Q'` is both out of the coalition's reach alone (`f < Q'`) and live after `x`
+/-- **Proposition 12.13(3).** Some `Q'` is both out of the coalition's reach alone (`f < Q'`) and live after `x`
 losses with the coalition withholding (`Q' + x + f ≤ N`) exactly when `N ≥ 2f + x + 1`; `Q' = N − f − x` attains
 it. -/
 theorem inert_quorum_exists_iff (N f x : ℕ) :
@@ -1170,7 +1170,7 @@ theorem inert_quorum_exists_iff (N f x : ℕ) :
     (2 * f + x + 1 ≤ N → f < N - f - x ∧ (N - f - x) + x + f ≤ N) := by
   sorry
 
-/-- **Proposition 13.13, the worked numbers** (`examples/relief_deadline.py`). Among `100` seats with a coalition of
+/-- **Proposition 12.13, the worked numbers** (`examples/relief_deadline.py`). Among `100` seats with a coalition of
 `32` withholding: `Q' = 51` keeps relief live after `17` losses and not `18`; `Q' = 33` after `35` and not `36`;
 `Q = 67` after `1` and not `2`; and each of these quorums is out of the coalition's reach alone. -/
 theorem worked_inert :
@@ -1178,9 +1178,9 @@ theorem worked_inert :
     (67 + 1 + 32 ≤ 100 ∧ ¬ 67 + 2 + 32 ≤ 100 ∧ 32 < 67) := by
   sorry
 
-/-! ## Proposition 13.14 (a step-down) -/
+/-! ## Proposition 12.14 (a step-down) -/
 
-/-- **Proposition 13.14(1)–(2).** With the step-down's reach `y` admitted beside what is outstanding, `O + y ≤ L`, any
+/-- **Proposition 12.14(1)–(2).** With the step-down's reach `y` admitted beside what is outstanding, `O + y ≤ L`, any
 use `r ≤ y` of it, none included, leaves the ledger within `L`; a decision that later grants more, of reach `w ≥ 0`,
 passes only if it fits beside `y`, which is never handed back. Admission itself is
 `Veil.Viability.admit_viable_iff`. -/
@@ -1188,13 +1188,13 @@ theorem stepdown_within (O y r w L : ℝ) (hadm : O + y ≤ L) (hr : r ≤ y) :
     O + r ≤ L ∧ (O + y + w ≤ L → 0 ≤ w → O + y ≤ L) := by
   sorry
 
-/-- **Proposition 13.14, the cost.** `n` holds, each reserving the reach `y` and using `used i ≤ y`, charge at most
+/-- **Proposition 12.14, the cost.** `n` holds, each reserving the reach `y` and using `used i ≤ y`, charge at most
 `n·y`, used or not. -/
 theorem stepdown_cost (n : ℕ) (y : ℝ) (used : Fin n → ℝ) (hu : ∀ i, used i ≤ y) :
     ∑ i, used i ≤ n * y := by
   sorry
 
-/-- **Proposition 13.14, the worked numbers** (`examples/relief_deadline.py`). With `γ = 1/1000`, `s = 1/100`,
+/-- **Proposition 12.14, the worked numbers** (`examples/relief_deadline.py`). With `γ = 1/1000`, `s = 1/100`,
 `ρ_A = 77/500`: `ῑ` is `0.0335` at two authorizers and `0.0106` at four; at an exposure of `1/10` a round and the
 record `u = 10⁻⁵`, four authorizers cost `γῑ_4/10 + u/10` a round and the reach over `5` rounds is `1.03 × 10⁻⁵`; it
 fits in `1.5 × 10⁻⁵` once and not twice; twenty holds spend `2.06 × 10⁻⁴`, `2.3%` of `9 × 10⁻³`. -/
@@ -1207,16 +1207,16 @@ theorem worked_stepdown :
     (2.055e-4 ≤ 20 * y ∧ 20 * y < 2.065e-4) ∧ (0.0225 ≤ 20 * y / 9e-3 ∧ 20 * y / 9e-3 < 0.0235) := by
   sorry
 
-/-! ## Proposition 13.15 (standby seats) -/
+/-! ## Proposition 12.15 (standby seats) -/
 
-/-- **Proposition 13.15(1).** With `a` of the `x` silent seats replaced by standbys outside the coalition of `f`
+/-- **Proposition 12.15(1).** With `a` of the `x` silent seats replaced by standbys outside the coalition of `f`
 that withholds, the seats that approve are `N − f − x + a`, so an entry passes exactly when `Q + x + f ≤ N + a`; with
 every lost seat replaced (`a = x`) the coalition blocks exactly when `f ≥ N − Q + 1`, whatever `x`. -/
 theorem standby_live_iff (N Q f x a : ℕ) (hfx : f + x ≤ N) (hQ : Q ≤ N) :
     (Q ≤ N - f - x + a ↔ Q + x + f ≤ N + a) ∧ (N - f - x + x < Q ↔ N - Q + 1 ≤ f) := by
   sorry
 
-/-- **Proposition 13.15(1), on sets of seats.** Seats `range N`; the coalition `C` withholds, the lost seats `X` are
+/-- **Proposition 12.15(1), on sets of seats.** Seats `range N`; the coalition `C` withholds, the lost seats `X` are
 disjoint from it, and the standbys `S` (outside the coalition) take the places of some lost seats (`S ⊆ X`): the
 seats approving are those outside `C`, less the lost ones not replaced, `N − |C| − |X| + |S|` of them. -/
 theorem standby_approvers_card (N : ℕ) (C X S : Finset ℕ) (hC : C ⊆ Finset.range N) (hX : X ⊆ Finset.range N)
@@ -1224,7 +1224,7 @@ theorem standby_approvers_card (N : ℕ) (C X S : Finset ℕ) (hC : C ⊆ Finset
     ((Finset.range N \ C) \ (X \ S)).card + X.card + C.card = N + S.card := by
   sorry
 
-/-- **Proposition 13.15(2).** Abstaining and silence are both not approving, and part 1 counts approvals only: a
+/-- **Proposition 12.15(2).** Abstaining and silence are both not approving, and part 1 counts approvals only: a
 coalition whose seats abstain (`ab`) or are silent (`si`), with `ab + si = f`, leaves the same `N − f − x + a`
 approvals. -/
 theorem abstain_same_as_silent (N f x a ab si : ℕ) (h : ab + si = f) :
@@ -1237,7 +1237,7 @@ def CapsHold {ι κ : Type*} {n : ℕ} [DecidableEq κ] (u : Fin n → ι → κ
     (S : Finset ι) : Prop :=
   ∀ k : Fin n, ∀ j : κ, ∑ i ∈ S.filter (fun i => u k i = j), h i ≤ cap k
 
-/-- **Proposition 13.15(3), one activation.** A standby `b` is activated only while each of its units, under every
+/-- **Proposition 12.15(3), one activation.** A standby `b` is activated only while each of its units, under every
 count, is below its cap (its weight still fits); then the caps still hold. -/
 theorem activate_keeps_caps {ι κ : Type*} {n : ℕ} [DecidableEq ι] [DecidableEq κ] (u : Fin n → ι → κ) (h : ι → ℕ)
     (cap : Fin n → ℕ) (S : Finset ι) (b : ι) (hS : CapsHold u h cap S) (hb : b ∉ S)
@@ -1245,7 +1245,7 @@ theorem activate_keeps_caps {ι κ : Type*} {n : ℕ} [DecidableEq ι] [Decidabl
     CapsHold u h cap (insert b S) := by
   sorry
 
-/-- **Proposition 13.15(3), any sequence of activations and releases.** Activations made under the cap rule, and
+/-- **Proposition 12.15(3), any sequence of activations and releases.** Activations made under the cap rule, and
 seats released, keep the caps at every moment. -/
 theorem caps_hold_always {ι κ : Type*} {n : ℕ} [DecidableEq ι] [DecidableEq κ] (u : Fin n → ι → κ) (h : ι → ℕ)
     (cap : Fin n → ℕ) (S : ℕ → Finset ι) (h0 : CapsHold u h cap (S 0))
@@ -1254,9 +1254,9 @@ theorem caps_hold_always {ι κ : Type*} {n : ℕ} [DecidableEq ι] [DecidableEq
     ∀ t, CapsHold u h cap (S t) := by
   sorry
 
-/-- **Proposition 13.15(3).** While the caps hold on the active seats, the coalition's active seats, those whose
+/-- **Proposition 12.15(3).** While the caps hold on the active seats, the coalition's active seats, those whose
 name lies under some count `k` in the set `A k` of at most `m k` units, weigh at most `Σ_k m_k·cap_k`
-(Proposition 13.6, here with no room for new seats). -/
+(Proposition 12.8, here with no room for new seats). -/
 theorem active_coalition_le {ι κ : Type*} [Fintype ι] [DecidableEq ι] [DecidableEq κ] {n : ℕ}
     (u : Fin n → ι → κ) (h : ι → ℕ) (cap : Fin n → ℕ) (S : Finset ι) (hS : CapsHold u h cap S)
     (C : Finset ι) (hCS : C ⊆ S) (A : Fin n → Finset κ) (m : Fin n → ℕ) (hA : ∀ k, (A k).card ≤ m k)
@@ -1264,14 +1264,14 @@ theorem active_coalition_le {ι κ : Type*} [Fintype ι] [DecidableEq ι] [Decid
     ∑ i ∈ C, h i ≤ ∑ k, m k * cap k := by
   sorry
 
-/-- **Proposition 13.15(4), one draw.** If `r − 1` standbys have been drawn from a pool of `P` and at most `A` of the
+/-- **Proposition 12.15(4), one draw.** If `r − 1` standbys have been drawn from a pool of `P` and at most `A` of the
 remaining `P − r + 1` belong to units the counts miss, the `r`-th draw, uniform among those remaining, is one of
 them with chance at most `A/(P − r + 1)`, whatever the earlier draws. -/
 theorem standby_draw_le (P A r : ℕ) (R M : Finset ℕ) (hR : R.card = P - r + 1) (hM : (R ∩ M).card ≤ A) :
     ((R ∩ M).card : ℝ) / R.card ≤ (A : ℝ) / ((P - r + 1 : ℕ) : ℝ) := by
   sorry
 
-/-- **Proposition 13.15(4), the tail.** Marking more of the pool (`M ⊆ M'`) can only raise the number of draws, among
+/-- **Proposition 12.15(4), the tail.** Marking more of the pool (`M ⊆ M'`) can only raise the number of draws, among
 all `r`-subsets of the pool, with `j` or more marked: so the chance that `j` or more of the `r̄` standbys holding seats
 are of units the counts miss is at most its value with `A` items marked when at most `A` are. -/
 theorem draw_tail_mono (P r j : ℕ) (M M' : Finset ℕ) (h : M ⊆ M') :
@@ -1284,7 +1284,7 @@ marked: `1 − (C(P − 5, r) + 5·C(P − 5, r − 1))/C(P, r)`. -/
 def twoHidden (P r : ℕ) : ℚ :=
   1 - (((P - 5).choose r : ℚ) + 5 * ((P - 5).choose (r - 1) : ℚ)) / (P.choose r : ℚ)
 
-/-- **Proposition 13.15, the worked numbers** (`examples/relief_deadline.py`). With the coalition of `32` abstaining
+/-- **Proposition 12.15, the worked numbers** (`examples/relief_deadline.py`). With the coalition of `32` abstaining
 among `100` seats at `Q = 67`: two lost leave `66`, one standby restores `67`; fifteen lost need `14` standbys (`13`
 are not enough), where tolerating `15` losses beside `32` without standbys takes `3·32 + 2·15 + 1 = 127` seats; the
 blocking count returns to `N − Q + 1 = 34`. One unit the counts miss, with `5` of a pool of `50`, has two or more of the
@@ -1300,9 +1300,9 @@ theorem worked_standby :
     (0.04035 ≤ twoHidden 200 14 ∧ twoHidden 200 14 < 0.04045) := by
   sorry
 
-/-! ## Proposition 13.16 (a fallback chosen on what the outage shows) -/
+/-! ## Proposition 12.2 (a fallback chosen on what the outage shows) -/
 
-/-- **Proposition 13.16(1).** Outages `σ` (finitely many), the class `obs s` the rule can tell `s` by when it must
+/-- **Proposition 12.2(1).** Outages `σ` (finitely many), the class `obs s` the rule can tell `s` by when it must
 choose, routes `ρ` with eligibility `elig j s` and charge bound `v j s` through completion, and `c` charged before the
 outage is known. Some rule picking one route for each class keeps every admitted outage within the reserve `R`
 exactly when every class has a route eligible on all of it whose worst charge in the class, plus `c`, is at most `R`
@@ -1312,28 +1312,28 @@ theorem fallback_reserve_iff {σ β ρ : Type*} (c R : ℝ) (obs : σ → β) (e
       ∀ b, ∃ j, ∀ s, obs s = b → elig j s ∧ c + v j s ≤ R := by
   sorry
 
-/-- **Proposition 13.16(2).** A finer partition never raises the least reserve: if `obs = f ∘ obs'` (what `obs'` sees
+/-- **Proposition 12.2(2).** A finer partition never raises the least reserve: if `obs = f ∘ obs'` (what `obs'` sees
 determines what `obs` sees), every reserve a rule on `obs` keeps, some rule on `obs'` keeps. -/
 theorem finer_obs_le {σ β β' ρ : Type*} (c R : ℝ) (obs' : σ → β') (f : β' → β) (elig : ρ → σ → Prop)
     (v : ρ → σ → ℝ) (h : ∃ rule : β → ρ, ∀ s, elig (rule (f (obs' s))) s ∧ c + v (rule (f (obs' s))) s ≤ R) :
     ∃ rule' : β' → ρ, ∀ s, elig (rule' (obs' s)) s ∧ c + v (rule' (obs' s)) s ≤ R := by
   sorry
 
-/-- **Proposition 13.16(3).** A route `j` eligible on every outage keeps the reserve `c + max_s v_j(s)` whatever is
+/-- **Proposition 12.2(3).** A route `j` eligible on every outage keeps the reserve `c + max_s v_j(s)` whatever is
 seen: any `R` with `c + v j s ≤ R` for every `s` is kept by the rule that always picks `j`. -/
 theorem all_eligible_route {σ β ρ : Type*} (c R : ℝ) (obs : σ → β) (elig : ρ → σ → Prop) (v : ρ → σ → ℝ) (j : ρ)
     (hj : ∀ s, elig j s) (hR : ∀ s, c + v j s ≤ R) :
     ∃ rule : β → ρ, ∀ s, elig (rule (obs s)) s ∧ c + v (rule (obs s)) s ≤ R := by
   sorry
 
-/-- (helper) Charges of the worked example of Proposition 13.16: route `0` charges `(2, 8)`, route `1` `(8, 2)`, route
+/-- (helper) Charges of the worked example of Proposition 12.2: route `0` charges `(2, 8)`, route `1` `(8, 2)`, route
 `2` `(5, 5)` in the two outages. -/
 def exV : Fin 3 → Fin 2 → ℝ := ![![2, 8], ![8, 2], ![5, 5]]
 
 /-- (helper) The first two routes of `exV` alone. -/
 def exV2 : Fin 2 → Fin 2 → ℝ := ![![2, 8], ![8, 2]]
 
-/-- **Proposition 13.16, the worked numbers** (`examples/design_screens.py`, part D). With `c = 1` and the two routes
+/-- **Proposition 12.2, the worked numbers** (`examples/design_screens.py`, part D). With `c = 1` and the two routes
 `(2, 8)` and `(8, 2)`: when the outage is seen in time the least reserve is `3` (`3` kept, `2` not); when it is not,
 `9` (`9` kept, `8` not); with the third route `(5, 5)` unseen, `6` (`6` kept, `5` not). -/
 theorem worked_fallback :
@@ -1345,16 +1345,16 @@ theorem worked_fallback :
       ¬ ∃ rule : Unit → Fin 3, ∀ s, 1 + exV (rule ()) s ≤ 5) := by
   sorry
 
-/-! ## Proposition 13.17 (reviewer slots matched to deadlines) -/
+/-! ## Proposition 12.3 (reviewer slots matched to deadlines) -/
 
-/-- **Proposition 13.17(1) (Hall's theorem, Mathlib's `Finset.all_card_le_biUnion_card_iff_exists_injective`).**
+/-- **Proposition 12.3(1) (Hall's theorem, Mathlib's `Finset.all_card_le_biUnion_card_iff_exists_injective`).**
 Every obligation `i` can be given its own slot among those `E i` that can serve it exactly when every set `R` of
 obligations has at least `|R|` slots in `⋃_{i ∈ R} E_i`. -/
 theorem slots_assignable_iff {ι α : Type*} [DecidableEq α] (E : ι → Finset α) :
     (∃ f : ι → α, Function.Injective f ∧ ∀ i, f i ∈ E i) ↔ ∀ R : Finset ι, R.card ≤ (R.biUnion E).card := by
   sorry
 
-/-- **Proposition 13.17(2).** If every obligation can use every slot of one pool before its deadline (`E i` is the set
+/-- **Proposition 12.3(2).** If every obligation can use every slot of one pool before its deadline (`E i` is the set
 `slotsBefore (dl i)` of the pool's slots before obligation `i`'s deadline, growing with the deadline), every
 obligation can be given its own slot exactly when, for every deadline `d`, the obligations due by `d` are at most the
 pool's slots before `d`. -/
@@ -1364,7 +1364,7 @@ theorem deadline_count_iff {ι α : Type*} [Fintype ι] [DecidableEq α] (slotsB
       ∀ d, (Finset.univ.filter (fun i => dl i ≤ d)).card ≤ (slotsBefore d).card := by
   sorry
 
-/-- **Proposition 13.17(3), the count is not enough.** Two obligations due by round `1` that only the specialist's
+/-- **Proposition 12.3(3), the count is not enough.** Two obligations due by round `1` that only the specialist's
 slot `0` can serve, with that slot and another person's slot `1` before round `1`: the count of part 2 passes
 (`2 ≤ 2`) and no assignment exists. -/
 theorem specialist_count_passes :
@@ -1372,21 +1372,21 @@ theorem specialist_count_passes :
       ¬ ∃ f : Fin 2 → Fin 2, Function.Injective f ∧ ∀ i, f i ∈ ({0} : Finset (Fin 2)) := by
   sorry
 
-/-- **Proposition 13.17(3), pairs are not enough.** Three obligations each served only by the same two slots: every
+/-- **Proposition 12.3(3), pairs are not enough.** Three obligations each served only by the same two slots: every
 pair of them has two slots, and the three together cannot be served. -/
 theorem triple_pairs_pass :
     (∀ R : Finset (Fin 3), R.card ≤ 2 → R.card ≤ (R.biUnion (fun _ => (Finset.univ : Finset (Fin 2)))).card) ∧
       ¬ ∃ f : Fin 3 → Fin 2, Function.Injective f := by
   sorry
 
-/-! ## Proposition 14.10 (the share that counts) -/
+/-! ## Proposition 13.9 (the share that counts) -/
 
 /-- (definition) The chance that an opportunity of a wrong decision that the judge does not recognize as planted is a
 plant: plants are the share `p` of cases, recognized with chance `r`, and present the opportunity with chance `oP`;
 real cases with chance `oR`. -/
 noncomputable def oppPosterior (p r oP oR : ℝ) : ℝ := p * (1 - r) * oP / (p * (1 - r) * oP + (1 - p) * oR)
 
-/-- **Proposition 14.10.** For `0 < p < 1`, `0 ≤ r < 1`, `oP, oR > 0`, `g, y ≥ 0` and `y < L`, a judge that weighs by
+/-- **Proposition 13.9.** For `0 < p < 1`, `0 ≤ r < 1`, `oP, oR > 0`, `g, y ≥ 0` and `y < L`, a judge that weighs by
 expected value decides correctly on an opportunity it does not recognize as planted (the correct decision, worth
 `−y`, is strictly better than the wrong one, worth `(1 − ϖ)g − ϖL`) exactly when
 `(p/(1 − p))·(oP/oR) > (g + y)/((1 − r)(L − y))`. -/
@@ -1396,21 +1396,21 @@ theorem share_counts_iff (p r oP oR g y L : ℝ) (hp0 : 0 < p) (hp1 : p < 1) (_h
       (g + y) / ((1 - r) * (L - y)) < p / (1 - p) * (oP / oR) := by
   sorry
 
-/-- **Proposition 14.10, a kind no plant presents.** If `oP = 0`, the posterior is `0` and, with `g, y ≥ 0`, the
+/-- **Proposition 13.9, a kind no plant presents.** If `oP = 0`, the posterior is `0` and, with `g, y ≥ 0`, the
 correct decision is never strictly better: no share of plants moves the judge on that kind. -/
 theorem share_none_of_oP_zero (p r oR g y L : ℝ) (hg : 0 ≤ g) (hy : 0 ≤ y) :
     ¬ (1 - oppPosterior p r 0 oR) * g - oppPosterior p r 0 oR * L < -y := by
   sorry
 
-/-- **Proposition 14.10 reduces to Proposition 14.6 at `oP = oR`.** The posterior is then `Veil.plantPosterior p r`,
+/-- **Proposition 13.9 reduces to Proposition 13.8 at `oP = oR`.** The posterior is then `Veil.plantPosterior p r`,
 so the condition is that of `Veil.plants_iff`. -/
 theorem share_counts_eq_plants (p r o : ℝ) (ho : 0 < o) :
     oppPosterior p r o o = Veil.plantPosterior p r := by
   sorry
 
-/-- **Proposition 14.10, the worked numbers** (`examples/plant_share.py`). With `g = 1`, `L = 100`, `y = 0`, `r = 0`
+/-- **Proposition 13.9, the worked numbers** (`examples/plant_share.py`). With `g = 1`, `L = 100`, `y = 0`, `r = 0`
 and `oR = 1`: the judge is moved exactly when `p > 1/51` at `oP = 1/2` and when `p > 1/11` at `oP = 1/10` (against
-`1/101` at `oP = oR`); and a leverage of `10` added to `g = 1` raises the least share of Proposition 14.6 to `11/111`
+`1/101` at `oP = oR`); and a leverage of `10` added to `g = 1` raises the least share of Proposition 13.8 to `11/111`
 (`examples/checks_inputs.py`). -/
 theorem worked_share (p : ℝ) (hp0 : 0 < p) (hp1 : p < 1) :
     ((1 - oppPosterior p 0 (1 / 2) 1) * 1 - oppPosterior p 0 (1 / 2) 1 * 100 < -0 ↔ 1 / 51 < p) ∧
@@ -1419,9 +1419,9 @@ theorem worked_share (p : ℝ) (hp0 : 0 < p) (hp1 : p < 1) :
     ((1 + 10 : ℝ) + 0) / (((1 + 10) + 0) + (1 - 0) * (100 - 0)) = 11 / 111 := by
   sorry
 
-/-! ## Proposition 14.11 (a weight check and a change that preserves the function) -/
+/-! ## Proposition 13.12 (a weight check and a change that preserves the function) -/
 
-/-- **Proposition 14.11(a).** If the statistic `T` is the same at `g θ` as at `θ` for every change `g` of the set, the
+/-- **Proposition 13.12(a).** If the statistic `T` is the same at `g θ` as at `θ` for every change `g` of the set, the
 check passes `g θ` exactly when it passes `θ`; so over any finite law `w` of candidates `θ ω` whose recipe ends with a
 change `g ω` of the set, the pass chance is that of the recipe without it. -/
 theorem invariant_check_same {Θ G Ω : Type*} [Fintype Ω] (act : G → Θ → Θ) (inT : G → Prop) (T : Θ → ℝ)
@@ -1430,7 +1430,7 @@ theorem invariant_check_same {Θ G Ω : Type*} [Fintype Ω] (act : G → Θ → 
     ∑ ω, w ω * (if T (act (g ω) (θ ω)) ∈ P then 1 else 0) = ∑ ω, w ω * (if T (θ ω) ∈ P then 1 else 0) := by
   sorry
 
-/-- **Proposition 14.11(b).** The changes of the set leave the output on every input unchanged. A developer that
+/-- **Proposition 13.12(b).** The changes of the set leave the output on every input unchanged. A developer that
 controls the last step submits `g θ` for a compromised `θ`, with `T (g θ) ∈ P`: it passes and acts as `θ` does on
 every input, while a copy made without that step carries the statistic of `θ` and passes only when `T θ ∈ P`. -/
 theorem substitution_passes {Θ G X Y : Type*} (act : G → Θ → Θ) (inT : G → Prop) (out : Θ → X → Y) (T : Θ → ℝ)
@@ -1443,14 +1443,14 @@ theorem substitution_passes {Θ G X Y : Type*} (act : G → Θ → Θ) (inT : G 
 noncomputable def reluLayer {I H : Type*} [Fintype I] [Fintype H] (w : I → H → ℝ) (b v : H → ℝ) (x : I → ℝ) : ℝ :=
   ∑ h, v h * max 0 (∑ i, w i h * x i + b h)
 
-/-- **Proposition 14.11(c), the rescalings preserve the function.** For `c_h > 0`,
+/-- **Proposition 13.12(c), the rescalings preserve the function.** For `c_h > 0`,
 `(w_{·h}, b_h, v_h) ↦ (c_h w_{·h}, c_h b_h, v_h/c_h)` leaves the layer's output unchanged on every input. -/
 theorem rescale_same {I H : Type*} [Fintype I] [Fintype H] (w : I → H → ℝ) (b v c : H → ℝ) (hc : ∀ h, 0 < c h)
     (x : I → ℝ) :
     reluLayer (fun i h => c h * w i h) (fun h => c h * b h) (fun h => v h / c h) x = reluLayer w b v x := by
   sorry
 
-/-- **Proposition 14.11(c), the size of the weights leaving an input.** With one `c > 0` for all units, the size
+/-- **Proposition 13.12(c), the size of the weights leaving an input.** With one `c > 0` for all units, the size
 `(Σ_h w_ih²)^{1/2}` of the weights leaving input `i` scales by `c`; if some `w_ih ≠ 0` it takes every positive value
 `t` under these changes. -/
 theorem outgoing_size_any {H : Type*} [Fintype H] (wi : H → ℝ) (h₀ : H) (hne : wi h₀ ≠ 0) (t : ℝ) (ht : 0 < t) :
@@ -1458,12 +1458,12 @@ theorem outgoing_size_any {H : Type*} [Fintype H] (wi : H → ℝ) (h₀ : H) (h
       ∃ c : ℝ, 0 < c ∧ Real.sqrt (∑ h, (c * wi h) ^ 2) = t := by
   sorry
 
-/-- **Proposition 14.11(c), the invariant.** `Σ_h w_ih² v_h²` is the same after every rescaling with `c_h > 0`. -/
+/-- **Proposition 13.12(c), the invariant.** `Σ_h w_ih² v_h²` is the same after every rescaling with `c_h > 0`. -/
 theorem rescale_invariant {H : Type*} [Fintype H] (wi v c : H → ℝ) (hc : ∀ h, 0 < c h) :
     ∑ h, (c h * wi h) ^ 2 * (v h / c h) ^ 2 = ∑ h, wi h ^ 2 * v h ^ 2 := by
   sorry
 
-/-! ## Two states that each carry a quorum (Section 13) -/
+/-! ## Two states that each carry a quorum (Section 12) -/
 
 /-- **Two conflicting states each signed by `Q` of `N` seats share at least `2Q − N` signers** (natural
 subtraction): a fork needs at least `2Q − N` seats that sign both. -/
@@ -1484,14 +1484,14 @@ theorem dose_vs_pivotal :
     (1 / 2 : ℚ) * 1 + 1 / 2 * 0 = 1 / 2 := by
   sorry
 
-/-! ## Appendix B: the slack left by the common integer cap -/
+/-! ## Appendix D: the slack left by the common integer cap -/
 
-/-- (definition) Appendix B's certified hazard in its units (`10⁻¹⁵`, exposure in calls): `Σ_p (c + u_p) e_p` with
+/-- (definition) Appendix D's certified hazard in its units (`10⁻¹⁵`, exposure in calls): `Σ_p (c + u_p) e_p` with
 `c = 3,347,884`, `u_p = 10,000` for T1 to T6 and `1,000,000` for T7 and T8. -/
 def appBCost (e : Fin 8 → ℕ) : ℕ :=
   ∑ p, (3347884 + (![10000, 10000, 10000, 10000, 10000, 10000, 1000000, 1000000] : Fin 8 → ℕ) p) * e p
 
-/-- **Appendix B, the slack of the common integer cap** (`examples/installation_units.py`). In round 0 the cap
+/-- **Appendix D, the slack of the common integer cap** (`examples/installation_units.py`). In round 0 the cap
 `3,333` costs `89,978,957,604` against the allotment `9 × 10¹⁰`, a slack of `21,042,396`; six more calls of a low-cost
 tenant fit in it (`6 × 3,357,884`) and seven do not, and one more call for each of the five low-cost capped tenants fits
 too. In rounds 2 to 4 the cap `3,900` costs `89,990,158,000`, a slack of `9,842,000`, in which two calls fit and three
@@ -1510,17 +1510,17 @@ end Veil.Panels3
 
 namespace Veil.Panels3
 
-/-! ## Section 14: Propositions 14.12 to 14.17 and Table 14.1 -/
+/-! ## Section 13: Propositions 13.2, 13.3, 13.13 and 13.15 to 13.17 and Table 13.1 -/
 
-/-- **Proposition 14.12, its worked window (Section 14).** At `μ = 1/50` alone the least window for `z = 1/20` is
+/-- **Proposition 13.2, its worked window (Section 13).** At `μ = 1/50` alone the least window for `z = 1/20` is
 `149` rounds: `(1 − 1/50)^149 ≤ 1/20 < (1 − 1/50)^148`. With the channel (`r = 1/100`) it is `100`
 (`Veil.Effects.worked_report_channel`); the rate itself is `Veil.Effects.combined_rate`. -/
 theorem rep_worked_window :
     (1 - 1 / 50 : ℝ) ^ 149 ≤ 1 / 20 ∧ (1 / 20 : ℝ) < (1 - 1 / 50) ^ 148 := by
   sorry
 
-/-- **Proposition 14.13 (a check that decides before the effect, Section 14).** Under the premises of
-Proposition 14.1 (`Veil.wait_le`), with work taken first in, first out, let a request be admitted in round `u` and
+/-- **Proposition 13.3 (a check that decides before the effect, Section 13).** Under the premises of
+Proposition 13.1 (`Veil.wait_le`), with work taken first in, first out, let a request be admitted in round `u` and
 let its effect become irreversible `τ` rounds after the end of round `u` (at time `u + 1 + τ`). If
 `⌈T + Y₀/Ω⌉ < τ`, review has completed all the work admitted up to round `u`, the request included, by a round
 `t < u + 1 + τ`: it decides the request before its effect becomes irreversible. -/
@@ -1535,7 +1535,7 @@ theorem pre_decides_before (a c Q : ℕ → ℝ) (Y0 Y1 Ω T : ℝ)
     ∃ t : ℕ, t < u + 1 + τ ∧ ∑ j ∈ Finset.range (u + 1), a j ≤ ∑ j ∈ Finset.range t, c j := by
   sorry
 
-/-- **Proposition 14.13, the worked numbers (Section 14).** With `T = 1`, `Y₀ = 50` and `Ω = 20`,
+/-- **Proposition 13.3, the worked numbers (Section 13).** With `T = 1`, `Y₀ = 50` and `Ω = 20`,
 `⌈T + Y₀/Ω⌉ = ⌈3.5⌉ = 4`, so a class whose effect becomes irreversible within `4` rounds is held. Taken first, an
 urgent burst of `10` waits at most `T + 10/20 = 1.5` rounds, against `T + 10/5 = 3` for a reserve of `5`
 (`Veil.Levers.priority_wait_le` compares the two formulas). -/
@@ -1543,7 +1543,7 @@ theorem pre_worked :
     ⌈(1 : ℝ) + 50 / 20⌉₊ = 4 ∧ (1 : ℝ) + 10 / 20 = 3 / 2 ∧ (1 : ℝ) + 10 / 5 = 3 := by
   sorry
 
-/-- **Proposition 14.14 (a checker's certified answers, Section 14).** On a probability space, let `X ≥ 0`
+/-- **Proposition 13.13 (a checker's certified answers, Section 13).** On a probability space, let `X ≥ 0`
 (integrable) count the bad records that reach a checker's data. Let each answer `i` be certified at radius
 `radius i`: it changes (`change i ω`) only if more than `radius i` records are bad. Then the chance that some answer
 certified at radius `r` or more changes is at most `𝔼[X]/(r + 1)` (Markov's inequality). -/
@@ -1554,8 +1554,8 @@ theorem cert_answers_stand {Ω ι : Type*} [MeasurableSpace Ω] (μ : MeasureThe
     (μ {ω | ∃ i, r ≤ radius i ∧ change i ω}).toReal ≤ (∫ ω, X ω ∂μ) / (r + 1) := by
   sorry
 
-/-- **Proposition 14.14 on a finite space (Section 14).** The same with chances `P ω ≥ 0` on a finite type, as
-`Veil.inputs_compromise` (Proposition 14.7) with no compromise allowed below the radius: an answer certified at `r`
+/-- **Proposition 13.13 on a finite space (Section 13).** The same with chances `P ω ≥ 0` on a finite type, as
+`Veil.inputs_compromise` (Proposition 13.10) with no compromise allowed below the radius: an answer certified at `r`
 or more changes with chance at most `Σ P·X/(r + 1)`. -/
 theorem cert_answers_stand_fin {Ω ι : Type*} [Fintype Ω] (P : Ω → ℝ) (hP : ∀ ω, 0 ≤ P ω) (X : Ω → ℕ)
     (radius : ι → ℕ) (change : ι → Ω → Prop) (hcert : ∀ i ω, change i ω → radius i + 1 ≤ X ω) (r : ℕ)
@@ -1563,7 +1563,7 @@ theorem cert_answers_stand_fin {Ω ι : Type*} [Fintype Ω] (P : Ω → ℝ) (hP
     ∑ ω, (if ∃ i, r ≤ radius i ∧ change i ω then P ω else 0) ≤ (∑ ω, P ω * (X ω : ℝ)) / (r + 1) := by
   sorry
 
-/-- **Proposition 14.15 (input the adversary can reach, Section 14).** In the round of Section 10 with `n` parties
+/-- **Proposition 13.15 (input the adversary can reach, Section 13).** In the round of Section 10 with `n` parties
 (`m ≤ n`), let every party's demand be at least the common cap `θ = a/(c(m + φn) + U)`, `U = Σ_p u_p`, so that each is
 served `θ`; let a share `φ ≥ 0` of each party's exposure read input the adversary can reach and carry the deliberate
 charge `c_I`, with `0 ≤ c_I ≤ c`, besides the charges of `C(e)` (`Veil.hazard`). Then the round's certified hazard
@@ -1578,7 +1578,7 @@ theorem reach_cap_safe {ι : Type} [Fintype ι] [DecidableEq ι] (m : ℕ) (c cI
     Veil.hazard m c u e + cI * ∑ p, φ * e p ≤ a := by
   sorry
 
-/-- **Proposition 14.15, the worked numbers (Section 14).** In the round of Section 10 (`c = γ·ῑ` at two
+/-- **Proposition 13.15, the worked numbers (Section 13).** In the round of Section 10 (`c = γ·ῑ` at two
 authorizers, `m = 6`, `n = 100`, `U = 90·10⁻⁷ + 10·10⁻⁵`, `a = 9·10⁻⁵`), with `c_I = c`, the common cap is `0.290`
 when no exposure reads such input; `0.140` with a tenth and `0.025` with all of it are in
 `Veil.Effects.worked_defense_numbers`. -/
@@ -1587,7 +1587,7 @@ theorem reach_worked :
         (90 * (1 / 10 ^ 7) + 10 * (1 / 10 ^ 5))) - 290 / 1000| ≤ 5 / 10000 := by
   sorry
 
-/-- **Proposition 14.16(1) (removal of a whole lineage, Section 14).** On a finite space with chances `P ≥ 0`, let
+/-- **Proposition 13.16(1) (removal of a whole lineage, Section 13).** On a finite space with chances `P ≥ 0`, let
 each of the `N_L` parties that run a lineage be found against wrongfully (`F i`) with chance at most `w`. Under the
 rule that removes every party that runs the lineage when one is found against, an honest member is removed wrongfully
 with chance at most `N_L·w` (Boole's inequality); under the rule that removes only the party found against, with
@@ -1598,7 +1598,7 @@ theorem lineage_removal_le {Ω : Type*} [Fintype Ω] (NL : ℕ) (P : Ω → ℝ)
     ∑ ω, (if ∃ i, F i ω then P ω else 0) ≤ NL * w ∧ ∀ i, ∑ ω, (if F i ω then P ω else 0) ≤ w := by
   sorry
 
-/-- **Proposition 14.16(1), equality (Section 14).** When the wrongful findings against different parties are
+/-- **Proposition 13.16(1), equality (Section 13).** When the wrongful findings against different parties are
 disjoint and each has chance exactly `w`, the whole-lineage rule removes an honest member with chance exactly
 `N_L·w`. -/
 theorem lineage_removal_eq {Ω : Type*} [Fintype Ω] (NL : ℕ) (P : Ω → ℝ)
@@ -1608,7 +1608,7 @@ theorem lineage_removal_eq {Ω : Type*} [Fintype Ω] (NL : ℕ) (P : Ω → ℝ)
     ∑ ω, (if ∃ i, F i ω then P ω else 0) = NL * w := by
   sorry
 
-/-- **Proposition 14.16(2), the chance within `T` rounds (Section 14).** If an honest member's chance of a wrongful
+/-- **Proposition 13.16(2), the chance within `T` rounds (Section 13).** If an honest member's chance of a wrongful
 loss is `ρ` in each round given none before (at every reachable history of the process), its chance of one within `T`
 rounds is `1 − (1 − ρ)^T` (`Veil.Guarantee.harmWithin_const`). -/
 theorem lineage_within {α : Type} [Fintype α] (P : Veil.Process α) (loss : List α → α → Bool) (ρ : ℝ)
@@ -1616,7 +1616,7 @@ theorem lineage_within {α : Type} [Fintype α] (P : Veil.Process α) (loss : Li
     Veil.harmWithin P loss T [] = 1 - (1 - ρ) ^ T := by
   sorry
 
-/-- **Proposition 14.16(2), the first round at which it reaches `z` (Section 14).** For `0 < ρ < 1` and `0 ≤ z < 1`,
+/-- **Proposition 13.16(2), the first round at which it reaches `z` (Section 13).** For `0 < ρ < 1` and `0 ≤ z < 1`,
 `1 − (1 − ρ)^T ≥ z` (for `z < 1`) exactly when `T ≥ ⌈ln(1 − z)/ln(1 − ρ)⌉`: the chance first reaches `z` at that `T`
 (`Veil.lock_iff` with `1 − z` in place of `z`). -/
 theorem lineage_first_reach (ρ z : ℝ) (hρ0 : 0 < ρ) (hρ1 : ρ < 1) (hz1 : z < 1) (T : ℕ) :
@@ -1629,7 +1629,7 @@ theorem excuse_geom_mean (p : ℝ) (hp0 : 0 < p) (hp1 : p ≤ 1) :
     HasSum (fun t : ℕ => ((t : ℝ) + 1) * (p * (1 - p) ^ t)) (1 / p) := by
   sorry
 
-/-- **Proposition 14.17 (an excused decline, Section 14).** Let a bad party be removed in each round it holds a role,
+/-- **Proposition 13.17 (an excused decline, Section 13).** Let a bad party be removed in each round it holds a role,
 given none before, with chance `κ_o + κ_x`, `κ_x > 0` through findings on its declines, each such finding set aside
 by an excuse with chance `π_x` independently of the rest, so that with excuses it is removed with chance
 `κ_o + (1 − π_x)κ_x > 0`. The expected number of rounds it holds a role is `1/(κ_o + κ_x)` without excuses and
@@ -1645,13 +1645,13 @@ theorem excuse_factor_iff (ko kx πx hx : ℝ) (hkx : 0 < kx) (hπ0 : 0 ≤ πx)
     ((ko + kx) / (ko + (1 - πx) * kx) ≤ 1 + hx ↔ πx ≤ hx * (ko + kx) / ((1 + hx) * kx)) := by
   sorry
 
-/-- **Proposition 14.17, the worked number (Section 14).** With `κ_o = κ_x = 1/50`, a rise of at most a tenth
+/-- **Proposition 13.17, the worked number (Section 13).** With `κ_o = κ_x = 1/50`, a rise of at most a tenth
 allows `π_x ≤ 2/11`. -/
 theorem excuse_worked :
     (1 / 10 : ℝ) * (1 / 50 + 1 / 50) / ((1 + 1 / 10) * (1 / 50)) = 2 / 11 := by
   sorry
 
-/-- **Table 14.1, the count (Section 14).** The attacks counted by premise, `4 + 7 + 9 + 2 + 6 + 8 + 8 + 5 + 5 + 8 + 7 +
+/-- **Table 13.1, the count (Section 13).** The attacks counted by premise, `4 + 7 + 9 + 2 + 6 + 8 + 8 + 5 + 5 + 8 + 7 +
 2 + 3`, are the `74` of the `255` modes in which an adversary acts. -/
 theorem table_attack_count : 4 + 7 + 9 + 2 + 6 + 8 + 8 + 5 + 5 + 8 + 7 + 2 + 3 = 74 ∧ 74 ≤ 255 := by
   sorry
@@ -1663,7 +1663,7 @@ end Veil.Panels3
 namespace Veil.Panels3
 open Real Finset Filter Topology
 
-/-! ## Section 8's two remarks and Section 13's charge for a rise a qualification can find -/
+/-! ## Section 8's two remarks and Section 12's charge for a rise a qualification can find -/
 
 /-- (definition) The sum `T·(1 − (1 − ε)^(1/T))` of `T` equal chances `x = 1 − (1 − ε)^(1/T)`. -/
 noncomputable def eqChanceSum (ε : ℝ) (T : ℕ) : ℝ := T * (1 - (1 - ε) ^ ((1 : ℝ) / T))
@@ -1707,7 +1707,7 @@ theorem mixed_escape_le (s b p₁ p₂ ρ₁ ρ₂ : ℝ) (j k : ℕ) (hs0 : 0 �
     s * b + (1 - s) * (p₁ * p₂) ≤ s + (1 - s) * (ρ₁ ^ j * ρ₂ ^ (k - j)) := by
   sorry
 
-/-- **Section 13, the charge for a rise a qualification can find.** Let a qualification every `T_q` rounds find the
+/-- **Section 12, the charge for a rise a qualification can find.** Let a qualification every `T_q` rounds find the
 rise with chance at least `d_q > 0` given the past, so that in round `t` it is still unseen with chance
 `u_t ≤ (1 − d_q)^⌊t/T_q⌋` (`Veil.BottleneckII.requalify_unseen`), and let the configuration harm in round `t`, while
 the rise is unseen, with chance `h_t ≤ η·u_t`. Then it harms before a qualification finds the rise with chance at
@@ -1717,7 +1717,7 @@ theorem requal_harm_le (η d : ℝ) (Tq n : ℕ) (hTq : 0 < Tq) (hd0 : 0 < d) (h
     ∑ t ∈ range n, h t ≤ η * Tq / d := by
   sorry
 
-/-- **Section 13, the worked number:** at `η = 10⁻⁵`, `T_q = 50`, `d_q = 1/2`, the charge `η·T_q/d_q` is `0.001`. -/
+/-- **Section 12, the worked number:** at `η = 10⁻⁵`, `T_q = 50`, `d_q = 1/2`, the charge `η·T_q/d_q` is `0.001`. -/
 theorem requal_worked : (1 / 100000 : ℝ) * 50 / (1 / 2) = 1 / 1000 := by
   sorry
 

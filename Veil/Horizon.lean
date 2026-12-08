@@ -178,7 +178,7 @@ theorem binomial_term_tendsto_zero (r : ℝ) (hr0 : 0 < r) (hr1 : r ≤ 1) (j : 
           refine mul_le_mul_of_nonneg_right ?_ (div_nonneg (pow_nonneg hr0.le _) (pow_nonneg hc0.le _))
           exact mul_le_mul_of_nonneg_right hch (pow_nonneg hc0.le _)
 
-/-- **Proposition 7.15(c), the core.** For `0 < r ≤ 1` and any cap `J`, the chance of fewer than `J` successes in `t`
+/-- **Proposition 7.22(c), the core.** For `0 < r ≤ 1` and any cap `J`, the chance of fewer than `J` successes in `t`
 independent trials of chance `r`, `Σ_{j < J} C(t, j)·r^j·(1 − r)^(t − j)`, tends to `0` as `t` grows. -/
 theorem binomial_lower_tail_tendsto_zero (r : ℝ) (hr0 : 0 < r) (hr1 : r ≤ 1) (J : ℕ) :
     Tendsto (fun t : ℕ => ∑ j ∈ Finset.range J, (t.choose j : ℝ) * r ^ j * (1 - r) ^ (t - j)) atTop (𝓝 0) := by

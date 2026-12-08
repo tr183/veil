@@ -10,7 +10,7 @@ The controls of each part of `Veil.Levers` are in a section of their own, in the
 -/
 import Veil.Levers
 
-/-! ## Propositions 7.14, 13.7, 14.7 and 14.8: the race premise and the delay before closure, offers, screening -/
+/-! ## Propositions 7.21, 12.9, 13.10 and 13.11: the race premise and the delay before closure, offers, screening -/
 
 section
 
@@ -220,7 +220,7 @@ end Veil.LeversControls
 
 end
 
-/-! ## Propositions 6.5, 7.4, 7.5 and 9.6, and Section 10: passes and freezes, unit factors, held draws, silent blocks, lineage shares -/
+/-! ## Propositions 6.5, 7.5, 7.10 and 9.6, and Section 10: passes and freezes, unit factors, held draws, silent blocks, lineage shares -/
 
 section
 
@@ -321,7 +321,7 @@ end Veil.LeversControls
 
 end
 
-/-! ## Propositions 7.10 and 8.4: holds, mixtures of states, the top moment, the cost of spreading, chosen seats, waits by priority -/
+/-! ## Propositions 7.17 and 8.4: holds, mixtures of states, the top moment, the cost of spreading, chosen seats, waits by priority -/
 
 section
 
@@ -521,7 +521,7 @@ end Veil.LeversControls
 
 end
 
-/-! ## Propositions 13.1, 5.4, 13.3 and 8.7: a duty on the clock, recoverable states, grants made at once, the amplification bound -/
+/-! ## Propositions 12.1, 5.4, 12.5 and 8.7: a duty on the clock, recoverable states, grants made at once, the amplification bound -/
 
 section
 
@@ -744,7 +744,7 @@ end Veil.LeversControls
 
 end
 
-/-! ## Propositions 6.5, 7.4, 7.10 and 8.7 (part 2, in the round): the claims the statements above leave unstated -/
+/-! ## Propositions 6.5, 7.5, 7.17 and 8.7 (part 2, in the round): the claims the statements above leave unstated -/
 
 section
 
@@ -818,7 +818,7 @@ theorem common_cap_needs_pos :
   rw [h2] at h1
   norm_num at h1
 
-/-! ## Proposition 7.4, last claim -/
+/-! ## Proposition 7.5, last claim -/
 
 /-- **Control for `unit_panel_clean_le`: `c ≥ 1` is needed.** `m = U = k = 1`, `c = 0`: the unit factor is `1/1 = 1`,
 the seat factor `0/0 = 0` in Lean. -/
@@ -840,7 +840,7 @@ theorem unit_panel_needs_m_le :
   have h1 := h 3 2 2 2 (by norm_num) le_rfl
   norm_num [Finset.prod_range_succ] at h1
 
-/-! ## Proposition 7.10 (a) and (b) -/
+/-! ## Proposition 7.17 (a) and (b) -/
 
 /-- **Control for `held_attempt_le`: the seat's chance on the attempt must be within `qbar` of its chance on a plant.**
 One state of weight `1`, `θr = 1`, `θp = 0`, `qbar = 0`, `Nn = 1`, `k = 1`: the attempt takes effect with chance `1`,
@@ -1001,7 +1001,7 @@ theorem coalition_needs_c_nonneg :
   have h1 := h (fun _ _ => 1) (-1) ∅ {0} (fun _ _ => zero_le_one)
   norm_num [Fin.sum_univ_two] at h1
 
-/-! ## Proposition 7.4, last claim -/
+/-! ## Proposition 7.5, last claim -/
 
 /-- **Control for `unit_panel_clean_share_le`: `c ≥ 1` is needed.** One unit, honest, `c = 0`, `k = 1`: the one panel
 of units is clean (share `1`), and there is no seat, so the seat share is `0/0 = 0` in Lean. -/
@@ -1017,7 +1017,7 @@ theorem unit_share_needs_c_pos :
   rw [more_filter_subset_powersetCard, more_filter_subset_powersetCard] at h1
   norm_num [Finset.card_powersetCard] at h1
 
-/-! ## Proposition 7.10 (a) -/
+/-! ## Proposition 7.17 (a) -/
 
 /-- **Control for `held_attempt_le`: a seat's chance on the attempt must be nonnegative.** One state of weight `1`,
 `θr = −1`, `θp = 0`, `qbar = 0`, `Nn = 1`, `k = 2`: the left side is `1`, the bound `0`. -/
@@ -1084,7 +1084,7 @@ theorem held_bound_needs_q_nonneg :
     (fun _ => zero_le_one)
   norm_num [Finset.sum_range_succ] at h1
 
-/-! ## Proposition 7.10 (b), one state -/
+/-! ## Proposition 7.17 (b), one state -/
 
 /-- **Control for `held_state_le_g`: `q' ≥ 0` is needed.** `q' = −3`, `qbar = 0`, `θ = 1`, `θr = 1`, `Nn = 9`,
 `k = kP = 1`, `P = 2`: every other premise holds (`Nn ≤ (1 − 4)^2 = 9`), the left side is `9`, and `g_P(1) = 0`. -/
@@ -1174,7 +1174,7 @@ theorem held_state_needs_N_le :
     zero_le_one
   norm_num at h1
 
-/-! ## Proposition 7.10 (b), over the states -/
+/-! ## Proposition 7.17 (b), over the states -/
 
 /-- **Control for `held_escape_le`: the weights must be nonnegative.** Two states of weights `2` and `−1`, both with
 `q' = qbar = 1/2`, `θ = 0 = θ0`, `Nn = 1`, and `θr = 1/2` in the first and `0` in the second; `k = kP = 1`, `P = 0`,

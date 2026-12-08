@@ -110,7 +110,7 @@ for r in (1, 2):
               f' (cap {float(cap(c2, U, 1 - F(comb(L - 1, r), comb(L, r)))):.4f})')
 
 print()
-print('=== F. Terms for check configurations (Proposition 7.9), k = 2, Section 10\'s round')
+print('=== F. Terms for check configurations (Proposition 7.16), k = 2, Section 10\'s round')
 iota2 = iota_k(2)
 print('iota at k = 2:', float(iota2), '; cap', round(float(cap(g * iota2, U)), 4))
 for ell in (F(1, 10**4), F(1, 10**3)):

@@ -5,7 +5,7 @@ Every proof here is `sorry`. The proof file `Veil/Review12.lean` repeats every s
 made from the proof file by replacing each proof with `sorry`.
 Part A (finding 1, Section 8, "A certificate on a lineage"): parties `p` route work `x p l ≥ 0` to lineages `l`, as in
 `Veil.Draws.lineage_fixed_le`; an adversary holds at most `m` parties and at most `m_L` of the lineages not yet cleared
-(the set `U`). Its worst case does not rise when `U` shrinks, is `Top_m(E)` when `U` is empty (Appendix B's one
+(the set `U`). Its worst case does not rise when `U` shrinks, is `Top_m(E)` when `U` is empty (Appendix D's one
 lineage, cleared), and in the report's example (two parties, one unit each, half on each of two lineages, `m = m_L = 1`)
 clearing one lineage leaves it at `3/2`, while lowering the count to `m_L = 0` gives `1`. Part B (finding 2, Section 8,
 a tolerance raised later): Theorem 5.1 (`Veil.ledger_root`) read with a ceiling `L̄` on the debits of every permitted
@@ -98,7 +98,7 @@ theorem clearedWorst_no_lineage (x : ι → Λ → ℝ) (m mL : ℕ) (U : Finset
     clearedWorst x m mL U = topSum m (fun p => ∑ l, x p l) := by
   sorry
 
-/-- **Finding 1(c): every lineage cleared.** With `U` empty (Appendix B's one lineage, cleared), the worst case is
+/-- **Finding 1(c): every lineage cleared.** With `U` empty (Appendix D's one lineage, cleared), the worst case is
 `Top_m(E)` of the parties' totals `E p = Σ_l x p l`, for nonnegative work and `m` at most the number of parties. -/
 theorem clearedWorst_empty (x : ι → Λ → ℝ) (m mL : ℕ) (hx : ∀ p l, 0 ≤ x p l) (hm : m ≤ Fintype.card ι) :
     clearedWorst x m mL ∅ = topSum m (fun p => ∑ l, x p l) := by
@@ -109,7 +109,7 @@ theorem lineageWork_le_total (x : ι → Λ → ℝ) (hx : ∀ p l, 0 ≤ x p l)
     lineageWork x A B ≤ ∑ p, ∑ l, x p l := by
   sorry
 
-/-- **Finding 1(c), one lineage (Appendix B).** When one lineage runs all the work (`Λ = Unit`), an adversary that may
+/-- **Finding 1(c), one lineage (Appendix D).** When one lineage runs all the work (`Λ = Unit`), an adversary that may
 hold it controls all the work, `Σ_p E_p`; once it is cleared, `Top_m(E)` (nonnegative work, `m` at most the number of
 parties). -/
 theorem single_lineage_cleared (x : ι → Unit → ℝ) (m : ℕ) (hx : ∀ p l, 0 ≤ x p l) (hm : m ≤ Fintype.card ι) :
@@ -303,7 +303,7 @@ theorem pow_2000_bounds :
 the bound on the miss chance, `1 − δ_s^(1/n)` (Proposition 8.3(a)), is at most `1/3000` exactly when
 `(1 − 1/3000)^n ≤ 1/6000`, that is exactly when `n ≥ 26,095` (`(1 − 1/3000)^26095 ≤ 1/6000`, and not at `26,094`), and
 at most `1/2000` exactly when `n ≥ 17,395`. A miss bound of `1/2000` charged with its level `1/6000` debits `1/1500`; a
-miss bound of `1/3000` with it debits `1/2000`, the whole of Appendix B's `δ_str`. -/
+miss bound of `1/3000` with it debits `1/2000`, the whole of Appendix D's `δ_str`. -/
 theorem certification_budget :
     (∀ n : ℕ, (1 - 1 / 3000 : ℝ) ^ n ≤ 1 / 6000 ↔ 26095 ≤ n) ∧
       (1 - 1 / 3000 : ℝ) ^ 26095 ≤ 1 / 6000 ∧ ¬ ((1 - 1 / 3000 : ℝ) ^ 26094 ≤ 1 / 6000) ∧

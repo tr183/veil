@@ -1,11 +1,11 @@
-"""Proposition 13.1 (a duty on the clock) in veil's terms, and its consequences.
+"""Proposition 12.1 (a duty on the clock) in veil's terms, and its consequences.
 Run: python3 -I examples/deadline.py
 
 1. Brute force of the restated theorem: over integer R, D, T <= 8, some trigger that reads only the clock and the
    request bit meets the duty in every admitted outage (readiness at any r <= R, completion delay any d <= D, any
    request history, silence included) exactly when R + D <= T; a trigger that fires only on a request fails on the
    silent history. Triggers are searched exhaustively as functions of (tick, request bit) on ticks 0..T.
-2. The reach of a decision includes the time the chip takes to stop after the term ends (Section 13, "The registry", charges
+2. The reach of a decision includes the time the chip takes to stop after the term ends (Section 12, "The registry", charges
    the term): term 10 rounds at 9e-6 a round (the decision of examples/continued.py), stop delay 1 round.
 3. An obligation's fallback: detection delay + switch + completion against a deadline (illustrative).
 """

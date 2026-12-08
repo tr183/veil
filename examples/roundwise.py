@@ -1,4 +1,4 @@
-"""Round by round, and ever: what the least-hazard rule's rule gives over all time (Sections 3, 5 and 10; Appendix A.5).
+"""Round by round, and ever: what the least-hazard rule's rule gives over all time (Sections 3, 5 and 10; Appendix B.5).
 
 Run: python3 -I examples/roundwise.py > examples/roundwise.out     (standard library only; exact fractions)
 

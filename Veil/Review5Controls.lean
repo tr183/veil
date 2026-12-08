@@ -33,7 +33,7 @@ theorem zero_slack_needs_c_pos :
   have := H _ hin 0
   norm_num at this
 
-/-- `slack_sealed` needs the outside sealed: in the round of Proposition 10.22(c), at the slack `1/20`, no common cap
+/-- `slack_sealed` needs the outside sealed: in the round of Proposition 10.12(c), at the slack `1/20`, no common cap
 lies within the slack. -/
 theorem common_cap_needs_sealed :
     ¬ ∃ θ, (fun p => min (exD p) θ) ∈ slackSet 1 1 (1 / 10) exLam exU (fun _ => 0) exD (1 / 20) := by

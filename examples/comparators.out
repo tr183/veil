@@ -39,7 +39,7 @@
   audit share 0.1, power 0.72: kappa 0.700 -> 0.7024; one life's chance 4.785e-05 -> 4.769e-05 (0.3% lower)
   audit share 1.0, power 0.72: kappa 0.700 -> 0.7241; one life's chance 4.785e-05 -> 4.626e-05 (3.3% lower)
 
-== Lever 145: an urgent class taken first against a reserve (Proposition 14.1, network calculus)
+== Lever 145: an urgent class taken first against a reserve (Proposition 13.1, network calculus)
   all work first in, first out: wait <= 3.50 rounds
   urgent first (strict priority): urgent wait <= T + Y0u/Omega = 1.50; the rest <= (Omega T + Y0)/(Omega - Y1u) = 3.89
   reserve of rate 5 for urgent work: urgent wait <= T + Y0u/Omega_r = 3.00; the rest <= T + (Y0-Y0u)/(Omega-Omega_r) = 3.67

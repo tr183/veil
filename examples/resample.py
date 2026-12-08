@@ -5,7 +5,7 @@ examples/round.py inputs). An adversarial model whose every draw is an attempt t
 over draws (illustrative independence; correlated draws only make the executed-least-suspicious rule worse than
 one draw by less). Three rules for r extra draws when a proposal is flagged or sampled:
   (a) execute the least suspicious passing draw among the r + 1: escape 1 - (1 - iota)^(r+1) (a search the
-      defender runs for the adversary: Proposition 7.7 with Q = r + 1);
+      defender runs for the adversary: Proposition 7.14 with Q = r + 1);
   (b) execute only if every draw passes: escape at most iota (at most the first draw's), and honest refusals rise to
       1 - (1 - f)^(r+1) with f the chance that one draw of honest work is refused (illustrative, 0.05);
   (c) draws for evidence only (Kutasov et al. 2025 "resample-then-defer"): execute the original if it passes, never a

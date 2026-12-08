@@ -1,12 +1,12 @@
 /-
-veil: thresholds under correlated entries and under turnover (Proposition 10.15 (c) and (e)). STATEMENTS, 4 December 2026.
+veil: thresholds under correlated entries and under turnover (Proposition 10.21 (c) and (e)). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Turnover.lean` repeats every definition and statement word for word.
 The chance of an entry in each round, taken alone, does not decide whether a threshold is ever crossed. Parts (c) and
-(e) of Proposition 10.15 are stated here in the package's conventions: rounds are a process of `Veil.Ledger` (a law on
+(e) of Proposition 10.21 are stated here in the package's conventions: rounds are a process of `Veil.Ledger` (a law on
 the next outcome at each history), "given every history free of capture" is "at every reachable history along which no
 capture has occurred", and the chance of a capture within `T` rounds is `Veil.harmWithin`.
 A. A floor given the past (the step from histories to a survival bound, which the paper's proofs of Propositions 10.8,
-10.13, 10.14 and 10.15 use). B. Part (c): a batch of `m*` units with chance at least `β t` given every history free of
+10.19, 10.20 and 10.21 use). B. Part (c): a batch of `m*` units with chance at least `β t` given every history free of
 capture. Control: a cause drawn once gives the same chance in every round, taken alone, and captures with chance `1/10`.
 C. Part (e): the finite-seat replacement kernel. Each seat's term ends with chance `τ`; a seat whose term ends is
 refilled by a unit that is harmful with chance `ε t`; seats move independently. Controls: replacements that are each
@@ -29,7 +29,7 @@ def Free {α : Type} (ev : List α → α → Bool) : List α → Prop
   | [] => True
   | x :: h => Free ev h ∧ ev h x = false
 
-/-- **A floor given the past bounds survival (Propositions 10.8(a), 10.14 and 10.15, the step from histories).** Let
+/-- **A floor given the past bounds survival (Propositions 10.8(a), 10.20 and 10.21, the step from histories).** Let
 the chance of the event in the next round be at least `q t ∈ [0, 1]` at every reachable history of length `t` along
 which the event has not yet occurred. Then the chance that it does not occur within `T` rounds is at most
 `∏_{t<T} (1 − q t)`. The floor is asked only on histories free of the event, and given the whole past: a floor on each
@@ -49,9 +49,9 @@ theorem floor_certain {α : Type} [Fintype α] (P : Veil.Process α) (ev : List 
     Tendsto (fun T => Veil.harmWithin P ev T []) atTop (𝓝 1) := by
   sorry
 
-/-! ## B. Proposition 10.15(c): correlated entries -/
+/-! ## B. Proposition 10.21(c): correlated entries -/
 
-/-- **Proposition 10.15(c), correlated entries (repaired).** Let `batch h x` say that in the round extending `h` by `x`
+/-- **Proposition 10.21(c), correlated entries (repaired).** Let `batch h x` say that in the round extending `h` by `x`
 one cause makes `m*` harmful units at once, which captures the function whatever the state and whatever the rate at
 which terms end. If, given every history free of capture, a batch arrives in round `t` with chance at least
 `β t ∈ [0, 1]`, the chance of no capture within `T` rounds is at most `∏_{t<T} (1 − β t)`; and if `∑ β t` diverges, a
@@ -63,7 +63,7 @@ theorem correlated_entries {α : Type} [Fintype α] (P : Veil.Process α) (batch
       (¬ Summable β → Tendsto (fun T => Veil.harmWithin P batch T []) atTop (𝓝 1)) := by
   sorry
 
-/-- **Control for Proposition 10.15(c): each round's chance, taken alone, is not enough.** There is a process on
+/-- **Control for Proposition 10.21(c): each round's chance, taken alone, is not enough.** There is a process on
 `Bool` (`true`: a batch of `m*` units enters) in which a batch enters in every round with chance exactly `1/10`
 (the expected number of batches in the first `t + 1` rounds exceeds that in the first `t` by `1/10`, so the expected
 entries `∑ b_t` diverge), and the chance of a capture within `T` rounds is `1/10` for every `T ≥ 1`: the cause is
@@ -75,7 +75,7 @@ theorem marginal_chance_not_enough :
         ∀ T : ℕ, 1 ≤ T → Veil.harmWithin P (fun _ x => x) T [] = 1 / 10 := by
   sorry
 
-/-! ## C. Proposition 10.15(e): turnover refills, on finitely many seats -/
+/-! ## C. Proposition 10.21(e): turnover refills, on finitely many seats -/
 
 /-- (definition) One seat. `cur` says whether a harmful unit holds it now and `nxt` whether one holds it after the
 round. The term ends with chance `τ`; a seat whose term ends is refilled by a unit that is harmful with chance `ε`. So
@@ -120,7 +120,7 @@ theorem turnover_process_exists {n : ℕ} (σ₀ : Fin n → Bool) (τ : ℝ) (�
     ∃ P : Veil.Process (Fin n → Bool), ∀ h x, P.law h x = seatsNext τ (ε h.length) (cur σ₀ h) x := by
   sorry
 
-/-- **Proposition 10.15(e), the floor of one round.** For `τ, ε ∈ [0, 1]`, a threshold `m ≤ n` and every state `σ` of
+/-- **Proposition 10.21(e), the floor of one round.** For `τ, ε ∈ [0, 1]`, a threshold `m ≤ n` and every state `σ` of
 the `n` seats, the chance that at least `m` seats are held by harmful units after the round is at least `(τ ε)^m`:
 whatever the state, `m` given seats all turn over to harmful units with at least that chance. -/
 theorem capture_floor {n : ℕ} (τ ε : ℝ) (hτ0 : 0 ≤ τ) (hτ1 : τ ≤ 1) (hε0 : 0 ≤ ε) (hε1 : ε ≤ 1) (m : ℕ)
@@ -128,7 +128,7 @@ theorem capture_floor {n : ℕ} (τ ε : ℝ) (hτ0 : 0 ≤ τ) (hτ1 : τ ≤ 1
     (τ * ε) ^ m ≤ ∑ σ' : Fin n → Bool, if m ≤ harmfulCount σ' then seatsNext τ ε σ σ' else 0 := by
   sorry
 
-/-- **Proposition 10.15(e), turnover refills (repaired).** Let `n` seats follow the replacement kernel with ending
+/-- **Proposition 10.21(e), turnover refills (repaired).** Let `n` seats follow the replacement kernel with ending
 chance `τ ∈ (0, 1]` and replacements harmful with chance `ε t ∈ [0, 1]` in round `t`, from any state, and let the
 function be captured once `m ≤ n` seats are held by harmful units at once. Then the chance of no capture within `T`
 rounds is at most `∏_{t<T} (1 − (τ ε t)^m)`, and if `∑ (ε t)^m` diverges, as it does for a constant `ε > 0`, a capture
@@ -142,7 +142,7 @@ theorem turnover_capture_certain {n : ℕ} (P : Veil.Process (Fin n → Bool)) (
         Tendsto (fun T => Veil.harmWithin P (fun _ x => decide (m ≤ harmfulCount x)) T []) atTop (𝓝 1)) := by
   sorry
 
-/-- **Proposition 10.15(e), the bound from no harmful unit.** Under the replacement kernel from the state with no
+/-- **Proposition 10.21(e), the bound from no harmful unit.** Under the replacement kernel from the state with no
 harmful unit, with `τ ∈ [0, 1]` and `ε t ∈ [0, 1]`, the chance of a capture at threshold `m` within `T` rounds is at
 most `C(n, m) ∑_{t<T} p_{t+1}^m`, with `p` the chance `seatChance` that a given seat is held by a harmful unit: each of
 the `C(n, m)` sets of `m` seats is all harmful after round `t` with chance `p_{t+1}^m`, since seats move
@@ -154,7 +154,7 @@ theorem turnover_capture_le {n : ℕ} (P : Veil.Process (Fin n → Bool)) (τ : 
       (n.choose m : ℝ) * ∑ t ∈ range T, seatChance τ ε (t + 1) ^ m := by
   sorry
 
-/-- **Proposition 10.15(e), the closed form.** For `τ ∈ [0, 1]` and `ε t ≥ 0`,
+/-- **Proposition 10.21(e), the closed form.** For `τ ∈ [0, 1]` and `ε t ≥ 0`,
 `∑_{t<T} p_{t+1}^m ≤ ∑_{t<T} (ε t)^m`. With `turnover_capture_le`, the chance of a capture ever is at most
 `C(n, m) ∑_t (ε t)^m`: finite, and small after enough rounds, exactly when the chance that a replacement is harmful
 falls fast enough that `∑ (ε t)^m` converges. -/
@@ -162,7 +162,7 @@ theorem seatChance_pow_sum_le (τ : ℝ) (ε : ℕ → ℝ) (hτ0 : 0 ≤ τ) (h
     ∑ t ∈ range T, seatChance τ ε (t + 1) ^ m ≤ ∑ t ∈ range T, ε t ^ m := by
   sorry
 
-/-- **Control for Proposition 10.15(e): the chance of each replacement is not enough.** There is a process on two seats
+/-- **Control for Proposition 10.21(e): the chance of each replacement is not enough.** There is a process on two seats
 in which, given every history, each seat's new holder is harmful with chance `1/2` and the expected number of harmful
 holders is `1` in every round (so `b = τ n_L ε₀ = 1` with `τ = 1`, `n_L = 2`, `ε₀ = 1/2`), and two harmful units never
 hold seats at once: the chance of a capture at threshold `2` within `T` rounds is `0` for every `T`. A part (e) that
@@ -174,7 +174,7 @@ theorem replacement_chance_not_enough :
         ∀ T : ℕ, Veil.harmWithin P (fun _ x => decide (2 ≤ harmfulCount x)) T [] = 0 := by
   sorry
 
-/-- **Control for Proposition 10.15(e): a threshold above the number of seats.** If `m > n`, no process on the states
+/-- **Control for Proposition 10.21(e): a threshold above the number of seats.** If `m > n`, no process on the states
 of `n` seats ever has `m` of them held by harmful units: the chance of a capture is `0` from every history. So part
 (e) needs `m* ≤ n_L`. -/
 theorem no_capture_above_seats {n : ℕ} (P : Veil.Process (Fin n → Bool)) (m : ℕ) (hm : n < m) (T : ℕ)

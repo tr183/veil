@@ -1,4 +1,4 @@
-"""Search that does not pass the bottleneck (Propositions 7.7 and 7.8). Run: python3 -I search.py
+"""Search that does not pass the bottleneck (Propositions 7.14 and 7.15). Run: python3 -I search.py
 
 Inputs are the worked example's (Sections 7 and 10): s = 1/100, q = 6/100, d = 9/10, gamma = 1/1000,
 n = 100, m = 6, allotment a = (9/1000)/100, records 90 x 1e-7 and 10 x 1e-5, horizon T = 100. Exact fractions where

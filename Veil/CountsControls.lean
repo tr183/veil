@@ -59,7 +59,7 @@ theorem capture_needs_units_needs_hz :
   have := H 0 0 0 1 (fun _ => 0) (fun i => i.elim0)
   exact absurd this (by decide)
 
-/-- `six_units_short` needs the cap of `5`: at a cap of `6`, six units hold `38` with the room (Section 13). -/
+/-- `six_units_short` needs the cap of `5`: at a cap of `6`, six units hold `38` with the room (Section 12). -/
 theorem six_units_short_needs_hc :
     ¬ ∀ h : Fin 6 → ℕ, ∑ i, h i + 2 < 34 := by
   intro H

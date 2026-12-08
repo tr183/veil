@@ -1,5 +1,5 @@
 /-
-veil: the verified admission kernel with holds by case (Section 13, items 1 to 4; Section 11, "The hold at referral"). STATEMENTS, 4 December 2026.
+veil: the verified admission kernel with holds by case (Section 12, items 1 to 4; Section 11, "The hold at referral"). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/KernelCases.lean` repeats every definition and statement word for
 word.
 `Veil.Kernel` keeps one Boolean `held p` for each party: a referral sets it and a resolution clears it. With two

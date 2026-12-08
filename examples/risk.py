@@ -1,4 +1,4 @@
-"""Worked examples of risk aversion (Section 10, "Risk aversion" and Proposition 10.7; Section 7, Proposition 7.12).
+"""Worked examples of risk aversion (Section 10, "Risk aversion" and Proposition 10.7; Section 7, Proposition 7.19).
 Run: python3 -I examples/risk.py
 Exact fractions. Inputs are Section 10's round and Section 7's removal example (examples/removal.py): n = 100, m = 6,
 gamma = 1/1000, s = 1/100, rho_A = 77/500; 90 parties at u = 1e-7 and 10 at 1e-5, demand 1 each; panels of 12 judges
@@ -123,8 +123,8 @@ for lam0 in (F(1, 50), F(1, 2)):
 print(' refusing all is least when lam <= iota and lam*uo <= u; serving all when lam >= iota and lam*uo >= u '
       '(200 random allocations each)')
 
-# ------------------------------------------------------------------ Proposition 7.12
-print('\n== 5. Proposition 7.12: the wrongful-finding budget that keeps an honest party through the horizon')
+# ------------------------------------------------------------------ Proposition 7.19
+print('\n== 5. Proposition 7.19: the wrongful-finding budget that keeps an honest party through the horizon')
 qJ, sJ, piJ = F(1, 4), F(1, 10**4), F(423, 500)
 fref = F(1, 100)
 

@@ -66,7 +66,8 @@ for label, r in (("every refusal referred", F(199, 10000)), ("referral reads evi
     t50 = math.log(0.5) / math.log(1 - rate)
     print(f"  {label}: referral rate {float(r):.2e} a round; expected window J/r = {float(J / r):,.0f} rounds;"
           f" wrongful-finding rate w*r = {rate:.3e} a round, whatever the cap;")
-    print(f"     a person's chance of a wrongful finding reaches 1% after {t1:,.0f} rounds and 50% after {t50:,.0f}")
+    print(f"     a person's chance of a wrongful finding stays below 1% through round {math.floor(t1):,} and below 50% "
+          f"through round {math.floor(t50):,} (crossings at t = {t1:,.1f} and {t50:,.1f})")
     # chance an identity has not reached a cap of J by T rounds: Poisson approximation of the referrals
     for T in (10**4, 10**5, 10**6):
         mu = float(r) * T
@@ -77,4 +78,11 @@ for label, r in (("every refusal referred", F(199, 10000)), ("referral reads evi
             for j in range(J + 1):
                 tot += term; term *= mu / (j + 1)
             p_under = tot
-        print(f"     T = {T:>9,}: chance the identity is still under the cap of {J}: {p_under:.3e}")
+        # exact: the referrals are Binomial(T, r), one Bernoulli(r) a round (summed in logs, exact to print precision)
+        rf = float(r)
+        lg = [math.lgamma(T + 1) - math.lgamma(j + 1) - math.lgamma(T - j + 1) + j * math.log(rf)
+              + (T - j) * math.log1p(-rf) for j in range(J + 1)]
+        mx = max(lg)
+        p_exact = math.exp(mx) * sum(math.exp(x - mx) for x in lg)
+        print(f"     T = {T:>9,}: chance the identity is still under the cap of {J}: {p_under:.3e} (Poisson); "
+              f"{p_exact:.3e} (exact binomial)")

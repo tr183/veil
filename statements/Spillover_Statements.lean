@@ -1,22 +1,22 @@
 /-
-veil: spillover: a step judged by what it leaves, an added review, order of service and the exchange rule (Propositions 5.3, 14.2, 14.3 and 14.4). STATEMENTS, 4 December 2026.
+veil: spillover: a step judged by what it leaves, an added review, order of service and the exchange rule (Propositions 5.3, 13.4, 13.5 and 13.6). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Spillover.lean` repeats every definition and statement word for word.
-Four parts. The first states Proposition 5.4 (a step judged by what it leaves), the first form of Proposition 14.2,
-Proposition 14.3 with reviews that cannot be left, and Proposition 14.4 (the exchange rule), on its own `topSum` and
-`botSum` (`Top_m` and the least sum of `m` entries, on `Fin n`). The second states Proposition 14.2 with each delayed
+Four parts. The first states Proposition 5.4 (a step judged by what it leaves), the first form of Proposition 13.4,
+Proposition 13.5 with reviews that cannot be left, and Proposition 13.6 (the exchange rule), on its own `topSum` and
+`botSum` (`Top_m` and the least sum of `m` entries, on `Fin n`). The second states Proposition 13.4 with each delayed
 unit of the reviewed class charged from its own bound: the change `Δ` cell by cell, the two bounds of part (b), part (a)
 and the own hazard of delayed honest work, and part (c). It uses the package's `Veil.topSum` (`Veil.TopSum`), which is
 always written in full here, since `Veil.Spillover.topSum` is the first part's (the controls prove the two equal on
-`Fin n`). The third states Proposition 14.3 at the queue, in the model of `Veil.backlog_le` and `Veil.wait_le`
-(Proposition 14.1): part 1 for any class and for the first, the premise from a strict service guarantee, and part 2. The
-fourth states Proposition 14.4 when one more review costs a number of slots, and part 4 when the comparison of separate
+`Fin n`). The third states Proposition 13.5 at the queue, in the model of `Veil.backlog_le` and `Veil.wait_le`
+(Proposition 13.1): part 1 for any class and for the first, the premise from a strict service guarantee, and part 2. The
+fourth states Proposition 13.6 when one more review costs a number of slots, and part 4 when the comparison of separate
 ends agrees with the comparison at every point, with the worked numbers at a ratio of 9; its `layerSaving` has the body
 of the first part's `saving`.
 -/
 import Mathlib
 import Veil.TopSum
 
-/-! ## Propositions 5.3, 14.2, 14.3 and 14.4: a step judged by what it leaves, an added review, order of service, the exchange rule -/
+/-! ## Propositions 5.3, 13.4, 13.5 and 13.6: a step judged by what it leaves, an added review, order of service, the exchange rule -/
 
 section
 
@@ -63,7 +63,7 @@ theorem fixed_margin_count {μ g V : ℕ → ℝ} {τ : ℕ} {g₀ : ℝ}
     (τ : ℝ) * g₀ ≤ V 0 := by
   sorry
 
-/-! ## Proposition 14.2: what an added review must beat -/
+/-! ## Proposition 13.4: what an added review must beat -/
 
 theorem topSum_add_le {n m : ℕ} (hm : m ≤ n) (v y : Fin n → ℝ) :
     topSum m (v + y) ≤ topSum m v + topSum m y := by
@@ -91,7 +91,7 @@ theorem own_delay_eq {n : ℕ} (u uo dl z e : Fin n → ℝ) :
       = ∑ p, (uo p - u p) * dl p * z p := by
   sorry
 
-/-! ## Proposition 14.3: order of service with reviews that cannot be left -/
+/-! ## Proposition 13.5: order of service with reviews that cannot be left -/
 
 /-- What a class receives, after earlier classes (burst `Y0`, rate `Y1`) and blocking work `b`, is a rate-latency
 service with rate `Ω - Y1` and latency `(Ω T + b + Y0) / (Ω - Y1)`. -/
@@ -113,7 +113,7 @@ theorem urgent_wait_mixed (Ω Ωr T b' Y0 Y1 : ℝ) (hΩr : 0 < Ωr) (hΩ : Ωr 
       Y0 + Y1 * x ≤ max (Ωr * (x + w - T)) (Ω * (x + w - T) - b') := by
   sorry
 
-/-! ## Proposition 14.4: the exchange rule -/
+/-! ## Proposition 13.6: the exchange rule -/
 
 /-- Saving of an allocation: class `j`, given `k j` reviews, saves its first `k j` steps. -/
 def saving {J : ℕ} (δ : Fin J → ℕ → ℝ) (k : Fin J → ℕ) : ℝ :=
@@ -146,7 +146,7 @@ end Veil.Spillover
 
 end
 
-/-! ## Proposition 14.2: what an added review must beat, with each delayed unit charged from its own bound -/
+/-! ## Proposition 13.4: what an added review must beat, with each delayed unit charged from its own bound -/
 
 section
 
@@ -164,7 +164,7 @@ def advVec {ι C : Type} [Fintype C] (g : ℝ) (io : C → ℝ) (lam : ℝ) (e :
 def newBound {C : Type} [DecidableEq C] (j : C) (ij' : ℝ) (i2 : C → ℝ) : C → ℝ :=
   fun i => if i = j then ij' else i2 i
 
-/-- **The change `Δ` of Proposition 14.2.** The work of class `j` that still runs, `e j p − z j p`, gains
+/-- **The change `Δ` of Proposition 13.4.** The work of class `j` that still runs, `e j p − z j p`, gains
 `io j − ij'`; the work of every other class that still runs loses `i2 i − io i` to the load; the delayed work
 `z i p` of every class moves from its old bound `io i` to the outside's `lam`. -/
 def reviewDelta {ι C : Type} [Fintype C] [DecidableEq C] (g : ℝ) (io : C → ℝ) (j : C) (ij' : ℝ) (i2 : C → ℝ)
@@ -192,14 +192,14 @@ noncomputable def wholeClassBound {ι C : Type} [Fintype ι] [DecidableEq ι] [F
 
 /-! ## The change, cell by cell -/
 
-/-- **Proposition 14.2, one cell.** Of the exposure `e` of one party in the reviewed class, `e − z` still runs, at
+/-- **Proposition 13.4, one cell.** Of the exposure `e` of one party in the reviewed class, `e − z` still runs, at
 the new bound `inew`, and `z` is delayed and counts at the outside's `lam`. The cell's hazard changes by the gain on
 the work that still runs plus the move of the delayed work from its OLD bound to the outside's. -/
 theorem retained_cell_eq (g io inew lam e z : ℝ) :
     g * (inew * (e - z) + lam * z) - g * (io * e) = g * (-(io - inew) * (e - z) + (lam - io) * z) := by
   sorry
 
-/-- **Proposition 14.2, the identity for `Δ`.** The adversarial vector of the plan with the review (work that still
+/-- **Proposition 13.4, the identity for `Δ`.** The adversarial vector of the plan with the review (work that still
 runs checked at the new bounds, delayed work added to the refused) is the vector of the plan without it plus `Δ`,
 party by party. -/
 theorem retained_delta_eq {ι C : Type} [Fintype C] [DecidableEq C] (g : ℝ) (io : C → ℝ) (j : C) (ij' : ℝ)
@@ -210,7 +210,7 @@ theorem retained_delta_eq {ι C : Type} [Fintype C] [DecidableEq C] (g : ℝ) (i
 
 /-! ## Part (b): two sufficient bounds -/
 
-/-- **Proposition 14.2(b), the first bound.** With potency `g ≥ 0`, delayed work never negative, the load never
+/-- **Proposition 13.4(b), the first bound.** With potency `g ≥ 0`, delayed work never negative, the load never
 lowering another class's bound, and `iz` at most the old bound of every class with delayed work, the adversarial
 term of the plan with the review is at most `Top_m(v) − G + γ(λ̄_A − ῑ_z)^+ Top_m(z) + γ Top_m(load)`, with the gain
 `G` on the work of class `j` that still runs. -/
@@ -222,7 +222,7 @@ theorem retained_review_le {ι C : Type} [Fintype ι] [DecidableEq ι] [Fintype 
       ≤ retainedBound m g io j ij' i2 lam iz e z r := by
   sorry
 
-/-- **Proposition 14.2(b), the second bound.** The adversarial term changes by at most `Top_m(Δ)`: the largest
+/-- **Proposition 13.4(b), the second bound.** The adversarial term changes by at most `Top_m(Δ)`: the largest
 change over one set of `m` parties counted before and after. -/
 theorem retained_delta_le {ι C : Type} [Fintype ι] [DecidableEq ι] [Fintype C] [DecidableEq C] (m : ℕ) (g : ℝ)
     (io : C → ℝ) (j : C) (ij' : ℝ) (i2 : C → ℝ) (lam : ℝ) (e z : C → ι → ℝ) (r : ι → ℝ) :
@@ -230,7 +230,7 @@ theorem retained_delta_le {ι C : Type} [Fintype ι] [DecidableEq ι] [Fintype C
       - Veil.topSum m (advVec g io lam e r) ≤ Veil.topSum m (reviewDelta g io j ij' i2 lam e z) := by
   sorry
 
-/-- **Proposition 14.2(a) and `HD`, the own hazard of delayed honest work.** A share `dl p`, between `0` and its
+/-- **Proposition 13.4(a) and `HD`, the own hazard of delayed honest work.** A share `dl p`, between `0` and its
 upper end `dlbar p`, of the delayed work `z p ≥ 0` leaves and runs at `uo p` in place of `u p`. The change of the
 own hazards, `Σ (uo p − u p)·dl p·z p` (`own_delay_eq`), is at most `Σ (uo p − u p)^+·dlbar p·z p`. -/
 theorem own_delay_le {ι : Type} [Fintype ι] (u uo dl dlbar z : ι → ℝ) (hz : ∀ p, 0 ≤ z p)
@@ -240,7 +240,7 @@ theorem own_delay_le {ι : Type} [Fintype ι] (u uo dl dlbar z : ι → ℝ) (hz
 
 /-! ## Part (c): the gain on the whole class -/
 
-/-- **Proposition 14.2(c), the sound form.** The gain may be counted on the whole class if the price of the delay
+/-- **Proposition 13.4(c), the sound form.** The gain may be counted on the whole class if the price of the delay
 counts class `j` at its NEW bound: `iz ≤ ij'` wherever work of class `j` is delayed, and `iz` at most the old bound
 of every other class with delayed work. -/
 theorem whole_class_review_le {ι C : Type} [Fintype ι] [DecidableEq ι] [Fintype C] [DecidableEq C] (m : ℕ)
@@ -296,7 +296,7 @@ end Veil.Spillover
 
 end
 
-/-! ## Proposition 14.3: order of service with reviews that cannot be left, at the queue -/
+/-! ## Proposition 13.5: order of service with reviews that cannot be left, at the queue -/
 
 section
 
@@ -304,7 +304,7 @@ open scoped BigOperators
 
 namespace Veil.Spillover
 
-/-- **Proposition 14.3, part 1, at the queue.** `H` is the classes served before class `c`, `M` class `c`, `L` the
+/-- **Proposition 13.5, part 1, at the queue.** `H` is the classes served before class `c`, `M` class `c`, `L` the
 classes after it. Over every stretch of rounds `s, …, t − 1` that starts with no work of `H` or `M` waiting and
 throughout which such work waits, review completes at least `Ω·max(0, t − s − T)` in all (`hserv`), and at most `b`
 of it is work of `L` (`hblock`: the reviews in progress that cannot be left). Work of `H` admitted over any rounds
@@ -328,7 +328,7 @@ theorem class_wait_le (aH aM cH cM cL QH QM : ℕ → ℝ) (Y0H Y1H Y0 Y1 Ω T b
       ∑ j ∈ Finset.range (u + 1), aM j ≤ ∑ j ∈ Finset.range t, cM j := by
   sorry
 
-/-- **Proposition 14.3, part 1, the first class.** With no class before it: over every stretch that starts with no
+/-- **Proposition 13.5, part 1, the first class.** With no class before it: over every stretch that starts with no
 first-class work waiting and throughout which first-class work waits, review completes at least `Ω·max(0, t − s − T)`
 in all, of which at most `b` is later work. Then by every round `t ≥ u + 1 + T + (b + Y0)/Ω` review has completed at
 least all the first-class work admitted in rounds `0, …, u`. -/
@@ -355,7 +355,7 @@ theorem strict_gives_class_service (cH cM cL QH QM QL : ℕ → ℝ) (Ω T : ℝ
       Ω * max 0 (((t : ℝ) - s) - T) ≤ ∑ j ∈ Finset.Ico s t, (cH j + cM j + cL j) := by
   sorry
 
-/-- **Proposition 14.3, part 2, at the queue.** Over every stretch that starts with no first-class work waiting and
+/-- **Proposition 13.5, part 2, at the queue.** Over every stretch that starts with no first-class work waiting and
 throughout which it waits, the first class is completed at least `Ωr·max(0, t − s − T)` by the seats that start
 nothing they cannot leave, and at least `Ω·max(0, t − s − T) − b'` by all seats. With `0 < Ωr ≤ Ω` and `Y1 ≤ Ωr`, by
 every round `t ≥ u + 1 + T + min(Y0/Ωr, (b' + Y0)/Ω)` review has completed at least all the first-class work
@@ -373,7 +373,7 @@ theorem urgent_wait_two_le (a c Q : ℕ → ℝ) (Y0 Y1 Ω Ωr T b' : ℝ)
   sorry
 
 /-- **Control: service over stretches that start with nothing waiting does not give part 1.** The premise of
-Proposition 14.1 on the whole queue (`Q + QL` empty at the start of the stretch) in place of `hserv`. Twelve
+Proposition 13.1 on the whole queue (`Q + QL` empty at the start of the stretch) in place of `hserv`. Twelve
 ordinary units are admitted in round `0`; review completes two a round in rounds `0–3`, nothing in rounds `4–7`, and
 one a round after; an urgent unit admitted in round `4` is completed in round `8`. With `Ω = 1`, `T = 0`, `b = 1`,
 `Y0 = 1`, `Y1 = 0` every premise holds, the bound is `2` rounds, and at `u = 4`, `t = 7` the conclusion fails. -/
@@ -396,7 +396,7 @@ end Veil.Spillover
 
 end
 
-/-! ## Proposition 14.4: the exchange rule, priced reviews and the box of inputs -/
+/-! ## Proposition 13.6: the exchange rule, priced reviews and the box of inputs -/
 
 section
 
@@ -413,7 +413,7 @@ def layerSaving {J : ℕ} (δ : Fin J → ℕ → ℝ) (k : Fin J → ℕ) : ℝ
 def slotSaving {J : ℕ} (δ : Fin J → ℕ → ℝ) (w x : Fin J → ℕ) : ℝ :=
   layerSaving δ (fun j => x j / w j)
 
-/-- **Proposition 14.4, part 1, with layers of unequal cost.** One more review of class `j` costs `w j` slots. If a
+/-- **Proposition 13.6, part 1, with layers of unequal cost.** One more review of class `j` costs `w j` slots. If a
 price `lam ≥ 0` per slot separates the steps an allocation `k` uses (each saves at least `lam·w j`) from those it
 leaves (each saves at most `lam·w j`), then every allocation of cost at most `K` saves at most `lam` times the
 slots `k` leaves idle more than `k`. (The inequality holds whatever `k` costs; it is of use when `k` costs at most
@@ -425,7 +425,7 @@ theorem priced_allocation_le {J : ℕ} (δ : Fin J → ℕ → ℝ) (w k : Fin J
       layerSaving δ k' ≤ layerSaving δ k + lam * ((K : ℝ) - ∑ j, (w j : ℝ) * (k j : ℝ)) := by
   sorry
 
-/-- **Proposition 14.4, part 1, with layers of unequal cost: a priced allocation that uses all `K` slots is
+/-- **Proposition 13.6, part 1, with layers of unequal cost: a priced allocation that uses all `K` slots is
 least.** -/
 theorem priced_allocation_least {J : ℕ} (δ : Fin J → ℕ → ℝ) (w k : Fin J → ℕ) (K : ℕ) (lam : ℝ)
     (hlam : 0 ≤ lam) (hK : ∑ j, w j * k j = K) (hused : ∀ j i, i < k j → lam * (w j : ℝ) ≤ δ j i)
@@ -445,7 +445,7 @@ theorem bundled_exchange_fails :
       slotSaving δ w x < slotSaving δ w x' := by
   sorry
 
-/-- **Proposition 14.4, part 4, when the two tests agree.** `va x` is the saving displaced and `vb x` the new
+/-- **Proposition 13.6, part 4, when the two tests agree.** `va x` is the saving displaced and `vb x` the new
 saving at the point `x` of a finite box. If one point `x₀` gives `vb` its least and `va` its largest value, the move
 gains at every point exactly when the least `vb` exceeds the largest `va`. Savings that depend on separate inputs
 have such a point; the savings need not depend on separate inputs to have one. -/
@@ -455,7 +455,7 @@ theorem box_dominance_common_point {X : Type*} [Fintype X] [Nonempty X] (va vb :
       Finset.univ.sup' Finset.univ_nonempty va < Finset.univ.inf' Finset.univ_nonempty vb := by
   sorry
 
-/-- **Proposition 14.4, part 4, the comparison of separate ends is the stronger test.** The least gain over the
+/-- **Proposition 13.6, part 4, the comparison of separate ends is the stronger test.** The least gain over the
 box is at least the least new saving less the largest saving displaced. -/
 theorem box_gap_ge {X : Type*} [Fintype X] [Nonempty X] (va vb : X → ℝ) :
     Finset.univ.inf' Finset.univ_nonempty vb - Finset.univ.sup' Finset.univ_nonempty va
@@ -471,7 +471,7 @@ theorem separate_inputs_not_needed :
         - Finset.univ.sup' Finset.univ_nonempty (fun x : Fin 2 => 1 + (x : ℝ)) := by
   sorry
 
-/-- **Proposition 14.4, the worked box at a ratio of 9, every point.** With `ρ ∈ [0.12, 0.154]` and
+/-- **Proposition 13.6, the worked box at a ratio of 9, every point.** With `ρ ∈ [0.12, 0.154]` and
 `s ∈ [0, 0.01]` shared by the two classes, a third authorizer on nine times the exposure saves more than the second
 authorizer it displaces, at every point of the box. -/
 theorem ratio_nine_pointwise (ρ s : ℝ) (hρ0 : 12 / 100 ≤ ρ) (hρ1 : ρ ≤ 154 / 1000) (hs0 : 0 ≤ s)
@@ -490,7 +490,7 @@ theorem new_end_ge (ρ s : ℝ) (hρ0 : 12 / 100 ≤ ρ) (hρ1 : ρ ≤ 154 / 10
     (1 - 1 / 100) * (12 / 100) ^ 2 * (1 - 12 / 100) ≤ (1 - s) * ρ ^ 2 * (1 - ρ) := by
   sorry
 
-/-- **Proposition 14.4, the worked box at a ratio of 9, separate ends.** The least new saving, times nine, does not
+/-- **Proposition 13.6, the worked box at a ratio of 9, separate ends.** The least new saving, times nine, does not
 exceed the largest saving displaced: the comparison of separate ends fails where the comparison at every point
 holds. -/
 theorem ratio_nine_ends_fail :

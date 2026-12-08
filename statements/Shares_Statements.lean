@@ -1,11 +1,11 @@
 /-
-veil: shares of a stated demand and the uniform rule (Sections 3 and 12). STATEMENTS, 4 December 2026.
+veil: shares of a stated demand and the uniform rule (Sections 3 and S6). STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Shares.lean` repeats every definition and statement word for word.
 Parties form a finite type `ι` with `n = Fintype.card ι` members; `topSum m e` is the most that `m` of them hold
 (`Veil.TopSum`), and a rule is safe for `m` and `K` when it keeps `topSum m` of the allocation within `K`. The cap
 rule's guarantee `min(D_p, K/m)` and the bound that no anonymous safe rule guarantees more are in the package
 (`Veil.cap_maximin`, `Veil.largest_safe_cap_ge`); this module states the proportional rule's share of Section 3 and the
-identity behind "with `m = n` ... the round's common cap is that rule" (Sprumont's uniform rule) of Sections 3 and 12.
+identity behind "with `m = n` ... the round's common cap is that rule" (Sprumont's uniform rule) of Sections 3 and S6.
 Sprumont's characterization itself is a cited theorem and is not stated.
 -/
 import Veil.TopSum
@@ -38,7 +38,7 @@ theorem prop_share_tendsto (m : ℕ) (K : ℝ) (p : ι) (hm0 : 0 < m) (hm : m < 
       (nhds 0) := by
   sorry
 
-/-- **With `m = n` the most `m` parties hold is the total (Sections 3 and 12).** `Top_n(e) = Σ_p e p`, so with `m = n`
+/-- **With `m = n` the most `m` parties hold is the total (Sections 3 and S6).** `Top_n(e) = Σ_p e p`, so with `m = n`
 and no records the round's constraint `c·Top_m(e) ≤ a` is a budget on the total, and the common cap with every demand
 above what the bound allows, `min(D_p, θ)` with `c·Σ_p min(D_p, θ) = a`, is the uniform rule. -/
 theorem topSum_card_eq_sum (e : ι → ℝ) : topSum (Fintype.card ι) e = ∑ p, e p := by

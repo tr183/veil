@@ -1,4 +1,4 @@
-"""Check 1 (the ledger, Section 5; Appendix B, "The ledger") and check 2 (restarting the allowance), by exact computation.
+"""Check 1 (the ledger, Section 5; Section S1, "The ledger") and check 2 (restarting the allowance), by exact computation.
 
 For every allotment rule and two adversary models, the worst adversary is found by dynamic programming over the
 adversary's choices (how many of its parties attempt in each round, as a function of everything it knows), so the

@@ -58,7 +58,7 @@ theorem rate_test_needs_antitone :
 
 /-! ### Conclusions -/
 
-/-- Proposition 14.9's chance is not the chance with replacement: two roles of four, `k = 2`, give `C(2,2)/C(4,2) =
+/-- Proposition 13.14's chance is not the chance with replacement: two roles of four, `k = 2`, give `C(2,2)/C(4,2) =
 1/6`, below `(2/4)² = 1/4`. -/
 theorem composite_not_with_replacement :
     ((Nat.choose 2 2 : ℝ) / Nat.choose 4 2) ≠ ((2 : ℝ) / 4) ^ 2 := by
@@ -89,7 +89,7 @@ theorem restart_not_bounded_by_a : ¬ harmWithin coinB harmB 1000 [] ≤ 9 / 100
   norm_num at this
   linarith
 
-/-- Appendix B's ledger does not admit a sixth allotment beyond the five after `100 − 5` more: after `101` rounds at
+/-- Appendix D's ledger does not admit a sixth allotment beyond the five after `100 − 5` more: after `101` rounds at
 `9/100,000` the remaining allowance would be negative. -/
 theorem appB_no_101st_round :
     ∀ h : List Bool, h.length = 101 → remaining (9 / 1000) (fun _ => 9 / 100000) h < 0 := by

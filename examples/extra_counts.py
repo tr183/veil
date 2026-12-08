@@ -1,12 +1,10 @@
-"""Extra counts for Appendix D. Run: python3 -I extra_counts.py
+"""Extra counts for Section S3. Run: python3 -I extra_counts.py
 1. X4: planted (or red-team) guilty cases of the least incriminating class needed to certify the removal chance r above
    what branch B1 of decisions.py needs (kappa >= M/(T mP), so r >= M/(T mP (1 - iota_2)) with pi_A in r), at delta_s = 1/6000,
-   power 0.8, exact binomial with the KL lower bound (valid for [0,1] means). Every count is tried, so each count
-   printed is the least that suffices (the power is not monotone in n: at r = 1/50 it is below 0.8 again from 3,581
-   to 3,737). Lean-checked for r = 0.72, 1/10 and 1/50: Veil.Leftovers.worked_removal_five, worked_removal_cases.
+   power 0.8, exact binomial with the KL lower bound (valid for [0,1] means).
 2. X2: the honest window bought per planted honest case: n_H = ceil(ln(1/delta_s)/(-ln(1 - epsW/Jbar))) cases certify
    a panel wrongful rate epsW/Jbar with none wrongful; the window is Jbar/(psi piH); their ratio.
-3. Under Proposition D.2 the break-even condition for removal is M <= T mP (1 - s) kappa', kappa' = (1 - rho^k) r.
+3. Under Proposition S3.2 the break-even condition for removal is M <= T mP (1 - s) kappa', kappa' = (1 - rho^k) r.
 """
 import math
 
@@ -71,5 +69,5 @@ print(f'   in closed form, rounds per case ~ epsW/(ln(1/delta_s) psi piH): {epsW
       f' {epsW / (LN * psi * 0.01):.3f} (piH = 1/100)')
 
 kc = (1 - rho ** 2) * 0.7219
-print(f'\n3. D.2 break-even: M/(mP (1 - s) kappa\') = {M / (mP * (1 - s) * kc):.4f} rounds'
+print(f'\n3. S3.2 break-even: M/(mP (1 - s) kappa\') = {M / (mP * (1 - s) * kc):.4f} rounds'
       f' (kappa\' = {kc:.4f}; the paper\'s M/(mP kappa) = {M / (mP * (1 - i2) * 0.7219):.4f})')

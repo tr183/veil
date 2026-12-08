@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# native_replay.sh: build the native program veil-kernel and replay Appendix B's log and its seeded faults through it.
+# native_replay.sh: build the native program veil-kernel and replay Appendix D's log and its seeded faults through it.
 #
-#   scripts/native_replay.sh                 Appendix B's log and faults 1 to 7, compared entry by entry with the
+#   scripts/native_replay.sh                 Appendix D's log and faults 1 to 7, compared entry by entry with the
 #                                            Python transcriptions (examples/kernel_replay_compare.py)
 #   scripts/native_replay.sh WORLDS          also the pilot's runs in WORLDS (examples/pilot_kernel_replay.py)
 #
@@ -39,7 +39,7 @@ fi
 EXE="$T/proj/.lake/build/bin/veil-kernel"
 echo "built $EXE"
 rc=0
-echo "== Appendix B's log and faults 1 to 7"
+echo "== Appendix D's log and faults 1 to 7"
 python3 -I examples/worked_installation_export.py --export "$T/export" > "$T/worked.out" || { echo "export FAILED"; exit 1; }
 python3 -I examples/kernel_replay_compare.py "$EXE" "$T/export" || rc=1
 if [ $# -ge 1 ]; then

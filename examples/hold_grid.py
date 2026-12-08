@@ -1,4 +1,4 @@
-"""Grids for the held batch's G_P (Section 7, Proposition 7.10) in Veil.MeasuredIII. Run: python3 -I hold_grid.py
+"""Grids for the held batch's G_P (Section 7, Proposition 7.17) in Veil.MeasuredIII. Run: python3 -I hold_grid.py
 (add --lean to print the Lean definitions gridK2, ..., gridRightK3 instead of the summary).
 
 g(theta) = (qbar + (1 - qbar) theta)^k (1 - h^j),  h = 1 - (1 - ((1 - qbar) theta)^kP)^P,  qbar = 6/100,

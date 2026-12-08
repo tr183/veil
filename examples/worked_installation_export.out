@@ -38,7 +38,7 @@ round 1: cap theta* = 3333 calls = 3333/10000 units; limits [3333, 1500, 3333, 3
   load 23164 calls within the certified load 25000: True
   remaining L = 8820000000000 = 441/50000  spent = 180000000000  (T3's work stops at the hold; its unused limit is not credited)
 == Round 2: T3 held, not served; finding; T3 removed
-  T3's trial charged eps_W/(1*2) = 1/200 of its lifetime eps_W = 1/100; finding in two steps (panel, then confirmation); deposit forfeited; T3's state archived
+  T3's trial charged eps_W/(1*2) = 1/200, half of its lifetime eps_W = 1/100; finding in two steps (panel, then confirmation); deposit forfeited; T3's state archived
 round 2: cap theta* = 3900 calls = 39/100 units; limits [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900]
   in the reals theta* = 3900.52 calls; served below it in full: ['T2', 'T6']
   admitted [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900] (total 24500 calls)
@@ -72,7 +72,7 @@ round 4: cap theta* = 3900 calls = 39/100 units; limits [3900, 1500, 0, 3900, 39
   remaining L = 8550000000000 = 171/20000  spent = 450000000000  (G1's leases resume within their term after restart)
 == Round 5: the certificate C-pi1 fails at the update; the class is closed
   no round opened; remaining stays 8550000000000 = 171/20000; nothing credited, nothing re-debited; the failure was paid for by C-pi1's share 1/8000 of delta_stat
-  a new certificate on pi_1 would be the bottleneck's certificate 4, charged 1/80000 from the 1/16000 kept; its plants need reviewer time reserved by the calendar (B.2); the example ends before that evidence is in
+  a new certificate on pi_1 would be the bottleneck's certificate 4, charged 1/80000 from the 1/16000 kept; its plants need reviewer time reserved by the calendar (D.2); the example ends before that evidence is in
 == The ledger, round by round
   t  theta*  total admitted  C(e) (1e-15)     a_t (1e-15)   L after (fraction)
   0    3333           24831     89978957604     90000000000   891/100000
@@ -100,7 +100,7 @@ round 4: cap theta* = 3900 calls = 39/100 units; limits [3900, 1500, 0, 3900, 39
   fault 5, two signatures: 78 entries; 1 finding(s); first: entry 77: 2 signatures, fewer than Q = 5
   fault 6, forked view: 79 entries; 2 finding(s); first: entry 78: does not follow the last state seen
   fault 7, forfeit without confirmation: 77 entries; 1 finding(s); first: entry 57: a forfeit with no confirming second step
-== Quorum, N = 7, Q = 5 (Proposition 13.4)
+== Quorum, N = 7, Q = 5 (Proposition 12.6)
   any two quorums share at least 3 seats; 2Q - N = 3; blocking needs N - Q + 1 = 3; harmful level z = 3; 3f + 1 <= N for f = 2: True
   a partition of 4 and 3 seats: quorum on either side? False, False: no new decision issues, leases already signed run to their term
   copied: each of G1, G2 grants up to the round's free 90000000000; merged consumption up to 180000000000 = 2.0 allotments

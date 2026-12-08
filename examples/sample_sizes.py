@@ -1,4 +1,4 @@
-"""Sample sizes for the experiments of Appendix D.
+"""Sample sizes for the experiments of Section S3.
 Run: python3 -I sample_sizes.py [reps]   (needs numpy and scipy)
 
 Bounds used (all valid, none approximate):
@@ -125,7 +125,7 @@ def main():
     print(f'   route 1 (Section 10 step 2: s_bar from the all-{A}-pass rate, theta_bar from single passes, each at delta_s;'
           ' independence outside blind rounds):')
     print('   route 2 (no independence: one bound on the per-item statistic sum_j C(3,j) q^(3-j) (1-q)^j C(y,j)/C(A,j),'
-          ' the k = 3 escape bound of Prop 7.11 with honest moments, at delta_s):')
+          ' the k = 3 escape bound of Prop 7.18 with honest moments, at delta_s):')
     print('      items   route 1 mean share (5%-95%)      route 2 mean share (5%-95%)')
     res = {}
     for n in ns:

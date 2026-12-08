@@ -1,10 +1,10 @@
 /-
-veil: W23, the propositions of the eighth review (Sections 10, 13, Appendix B and S7.11). STATEMENTS, 5 December 2026.
+veil: W23, the propositions of the eighth review (Sections 10, 12, Appendix D and S4.11). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Review8.lean` repeats every definition and statement word for word,
 helper lemmas included. This file was made from the proof file by replacing each proof with `sorry`.
-Propositions 10.7(e), 10.17(2) and (5), 10.19(a), 13.16(5), the guarantee with removal with the lives counted over the
-horizon, the level criterion signed and clipped, and Appendix B.4's confirmation keyed on the case, and
-Section S7.11's attempts that share one level.
+Propositions 10.7(e), 10.17(2) and (5), 10.13(a), 12.2(5), the guarantee with removal with the lives counted over the
+horizon, the level criterion signed and clipped, and Appendix D.4's confirmation keyed on the case, and
+Section S4.11's attempts that share one level.
 -/
 import Veil.Guarantee3
 import Veil.Guarantee2
@@ -230,7 +230,7 @@ theorem escape_raises_floor_one_party :
 
 end Escape
 
-/-! ## C. Proposition 10.19(a): the slope of an affine hazard is a subgradient -/
+/-! ## C. Proposition 10.13(a): the slope of an affine hazard is a subgradient -/
 
 section Subgradient
 
@@ -244,7 +244,7 @@ theorem affine_below_convex (H : (ι → ℝ) → ℝ) (hH : ConvexOn ℝ Set.un
     (c : ℝ) (haff : ∀ e ∈ planBox D, H e = c + ∑ p, g p * e p) (e : ι → ℝ) : c + ∑ p, g p * e p ≤ H e := by
   sorry
 
-/-- **Proposition 10.19(a), the slope of an affine hazard is a subgradient.** Let `H` be convex on `ℝⁿ` and affine on
+/-- **Proposition 10.13(a), the slope of an affine hazard is a subgradient.** Let `H` be convex on `ℝⁿ` and affine on
 the box `0 ≤ e ≤ D`, `H(e) = c + g·e` there, with every `D_p > 0`. Then `g` is a subgradient of `H` at every plan `e*`
 of the box: `H(e*) + g·(e − e*) ≤ H(e)` for every `e`. -/
 theorem affine_slope_subgrad (H : (ι → ℝ) → ℝ) (hH : ConvexOn ℝ Set.univ H) (D g : ι → ℝ) (hD : ∀ p, 0 < D p)
@@ -252,7 +252,7 @@ theorem affine_slope_subgrad (H : (ι → ℝ) → ℝ) (hH : ConvexOn ℝ Set.u
     ∀ e es, es ∈ planBox D → H es + ∑ p, g p * (e p - es p) ≤ H e := by
   sorry
 
-/-- The round of the counterexample to Proposition 10.19(a)'s old reading: `m = 1`, `γ = 1`, `ῑ = 1/2`,
+/-- The round of the counterexample to Proposition 10.13(a)'s old reading: `m = 1`, `γ = 1`, `ῑ = 1/2`,
 `λ = (1/4, 1/2)`, `D = (2, 1)` and no own hazard. -/
 def hSub (e : Fin 2 → ℝ) : ℝ :=
   riskHazard 1 1 (1 / 2) ![1 / 4, 1 / 2] (fun _ => 0) (fun _ => 0) ![2, 1] e
@@ -261,7 +261,7 @@ def hSub (e : Fin 2 → ℝ) : ℝ :=
 theorem hSub_eq (e : Fin 2 → ℝ) : hSub e = max (1 / 2 * e 0 + 1 / 4 * (2 - e 0)) (1 / 2 * e 1 + 1 / 2 * (1 - e 1)) := by
   sorry
 
-/-- **Proposition 10.19(a), another qualifying subgradient prices less (`examples/statement_boundaries.py`, part A).**
+/-- **Proposition 10.13(a), another qualifying subgradient prices less (`examples/statement_boundaries.py`, part A).**
 In the round of `hSub`, `g = 0` is a subgradient at `e* = 0` (`H(0) ≤ H(e)` for every `e`, so `g·(e − e*) ≥ 0` on the box
 trivially and its price of any floor is `0`), `H = 1/2 + e₁/4` on the box, and the floor `(1, 0)` costs `1/4`. -/
 theorem floor_price_other_subgrad :
@@ -325,7 +325,7 @@ theorem clip_rate_eq (h qbar : ℝ) : qbar + min h (1 - qbar) = min 1 (h + qbar)
 
 end Renewal
 
-/-! ## E. Proposition 13.16(5): admission against committed obligations -/
+/-! ## E. Proposition 12.2(5): admission against committed obligations -/
 
 section Admission
 
@@ -333,7 +333,7 @@ open Veil.Panels4 Finset
 
 variable {ι κ σ β ρ : Type*} [Fintype ι] [Fintype κ]
 
-/-- **Proposition 13.16(5), admission while others hold the reserve.** Obligations `ι` already hold the reserve under
+/-- **Proposition 12.2(5), admission while others hold the reserve.** Obligations `ι` already hold the reserve under
 rules `rO` they have committed to (a route promised or dispatched); obligations `κ` are admitted. With finitely many
 outages, classes and routes, if some rules for the newcomers make the joint choice eligible in every outage, there is a
 least reserve `R₀`, attained by some newcomers' rules `rN₀` with the committed rules fixed, such that rules for the
@@ -346,7 +346,7 @@ theorem joint_admit_committed [Fintype σ] [Nonempty σ] [Fintype β] [Fintype �
         ∑ i, c i + univ.sup' univ_nonempty (fun s => ∑ i, v i (Sum.elim rO rN₀ i (obs i s)) s) ≤ R := by
   sorry
 
-/-- **Proposition 13.16(5), the committed charge is at least the least over all rules.** Rules that keep the committed
+/-- **Proposition 12.2(5), the committed charge is at least the least over all rules.** Rules that keep the committed
 obligations' rules and keep every admitted outage within `R` are rules; so the least reserve with the commitments kept
 is at least the least over all rules of part 4. -/
 theorem joint_admit_ge_free (R : ℝ) (c : ι ⊕ κ → ℝ) (obs : ι ⊕ κ → σ → β) (eligJ : (ι ⊕ κ → ρ) → σ → Prop)
@@ -355,14 +355,14 @@ theorem joint_admit_ge_free (R : ℝ) (c : ι ⊕ κ → ℝ) (obs : ι ⊕ κ �
       ∃ rules : ι ⊕ κ → β → ρ, JointKeeps R c obs eligJ v rules := by
   sorry
 
-/-- The charge of route `j` in outage `s` in the example of Proposition 13.16(5): route `0` charges `(2, 0)` and route
+/-- The charge of route `j` in outage `s` in the example of Proposition 12.2(5): route `0` charges `(2, 0)` and route
 `1` charges `(0, 2)` in the two outages. -/
 def exRoute (j s : Fin 2) : ℝ := if j = s then 2 else 0
 
 /-- The joint eligibility of the example: the second obligation (the newcomer) has route `0` only. -/
 def exElig (ch : Unit ⊕ Unit → Fin 2) (_s : Fin 2) : Prop := ch (Sum.inr ()) = 0
 
-/-- **Proposition 13.16(5), the example.** One obligation committed to route `0` (charging `(2, 0)`) where route `1`
+/-- **Proposition 12.2(5), the example.** One obligation committed to route `0` (charging `(2, 0)`) where route `1`
 (charging `(0, 2)`) was open to it, and a newcomer whose only route charges `(2, 0)`, with nothing charged before the
 outage is known. Alone, the first needs `2`. The least over all rules is `2` (the first moved to route `1`), but with
 the first kept on its route the admission needs `4`. -/
@@ -381,7 +381,7 @@ theorem joint_reassign_undercharges :
         (fun _ j s => exRoute j s) (Sum.elim (fun _ _ => 0) rN) → 4 ≤ R) := by
   sorry
 
-/-- **Proposition 13.16(5), finitely many routes.** With one outage and routes `j = 1, 2, …` charging `1 + 1/j`, the
+/-- **Proposition 12.2(5), finitely many routes.** With one outage and routes `j = 1, 2, …` charging `1 + 1/j`, the
 least reserve `1` is an infimum that no route attains. -/
 theorem reserve_inf_not_attained : (⨅ j : ℕ, (1 : ℝ) + 1 / ((j : ℝ) + 1)) = 1 ∧ ∀ j : ℕ, 1 < 1 + 1 / ((j : ℝ) + 1) := by
   sorry
@@ -519,7 +519,7 @@ theorem level_signed_ne_clipped :
 
 end Level
 
-/-! ## H. Appendix B.4: a confirmation keyed on the case -/
+/-! ## H. Appendix D.4: a confirmation keyed on the case -/
 
 section CaseKeyed
 
@@ -547,9 +547,9 @@ def forfeitsConfirmedCase (c : List (Fin 8 × ℕ)) : List CaseEntry → Bool
   | .forfeit p k :: l => decide ((p, k) ∈ c) && forfeitsConfirmedCase (c.erase (p, k)) l
   | .other :: l => forfeitsConfirmedCase c l
 
-/-- **Credit for one case does not carry to another (Appendix B.4, the deployment's two-case test).** A confirmation
+/-- **Credit for one case does not carry to another (Appendix D.4, the deployment's two-case test).** A confirmation
 for party `2` in case `0` followed by a forfeit of party `2` in case `1`: the case-keyed check refuses it, the
-party-keyed check of `Veil.BottleneckII.forfeitsConfirmed` (the one Appendix B's replay runs) accepts it. -/
+party-keyed check of `Veil.BottleneckII.forfeitsConfirmed` (the one Appendix D's replay runs) accepts it. -/
 theorem case_credit_does_not_carry :
     forfeitsConfirmedCase [] [.confirm 2 0, .forfeit 2 1] = false ∧
       forfeitsConfirmed [] ([CaseEntry.confirm 2 0, .forfeit 2 1].map CaseEntry.toAppB) = true := by
@@ -577,7 +577,7 @@ theorem case_implies_party : ∀ (l : List CaseEntry) (c : List (Fin 8 × ℕ)),
 
 end CaseKeyed
 
-/-! ## I. Section S7.11, rules of reporting: attempts share one level -/
+/-! ## I. Section S4.11, rules of reporting: attempts share one level -/
 
 section Attempts
 

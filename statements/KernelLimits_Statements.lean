@@ -1,5 +1,5 @@
 /-
-veil: the admission kernel with a limit for each party, checked by the linear-programming form of Top_m (Section 13).
+veil: the admission kernel with a limit for each party, checked by the linear-programming form of Top_m (Section 12).
 STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/KernelLimits.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here. This file was made from the proof file by replacing each

@@ -1,4 +1,4 @@
-"""veil sim: the shared model (Section 10 and Appendix B), in exact fractions and in floats.
+"""veil sim: the shared model (Section 10 and Section S1), in exact fractions and in floats.
 
 Round t: the controller's allotment a_t comes from the ledger (Section 5). Every party gets the common cap
 e_t = min(Dmax, a_t / (gamma * iota * m + U), 1/gamma), with iota = s + (1 - s) * rhoA**k the escape chance of an

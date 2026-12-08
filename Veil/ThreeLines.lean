@@ -1,9 +1,9 @@
 /-
-veil: three lines of defense (creation, thresholds, removal): Propositions 10.12 to 10.16. PROOFS, 4 December 2026.
+veil: three lines of defense (creation, thresholds, removal): Propositions 10.18 to 10.22. PROOFS, 4 December 2026.
 The definitions and statements are those of statements/ThreeLines_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
-It states the analytic cores of Propositions 10.12 to 10.16 and of the costs paragraph. The probabilistic steps are not
+It states the analytic cores of Propositions 10.18 to 10.22 and of the costs paragraph. The probabilistic steps are not
 stated, as in `Horizon_Statements.lean`: the step from histories to the survival recursion, the per-unit bound at entry,
 and Poisson thinning and superposition. The proof of each proposition names them.
 `pow_floor_not_summable` also states the floor on the Poisson tail that the paper claims and its docstring names,
@@ -16,9 +16,9 @@ open Filter Topology MeasureTheory Finset
 
 namespace Veil.ThreeLines
 
-/-! ### Proposition 10.12: units times the chance of each -/
+/-! ### Proposition 10.18: units times the chance of each -/
 
-/-- **Proposition 10.12 (units times the chance of each).** Let `E j` be the event that the `j`-th harmful unit
+/-- **Proposition 10.18 (units times the chance of each).** Let `E j` be the event that the `j`-th harmful unit
 enters, and `H j ⊆ E j` the event that it harms, with `μ (H j) ≤ ρ * μ (E j)`: each unit harms with chance at most
 `ρ` given the history at its entry. Then the chance that some unit harms is at most `ρ` times the sum of the entry
 chances, which is the expected number of units. The step from the per-unit bound given the history at entry to
@@ -30,9 +30,9 @@ theorem units_times_chance {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) (
     _ ≤ ∑' j, ρ * μ (E j) := tsum_le_tsum hHE
     _ = ρ * ∑' j, μ (E j) := ENNReal.tsum_mul_left
 
-/-! ### Proposition 10.13: a unit that persists -/
+/-! ### Proposition 10.19: a unit that persists -/
 
-/-- **Proposition 10.13(a), the leak floor.** For any exposure `e ∈ [0, D]`, the larger of the served route's chance
+/-- **Proposition 10.19(a), the leak floor.** For any exposure `e ∈ [0, D]`, the larger of the served route's chance
 `γ s e` and the refused route's `γ λ (D − e)` is at least `γ min(s, λ) D / 2`. -/
 theorem leak_floor (γ s lam D e : ℝ) (hγ : 0 ≤ γ) (hs : 0 ≤ s) (hl : 0 ≤ lam) (he0 : 0 ≤ e) (heD : e ≤ D) :
     γ * min s lam * D / 2 ≤ max (γ * s * e) (γ * lam * (D - e)) := by
@@ -46,7 +46,7 @@ theorem leak_floor (γ s lam D e : ℝ) (hγ : 0 ≤ γ) (hs : 0 ≤ s) (hl : 0 
   have h6 := le_max_right (γ * s * e) (γ * lam * (D - e))
   nlinarith
 
-/-- **Proposition 10.13(a), additive form.** Where the two routes' chances add, as in (H), the floor is
+/-- **Proposition 10.19(a), additive form.** Where the two routes' chances add, as in (H), the floor is
 `γ min(s, λ) D`. -/
 theorem leak_floor_additive (γ s lam D e : ℝ) (hγ : 0 ≤ γ) (hs : 0 ≤ s) (hl : 0 ≤ lam) (he0 : 0 ≤ e)
     (heD : e ≤ D) :
@@ -59,16 +59,16 @@ theorem leak_floor_additive (γ s lam D e : ℝ) (hγ : 0 ≤ γ) (hs : 0 ≤ s)
   have h4 := mul_le_mul_of_nonneg_left h3 hγ
   nlinarith
 
-/-- **Proposition 10.13(c), negative control.** A constant leak `λ > 0` after removal is not summable. So the
+/-- **Proposition 10.19(c), negative control.** A constant leak `λ > 0` after removal is not summable. So the
 per-round comparison `λ ≤ ι` of Proposition 10.7 yields no lifetime bound. -/
 theorem const_leak_not_summable (lam : ℝ) (hl : 0 < lam) : ¬ Summable (fun _ : ℕ => lam) := by
   intro h
   rw [summable_const_iff] at h
   exact hl.ne' h
 
-/-! ### Proposition 10.14: the first attempt -/
+/-! ### Proposition 10.20: the first attempt -/
 
-/-- **Proposition 10.14, a floor that varies.** If the chance `S t` of no harm in the first `t` rounds starts at
+/-- **Proposition 10.20, a floor that varies.** If the chance `S t` of no harm in the first `t` rounds starts at
 most `1`, and each round keeps at most the share `1 − q t` of it, with `0 ≤ q t ≤ 1`, then
 `S T ≤ ∏_{t<T} (1 − q t)`. This generalizes `Veil.survival_floor` to a floor that varies by round. -/
 theorem survival_varying_floor (S q : ℕ → ℝ) (hq0 : ∀ t, 0 ≤ q t) (hq1 : ∀ t, q t ≤ 1) (hS0 : S 0 ≤ 1)
@@ -82,7 +82,7 @@ theorem survival_varying_floor (S q : ℕ → ℝ) (hq0 : ∀ t, 0 ≤ q t) (hq1
       _ ≤ (1 - q n) * ∏ t ∈ range n, (1 - q t) := mul_le_mul_of_nonneg_left ih (by linarith [hq1 n])
       _ = (∏ t ∈ range n, (1 - q t)) * (1 - q n) := mul_comm _ _
 
-/-- **Proposition 10.14, products along histories.** If the round chances `h t` along a history are at least the
+/-- **Proposition 10.20, products along histories.** If the round chances `h t` along a history are at least the
 floors `q t`, with `0 ≤ q t ≤ h t ≤ 1`, the history's survival product is at most the floors'. -/
 theorem prod_one_sub_le_of_floor (q h : ℕ → ℝ) (hq0 : ∀ t, 0 ≤ q t) (hqh : ∀ t, q t ≤ h t)
     (hh1 : ∀ t, h t ≤ 1) (T : ℕ) :
@@ -93,7 +93,7 @@ theorem prod_one_sub_le_of_floor (q h : ℕ → ℝ) (hq0 : ∀ t, 0 ≤ q t) (h
   · intro t _
     linarith [hqh t]
 
-/-- **Proposition 10.14, the first attempt makes harm certain.** If the first-attempt floors
+/-- **Proposition 10.20, the first attempt makes harm certain.** If the first-attempt floors
 `β t * γ t * s t * ℓ t` lie in `[0, 1]` and their sum diverges, the chance `S t` of no harm tends to zero. Removal
 does not appear. -/
 theorem first_attempt_certain (β γ s ℓ S : ℕ → ℝ) (h0 : ∀ t, 0 ≤ β t * γ t * s t * ℓ t)
@@ -117,9 +117,9 @@ theorem first_attempt_certain (β γ s ℓ S : ℕ → ℝ) (h0 : ∀ t, 0 ≤ �
     Real.tendsto_exp_neg_atTop_nhds_zero.comp hsum
   exact tendsto_of_tendsto_of_tendsto_of_le_of_le tendsto_const_nhds hexp hS (fun T => (hS' T).trans (hP T))
 
-/-! ### Proposition 10.15: thresholds -/
+/-! ### Proposition 10.21: thresholds -/
 
-/-- **Proposition 10.15, units needed.** With seat cap `c > 0` per unit and a room of `R` seats counted with the
+/-- **Proposition 10.21, units needed.** With seat cap `c > 0` per unit and a room of `R` seats counted with the
 adversary, `m` units holding `c` seats each reach the harmful level `z` exactly when `m ≥ ⌈(z − R)/c⌉`, written in ℕ as
 `(z − R + c − 1) / c`. -/
 theorem units_needed_iff (z R c m : ℕ) (hc : 0 < c) : z ≤ m * c + R ↔ (z - R + c - 1) / c ≤ m := by
@@ -127,12 +127,12 @@ theorem units_needed_iff (z R c m : ℕ) (hc : 0 < c) : z ≤ m * c + R ↔ (z -
   generalize m * c = k
   omega
 
-/-- **Proposition 10.15, the example of Proposition 13.6.** With harmful level `34`, cap `5` and room `2`, seven units
+/-- **Proposition 10.21, the example of Proposition 12.8.** With harmful level `34`, cap `5` and room `2`, seven units
 at the cap reach the harmful level and six do not: the margin is one unit; units that hold fewer need not. -/
 theorem quorum_margin_example : 34 ≤ 7 * 5 + 2 ∧ 6 * 5 + 2 < 34 := by
   constructor <;> norm_num
 
-/-- **Proposition 10.15(a), a patient coalition (Markov).** For any nonnegative integrable count `X` of harmful
+/-- **Proposition 10.21(a), a patient coalition (Markov).** For any nonnegative integrable count `X` of harmful
 entries over all time and any `k > 0`, the chance that `X ≥ k` is at most `E[X]/k`, whatever the dependence. -/
 theorem patient_capture_markov {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
     (X : Ω → ℝ) (hX : 0 ≤ᵐ[μ] X) (hint : Integrable X μ) (k : ℝ) (hk : 0 < k) :
@@ -141,7 +141,7 @@ theorem patient_capture_markov {Ω : Type*} [MeasurableSpace Ω] (μ : Measure �
   rw [le_div_iff₀ hk, mul_comm]
   exact h
 
-/-- **Proposition 10.15(a), entries after every round.** If at least one unit enters in round `t` with chance at
+/-- **Proposition 10.21(a), entries after every round.** If at least one unit enters in round `t` with chance at
 least `β t ∈ [0, 1]`, and `∑ β t` diverges, then the chance of no entry in rounds `t₀, …, T − 1` tends to zero for
 every `t₀`. So an entry after every round is certain, and by induction so are `m*` entries. -/
 theorem entries_after_every_round (β : ℕ → ℝ) (h0 : ∀ t, 0 ≤ β t) (h1 : ∀ t, β t ≤ 1)
@@ -164,7 +164,7 @@ theorem entries_after_every_round (β : ℕ → ℝ) (h0 : ∀ t, 0 ≤ β t) (h
     exact Finset.prod_le_prod₀ (fun t _ => by linarith [h1 t])
       (fun t _ => by linarith [Real.add_one_le_exp (-β t)])
 
-/-- **Proposition 10.15(b), the Poisson tail.** Partial sums of `P(Poisson(μ) ≥ j)` are at most `μ^j / j!`. -/
+/-- **Proposition 10.21(b), the Poisson tail.** Partial sums of `P(Poisson(μ) ≥ j)` are at most `μ^j / j!`. -/
 theorem poisson_tail_partial_le (μ : ℝ) (hμ : 0 ≤ μ) (j n : ℕ) :
     ∑ i ∈ range n, Real.exp (-μ) * μ ^ (j + i) / (Nat.factorial (j + i)) ≤ μ ^ j / (Nat.factorial j) := by
   have hj : (0 : ℝ) < Nat.factorial j := by exact_mod_cast Nat.factorial_pos j
@@ -192,7 +192,7 @@ theorem poisson_tail_partial_le (μ : ℝ) (hμ : 0 ≤ μ) (j n : ℕ) :
     _ = μ ^ j / (Nat.factorial j) := by
         rw [mul_right_comm, ← Real.exp_add, neg_add_cancel, Real.exp_zero, one_mul]
 
-/-- **Proposition 10.15(b), the shift.** For `B` Poisson`(b)` and `g ≥ 0`, `E[1{B ≥ 1} g(B)] ≤ b E[g(B + 1)]`,
+/-- **Proposition 10.21(b), the shift.** For `B` Poisson`(b)` and `g ≥ 0`, `E[1{B ≥ 1} g(B)] ≤ b E[g(B + 1)]`,
 stated term by term on partial sums. -/
 theorem poisson_shift_partial (b : ℝ) (hb : 0 ≤ b) (g : ℕ → ℝ) (hg : ∀ k, 0 ≤ g k) (n : ℕ) :
     ∑ k ∈ range n, Real.exp (-b) * b ^ (k + 1) / (Nat.factorial (k + 1)) * g (k + 1)
@@ -285,7 +285,7 @@ theorem young (τ : ℝ) (hτ0 : 0 < τ) (hτ1 : τ ≤ 1) (b : ℕ → ℝ) (hb
   rw [pow_succ]
   nlinarith
 
-/-- **Proposition 10.15(b), the closed form (Hölder and Young).** For `0 < τ ≤ 1`, `b ≥ 0` and `m ≥ 1`,
+/-- **Proposition 10.21(b), the closed form (Hölder and Young).** For `0 < τ ≤ 1`, `b ≥ 0` and `m ≥ 1`,
 `∑_{t<T} b t * μ(t+1)^(m−1) ≤ (∑_{t<T} b t ^ m) / τ^(m−1)`. Dividing by `(m − 1)!` gives the bound on the chance of
 a capture. -/
 theorem threshold_closed_form (τ : ℝ) (hτ0 : 0 < τ) (hτ1 : τ ≤ 1) (b : ℕ → ℝ) (hb : ∀ t, 0 ≤ b t)
@@ -313,7 +313,7 @@ theorem threshold_closed_form (τ : ℝ) (hτ0 : 0 < τ) (hτ1 : τ ≤ 1) (b : 
     linarith
   exact le_of_mul_le_mul_left h3 (by linarith)
 
-/-- **Proposition 10.15(b), the lower bound diverges with `∑ b^m`.** For bounded `b t ∈ [0, b̄]`, `exp(−b̄) b t ^ m / m!`
+/-- **Proposition 10.21(b), the lower bound diverges with `∑ b^m`.** For bounded `b t ∈ [0, b̄]`, `exp(−b̄) b t ^ m / m!`
 is a floor on `P(Poisson(b t) ≥ m)`: it is at most every partial sum of that tail with at least one term. These
 per-round floors are not summable when `∑ b t ^ m` is not. With `entries_after_every_round`, a capture after every
 round is then certain. -/
@@ -345,21 +345,21 @@ theorem pow_floor_not_summable (b : ℕ → ℝ) (bbar : ℝ) (hb0 : ∀ t, 0 �
     rw [e1, summable_mul_left_iff hc] at hs
     exact hs
 
-/-- **Proposition 10.15(b), the stationary mean.** With constant entries `b` and ending rate `τ ≠ 0`, the mean `b/τ`
+/-- **Proposition 10.21(b), the stationary mean.** With constant entries `b` and ending rate `τ ≠ 0`, the mean `b/τ`
 is a fixed point of the recursion of `meanPresent`. -/
 theorem stationary_mean (b τ : ℝ) (hτ : τ ≠ 0) : (1 - τ) * (b / τ) + b = b / τ := by
   have h : τ * (b / τ) = b := by field_simp
   linear_combination -h
 
-/-- **Proposition 10.15(d), weeding units that wait costs the honest.** If a rule flags a waiting adversarial unit
+/-- **Proposition 10.21(d), weeding units that wait costs the honest.** If a rule flags a waiting adversarial unit
 with chance `ν ≥ κ_d`, and approximate mimicry (`Veil.mimicry_tv`) gives `ν ≤ α + d_TV` with `α` the chance of
 flagging an honest unit, then `α ≥ κ_d − d_TV`. -/
 theorem weeding_costs_honest (α κd dTV ν : ℝ) (hmim : ν ≤ α + dTV) (hk : κd ≤ ν) : κd - dTV ≤ α := by
   linarith
 
-/-! ### Proposition 10.16: lines that fail together -/
+/-! ### Proposition 10.22: lines that fail together -/
 
-/-- **Proposition 10.16(a), Fréchet.** Whatever the dependence, all three lines fail together with chance at most
+/-- **Proposition 10.22(a), Fréchet.** Whatever the dependence, all three lines fail together with chance at most
 the least of their chances. -/
 theorem inter_three_le_min {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) (A B C : Set Ω) :
     μ (A ∩ B ∩ C) ≤ min (μ A) (min (μ B) (μ C)) := by
@@ -368,7 +368,7 @@ theorem inter_three_le_min {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) (
   · exact measure_mono fun x hx => hx.1.2
   · exact measure_mono fun x hx => hx.2
 
-/-- **Proposition 10.16(b), the beta-factor form.** With a common cause of chance `s_c` and independent failure
+/-- **Proposition 10.22(b), the beta-factor form.** With a common cause of chance `s_c` and independent failure
 chances `p i` outside it, the joint chance `s_c + (1 − s_c) p₁ p₂ p₃` is at least `s_c` and at most each line's own
 chance `s_c + (1 − s_c) p i`. -/
 theorem beta_factor_bounds (sc p₁ p₂ p₃ : ℝ) (hsc0 : 0 ≤ sc) (hsc1 : sc ≤ 1)

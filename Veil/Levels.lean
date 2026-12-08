@@ -994,7 +994,7 @@ theorem worked_ratio (c : ℝ) (hc : c = 1 / 1000 * (1 / 100 + (1 - 1 / 100) * (
 /-! ## With removal; spreading the fall -/
 
 /-- **Fresh lives.** With removal, a life held at exposure `θ > 0` whose attempts are caught with chance `κ > 0` costs a
-one-time charge of at most `c·θ/(c·θ + κ)`, `c ≥ 0` (Proposition 7.13). So `λ ≥ 0` fresh lives a round among `n > 0`
+one-time charge of at most `c·θ/(c·θ + κ)`, `c ≥ 0` (Proposition 7.20). So `λ ≥ 0` fresh lives a round among `n > 0`
 parties at the common level `θ` cost at most `λ·c/(κ·n)` per unit of the round's work `n·θ`. -/
 theorem fresh_lives_per_work (c θ κ lam : ℝ) (n : ℕ) (hc : 0 ≤ c) (hθ : 0 < θ) (hκ : 0 < κ) (hlam : 0 ≤ lam)
     (hn : 0 < n) :

@@ -3,22 +3,22 @@ Run: python3 -I examples/spillover.py > examples/spillover.out      (standard li
 
 Inputs: Section 7 n = 100, m = 6, gamma = 1/1000,
 s = 1/100, q = 6/100, d = 9/10, so rho_A = 77/500; Section 10's round k = 2, a_t = 9e-5, records 90 at
-1e-7 and 10 at 1e-5, demand 1; Proposition 14.1's flood Y0 = 50, Y1 = 16, Omega = 20, T = 1; the urgent
+1e-7 and 10 at 1e-5, demand 1; Proposition 13.1's flood Y0 = 50, Y1 = 16, Omega = 20, T = 1; the urgent
 class of examples/comparators.py Y0u = 10, Y1u = 2.
 
 Sections
  A. One-for-one swap: a third authorizer on class A paid for by class B's second (no load effect).
  B. The same third authorizer taken from slack, with a load effect on the honest miss chance; and the certified case.
  C. The same third authorizer paid for by delaying honest work: veil's G > H D + U, with lambda_A and lambda_H split.
-    The gain counted on the work that still runs (Proposition 14.2): delays of class A itself, the least case, a random check.
+    The gain counted on the work that still runs (Proposition 13.4): delays of class A itself, the least case, a random check.
  D. Dominance, maxmin (the least-hazard rule) and the one-for-one rule with bounds taken apart: thresholds on a shared box of inputs.
- E. The exchange rule as the program's choice: brute-force check of Proposition 14.4 on random instances.
+ E. The exchange rule as the program's choice: brute-force check of Proposition 13.6 on random instances.
  F. No finite horizon: a step that passes the one-round test and fails the reach test; margins that are summable.
  G. ChatGPT's two-queue numbers and its multi-peer bound, checked; the bound's veil reading checked by brute force.
- H. Order of service with blocking (Proposition 14.3): urgent wait T + tau_R + Y0u/Omega, a reserve, a simulation.
- I. The composite-authorizer rule of "Prices that follow" in hazard terms (Proposition 14.9's numbers).
+ H. Order of service with blocking (Proposition 13.5): urgent wait T + tau_R + Y0u/Omega, a reserve, a simulation.
+ I. The composite-authorizer rule of "Prices that follow" in hazard terms (Proposition 13.14's numbers).
  J. Lever 202: a second scarce resource and the common cap; dominant-resource shares against the exposure floor.
- K. Appendix D: pool-rounds with no blind round needed to bound the blind-round chance s at confidence 1 - delta.
+ K. Section S3: pool-rounds with no blind round needed to bound the blind-round chance s at confidence 1 - delta.
 """
 from fractions import Fraction as F
 from itertools import product
@@ -157,7 +157,7 @@ print(f'    certified hazard {f(before)} -> {f(after)}, change {f(after - before
       f' gain on the whole class {f(G_whole)}, HD {f(HD1)}: reads as a fall of {f(G_whole - HD1)};'
       f' gain on the work that still runs {f(G_ret)}: HD - G = {f(HD1 - G_ret)}')
 
-# Random check of Proposition 14.2 (reach set aside): the exact change against the two bounds, and the whole-class credit.
+# Random check of Proposition 13.4 (reach set aside): the exact change against the two bounds, and the whole-class credit.
 rng = random.Random(20261204)
 N, bad_whole, three_better, delta_better = 4000, 0, 0, 0
 for _ in range(N):
@@ -291,13 +291,13 @@ print('  diminishing returns: E[theta^k] - E[theta^(k+1)] never rises with k on 
 print('\n== F. No finite horizon: the one-round test against the reach test (illustrative)')
 G1 = g * G                                 # hazard saved in round 0 by the third authorizer (share 1/2)
 print(f'  round 0: the candidate saves G = {f(G1)}')
-# the added review work, b units, joins Proposition 14.1's queue (Y0 = 50, Y1 = 16, Omega = 20, T = 1)
+# the added review work, b units, joins Proposition 13.1's queue (Y0 = 50, Y1 = 16, Omega = 20, T = 1)
 Y0, Y1, Om, T = F(50), F(16), F(20), F(1)
 b = DA
 extra_wait = b / Om                         # every later unit's wait bound rises by b/Omega
 drain = b / (Om - Y1)                        # rounds until the extra backlog has drained at the slack Omega - Y1
 queued = Y0 + Y1 * T                         # backlog bound: the work waiting in a round
-print(f'  its review work b = {f(b, 4)} joins the flood of Prop 14.1: wait bound +{f(extra_wait, 3)} rounds,'
+print(f'  its review work b = {f(b, 4)} joins the flood of Prop 13.1: wait bound +{f(extra_wait, 3)} rounds,'
       f' drained in {f(drain, 3)} rounds, up to {f(queued)} units waiting a round')
 for dl in (F(1, 10000), F(1, 1000)):
     leave = queued * drain * dl              # expected units that leave over the drain, at dl per unit and round
@@ -361,7 +361,7 @@ print('  veil reading: peers are the classes sharing seats; a_j, b_j cap the ris
       ' bound when class j adds its review; the caps must hold at every setting of the other classes')
 
 # ---------------------------------------------------------------- H
-print('\n== H. Order of service with non-preemptible reviews (Proposition 14.3)')
+print('\n== H. Order of service with non-preemptible reviews (Proposition 13.5)')
 Y0u, Y1u = F(10), F(2)
 for tauR in (F(0), F(1, 4), F(1, 2), F(1), F(2)):
     pr = T + tauR + Y0u / Om
@@ -411,7 +411,7 @@ for N, tauR in ((4, 0.5), (10, 1.0), (1, 0.5)):
           f' bound tau_R + Y0u/Omega = {tauR + float(Y0u / Om):.3f}')
 
 # ---------------------------------------------------------------- I
-print('\n== I. Authorizers for a composite (Prop 14.9) in hazard terms')
+print('\n== I. Authorizers for a composite (Prop 13.14) in hazard terms')
 from math import comb
 for S_, N_ in ((6, 20), (32, 100)):
     P = [F(comb(S_, k), comb(N_, k)) for k in range(0, S_ + 2)]
@@ -444,7 +444,7 @@ for Rcap in (F(60), F(40)):
           f' {min(e) < th})')
 
 # ---------------------------------------------------------------- K
-print('\n== K. Pool-rounds needed for a pool-level event (Appendix D)')
+print('\n== K. Pool-rounds needed for a pool-level event (Section S3)')
 from math import log, ceil
 for sbar in (F(1, 100), F(1, 10)):
     for dl in (F(1, 6000), F(1, 8000)):    # delta_s = delta/6 and delta/8 (Section 7)

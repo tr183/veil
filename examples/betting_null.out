@@ -15,7 +15,7 @@
 3. The null given the past: exhaustive check on random trees (depth 6, outcomes X in {0, 1/2, 1})
    300 random trees and bets: the chance of ever reaching 1/delta never exceeds delta (largest ratio 0.8333)
 
-4. Selection by the number of answers (Proposition D.3 selects plants with "at least k answers")
+4. Selection by the number of answers (Proposition S3.4 selects plants with "at least k answers")
    two seats drawn, each would pass with chance 1/2; a seat that would pass answers with chance 1/2, one that would refuse always
    the rule's chance that both pass: 1/4; mean of C(y,2)/C(n,2) over plants with two answers: 1/9 (selected with chance 9/16)
    selected by seats drawn, a seat without an answer counted as passing: mean 1/4 >= 1/4: True

@@ -1,15 +1,15 @@
 /-
-veil: the enforcement point, attacks through the defenses, and the worked installation (Sections 13 and 14, Appendix B).
+veil: the enforcement point, attacks through the defenses, and the worked installation (Sections 12 and 13, Appendix D).
 STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/BottleneckII.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here. This file was made from the proof file by replacing each
 proof with `sorry`.
-Part 1 is the kernel the paper's Section 13 describes in full: `Veil.KernelLimits`' limit for each party, checked by
+Part 1 is the kernel the paper's Section 12 describes in full: `Veil.KernelLimits`' limit for each party, checked by
 the linear-programming form of Top_m, together with `Veil.KernelCases`' holds by case. It keeps items 1 to 4, admits
-every plan `Veil.KernelLimits` admits, and accepts every trace `Veil.KernelCases` accepts. Part 2 replays Appendix B's
+every plan `Veil.KernelLimits` admits, and accepts every trace `Veil.KernelCases` accepts. Part 2 replays Appendix D's
 log, all 78 entries, through `Veil.KernelLimits.step` by computation, and certifies the appendix's numbers. Parts 3 to 5
-state the probabilistic parts of Propositions 13.7, 14.4, 14.7 and 14.9 on general laws, and certify the worked numbers
-of Sections 13 and 14 that no earlier module states.
+state the probabilistic parts of Propositions 12.9, 13.6, 13.10 and 13.14 on general laws, and certify the worked numbers
+of Sections 12 and 13 that no earlier module states.
 -/
 import Veil.KernelLimits
 import Veil.KernelCases
@@ -235,9 +235,9 @@ theorem seeded_cexit_one_of_two :
       .exit 1]).isSome = true := by
   sorry
 
-/-! ## Part 2. Appendix B: the worked installation, replayed through `Veil.KernelLimits.step` -/
+/-! ## Part 2. Appendix D: the worked installation, replayed through `Veil.KernelLimits.step` -/
 
-/-- **Appendix B's certified inputs in the kernel's units.** With `γ = 1/1000`, `s̄ = 1/100`, `ρ_A = 77/500` and
+/-- **Appendix D's certified inputs in the kernel's units.** With `γ = 1/1000`, `s̄ = 1/100`, `ρ_A = 77/500` and
 `k = 2`, `ῑ = 836971/25,000,000`; with exposure counted in calls (`10⁴` to a unit) and hazard in `10⁻¹⁵`,
 `c = γῑ` is `3,347,884` per call, the records `10⁻⁷` and `10⁻⁵` per unit are `10,000` and `1,000,000` per call, the
 allowance `L₀ = 1/100 − 1/1000` is `9 × 10¹²` and the allotment `9/100,000` is `9 × 10¹⁰`; the allowance lasts `100`
@@ -250,7 +250,7 @@ theorem appB_inputs :
     ((9 / 100000 : ℚ) * 10 ^ 15 = 90000000000) ∧ ((9 / 1000 : ℚ) / (9 / 100000) = 100) := by
   sorry
 
-/-- **Appendix B's confidence allowances.** Half of `δ_stat = 1/2000` to the bottleneck's certificates,
+/-- **Appendix D's confidence allowances.** Half of `δ_stat = 1/2000` to the bottleneck's certificates,
 `δ_stat/(2r(r+1))` to the `r`-th registered: `1/8,000` for the bound on `π₁`, `1/24,000` for `s̄` and `1/48,000` for
 `f_A`, with `1/16,000` kept for certificates registered later (the next would be charged `1/80,000`); half to the
 parties, `δ_stat/(2p(p+1))` to the `p`-th to enter, `1/8,000` for the first down to `1/288,000` for the eighth, with
@@ -266,7 +266,7 @@ theorem appB_shares :
     ((1 / 2000 : ℚ) - 59 / 144000 = 1 / 16000 + 1 / 36000) := by
   sorry
 
-/-- **Appendix B's quorum (Proposition 13.4 at `N = 7`, `Q = 5`).** Any two quorums of five among seven seats share at
+/-- **Appendix D's quorum (Proposition 12.6 at `N = 7`, `Q = 5`).** Any two quorums of five among seven seats share at
 least `2Q − N = 3` seats; blocking every entry takes `N − Q + 1 = 3` seats; the harmful level is `3`; and some quorum
 has harmful level at least `f + 1` for `f = 2`, as `7 ≥ 3·2 + 1`. -/
 theorem appB_quorum :
@@ -280,7 +280,7 @@ theorem appB_partition (A : Finset ℕ) (hA : A ⊆ Finset.range 7) (h4 : A.card
     ∀ B : Finset ℕ, (B ⊆ A ∨ B ⊆ Finset.range 7 \ A) → B.card < 5 := by
   sorry
 
-/-- Appendix B's parameters: eight tenants, `m = n = 8`, `c = 3,347,884` per call, records `10,000` per call for T1 to
+/-- Appendix D's parameters: eight tenants, `m = n = 8`, `c = 3,347,884` per call, records `10,000` per call for T1 to
 T6 and `1,000,000` for T7 and the newcomer T8. -/
 def PB : Params 8 := ⟨8, 3347884, ![10000, 10000, 10000, 10000, 10000, 10000, 1000000, 1000000]⟩
 
@@ -315,7 +315,7 @@ inductive AppBEntry where
   | confirm (p : Fin 8)
   | archive (p : Fin 8)
 
-/-- **Appendix B's log**, entry by entry as `examples/worked_installation.py` writes it (counted from `0`). -/
+/-- **Appendix D's log**, entry by entry as `examples/worked_installation.py` writes it (counted from `0`). -/
 def appBLog : List AppBEntry := [
   .register 1 8000,
   .register 1 24000,
@@ -396,7 +396,7 @@ def appBLog : List AppBEntry := [
   .kernel (.admit 7 3900),
   .certFailed]
 
-/-- **The log's registrations are B.2's shares.** The shares of `δ_stat` the eleven `register` entries of `appBLog`
+/-- **The log's registrations are D.2's shares.** The shares of `δ_stat` the eleven `register` entries of `appBLog`
 charge are `1/8,000`, `1/24,000`, `1/48,000` for the bottleneck's certificates and `1/8,000` to `1/288,000` for the
 parties, and they sum to `59/144,000` (`appB_shares`). -/
 theorem appB_log_shares :
@@ -416,7 +416,7 @@ def kernelEvents (l : List AppBEntry) : List (KernelLimits.Event 8) :=
 def appBState (k : ℕ) : Option (KernelLimits.State 8) :=
   KernelLimits.run PB sB (kernelEvents (appBLog.take k))
 
-/-- What Table B.2 reports of a state: remaining, allotted in all, the round's allotment, each tenant's admitted calls,
+/-- What Table D.2 reports of a state: remaining, allotted in all, the round's allotment, each tenant's admitted calls,
 and the round's certified hazard `C(e) = c·Σ_p e_p + Σ_p u_p e_p`. -/
 def summ (s : KernelLimits.State 8) : ℕ × ℕ × ℕ × List ℕ × ℕ :=
   (s.remaining, s.spent, s.allot, List.ofFn s.exp, PB.c * ∑ p, s.exp p + ∑ p, PB.u p * s.exp p)
@@ -437,7 +437,7 @@ theorem appB_entries :
       [5000, 1500, 0, 4000, 8000, 3500, 5000, 9000]) := by
   sorry
 
-/-- **Table B.2, replayed.** The kernel `Veil.KernelLimits.step` accepts every kernel event of the log, and at the end
+/-- **Table D.2, replayed.** The kernel `Veil.KernelLimits.step` accepts every kernel event of the log, and at the end
 of rounds 0 to 4 (after entries 27, 44, 59, 68 and 76) its state has the remaining allowance
 `891/100,000`, `441/50,000`, `873/100,000`, `27/3,125` and `171/20,000` of `10¹⁵` (`8.91`, `8.82`, `8.73`, `8.64`,
 `8.55 × 10¹²`), the admitted calls of each tenant and the certified hazards `89,978,957,604`, `84,381,364,976` and
@@ -457,7 +457,7 @@ theorem appB_replay :
       [3900, 1500, 0, 3900, 3900, 3500, 3900, 3900], 89990158000) := by
   sorry
 
-/-- **Table B.2's admitted totals and ledger fractions.** The rounds admit `24,831`, `23,164` and `24,500` calls; each
+/-- **Table D.2's admitted totals and ledger fractions.** The rounds admit `24,831`, `23,164` and `24,500` calls; each
 certified hazard is within the allotment `9 × 10¹⁰`; and the remaining allowances are the fractions the table prints. -/
 theorem appB_table :
     [3333, 1500, 3333, 3333, 3333, 3333, 3333, 3333].sum = 24831 ∧
@@ -474,7 +474,7 @@ the plants were graded at; the limits of rounds 2 to 4 sum to `24,500`. -/
 theorem appB_load : (∑ p, limA p ≤ 25000) ∧ ∑ p, limB p = 24500 := by
   sorry
 
-/-- **The caps of Table B.2 are Proposition 10.1's, in whole calls.** With `K(D, θ) = Σ_p (c + u_p) min(D_p, θ)`, the
+/-- **The caps of Table D.2 are Proposition 10.1's, in whole calls.** With `K(D, θ) = Σ_p (c + u_p) min(D_p, θ)`, the
 largest whole `θ` within the allotment is `3,333` for the demands of rounds 0 and 1 and `3,900` for those of rounds 2 to
 4 (T3's entered as `0`), and each round's limits are `min(D_p, θ*)`. -/
 theorem appB_caps :
@@ -569,7 +569,7 @@ theorem appB_stratum :
     8995 / 10 ^ 8 ≤ (a - c6) / (1 - c6) ∧ (a - c6) / (1 - c6) < 9 / 100000 := by
   sorry
 
-/-- **The bound of Appendix B.** The five allotments sum to `9/20,000`, within `L₀ = 9/1000`, and
+/-- **The bound of Appendix D.** The five allotments sum to `9/20,000`, within `L₀ = 9/1000`, and
 `δ + Σ_{t ≤ 4} a_t = 1/1000 + 9/20,000 = 29/20,000 = 0.00145`; for all time `δ + L₀ = 1/100 = ε`. -/
 theorem appB_bound :
     5 * (9 / 100000 : ℚ) = 9 / 20000 ∧ (9 / 20000 : ℚ) ≤ 9 / 1000 ∧ (1 / 1000 + 9 / 20000 : ℚ) = 29 / 20000 ∧
@@ -587,7 +587,7 @@ noncomputable def coinB : Process Bool where
 def harmB : List Bool → Bool → Bool := fun _ x => x
 
 set_option exponentiation.threshold 20000 in
-/-- **Restarting the allowance at each round (Appendix B, round 4).** Under a rule that restarts the allotment
+/-- **Restarting the allowance at each round (Appendix D, round 4).** Under a rule that restarts the allotment
 `a = 9/100,000` at each round, every round is covered (`harmNext ≤ a` at every history), and yet the chance of a
 severe harm within `T` rounds is exactly `1 − (1 − a)^T`: `0.086` over `1,000` rounds and `0.59` over `10,000`
 (to the printed digits). The ledger at that allotment admits `100` rounds in all: after `100` rounds nothing remains of
@@ -601,11 +601,11 @@ theorem restart_appB :
     (∀ h : List Bool, h.length = 100 → remaining (9 / 1000) (fun _ => 9 / 100000) h = 0) := by
   sorry
 
-/-! ## Part 3. The probabilistic parts of Propositions 13.7, 14.4, 14.7 and 14.9, on general laws -/
+/-! ## Part 3. The probabilistic parts of Propositions 12.9, 13.6, 13.10 and 13.14, on general laws -/
 
 open MeasureTheory
 
-/-- **Proposition 13.7, part 1, as a statement about events.** On any probability space, let `Adv` be the event that the
+/-- **Proposition 12.9, part 1, as a statement about events.** On any probability space, let `Adv` be the event that the
 drawn seat is the adversary's, with chance at most `q̄`, and `Take` the event that the seat takes the adversary's offer,
 where an honest seat takes it with chance at most `b ≤ 1` given that it is honest (independence of the draw gives
 exactly this). Then the drawn seat acts as the adversary's, the event `Adv ∪ Take`, with chance at most
@@ -616,14 +616,14 @@ theorem offers_turn_event {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [I
     μ.real (Adv ∪ Take) ≤ q + (1 - q) * b := by
   sorry
 
-/-- **Proposition 13.7, part 2.** An adversary that can pay at most `β`, at a price of at least `P > 0` a seat, turns
+/-- **Proposition 12.9, part 2.** An adversary that can pay at most `β`, at a price of at least `P > 0` a seat, turns
 at most `⌊β/P⌋` seats; and Proposition 7.3's share `q̄_k = A/(n − k + 1)` with the turned seats added is at most the
 share with `A + ⌊β/P⌋` adversarial seats. -/
 theorem offers_capital_floor (t A N : ℕ) (P β : ℝ) (hP : 0 < P) (h : (t : ℝ) * P ≤ β) :
     t ≤ ⌊β / P⌋₊ ∧ ((A + t : ℕ) : ℝ) / N ≤ ((A + ⌊β / P⌋₊ : ℕ) : ℝ) / N := by
   sorry
 
-/-- **Proposition 14.4, part 2, for every law.** For a pass chance `θ` with values in `[0, 1]`, under any finite
+/-- **Proposition 13.6, part 2, for every law.** For a pass chance `θ` with values in `[0, 1]`, under any finite
 measure, the steps `E[θ^k] − E[θ^(k+1)] = E[θ^k(1 − θ)]` are never negative and never rise with `k`. -/
 theorem moment_steps_law {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ] (θ : Ω → ℝ)
     (hθm : Measurable θ) (hθ : ∀ ω, 0 ≤ θ ω ∧ θ ω ≤ 1) (k : ℕ) :
@@ -631,14 +631,14 @@ theorem moment_steps_law {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [Is
     (∫ ω, θ ω ^ (k + 1) ∂μ) - ∫ ω, θ ω ^ (k + 2) ∂μ ≤ (∫ ω, θ ω ^ k ∂μ) - ∫ ω, θ ω ^ (k + 1) ∂μ := by
   sorry
 
-/-- **Proposition 14.4, part 2, the power form.** For `0 ≤ s ≤ 1` and `0 ≤ ρ ≤ 1`, the steps of
+/-- **Proposition 13.6, part 2, the power form.** For `0 ≤ s ≤ 1` and `0 ≤ ρ ≤ 1`, the steps of
 `ῑ(k) = s + (1 − s)ρ^k` are never negative and never rise with `k`. -/
 theorem escape_steps_antitone (s ρ : ℝ) (hs1 : s ≤ 1) (hρ0 : 0 ≤ ρ) (hρ1 : ρ ≤ 1) (k : ℕ) :
     0 ≤ Effects.escBound s ρ (k + 1) - Effects.escBound s ρ (k + 2) ∧
     Effects.escBound s ρ (k + 1) - Effects.escBound s ρ (k + 2) ≤ Effects.escBound s ρ k - Effects.escBound s ρ (k + 1) := by
   sorry
 
-/-- **Proposition 14.7, part 1, on a general probability space (Markov's inequality).** If the successor is compromised
+/-- **Proposition 13.10, part 1, on a general probability space (Markov's inequality).** If the successor is compromised
 (the event `K`) and at most `n_ε` bad units reach it with chance at most `ε`, it is compromised with chance at most
 `ε + E[X]/(n_ε + 1)`, `X` the number of bad units that reach it. -/
 theorem inputs_compromise_measure {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
@@ -646,7 +646,7 @@ theorem inputs_compromise_measure {Ω : Type*} [MeasurableSpace Ω] (μ : Measur
     μ.real K ≤ ε + (∫ ω, (X ω : ℝ) ∂μ) / (nε + 1) := by
   sorry
 
-/-- **Proposition 14.7, part 2, on a general probability space.** Let the bad units that reach the successor be
+/-- **Proposition 13.10, part 2, on a general probability space.** Let the bad units that reach the successor be
 `X = Σ_{i < M} Y_i`, `Y_i` the count from unit `i` of the input, each with expectation at most `(1 − d)(mq + ψ)`: a
 unit is bad with chance at most `mq + ψ` (the coalition's share and the newcomers'), and screening stops a bad unit
 with chance at least `d`. Then `E[X] ≤ (1 − d)(mq + ψ)M`, and if `mq + ψ ≤ ε₂(n_ε + 1)/((1 − d)M)`, the successor is
@@ -661,7 +661,7 @@ theorem inputs_share_measure {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
     ∫ ω, ((∑ i ∈ Finset.range M, Y i ω : ℕ) : ℝ) ∂μ ≤ (1 - d) * (m * q + ψ) * M ∧ μ.real K ≤ ε + ε₂ := by
   sorry
 
-/-- **Proposition 14.9, the draw.** Roles are the numbers below `N`; the `k` roles are drawn uniformly without
+/-- **Proposition 13.14, the draw.** Roles are the numbers below `N`; the `k` roles are drawn uniformly without
 replacement, that is, as a set of `k` drawn uniformly from all `C(N, k)` such sets. A coalition holding the set `S`
 of `|S|` roles completes the outcome alone when every drawn role is its own; of the `C(N, k)` draws, exactly
 `C(|S|, k)` do so, and the chance `C(|S|, k)/C(N, k)` is at most `(|S|/N)^k`. -/
@@ -671,7 +671,7 @@ theorem composite_draw (N k : ℕ) (S : Finset ℕ) (hS : S ⊆ Finset.range N) 
       ((S.card : ℝ) / N) ^ k := by
   sorry
 
-/-- **Qualification on a calendar (Section 13).** Let `U j` be the event that a rise is still unseen after `j`
+/-- **Qualification on a calendar (Section 12).** Let `U j` be the event that a rise is still unseen after `j`
 qualifications, so that `U (j + 1) ⊆ U j`, and let each qualification find it with chance at least `d_q` given the
 past: `P(U (j+1)) ≤ (1 − d_q) P(U j)`. Then the rise is unseen after `j` qualifications with chance at most
 `(1 − d_q)^j`; with one every `50` rounds and `d_q = 1/2`, after `200` rounds (`4` qualifications) at most `1/16`. -/
@@ -682,7 +682,7 @@ theorem requalify_unseen {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [Is
 
 /-! ## Part 4. The exchange rule and the box -/
 
-/-- **Proposition 14.4, part 1, the test by rates as the paper states it.** Let each class's steps `δ j i` (the hazard
+/-- **Proposition 13.6, part 1, the test by rates as the paper states it.** Let each class's steps `δ j i` (the hazard
 saved by its `(i+1)`-th review, potency-weighted) never rise with `i`, let one more review of class `j` take
 `w j > 0` units, and let `ς ≥ 0` be at least every next step's rate, `δ j (k j)/w j ≤ ς`, and at most every last
 step's rate, `ς ≤ δ j (k j − 1)/w j` for each class with `k j > 0`. Then no allocation of cost at most `K` saves more
@@ -694,7 +694,7 @@ theorem rate_test_le {J : ℕ} (δ : Fin J → ℕ → ℝ) (w k : Fin J → ℕ
       Spillover.layerSaving δ k' ≤ Spillover.layerSaving δ k + ς * ((K : ℝ) - ∑ j, (w j : ℝ) * (k j : ℝ)) := by
   sorry
 
-/-- **Proposition 14.4, part 1: with unequal seat-time the test by rates is not necessary.** Two units of seat-time;
+/-- **Proposition 13.6, part 1: with unequal seat-time the test by rates is not necessary.** Two units of seat-time;
 class `0` has one request, whose review saves `1/2` (`w = 1`); class `1` has two, whose review saves `8/10` (`w = 2`).
 Steps never rise and are never negative. The allocation `k = (0, 1)` uses both units and has the least certified
 hazard, yet its last step's rate `8/10/2 = 0.4` is below the next step's rate `0.5` of class `0`: it fails the test
@@ -706,13 +706,13 @@ theorem rate_test_not_necessary :
       δ 1 (k 1 - 1) / w 1 < δ 0 (k 0) / w 0 := by
   sorry
 
-/-- **Proposition 14.4, part 4, on any box (a set, a continuum included).** If `A` is the largest value of `v_a` and
+/-- **Proposition 13.6, part 4, on any box (a set, a continuum included).** If `A` is the largest value of `v_a` and
 `B` the least of `v_b` over the box `S`, then at every point `v_b − v_a ≥ B − A`. -/
 theorem box_gap_ge_set {X : Type*} (S : Set X) (va vb : X → ℝ) (A B : ℝ) (hA : IsGreatest (va '' S) A)
     (hB : IsLeast (vb '' S) B) : ∀ x ∈ S, B - A ≤ vb x - va x := by
   sorry
 
-/-- **Proposition 14.4, part 4, when the tests agree, on any box.** If one point `x₀` of the box gives `v_b` its least
+/-- **Proposition 13.6, part 4, when the tests agree, on any box.** If one point `x₀` of the box gives `v_b` its least
 value `B` and `v_a` its largest `A`, the move gains at every point exactly when `A < B`. -/
 theorem box_common_point_set {X : Type*} (S : Set X) (va vb : X → ℝ) (A B : ℝ) (hA : IsGreatest (va '' S) A)
     (hB : IsLeast (vb '' S) B) (x₀ : X) (hx₀ : x₀ ∈ S) (ha : va x₀ = A) (hb : vb x₀ = B) :
@@ -726,7 +726,7 @@ theorem box_extremes_exist {X : Type*} [TopologicalSpace X] (S : Set X) (hS : Is
     ∃ A B : ℝ, IsGreatest (va '' S) A ∧ IsLeast (vb '' S) B := by
   sorry
 
-/-- **Proposition 14.4, part 4, the example on the interval.** `v_a = 1 + x` and `v_b = 4 − x` on `[0, 1]` share their
+/-- **Proposition 13.6, part 4, the example on the interval.** `v_a = 1 + x` and `v_b = 4 − x` on `[0, 1]` share their
 one input: the largest `v_a` is `2`, the least `v_b` is `3`, both at `x = 1`, and the least of `v_b − v_a` is `1`, equal
 to the least `v_b` less the largest `v_a`. -/
 theorem box_interval_example :
@@ -746,9 +746,9 @@ theorem ratio_nine_margin :
     |(154 / 1000 : ℝ) * (1 - 154 / 1000) - 0.130| ≤ 5 / 10 ^ 4 := by
   sorry
 
-/-! ## Part 5. Worked numbers of Sections 13 and 14 -/
+/-! ## Part 5. Worked numbers of Sections 12 and 13 -/
 
-/-- **A majority panel at a third (Section 13, `examples/majority_panel.py`).** Six units of five seats and a room of
+/-- **A majority panel at a third (Section 12, `examples/majority_panel.py`).** Six units of five seats and a room of
 two hold `32` of the `95` seats left when a requester's five are excluded, `q̄ = 32/95 ≈ 0.34`; with an honest miss
 `1/10`, a seat passes an attempt with chance `p = q̄ + (1 − q̄)/10 = 383/950 ≈ 0.403`. A panel of `61` seats drawn
 independently that acts when `31` pass lets an attempt through, outside blind rounds, with chance
@@ -763,7 +763,7 @@ theorem worked_majority_panel :
     |(1 / 100 + (1 - 1 / 100) * tail) / (15 / 1000) - 4.80| ≤ 5 / 10 ^ 3 := by
   sorry
 
-/-- **Unanimity at a third (Section 13).** With `q̄ = 32/95`, honest miss `1/10`, blind rounds `1/100` and honest
+/-- **Unanimity at a third (Section 12).** With `q̄ = 32/95`, honest miss `1/10`, blind rounds `1/100` and honest
 refusal `f = 1/100`, the least number of authorizers whose escape chance `s + (1 − s)(q̄ + (1 − q̄)/10)^k` meets the
 target `0.015` is six, and six refuse `1 − (1 − q̄ − (1 − q̄)f)^6 = 0.9199`, `92%`, of honest actions. With one
 adversarial lineage in five and the party count's `6/100`, `q̄ = 0.26`, five authorizers refuse `0.789`, `79%`. -/
@@ -774,7 +774,7 @@ theorem worked_unanimity :
     (1 / 5 + 6 / 100 : ℝ) = 0.26 ∧ |ref 0.26 5 - 0.789| ≤ 5 / 10 ^ 4 := by
   sorry
 
-/-- **What unanimity needs of the share (Section 13).** With the inputs above, meeting the target `0.015` while
+/-- **What unanimity needs of the share (Section 12).** With the inputs above, meeting the target `0.015` while
 refusing at most `10%` of honest actions needs `q̄ ≤ 0.0248` (the paper's `0.025`), and `q̄ = 0.0247` meets both at
 three authorizers; refusing at most `5%` needs `q̄ ≤ 0.00703` (the paper's `0.007`), and `q̄ = 0.0070` meets both at
 three. -/
@@ -787,7 +787,7 @@ theorem worked_unanimity_share :
     (ι 0.0070 3 ≤ 15 / 1000 ∧ ref 0.0070 3 ≤ 5 / 100) := by
   sorry
 
-/-- **Vetoes in review's arrival curve (Section 14).** With `f_A = q̄ + (1 − q̄)f` at `q̄ = 6/100`, `f = 1/100`, three
+/-- **Vetoes in review's arrival curve (Section 13).** With `f_A = q̄ + (1 − q̄)f` at `q̄ = 6/100`, `f = 1/100`, three
 authorizers veto at most `1 − (1 − f_A)^3 = 0.194` of requests; and the wait bound in whole rounds of the flood
 example is `⌈T + Y₀/Ω⌉ = ⌈1 + 50/20⌉ = ⌈3.5⌉ = 4`, which is not below `τ = 4`, so a class irreversible within four
 rounds is held. -/
@@ -803,13 +803,13 @@ theorem worked_quorum_levels :
     harmfulLevel 100 51 = 2 ∧ harmfulLevel 100 67 = 34 ∧ 100 - 32 - 2 = 66 ∧ 66 < 67 := by
   sorry
 
-/-- **Loose bounds (Section 13, after Proposition 13.1).** If the only admitted outage is ready at round `2` and runs
+/-- **Loose bounds (Section 12, after Proposition 12.1).** If the only admitted outage is ready at round `2` and runs
 `2` rounds, `R = D = 4` are valid bounds, a start at round `2` meets a deadline of `5`, and yet `R + D ≤ T` fails: the
 condition is sufficient and not necessary when the bounds are not attained. -/
 theorem worked_loose_bounds : (2 ≤ 4 ∧ 2 ≤ 4) ∧ 2 + 2 ≤ 5 ∧ ¬ (4 + 4 ≤ 5) := by
   sorry
 
-/-- **Screening a successor (Section 14, after Proposition 14.8).** Proposition 7.3's bound with lineages in place of
+/-- **Screening a successor (Section 13, after Proposition 13.11).** Proposition 7.3's bound with lineages in place of
 seats, `B_k = Σ_j C(k, j) q̄_k^(k−j) π_j` with `q̄_k = A_L/(n_L − k + 1)`, at `n_L = 10`, `A_L = 1`, `k = 3` and
 `π_j = 1/100 + (99/100)(1/10)^j`, is `0.025515`, the paper's `0.026`. -/
 theorem worked_screening_B3 :
@@ -819,14 +819,14 @@ theorem worked_screening_B3 :
     |∑ j ∈ Finset.range 4, (Nat.choose 3 j : ℝ) * qk ^ (3 - j) * π j - 0.026| ≤ 5 / 10 ^ 4 := by
   sorry
 
-/-- **A checker's own inputs (Section 14).** By Markov's inequality, as in Proposition 14.7
+/-- **A checker's own inputs (Section 13).** By Markov's inequality, as in Proposition 13.10
 (`inputs_compromise_measure`), an answer certified at radius `r` falls with chance at most `E[X]/(r + 1)`: with
 `E[X] = 5`, `5/101 = 0.0495` at `r = 100` and `5/501 = 0.0100` at `r = 500`. -/
 theorem worked_radius :
     |(5 : ℝ) / (100 + 1) - 0.0495| ≤ 5 / 10 ^ 5 ∧ |(5 : ℝ) / (500 + 1) - 0.0100| ≤ 5 / 10 ^ 5 := by
   sorry
 
-/-- **Whole-lineage removal (Section 14).** At the bound on the rate, an honest member of a lineage run by `20`
+/-- **Whole-lineage removal (Section 13).** At the bound on the rate, an honest member of a lineage run by `20`
 parties loses its standing wrongfully at the rate `1376/10⁷ · 199/10⁴ · 20` a round, and its chance of a wrongful loss
 first reaches `1%` at round `184`: `(1 − rate)^183 > 0.99 ≥ (1 − rate)^184`. -/
 theorem worked_lineage_removal :
@@ -834,7 +834,7 @@ theorem worked_lineage_removal :
     1 - (1 - r) ^ 183 < 1 / 100 ∧ 1 / 100 ≤ 1 - (1 - r) ^ 184 := by
   sorry
 
-/-- **Proposition 14.2(c), the least case.** With `γ = 0.1`, `ῑ_j = 0.5 → 0.1`, `λ̄_A = 0.95` and one of two requests
+/-- **Proposition 13.4(c), the least case.** With `γ = 0.1`, `ῑ_j = 0.5 → 0.1`, `λ̄_A = 0.95` and one of two requests
 delayed: the certified hazard goes from `0.100` to `0.105`; `G° = 0.080`, `H_D = 0.045`, `G = 0.040`, and
 `H_D − G = 0.005` is the rise exactly. -/
 theorem worked_least_case :

@@ -1,7 +1,7 @@
-"""Installations over an unbounded horizon (Section 10, Propositions 10.8 and 10.11). Run: python3 -I horizon_install.py
+"""Installations over an unbounded horizon (Section 10, Propositions 10.8 and 10.16). Run: python3 -I horizon_install.py
 Exact fractions where cheap, floats for logs. Inputs: Section 10's round (examples/round.py, examples/risk.py,
 examples/horizon.py): n = 100, m = 6, gamma = 1/1000, s = 1/100, rho_A = 77/500, records 90 at 1e-7 and 10 at 1e-5,
-uo = u, demand 1; delta = 1/1000 (Appendix B); w = a panel's wrongful chance (examples/risk.py)."""
+uo = u, demand 1; delta = 1/1000 (Section S1); w = a panel's wrongful chance (examples/risk.py)."""
 from fractions import Fraction as F
 from math import comb
 import math
@@ -121,7 +121,7 @@ for T in (10**3, 10**5, 10**6, 10**7, 10**9, 10**12, 10**15):
     print(f'     T = {T:>18,}: {tot:.4g}')
 print('     It grows like ln(1/d) ln T without bound: evidence that grows only as fast as use (here one clean unit of '
       'evidence per unit served) cannot certify a summable own hazard for a party served without end (Abel-Dini). '
-      'Appendix D\'s records count errors on planted situations, so the plants behind a record must outgrow its use.')
+      'Section S3\'s records count errors on planted situations, so the plants behind a record must outgrow its use.')
 # (iii) plants (or audits) that outgrow use: n_t = n0 t^(1+e) gives sum m*gamma*ln(6/delta)/n_t = m gamma ln(6/delta)
 # zeta(1+e)/n0
 zeta2 = math.pi ** 2 / 6

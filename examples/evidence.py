@@ -65,7 +65,7 @@ def wmax_const(T, sval=0.01):
 
 
 def wmax_evidence(T, N0, B):
-    tot = sum(A / (N0 + B * t + A) for t in range(T))   # phi_t / (gamma m / n) = s-bar_t with no blind draw
+    tot = sum(zero_event_bound(N0 + B * t) for t in range(T))   # phi_t / (gamma m / n) = s-bar_t, the least valid bound
     return min(100.0, Lf / (gm * tot)), tot
 
 
@@ -80,7 +80,9 @@ for T in (10**4, 10**6):
     N0, B = 866, 10
     w, tot = wmax_evidence(T, N0, B)
     approx = (A / B) * math.log((N0 + B * T + A) / (N0 + A))
-    print(f"   T = {T}: sum of s-bar_t = {tot:.4f}; (a/B) ln((N0+BT+a)/(N0+a)) = {approx:.4f}")
+    lower = sum(A / (N0 + B * t + A) for t in range(T))
+    print(f"   T = {T}: sum of s-bar_t = {tot:.4f}; sum of its lower bounds a/(N_t+a) = {lower:.4f}; "
+          f"(a/B) ln((N0+BT+a)/(N0+a)) = {approx:.4f}")
 
 print()
 print("== Necessity: s-bar_t >= a/(N_t + a), so a finite sum of s-bar_t needs sum 1/N_t finite")
@@ -94,7 +96,7 @@ target = float(n) * float(a_t) / (float(g) * float(s + (1 - s) * rhoA ** 2) * m 
 N0, B = 866, 10
 tot, T = 0.0, 0
 while True:
-    tot += A / (N0 + B * T + A)
+    tot += zero_event_bound(N0 + B * T)
     T += 1
     if Lf / (gm * tot) < target:
         break

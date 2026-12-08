@@ -1,15 +1,15 @@
 /-
-veil: W22, the propositions of the seventh review (Sections 10, 11 and 13, supplement Section S4). STATEMENTS,
+veil: W22, the propositions of the seventh review (Sections 10, 11 and 12, supplement Section S2). STATEMENTS,
 5 December 2026. Every proof here is `sorry`; the proof file `Veil/Review7.lean` repeats every definition
 and statement word for word, helper lemmas included.
 Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 Part A: Proposition 10.17(2), recovery spends from the slack, and the converse (`Veil.Guarantee3`'s records and
-validity for every `n` at once). Part B: Proposition 11.10(1) and (4): an unbounded slope, doses in quanta, the
+validity for every `n` at once). Part B: Proposition 11.3(1) and (4): an unbounded slope, doses in quanta, the
 unbounded case, and part 4 on the compact domain `[0, m·D_max]` (`Veil.Review5`'s pooled potency). Part C:
-Proposition S4.3 on the attainable set and its vertex test. Part D: Proposition 13.15(5b) from a start with marked
-standbys holding seats (`Veil.Panels4`'s appointments). Part E: Proposition 11.4(d) and (f), the checks end with zero
-thresholds (the support lemma by Cayley-Hamilton, `Veil.Stock3`'s per-admission gate). Part F: Proposition 10.22(b),
+Proposition S2.3 on the attainable set and its vertex test. Part D: Proposition 12.15(5b) from a start with marked
+standbys holding seats (`Veil.Panels4`'s appointments). Part E: Proposition 11.5(d) and (f), the checks end with zero
+thresholds (the support lemma by Cayley-Hamilton, `Veil.Stock3`'s per-admission gate). Part F: Proposition 10.12(b),
 the baseline. Part G: the ledger invariant of the race over chains (`Veil.Leftovers.race_chains_guarantee`'s
 `hlives`), discharged for the lives that step 3 debits.
 -/
@@ -165,7 +165,7 @@ theorem worked_recovery_within_slack :
 
 end Recovery
 
-/-! ## B. Proposition 11.10(1) and (4): an unbounded slope, doses in quanta, a compact domain -/
+/-! ## B. Proposition 11.3(1) and (4): an unbounded slope, doses in quanta, a compact domain -/
 
 section Pooled
 
@@ -240,7 +240,7 @@ theorem cap_within_allotment_Icc (P : ℝ → ℝ) (m : ℕ) (ib θ a Dmax : ℝ
 
 end Pooled
 
-/-! ## C. Proposition S4.3: the attainable set, its vertex test, a zero axis -/
+/-! ## C. Proposition S2.3: the attainable set, its vertex test, a zero axis -/
 
 section Resources
 
@@ -263,7 +263,7 @@ theorem mem_attainable_of_le (m : ℕ) (e : ι → R → ℝ) (he : ∀ p r, 0 �
     (z : R → ℝ) (hz : ∀ r, 0 ≤ z r ∧ z r ≤ ∑ p ∈ A, e p r) : z ∈ attainable m e := by
   sorry
 
-/-- **S4.3(1) on the attainable set.** `vector_chance_bound` with `hP` asked on `attainable m e` only. -/
+/-- **S2.3(1) on the attainable set.** `vector_chance_bound` with `hP` asked on `attainable m e` only. -/
 theorem vector_chance_bound_attainable (m : ℕ) (ib : ℝ) (γ : R → ℝ) (e : ι → R → ℝ) (A : Finset ι)
     (P : (R → ℝ) → ℝ) (μ : Ω → ℝ) (z' : Ω → R → ℝ) (hib : 0 ≤ ib) (hγ : ∀ r, 0 ≤ γ r) (he : ∀ p r, 0 ≤ e p r)
     (hm : m ≤ Fintype.card ι) (hA : A.card ≤ m) (hμ0 : ∀ ω, 0 ≤ μ ω) (hz0 : ∀ ω r, 0 ≤ z' ω r)
@@ -272,7 +272,7 @@ theorem vector_chance_bound_attainable (m : ℕ) (ib : ℝ) (γ : R → ℝ) (e 
     ∑ ω, μ ω * P (z' ω) ≤ ib * topSum m (fun p => ∑ r, γ r * e p r) := by
   sorry
 
-/-- **S4.3(2) on the attainable set**: with `P` convex in each resource on each box, the bound holds on the
+/-- **S2.3(2) on the attainable set**: with `P` convex in each resource on each box, the bound holds on the
 attainable set exactly when it holds at the vertices of the box of every set of `min(m, n)` parties. -/
 theorem vertex_test_attainable [DecidableEq R] (m : ℕ) (e : ι → R → ℝ) (γ : R → ℝ) (P : (R → ℝ) → ℝ)
     (he : ∀ p r, 0 ≤ e p r)
@@ -293,7 +293,7 @@ theorem attainable_weaker :
 
 end Resources
 
-/-! ## D. Proposition 13.15(5b) from a start with marked seats held -/
+/-! ## D. Proposition 12.15(5b) from a start with marked seats held -/
 
 section Warm
 
@@ -336,7 +336,7 @@ theorem chain_le_warm (P : Veil.Process α) (mark : α → Bool) (held : List α
       ∏ l ∈ Finset.Ico (S.filter (· < h.length)).card S.card, ((A - (g + l) : ℕ) : ℝ) / emin := by
   sorry
 
-/-- **13.15(5b), warm start.** As `sequence_union_bound`, with `h₀` marked standbys holding seats before the first
+/-- **12.15(5b), warm start.** As `sequence_union_bound`, with `h₀` marked standbys holding seats before the first
 appointment (counted in `A` and in `markedHeld` until they leave: `heldInit`, a decreasing set of incumbents), the
 chance that at some moment `j` or more marked standbys hold seats at once is at most
 `Σ_{g ≤ min(h₀, j)} C(n, j − g) ∏_{l=g}^{j−1} (A − l)/e_min`. -/
@@ -352,7 +352,7 @@ theorem sequence_union_bound_warm (P : Veil.Process α) (mark : α → Bool) (he
         ((n.choose (j - g) : ℝ) * ∏ l ∈ Finset.Ico g j, ((A - l : ℕ) : ℝ) / emin) := by
   sorry
 
-/-- **13.15(5b), warm start, from an empty start.** With no marked incumbent (`h₀ = 0`) the warm-start bound is the
+/-- **12.15(5b), warm start, from an empty start.** With no marked incumbent (`h₀ = 0`) the warm-start bound is the
 empty-start bound of `sequence_union_bound`. -/
 theorem warm_bound_at_zero (A emin n j : ℕ) :
     ∑ g ∈ Finset.range (min 0 j + 1), ((n.choose (j - g) : ℝ) * ∏ l ∈ Finset.Ico g j, ((A - l : ℕ) : ℝ) / emin) =
@@ -361,7 +361,7 @@ theorem warm_bound_at_zero (A emin n j : ℕ) :
 
 end Warm
 
-/-! ## E. Proposition 11.4(d) and (f): the checks end, zero thresholds included -/
+/-! ## E. Proposition 11.5(d) and (f): the checks end, zero thresholds included -/
 
 section Checks
 
@@ -464,7 +464,7 @@ theorem delay_check_ends_zero (N Abar : Matrix ι ι ℝ) (bbar X0bar xstar : ι
 
 end Checks
 
-/-! ## F. Proposition 10.22(b): the baseline and its boundary -/
+/-! ## F. Proposition 10.12(b): the baseline and its boundary -/
 
 section Baseline
 
@@ -472,7 +472,7 @@ open Veil.Review5
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
-/-- **10.22(b), the baseline.** Under `slack_equal_demand`'s premises (`c' = γ(ῑ − λ) > 0`), `H* = H(0)` with
+/-- **10.12(b), the baseline.** Under `slack_equal_demand`'s premises (`c' = γ(ῑ − λ) > 0`), `H* = H(0)` with
 `H(0) = m γ λ d + λ d Σ_p u°_p`, and `H(e) − H* = c'·Top_m(e) + Σ_p (u_p − λu°_p) e_p`. -/
 theorem slack_equal_demand_baseline [Nonempty ι] (m : ℕ) (g ib l d : ℝ) (lam u uo D : ι → ℝ)
     (hc : 0 < g * (ib - l)) (hu : ∀ p, l * uo p ≤ u p) (hm0 : 0 < m) (hm : m ≤ Fintype.card ι) (hd : 0 ≤ d)

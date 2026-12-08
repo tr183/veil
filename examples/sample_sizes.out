@@ -28,7 +28,7 @@
 ======== 3. Served share at the best k against the number of plant items (worked example; A authorizers per item)
    with the true rates: 0.9703 (k = 3, examples/worked.py: 0.9703)
    route 1 (Section 10 step 2: s_bar from the all-4-pass rate, theta_bar from single passes, each at delta_s; independence outside blind rounds):
-   route 2 (no independence: one bound on the per-item statistic sum_j C(3,j) q^(3-j) (1-q)^j C(y,j)/C(A,j), the k = 3 escape bound of Prop 7.11 with honest moments, at delta_s):
+   route 2 (no independence: one bound on the per-item statistic sum_j C(3,j) q^(3-j) (1-q)^j C(y,j)/C(A,j), the k = 3 escape bound of Prop 7.18 with honest moments, at delta_s):
       items   route 1 mean share (5%-95%)      route 2 mean share (5%-95%)
        250   0.2451 (0.1739-0.4101)          0.2209 (0.1628-0.3063)
        500   0.3637 (0.2578-0.4858)          0.3190 (0.2420-0.4241)

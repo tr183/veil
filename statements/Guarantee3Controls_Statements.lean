@@ -42,7 +42,7 @@ theorem renew_needs_cap :
     renewChance (fun _ => 1) 1 0 [] = 0 ∧ binCdf 1 0 (1 / 2) = 1 / 2 := by
   sorry
 
-/-- **The counterexample of Proposition 10.21(b) is not upper semicontinuous**, so the premise of
+/-- **The counterexample of Proposition 10.15(b) is not upper semicontinuous**, so the premise of
 `welfare_least_exists` carries weight: `W(0) = 0`, `W(e) = 1` for `e > 0` fails upper semicontinuity at `0` on
 `[0, 1]`. -/
 theorem welfare_counterexample_not_usc :

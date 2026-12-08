@@ -125,7 +125,7 @@ theorem tail_antitone (pr : ℕ → ℝ) (K J J' : ℕ) (hpr : ∀ n, 0 ≤ pr n
     ∑ n ∈ Finset.Ioc J' K, pr n ≤ ∑ n ∈ Finset.Ioc J K, pr n ∧ ∑ n ∈ Finset.Ioc K K, pr n = 0 := by
   sorry
 
-/-- **The expected wrongful charge (Proposition 7.15(a)).** If each trial is charged at most `w ≥ 0` and the cap is `J`,
+/-- **The expected wrongful charge (Proposition 7.22(a)).** If each trial is charged at most `w ≥ 0` and the cap is `J`,
 an honest party whose count of trials is distributed as `pr` on `0, …, K` (`pr n ≥ 0`, total `1`) is charged in
 expectation `w·Σ_n pr n·min(n, J)`, which is at most `w·J`. -/
 theorem expected_charge_le (pr : ℕ → ℝ) (K J : ℕ) (w : ℝ) (hpr : ∀ n, 0 ≤ pr n)

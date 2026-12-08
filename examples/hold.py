@@ -1,4 +1,4 @@
-"""Levers 129, 130, 136, 142: a batch held for its plants (Proposition 7.10), on veil's worked inputs.
+"""Levers 129, 130, 136, 142: a batch held for its plants (Proposition 7.17), on veil's worked inputs.
 
 Inputs are those of the worked example (Section 7, with its draws example after Proposition 7.2; Section 10's round):
 s = 1/100, adversarial share of seats qbar = 6/100, honest authorizers pass a deliberate attempt (miss it) with
@@ -122,7 +122,7 @@ for h in (0.05, 0.10):
               f" floor q = {q0*Gp:.3e}, worst case 1% at {t_to(0.01, q0*Gp):,} rounds")
 print(f"  limit as kP and P grow (false halts held at h): grey and blind rounds no worse than ordinary ones, escape -> rho^3 = {float(rho)**3:.6f}")
 
-print("\n== 7. What evidence certifies: the top moment counts plants (Proposition 7.10(c))")
+print("\n== 7. What evidence certifies: the top moment counts plants (Proposition 7.17(c))")
 for ds in (F(1, 6000), F(1, 8000)):
     for N in (100, 900):
         base = 1 - float(ds) ** (1 / N)

@@ -1,8 +1,8 @@
 """Levers 44 and 42: offers made as tests ("stings") measure the seats an offer turns.
-Numbers for Proposition 13.7 (seats an offer turns). Run: python3 -I stings.py
+Numbers for Proposition 12.9 (seats an offer turns). Run: python3 -I stings.py
 
 Veil's inputs (Section 7, Section 10's round as in examples/round.py). The accepted shares b below are
-ILLUSTRATIVE: no measurement exists. Prop 14.6's numbers the paper states (1/51, payment above 2) are checked.
+ILLUSTRATIVE: no measurement exists. Prop 13.8's numbers the paper states (1/51, payment above 2) are checked.
 """
 from fractions import Fraction as F
 from math import ceil, log
@@ -28,14 +28,14 @@ def least_k_for(target, qbar):
     return None
 
 
-# Proposition 14.6's price: a payoff-weighing judge decides correctly iff p > (g+e)/((g+e)+(1-r)(L-e)).
+# Proposition 13.8's price: a payoff-weighing judge decides correctly iff p > (g+e)/((g+e)+(1-r)(L-e)).
 # Solve for the largest gain g it resists: g < p(1-r)(L-e)/(1-p) - e.
 def price(p, r, Lj, e=F(0)):
     return p * (1 - r) * (Lj - e) / (1 - p) - e
 
 
 pr = price(F(1, 51), F(0), F(100))
-print("Prop 14.6: with plants at 1/51 and a planted mistake costing 100, a payment above",
+print("Prop 13.8: with plants at 1/51 and a planted mistake costing 100, a payment above",
       pr, "a decision moves a payoff-weighing holder")
 assert pr == 2
 

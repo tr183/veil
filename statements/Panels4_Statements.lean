@@ -4,14 +4,14 @@ veil: standby seats drawn from the eligible pool, one reserve shared by obligati
 Every proof here is `sorry`. The proof file `Veil/Panels4.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here. This file was made from the proof file by replacing each
 proof with `sorry`.
-What is here: Proposition 13.15 parts 4 and 5 (the skip rule draws uniformly from the eligible pool; one filling is
+What is here: Proposition 12.15 parts 4 and 5 (the skip rule draws uniformly from the eligible pool; one filling is
 dominated by draws without replacement at a floor; any sequence of appointments, with silencing and redraws, is
-bounded by `C(n, j) ∏_{l<j} (A − l)/e_min`) and the worked numbers of Section 13 at the eligible pool of `32`
+bounded by `C(n, j) ∏_{l<j} (A − l)/e_min`) and the worked numbers of Section 12 at the eligible pool of `32`
 (and `182`), with the resampling figure `0.2279` proved the best silencing adversary's chance in a game over all
-strategies; Proposition 13.16(4) (one reserve shared by obligations that meet the same outage: the condition, the
+strategies; Proposition 12.2(4) (one reserve shared by obligations that meet the same outage: the condition, the
 least joint reserve, at most the sum apart, equal to it on a product of outages) and its worked `16`, `10`, `16`;
-Proposition 13.17(4) (slots committed before the outage serve a class exactly when they lie in every outage's set);
-and Proposition 10.20(b) (the rise a joining fallback causes in a shared reserve lies between its charge before the
+Proposition 12.3(4) (slots committed before the outage serve a class exactly when they lie in every outage's set);
+and Proposition 10.14(b) (the rise a joining fallback causes in a shared reserve lies between its charge before the
 outage and its reserve apart; a schedule admitted with its fallback's charge keeps the ledger viable exactly when it
 fits in what is free, composed with Proposition 5.3's commitment game and, through `Veil.Viability.viable_ledger`,
 Theorem 5.1).
@@ -31,13 +31,13 @@ namespace Veil.Panels4
 
 open Finset
 
-/-! ## Proposition 13.15(4): the skip rule draws uniformly from the eligible pool -/
+/-! ## Proposition 12.15(4): the skip rule draws uniformly from the eligible pool -/
 
 section Skip
 
 variable {P : ℕ}
 
-/-- **Proposition 13.15(4), the skip rule's draw.** With the beacon's order a uniform permutation `σ` of the `P`
+/-- **Proposition 12.15(4), the skip rule's draw.** With the beacon's order a uniform permutation `σ` of the `P`
 registered standbys (standby `x` has rank `σ x`), the chance that the appointment takes `y`: that `y` is in the
 eligible pool `E` (no seat held, every unit below its cap under every count, fixed before the beacon's output) and
 comes before every other member of `E`. -/
@@ -45,26 +45,26 @@ noncomputable def skipChance (E : Finset (Fin P)) (y : Fin P) : ℝ :=
   ((univ.filter fun σ : Equiv.Perm (Fin P) => y ∈ E ∧ ∀ z ∈ E, σ y ≤ σ z).card : ℝ) /
     (Fintype.card (Equiv.Perm (Fin P)) : ℝ)
 
-/-- **Proposition 13.15(4), a marked standby appointed.** The chance, over the beacon's uniform order, that the first
+/-- **Proposition 12.15(4), a marked standby appointed.** The chance, over the beacon's uniform order, that the first
 member of the eligible pool `E` is in `M`, the standbys of units the counts miss. -/
 noncomputable def markedChance (E M : Finset (Fin P)) : ℝ :=
   ((univ.filter fun σ : Equiv.Perm (Fin P) => ∃ y ∈ E ∩ M, ∀ z ∈ E, σ y ≤ σ z).card : ℝ) /
     (Fintype.card (Equiv.Perm (Fin P)) : ℝ)
 
-/-- **Proposition 13.15(4), the draw is uniform over the eligible pool.** Over a uniform order of the `P` registered
+/-- **Proposition 12.15(4), the draw is uniform over the eligible pool.** Over a uniform order of the `P` registered
 standbys, the skip rule appoints each member of the eligible pool `E` with chance `1/e`, `e = |E|`, however many
 registered standbys it skips. -/
 theorem skip_uniform (E : Finset (Fin P)) {y : Fin P} (hy : y ∈ E) :
     skipChance E y = 1 / (E.card : ℝ) := by
   sorry
 
-/-- **Proposition 13.15(4), the marked share is that of the eligible pool.** The chance that the appointment brings a
+/-- **Proposition 12.15(4), the marked share is that of the eligible pool.** The chance that the appointment brings a
 marked standby is `|E ∩ M|/|E|`. -/
 theorem marked_eq (E M : Finset (Fin P)) (hE : E.Nonempty) :
     markedChance E M = ((E ∩ M).card : ℝ) / (E.card : ℝ) := by
   sorry
 
-/-- **Proposition 13.15(4).** Let at most `A` registered standbys be marked (`M`), let `H` be the standbys holding
+/-- **Proposition 12.15(4).** Let at most `A` registered standbys be marked (`M`), let `H` be the standbys holding
 seats, `m` the marked among them, and let the eligible pool `E` (fixed before the beacon's output) hold no standby
 holding a seat. The appointment brings a marked standby with chance at most `(A − m)/e`, `e = |E|`; and exactly
 `(A − m)/e` when `A` are marked and every marked standby holding no seat is eligible. Given everything before the
@@ -78,11 +78,11 @@ theorem skip_marked_le (E M H : Finset (Fin P)) (A m : ℕ) (hEH : Disjoint E H)
 
 end Skip
 
-/-! ## Proposition 13.15(5a): one filling, against draws without replacement at a floor -/
+/-! ## Proposition 12.15(5a): one filling, against draws without replacement at a floor -/
 
 section Fill
 
-/-- **Proposition 13.15(5), the law of draws without replacement, draw by draw.** `hypTail j n a c k` is the chance
+/-- **Proposition 12.15(5), the law of draws without replacement, draw by draw.** `hypTail j n a c k` is the chance
 that, with `c` marked already counted, `k` more draws without replacement from `n` items of which `a` are marked bring
 the count to `j` or more: each draw is marked with chance `a/n`. Where `n ≤ a` (every item left marked, or none left)
 the draw is counted as marked. From a start `n = F`, `a = A ≤ F`, `c = 0` and `k ≤ F` draws, only states with `a ≤ n`
@@ -93,7 +93,7 @@ def hypTail (j : ℕ) : ℕ → ℕ → ℕ → ℕ → ℚ
     if n ≤ a then hypTail j (n - 1) (a - 1) (c + 1) k
     else (a : ℚ) / n * hypTail j (n - 1) (a - 1) (c + 1) k + ((n - a : ℕ) : ℚ) / n * hypTail j (n - 1) a c k
 
-/-- **Proposition 13.15(5), the chance of an event after `k` more appointments.** Appointments are a process `P` of
+/-- **Proposition 12.15(5), the chance of an event after `k` more appointments.** Appointments are a process `P` of
 `Veil.Ledger` on outcomes `α` (each outcome carries the standby appointed and whatever the adversary chose); a history
 `h` here lists the appointments oldest first, and the law reads it newest first. `seqChance P E k h` is the chance,
 from `h`, that the history after `k` more appointments satisfies `E`. -/
@@ -101,7 +101,7 @@ noncomputable def seqChance {α : Type} [Fintype α] (P : Veil.Process α) (E : 
   | 0, h => by classical exact if E h then 1 else 0
   | k + 1, h => ∑ x, P.law h.reverse x * seqChance P E k (h ++ [x])
 
-/-- **Proposition 13.15(5a).** Let `s` appointments be made from no standby holding a seat, with none leaving a seat
+/-- **Proposition 12.15(5a).** Let `s` appointments be made from no standby holding a seat, with none leaving a seat
 between them, so that the marked among the first `i` all hold seats at the `(i+1)`-th; let `A` standbys at most be
 marked and the `(i+1)`-th appointment's eligible pool have at least `F − i` members on every path. By part 4 the
 `(i+1)`-th is then marked, given the past `h` (`i = |h|`), with chance `p(h) ≤ (A − m)/e ≤ (A − m)/(F − i)`, `m` the
@@ -115,7 +115,7 @@ theorem fill_tail_le {α : Type} [Fintype α] (P : Veil.Process α) (mark : α �
     seqChance P (fun g => j ≤ g.countP mark) s [] ≤ (hypTail j F A 0 s : ℝ) := by
   sorry
 
-/-- **Proposition 13.15(5a), the premise from part 4.** If an appointment's chance of a marked standby is at most
+/-- **Proposition 12.15(5a), the premise from part 4.** If an appointment's chance of a marked standby is at most
 `(A − m)/e` (part 4, `skip_marked_le`) with an eligible pool `e ≥ F − i > 0`, then `(F − i)·p ≤ A − m`, the premise of
 `fill_tail_le`. -/
 theorem fill_premise (p : ℝ) (A m e Fi : ℕ) (hp0 : 0 ≤ p) (hm : m ≤ A) (he : Fi ≤ e) (he0 : 0 < e)
@@ -124,23 +124,23 @@ theorem fill_premise (p : ℝ) (A m e Fi : ℕ) (hp0 : 0 ≤ p) (hm : m ≤ A) (
 
 end Fill
 
-/-! ## Proposition 13.15(5b): any sequence of appointments, whatever is silenced -/
+/-! ## Proposition 12.15(5b): any sequence of appointments, whatever is silenced -/
 
 section Sequence
 
 variable {α : Type} [Fintype α]
 
-/-- **Proposition 13.15(5b), the marked standbys holding seats.** `held h` is the set of appointments (counted from
+/-- **Proposition 12.15(5b), the marked standbys holding seats.** `held h` is the set of appointments (counted from
 `0`, oldest first) whose standbys hold seats after the history `h`; the marked among them are counted. -/
 def markedHeld (mark : α → Bool) (held : List α → Finset ℕ) (h : List α) : ℕ :=
   ((held h).filter fun i => (h[i]?).any mark).card
 
-/-- **Proposition 13.15(5b), the event.** At some moment of the history `h` (after its first `t` appointments, with
+/-- **Proposition 12.15(5b), the event.** At some moment of the history `h` (after its first `t` appointments, with
 whatever left seats by then), `j` or more marked standbys hold seats at once. -/
 def EverAtOnce (mark : α → Bool) (held : List α → Finset ℕ) (j : ℕ) (h : List α) : Prop :=
   ∃ t ≤ h.length, j ≤ markedHeld mark held (h.take t)
 
-/-- **Proposition 13.15(5b).** Over any `n` appointments of a process `P` (each outcome carrying the standby appointed
+/-- **Proposition 12.15(5b).** Over any `n` appointments of a process `P` (each outcome carrying the standby appointed
 and whatever the adversary chose, silencing included), with `held` the appointments whose standbys hold seats after
 a history (a standby holds its seat from its appointment until it leaves: `hheld_lt`, `hheld_prefix`), let each
 appointment's eligible pool `e h` have at least `e_min > 0` members, and, by part 4, let it bring a marked standby with
@@ -157,11 +157,11 @@ theorem sequence_union_bound (P : Veil.Process α) (mark : α → Bool) (held : 
 
 end Sequence
 
-/-! ## Proposition 13.15: the worked numbers at the eligible pool -/
+/-! ## Proposition 12.15: the worked numbers at the eligible pool -/
 
 section Worked
 
-/-- **Section 13's resampling adversary, as `examples/standby_pool.py` part D computes it.** `resampleV j r̄ n pm pu hm
+/-- **Section 12's resampling adversary, as `examples/standby_pool.py` part D computes it.** `resampleV j r̄ n pm pu hm
 hu` is the dynamic program's value with `n` appointments left, `pm` marked and `pu` unmarked standbys eligible,
 `hm` marked and `hu` unmarked holding seats, at most `r̄` holding at once: before each appointment the adversary,
 knowing the marks, silences any holders (who leave and are not returned), then the beacon draws uniformly from the
@@ -177,7 +177,7 @@ def resampleV (j rbar : ℕ) : ℕ → ℕ → ℕ → ℕ → ℕ → ℚ
           (pu : ℚ) / (pm + pu) * resampleV j rbar left pm (pu - 1) q.1 (q.2 + 1))) 0
 
 set_option maxRecDepth 100000 in
-/-- **Proposition 13.15, the worked numbers at the eligible pool** (`examples/relief_deadline.py`,
+/-- **Proposition 12.15, the worked numbers at the eligible pool** (`examples/relief_deadline.py`,
 `examples/standby_pool.py`). With `5` standbys of one unit the counts miss: two at once from all `50` registered,
 `2/245`; from `20` eligible holding all five, `1/19`; from the `32` eligible of the example (the caps skip the `18`
 standbys of the six capped units), two at once `5/248`, five at once `1028/6293`, fourteen `1339/1798`; with a pool of
@@ -193,7 +193,7 @@ theorem worked_standby_eligible :
     Veil.Panels3.twoHidden 182 14 = 139033 / 2883511 := by
   sorry
 
-/-- **Proposition 13.15, the printed digits.** `5/248 = 0.0202`, `2/245 = 0.0082`, `1028/6293 = 0.1634`,
+/-- **Proposition 12.15, the printed digits.** `5/248 = 0.0202`, `2/245 = 0.0082`, `1028/6293 = 0.1634`,
 `1339/1798 = 0.7447`, `10/16471 = 0.0006`, `139033/2883511 = 0.0482`, each to the four places printed. -/
 theorem worked_standby_digits :
     ((0.02015 : ℚ) ≤ 5 / 248 ∧ (5 / 248 : ℚ) < 0.02025) ∧ ((0.00815 : ℚ) ≤ 2 / 245 ∧ (2 / 245 : ℚ) < 0.00825) ∧
@@ -204,7 +204,7 @@ theorem worked_standby_digits :
   sorry
 
 set_option maxRecDepth 100000 in
-/-- **Section 13's resampling figure and part 5(b)'s bound.** Among `32` eligible, `5` marked, at most two holding at
+/-- **Section 12's resampling figure and part 5(b)'s bound.** Among `32` eligible, `5` marked, at most two holding at
 once, the dynamic program gives `5737/25172 = 0.2279` over six appointments and `5/248` over two (one filling); part
 5(b) at `n = 6`, `j = 2`, `A = 5` and `e_min = 32 − 6 + 1 = 27` (silenced standbys are not returned to the pool) gives
 `C(6, 2)·(5/27)(4/27) = 100/243 = 0.4115`, above the dynamic program's value. -/
@@ -253,7 +253,7 @@ theorem resample_optimal (j rbar n pm pu hm hu : ℕ) :
   sorry
 
 set_option maxRecDepth 100000 in
-/-- **Section 13's `0.2279` is the best silencing adversary's chance.** Among `32` eligible standbys, `5` marked, with
+/-- **Section 12's `0.2279` is the best silencing adversary's chance.** Among `32` eligible standbys, `5` marked, with
 at most two holding at once, no strategy brings two marked to hold seats at once within six appointments with chance
 above `5737/25172`, and some strategy attains it. -/
 theorem worked_resample_optimal :
@@ -263,13 +263,13 @@ theorem worked_resample_optimal :
 
 end Worked
 
-/-! ## Proposition 13.16(4): one reserve shared by obligations that meet the same outage -/
+/-! ## Proposition 12.2(4): one reserve shared by obligations that meet the same outage -/
 
 section Joint
 
 variable {ι σ β ρ : Type*} [Fintype ι]
 
-/-- **Proposition 13.16(4), one reserve kept.** Obligations `i ∈ ι` share the admitted set of outages `σ`, one outage
+/-- **Proposition 12.2(4), one reserve kept.** Obligations `i ∈ ι` share the admitted set of outages `σ`, one outage
 for all of them; obligation `i` sees the class `obs i s` of the outage when it must choose, has its charge `c i` before
 the outage is known and the charge `v i j s` of route `j` in outage `s`; `eligJ` says when a choice of one route for
 each obligation can run and meet its deadlines in `s`, together. The rules `rules i` (one route for each class of
@@ -279,7 +279,7 @@ def JointKeeps (R : ℝ) (c : ι → ℝ) (obs : ι → σ → β) (eligJ : (ι 
     (rules : ι → β → ρ) : Prop :=
   ∀ s, eligJ (fun i => rules i (obs i s)) s ∧ ∑ i, c i + ∑ i, v i (rules i (obs i s)) s ≤ R
 
-/-- **Proposition 13.16(4), the condition.** Rules keep every admitted outage within `R` exactly when their choice is
+/-- **Proposition 12.2(4), the condition.** Rules keep every admitted outage within `R` exactly when their choice is
 eligible in every outage and `R ≥ Σ_i c_i + max_{s ∈ S} Σ_i v_{i ρ_i(B_i(s))}(s)`. -/
 theorem joint_keeps_iff [Fintype σ] [Nonempty σ] (R : ℝ) (c : ι → ℝ) (obs : ι → σ → β)
     (eligJ : (ι → ρ) → σ → Prop) (v : ι → ρ → σ → ℝ) (rules : ι → β → ρ) :
@@ -287,7 +287,7 @@ theorem joint_keeps_iff [Fintype σ] [Nonempty σ] (R : ℝ) (c : ι → ℝ) (o
       ∑ i, c i + univ.sup' univ_nonempty (fun s => ∑ i, v i (rules i (obs i s)) s) ≤ R := by
   sorry
 
-/-- **Proposition 13.16(4), the least joint reserve exists.** With finitely many outages, classes and routes, if some
+/-- **Proposition 12.2(4), the least joint reserve exists.** With finitely many outages, classes and routes, if some
 rules make an eligible choice in every outage, there is a least reserve `R₀` (namely `Σ_i c_i + min_ρ max_s Σ_i v`)
 such that rules keep every admitted outage within `R` exactly when `R ≥ R₀`. -/
 theorem joint_least_exists [Fintype σ] [Nonempty σ] [Fintype β] [Fintype ρ] [DecidableEq ι] [DecidableEq β]
@@ -296,7 +296,7 @@ theorem joint_least_exists [Fintype σ] [Nonempty σ] [Fintype β] [Fintype ρ] 
     ∃ R₀ : ℝ, ∀ R, (∃ rules, JointKeeps R c obs eligJ v rules) ↔ R₀ ≤ R := by
   sorry
 
-/-- **Proposition 13.16(4), at most the sum apart.** Where routes eligible apart are eligible together (`hcomp`), if
+/-- **Proposition 12.2(4), at most the sum apart.** Where routes eligible apart are eligible together (`hcomp`), if
 each obligation alone keeps the reserve `R i` (part 1, `Veil.Panels3.fallback_reserve_iff`: some rule on its own
 classes whose route is eligible and whose charge with `c i` is at most `R i` in every outage), the rules least apart
 keep the shared reserve `Σ_i R i`: the least joint reserve is at most the sum of the least reserves apart. -/
@@ -306,7 +306,7 @@ theorem joint_le_sum_apart (c : ι → ℝ) (obs : ι → σ → β) (eligJ : (�
     ∃ rules, JointKeeps (∑ i, R i) c obs eligJ v rules := by
   sorry
 
-/-- **Proposition 13.16(4), equal to the sum on a product.** Let the outages be a product, `s : ι → τ` with obligation
+/-- **Proposition 12.2(4), equal to the sum on a product.** Let the outages be a product, `s : ι → τ` with obligation
 `i` meeting `s i`, its classes `o i`, eligibility `e i` and charges `w i` depending on its own coordinate alone, and a
 choice eligible together exactly when each route is eligible for its own obligation. Then rules keep the shared
 reserve `R` exactly when there are reserves `R i`, each kept by obligation `i` alone, with `Σ_i R i ≤ R`: the least
@@ -319,7 +319,7 @@ theorem joint_product_iff {τ : Type*} [Fintype τ] [Nonempty τ] [DecidableEq �
         ∑ i, Ri i ≤ R := by
   sorry
 
-/-- **Proposition 10.20(b), the rise a joining fallback causes, from above.** Obligations `ι` already share a reserve
+/-- **Proposition 10.14(b), the rise a joining fallback causes, from above.** Obligations `ι` already share a reserve
 and the schedule's obligations `κ` join it. Where routes eligible for each group are eligible together, if the
 earlier ones keep `R₀` and the new ones alone keep `R₁`, all of them keep `R₀ + R₁`: the rise in the least joint
 reserve is at most the joining obligations' own least reserve. -/
@@ -334,7 +334,7 @@ theorem joint_rise_le {κ : Type*} [Fintype κ] (c : ι ⊕ κ → ℝ) (obs : �
     JointKeeps (R₀ + R₁) c obs eligJ v (Sum.elim rO rN) := by
   sorry
 
-/-- **Proposition 10.20(b), the rise from below.** Where a choice that runs together runs for the earlier obligations
+/-- **Proposition 10.14(b), the rise from below.** Where a choice that runs together runs for the earlier obligations
 alone (`hres`) and charges are nonnegative, if all of them keep `R`, the earlier ones keep `R − Σ_k c_k`: the rise is
 at least what the joining obligations charge before the outage is known. -/
 theorem joint_rise_ge {κ : Type*} [Fintype κ] (c : ι ⊕ κ → ℝ) (obs : ι ⊕ κ → σ → β)
@@ -346,7 +346,7 @@ theorem joint_rise_ge {κ : Type*} [Fintype κ] (c : ι ⊕ κ → ℝ) (obs : �
       (fun i => v (Sum.inl i)) (fun i => rules (Sum.inl i)) := by
   sorry
 
-/-- **Proposition 13.16(4), the worked numbers** (`examples/joint_reserve.py`). Two obligations with `c_i = 0` and one
+/-- **Proposition 12.2(4), the worked numbers** (`examples/joint_reserve.py`). Two obligations with `c_i = 0` and one
 route each, charging `(2, 8)` and `(8, 2)` in two outages (`Veil.Panels3.exV2`): each needs `8` apart (`8` kept, `7`
 not), `16` in all; one reserve held for both when they meet the same outage needs `10` (`10` kept, `9` not); when
 each may meet a different outage during the promise (the product of the two), `16` again (`16` kept, `15` not). -/
@@ -362,10 +362,10 @@ theorem worked_joint_reserve :
       (fun i _ s => Veil.Panels3.exV2 i (s i)) (fun _ _ => ()) := by
   sorry
 
-/-- **Proposition 10.20(b), admission with the fallback's charge (Proposition 5.3's commitment game,
+/-- **Proposition 10.14(b), admission with the fallback's charge (Proposition 5.3's commitment game,
 `Veil.Viability.commitGame`).** The world state `r` lists what the decisions and reservations already admitted carry
 in each coming round; the schedule carries its plans' certified hazards `d` (its reach `Σ_t C(e^S_t)` is `d.sum`)
-and its fallback's charge `ΔR`, the reserve `R` of Proposition 13.16 or, where the fallback joins a shared reserve,
+and its fallback's charge `ΔR`, the reserve `R` of Proposition 12.2 or, where the fallback joins a shared reserve,
 the rise it causes in their least joint reserve (`joint_rise_le`, `joint_rise_ge`). Listed in the admitted schedule
 `d'` at whatever rounds, and charged in full (`d'.sum = d.sum + ΔR`), with the pause on every menu, the admission
 passes the round's spend premise and leaves the ledger state viable (the allowance never overdrawn, on every path)
@@ -379,7 +379,7 @@ theorem schedule_joint_admit (menu : List ℝ≥0 → Finset (List ℝ≥0)) (hp
     r.sum + d.sum + ΔR ≤ ℓ := by
   sorry
 
-/-- **Proposition 10.20(b), the bound of Theorem 5.1 left as it was.** Run the commitment game along a process: at
+/-- **Proposition 10.14(b), the bound of Theorem 5.1 left as it was.** Run the commitment game along a process: at
 each history the world state `st h` is what is outstanding, the action `act h` is a schedule from the menu admitted
 only when it fits (`(st h).sum + (act h).sum` within the allowance left, as `schedule_joint_admit` requires; the pause
 always fits), and the next state is what both carry afterwards. If the start's outstanding reach fits in `ℓ₀` and each
@@ -400,11 +400,11 @@ theorem schedule_joint_ledger {α : Type} [Fintype α] (menu : List ℝ≥0 → 
 
 end Joint
 
-/-! ## Proposition 13.17(4): slots committed before the outage shows itself -/
+/-! ## Proposition 12.3(4): slots committed before the outage shows itself -/
 
 section Slots
 
-/-- **Proposition 13.17(4).** Let the slots that can serve obligation `i` depend on the outage, `E i s`, and let slots
+/-- **Proposition 12.3(4).** Let the slots that can serve obligation `i` depend on the outage, `E i s`, and let slots
 be committed before the outage shows itself. One assignment (injective: each obligation its own slot) serves every
 outage of a class `B` the rule cannot yet tell apart exactly when it is an assignment for the sets
 `⋂_{s ∈ B} E i s`; so part 1 (Hall's condition, `Veil.Panels3.slots_assignable_iff`) applies to those sets, class by

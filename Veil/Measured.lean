@@ -1,5 +1,5 @@
 /-
-veil: the ledger on what the bottleneck observes, and what records certify (Section 5, Corollary 5.2; supplement Section S5, Propositions S5.1, D.3 and D.4). PROOFS, 4 December 2026.
+veil: the ledger on what the bottleneck observes, and what records certify (Section 5, Corollary 5.2; supplement Section S3, Propositions S3.1, S3.4 and S3.5). PROOFS, 4 December 2026.
 The definitions and statements are those of statements/Measured_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
@@ -263,7 +263,7 @@ theorem observed_cover_not_augmented :
 
 end Observed
 
-/-! ## Proposition S5.1 with the certificate event inside the chance -/
+/-! ## Proposition S3.1 with the certificate event inside the chance -/
 
 section OneRound
 
@@ -276,7 +276,7 @@ theorem sum_le_topSum_of_card_le (m : ℕ) (e : ι → ℝ) (he : ∀ p, 0 ≤ e
   calc ∑ p ∈ B, e p ≤ ∑ p ∈ C, e p := Finset.sum_le_sum_of_subset_of_nonneg hBC fun p _ _ => he p
     _ ≤ topSum m e := le_topSum m e C hC
 
-/-- **Proposition S5.1, one round, joint form.** Given what the controller has observed, the round's outcome `ω` (its
+/-- **Proposition S3.1, one round, joint form.** Given what the controller has observed, the round's outcome `ω` (its
 state, whether the certificates hold, `cert ω`, and everything the adversary knows) has weights `P` summing to one. The
 round is blind while the certificates hold with chance at most `s̄`. Where the certificates hold, the adversary holds at
 most `m` parties, an escape harms with chance at most `γ·e p`, and in a round that is not blind an attempt passes all
@@ -360,7 +360,7 @@ theorem foresight_cover_joint (m : ℕ) (γ ρk sbar pS own : ℝ) (P : Ω → �
     _ = hazard m (γ * (sbar + (1 - sbar) * ρk)) u e := by
         simp only [hazard]; ring
 
-/-- **Each verdict at most `ρ` does not bound the joint verdict by `ρ^k` (Proposition S5.1's premise).** Two authorizers
+/-- **Each verdict at most `ρ` does not bound the joint verdict by `ρ^k` (Proposition S3.1's premise).** Two authorizers
 whose verdicts always agree each pass with chance `1/2` and both pass with chance `1/2 > (1/2)^2`. -/
 theorem agreeing_verdicts_exceed_product :
     ∃ (w : Bool → ℝ) (v₁ v₂ : Bool → Bool), (∀ ω, 0 ≤ w ω) ∧ ∑ ω, w ω = 1 ∧
@@ -375,7 +375,7 @@ section ObservedLedger
 
 variable {α ι : Type} [Fintype α] [Fintype ι] [DecidableEq ι]
 
-/-- **Proposition S5.1 with Corollary 5.2's second form.** On the world's histories, with exposures `e o` and records
+/-- **Proposition S3.1 with Corollary 5.2's second form.** On the world's histories, with exposures `e o` and records
 `u o` functions of the observed history `o`: if at every observed history the chance, given it, of a harm through the
 bottleneck while the certificates hold is at most the certified hazard `γ·ῑ·Top_m(e o) + Σ_p u o p·e o p`,
 `ῑ = s̄ + (1 − s̄)·ρ_k` (the conclusion of `foresight_cover_joint`), the allotment covers that hazard, and it is within
@@ -395,9 +395,9 @@ theorem foresight_ledger_joint {β : Type} [DecidableEq β] (P : Process α) (ob
 
 end ObservedLedger
 
-/-! ## supplement Section S5, item 1: a battery drawn by the rule understates blind rounds -/
+/-! ## supplement Section S3, item 1: a battery drawn by the rule understates blind rounds -/
 
-/-- **A plant battery can understate shared blindness (supplement Section S5; Section 7).** Ten seats, one adversarial, every round
+/-- **A plant battery can understate shared blindness (supplement Section S3; Section 7).** Ten seats, one adversarial, every round
 blind, batteries of two distinct seats: both pass a plant with chance `C(9,2)/C(10,2) = 4/5 < 1`, the chance of a blind
 round; divided by `(1 − q̄_2)^2`, `q̄_2 = 1/9` (Proposition 7.3(b)), it is `81/80 ≥ 1`. -/
 theorem battery_understates_blind :
@@ -406,7 +406,7 @@ theorem battery_understates_blind :
   rw [show Nat.choose 9 2 = 36 by decide, show Nat.choose 10 2 = 45 by decide]
   norm_num
 
-/-! ## supplement Section S5, item 4, and Proposition S5.3: the test's null, selection and transport -/
+/-! ## supplement Section S3, item 4, and Proposition S3.4: the test's null, selection and transport -/
 
 section Sequential
 
@@ -419,7 +419,7 @@ def wealth (x0 : ℝ) (lam : List α → ℝ) (X : List α → α → ℝ) : Lis
   | [] => 1
   | x :: h => wealth x0 lam X h * (1 + lam h * (x0 - X h x))
 
-/-- **Item 4 and Proposition S5.3 as repaired: the test on selected observations, with transport.** Each step's rate
+/-- **Item 4 and Proposition S3.4 as repaired: the test on selected observations, with transport.** Each step's rate
 `X ∈ [0, 1]`; the bet satisfies `0 ≤ λ_h ≤ 1/(1 − x₀)` (`x₀ < 1`) and is `0` at every step that is not selected,
 selection being fixed at the history; and `π*` is the chance to be certified (the largest chance, at the loads and
 states the change can induce, that the `k` authorizers all pass). Premise of transport: at every selected step the
@@ -580,7 +580,7 @@ theorem choose_filter_eq_sum {N : ℕ} (s : Finset (Fin N)) (q : Fin N → Bool)
   · rintro ⟨h1, h2⟩; exact ⟨⟨fun i hi => (h1 hi).1, h2⟩, fun i hi => (h1 hi).2⟩
   · rintro ⟨⟨h1, h2⟩, h3⟩; exact ⟨fun i hi => ⟨h1 hi, h3 i hi⟩, h2⟩
 
-/-- **Proposition S5.3 as repaired: selection by the seats drawn, a seat without an answer counted as passing.** Each
+/-- **Proposition S3.4 as repaired: selection by the seats drawn, a seat without an answer counted as passing.** Each
 plant's record `r` (its class, the load of its round, the seats drawn, `seats r`) is fixed before any seat sees the
 plant; the plants selected are those whose record passes `sel` (class `j`, a load the change can induce, at least `k`
 seats drawn). `pass ω i` is what seat `i` would answer and `ans ω i` whether it answers; the record shows `pass` only
@@ -654,7 +654,7 @@ theorem drawn_seats_conservative (N k : ℕ) (P : Ω → ℝ) (rec : Ω → R) (
 
 end Selection
 
-/-- **Selecting on the number of answers biases the estimate (Proposition S5.3, "at least `k` answers").** Two seats are
+/-- **Selecting on the number of answers biases the estimate (Proposition S3.4, "at least `k` answers").** Two seats are
 drawn; each would pass with chance `1/2`, independently; a seat that would pass answers with chance `1/2` and one that
 would refuse always answers. Both answer with chance `9/16`, both answer and pass with chance `1/16`, so among the
 plants with two answers both pass with chance `1/9`, against the rule's chance `1/4`. -/
@@ -663,7 +663,7 @@ theorem answers_selection_biased :
       (1 / 16 : ℝ) / (9 / 16) = 1 / 9 ∧ (1 / 9 : ℝ) < (1 / 2) ^ 2 := by
   norm_num
 
-/-- **A band's recorded mixture does not bound the chance at the load a change induces (Proposition S5.3).** Two loads in
+/-- **A band's recorded mixture does not bound the chance at the load a change induces (Proposition S3.4).** Two loads in
 one band; all `k` pass with chance `0` at the lower and `1` at the higher. Recorded plants spend `1/100` of their rounds
 at the higher load, so the mean of their chances is `1/100 < 2/100`; the change runs every round at the higher load,
 where the chance is `1`. -/
@@ -671,7 +671,7 @@ theorem band_mixture_misses_change :
     (1 / 100 : ℝ) * 1 + (1 - 1 / 100) * 0 = 1 / 100 ∧ (1 / 100 : ℝ) < 2 / 100 ∧ (2 / 100 : ℝ) < 1 := by
   norm_num
 
-/-! ## Proposition S5.4: what a contrast inside a pool identifies; unresolved work; follow-up in two phases -/
+/-! ## Proposition S3.5: what a contrast inside a pool identifies; unresolved work; follow-up in two phases -/
 
 /-- (definition) The worked example's escape chance with `k` authorizers when honest seats miss with chance `x`:
 `s + (1 − s)·(q̄ + (1 − q̄)·x)^k`, `s = 1/100`, `q̄ = 6/100` (Section 7). -/
@@ -682,7 +682,7 @@ to a share `r` of the class that holds half of every party's exposure, and hones
 load that this induces. -/
 def rolloutHazard (r x : ℝ) : ℝ := 1 / 2 * (r * iotaW 3 x + (1 - r) * iotaW 2 x) + 1 / 2 * iotaW 2 x
 
-/-- **Proposition S5.4, the worked numbers.** At the honest miss chance `1/10`: a request with the third authorizer
+/-- **Proposition S3.5, the worked numbers.** At the honest miss chance `1/10`: a request with the third authorizer
 escapes with chance `0.013616`, one without it `0.033479`, so inside a pool at any share the contrast favors the
 change; the plan in force has hazard `0.033479`; the change at its full extent has `0.023547` if the miss chance stays
 `1/10` at its load and `0.047995` if it is `1/5` there; and it raises the hazard exactly when the miss chance at its
@@ -699,7 +699,7 @@ theorem worked_rollout :
   simp only [iotaW, rolloutHazard]
   norm_num [abs_le]
 
-/-- **Proposition S5.4 (a contrast inside a pool does not identify the change).** Loads are in units of the present
+/-- **Proposition S3.5 (a contrast inside a pool does not identify the change).** Loads are in units of the present
 load: the change at share `r` induces the load `1 + r/4`, so `9/8` at `r = 1/2` and `5/4` at its full extent. Let the
 record of every trial run at shares up to `1/2` be any function `rec` of the load response `x` (the honest miss chance
 at each load) that depends on it only through the loads up to `9/8`. Then no verdict computed from that record says,
@@ -724,7 +724,7 @@ theorem rollout_not_identified {R : Type} (rec : (ℝ → ℝ) → R)
   simp only [e1, e2] at hB
   exact h2 (hB.mp (hA.mpr h1))
 
-/-- **Unresolved work at the worst case (supplement Section S5, after Proposition S5.4).** Under plan `k ∈ {0, 1}` let `a_k` be the
+/-- **Unresolved work at the worst case (supplement Section S3, after Proposition S3.5).** Under plan `k ∈ {0, 1}` let `a_k` be the
 share of pool-rounds with a known event and `m_k ≥ 0` the share whose event is not resolved, so that the true share
 `p_k` lies in `[a_k, a_k + m_k]`. Then `p_1 − p_0 ≤ a_1 + m_1 − a_0`, and the bound is attained. -/
 theorem unresolved_difference_le (a₀ a₁ m₀ m₁ : ℝ) (hm₀ : 0 ≤ m₀) (hm₁ : 0 ≤ m₁) :

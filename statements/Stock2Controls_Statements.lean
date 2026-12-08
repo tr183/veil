@@ -18,7 +18,7 @@ namespace Veil.Stock2Controls
 
 open Veil.Stock Veil.Stock2
 
-/-! ## Controls of Proposition 11.1 (c), (d) and the text after it -/
+/-! ## Controls of Proposition 11.4 (c), (d) and the text after it -/
 
 section Controls
 
@@ -37,7 +37,7 @@ noncomputable def latentS : ℕ → ℝ
   | 0 => 0
   | t + 1 => (1 - 1 / 20) * latentS t + ∑ s ∈ Finset.range (t + 1), latentL s t
 
-/-- **The gate of Proposition 11.1(a) fails when increments land late (examples/stock_latent.out, part 3).**
+/-- **The gate of Proposition 11.4(a) fails when increments land late (examples/stock_latent.out, part 3).**
 `sStar = 1`, `g_hi = 1/10`, `r_lo = 1/20`. Round `0` admits `10`, whose increment `1` lands three steps later; every
 later round admits `1/2`, landing at once. The landings meet the register model (`Δ 0 = 3`, `Δ s = 0` otherwise,
 within the windows, summing to `g_hi` times what is admitted); the gate of (a), which charges each increment at
@@ -114,7 +114,7 @@ theorem worked_bucket_not_gate :
 
 /-- **All or nothing starves the honest parties (examples/stock_shares.out, part 1).** `sStar = 1`, `g_hi = 1/10`,
 `r_lo = 1/20`: ten parties stating `1/25` and one stating `1001/100` request `1041/100` a round together; the gate of
-Proposition 11.1, which admits a round's request whole or not at all, admits nothing in every round from an empty
+Proposition 11.4, which admits a round's request whole or not at all, admits nothing in every round from an empty
 upper stock, which stays `0`. -/
 theorem all_or_nothing_starves :
     ∀ t, gateU (1 / 20) (1 / 10) 1 0 (fun _ => 1041 / 100) t = 0 ∧
@@ -123,14 +123,14 @@ theorem all_or_nothing_starves :
 
 end Controls
 
-/-! ## Controls of Proposition 11.5 -/
+/-! ## Controls of Proposition 11.6 -/
 
 section MeanControls
 
 open MeasureTheory
 open scoped BigOperators
 
-/-- **The inflow bound `c_t ≤ ϱ x*` is needed (control for Proposition 11.5(a)).** With no recovery (`ϱ = 0`) and an
+/-- **The inflow bound `c_t ≤ ϱ x*` is needed (control for Proposition 11.6(a)).** With no recovery (`ϱ = 0`) and an
 increment `c = 1/2 > ϱ x* = 0` every round, `x* = 1`, the deterministic stock `X_t = (t + 1)/2` (on a one-point
 space) is nonnegative, meets the premise `∫_A X_{t+1} ≤ ∫_A ((1 − ϱ) X_t + c)` for every event `A`, and starts at
 mean `1/2 ≤ x*`; it reaches `x*` within one round with chance `1`, above the value `3/4` of the bound of part (a). -/

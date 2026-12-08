@@ -1,4 +1,4 @@
-"""Appendix D, "Inclusion" (s_bar <= pi_A) against Proposition 7.3(b). Exact fractions.
+"""Section S3, "Inclusion" (s_bar <= pi_A) against Proposition 7.3(b). Exact fractions.
 Run: python3 -I inclusion_blind.py
 
 1. The paper's pool (Section 7, "The draw"): ten seats, nine honest, one adversarial.
@@ -31,7 +31,7 @@ def pi_plants(N, adv, A, s, theta):
 print('1. Ten seats, one adversarial, every round blind, batteries of two distinct seats')
 pi2 = pi_plants(10, 1, 2, F(1), F(0))
 print(f'   chance that both seats pass a plant, pi_2 = {pi2} = {float(pi2)}; chance of a blind round s = 1')
-print(f'   Appendix D, item 1 claims s <= pi_A: 1 <= {pi2} is {F(1) <= pi2}')
+print(f'   Section S3, item 1 claims s <= pi_A: 1 <= {pi2} is {F(1) <= pi2}')
 qb = F(1, 10 - 2 + 1)
 bound = pi2 / (1 - qb) ** 2
 print(f'   Proposition 7.3(b): qbar_2 = 1/(10 - 2 + 1) = {qb}; pi_2/(1 - qbar_2)^2 = {bound} = {float(bound):.4f} >= 1: '

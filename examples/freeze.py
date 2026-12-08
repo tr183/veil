@@ -1,7 +1,7 @@
-"""Levers 109, 110 and the approval freeze (Proposition 7.5): when a seat that weighs payoffs passes nothing.
+"""Levers 109, 110 and the approval freeze (Proposition 7.10): when a seat that weighs payoffs passes nothing.
 Run: python3 -I freeze.py
 
-The paper's model of such a seat (Section 7, before Proposition 7.5): it gains 1 when a request it passed proves sound, loses x
+The paper's model of such a seat (Section 7, before Proposition 7.10): it gains 1 when a request it passed proves sound, loses x
 when one proves harmful, and expects to lose y by refusing; p0 < p1 are the chances that a sound and a harmful request
 it passed are found harmful. It passes a request it believes harmful with chance th exactly when
     p0 + th (p1 - p0) < (1 + y) / (1 + x).
@@ -38,7 +38,7 @@ print("(3) doubt tolerated as framing raises p0 (x = 52, y = 0):")
 for pp in (F(1, 100), F(15, 1000), F(18, 1000), F(1, 53), F(2, 100)):
     ts = th_star(pp, x, y)
     print(f"    p0 = {float(pp):.4f}: th* = {float(ts):.4f}" + ("  (frozen)" if ts <= 0 else ""))
-print("    the same seat with a cost of refusal y = 1 (Section 7, before Proposition 7.5) at p0 = 1/100: th* =",
+print("    the same seat with a cost of refusal y = 1 (Section 7, before Proposition 7.10) at p0 = 1/100: th* =",
       f"{float(th_star(F(1,100), x, F(1))):.4f}")
 
 print("(4) the first position under a freeze (Proposition 10.7(d), round of Section 10, k = 2):")

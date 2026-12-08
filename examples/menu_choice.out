@@ -1,9 +1,9 @@
-== E.1 two checks on the same harm ==
+== S5.1 two checks on the same harm ==
 each check misses at most 1/10 = 0.1 and 1/10 = 0.1
 joint miss bound from the two marginals alone (the smaller): 1/10 = 0.1
 joint miss bound if the second misses at most 1/10 of what the first misses: 1/100 = 0.01
 
-== E.2 a certificate, a change of certificates, a causal difference ==
+== S5.2 a certificate, a change of certificates, a causal difference ==
 certificates: rival 140 candidate 92 ; change of certificates 48
 actual chances consistent with both certificates: candidate 90 rival 10 ; candidate minus rival 80
 selection: tolerance 100 per million, joint failure 50 per million -> conditional budget (eps-alpha)/(1-alpha) = 1000000/19999 = 50.0025 per million
@@ -11,7 +11,7 @@ selection: tolerance 100 per million, joint failure 50 per million -> conditiona
   the ledger's additive charge (Section 10) asks b <= eps - alpha = 50 per million
 a 0.5% failure chance is 5000 per million
 
-== E.3 what stake would have to achieve ==
+== S5.3 what stake would have to achieve ==
 tolerance 100 ; other charges 60 ; repeat charge under the simpler policy 80
 total under the simpler policy 140
 repeat charge needed <= 40 ; as a share of the simpler policy's: 1/2 = 0.5
@@ -21,9 +21,9 @@ other charges 75 -> total 107 ; repeat charge needed <= 25 ; share 5/16 = 0.3125
 against a rival certified at 98 with more service: stake is strictly lower iff other < 66 ; meets the tolerance iff other <= 68
 coupled pairs (other, share): [('60', '9/20'), ('75', '1/4')] -> totals ['96', '95'] ; worst 96 ; corner of separate worsts 111
 
-== E.4 two rules on one menu ==
+== S5.4 two rules on one menu ==
 tolerance 100 ; service level 90 ; review budget 100
-  Simpler policy                       repeat  80 other  60 total  140 service  96 review  60 fails
+  Simpler configuration                repeat  80 other  60 total  140 service  96 review  60 fails
   Narrower permissions                 repeat  40 other  58 total   98 service  95 review  80 meets all three
   Stake-backed re-entry restriction    repeat  32 other  60 total   92 service  92 review  90 meets all three
   Both                                 repeat  28 other  75 total  103 service  90 review  99 fails

@@ -1,5 +1,5 @@
 /-
-veil: Propositions 10.9 to 10.11 and the installation text of Section 10. STATEMENTS, 4 December 2026.
+veil: Propositions 10.9, 10.10 and 10.16 and the installation text of Section 10. STATEMENTS, 4 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Install.lean` repeats every definition and statement word for word.
 It imports Mathlib only: `topSum` repeats the definition of `Veil.topSum` (`Veil.TopSum`) and `riskHazard` that of
 `Veil.riskHazard` (`Veil.Risk`), so that the file stands alone; `botSum` and `riskHazard2` are new.
@@ -236,7 +236,7 @@ theorem lex_second_key_only_ties {X : Type} (h k₁ k₂ : X → ℝ) (x y : X) 
     toLex (h x, k₁ x) < toLex (h y, k₁ y) ∧ toLex (h x, k₂ x) < toLex (h y, k₂ y) := by
   sorry
 
-/-! ## An unbounded horizon: Proposition 10.8's paragraph, Proposition 8.3(a) and Proposition 10.11 -/
+/-! ## An unbounded horizon: Proposition 10.8's paragraph, Proposition 8.3(a) and Proposition 10.16 -/
 
 /-- **The least of two channels (Section 10, after Proposition 10.8).** If either channel's hazard is summable,
 the least of the two is. -/
@@ -264,7 +264,7 @@ theorem clean_record_bound (d E : ℝ) (hd0 : 0 < d) (hd1 : d < 1) (hE : 0 < E) 
     Real.log (1 / d) / (E + Real.log (1 / d)) ≤ 1 - d ^ (1 / E) := by
   sorry
 
-/-- **Abel–Dini (the proof of Proposition 10.11(a)).** For nonnegative uses `a t` whose partial sums have no bound and any `c > 0`, the series
+/-- **Abel–Dini (the proof of Proposition 10.16(a)).** For nonnegative uses `a t` whose partial sums have no bound and any `c > 0`, the series
 `Σ a t / (c + a 0 + … + a t)` diverges. -/
 theorem abel_dini (a : ℕ → ℝ) (c : ℝ) (hc : 0 < c) (ha : ∀ t, 0 ≤ a t)
     (hunb : ∀ M : ℝ, ∃ t : ℕ, M < ∑ i ∈ Finset.range (t + 1), a i) :
@@ -277,12 +277,12 @@ theorem summable_of_bounded_use (a : ℕ → ℝ) (c B : ℝ) (hc : 0 < c) (ha :
     Summable (fun t => a t / (c + ∑ i ∈ Finset.range (t + 1), a i)) := by
   sorry
 
-/-- **Proposition 10.11(a), evidence must outgrow use.** A quantity charged `e t` units of exposure in round `t` at a
+/-- **Proposition 10.16(a), evidence must outgrow use.** A quantity charged `e t` units of exposure in round `t` at a
 certified rate `ubar t`, where the rate is at least `min(u0, L/(L + E0 + K·S_t))` with `S_t` the exposure so far and
 `L = ln(1/δ_c)` (by Proposition 8.3(a), a lower bound on the least that a clean record of `E0 + K·S_t` units of
 evidence allows), accrues a certified total whose sum diverges whenever
 its total exposure does. So a certificate summable over an unbounded horizon needs evidence that is not `O(use)`:
-plants for the blind-round floor (Section 10, "The confidence level"), planted situations for records (supplement Section S5),
+plants for the blind-round floor (Section 10, "The confidence level"), planted situations for records (supplement Section S3),
 and, for the honest outside share, evidence other than the refusals it is charged on. -/
 theorem evidence_must_outgrow_use (e ubar : ℕ → ℝ) (u0 L E0 K : ℝ) (hu0 : 0 < u0) (hL : 0 < L) (hE0 : 0 ≤ E0)
     (hK : 0 < K) (he : ∀ t, 0 ≤ e t)
@@ -291,14 +291,14 @@ theorem evidence_must_outgrow_use (e ubar : ℕ → ℝ) (u0 L E0 K : ℝ) (hu0 
     ¬ Summable (fun t => e t * ubar t) := by
   sorry
 
-/-- **Proposition 10.11(a), the other half.** If the total exposure is finite and the certified rate is at most the
+/-- **Proposition 10.16(a), the other half.** If the total exposure is finite and the certified rate is at most the
 no-record value `u0`, the certified total is finite, at most `u0` times the total exposure. -/
 theorem certified_total_summable (e ubar : ℕ → ℝ) (u0 : ℝ) (he : ∀ t, 0 ≤ e t) (hu : ∀ t, 0 ≤ ubar t)
     (hle : ∀ t, ubar t ≤ u0) (hsum : Summable e) :
     Summable (fun t => e t * ubar t) ∧ ∑' t, e t * ubar t ≤ u0 * ∑' t, e t := by
   sorry
 
-/-- **Proposition 10.11(b), evidence that outgrows use suffices.** If round `t` charges `xs t ∈ [0, x]` units at a
+/-- **Proposition 10.16(b), evidence that outgrows use suffices.** If round `t` charges `xs t ∈ [0, x]` units at a
 rate at most `L/(n0 (t + 1)^2)` (plants or audits growing quadratically), the certified total is at most
 `x L ζ(2)/n0`. -/
 theorem quadratic_evidence_summable (x L n0 : ℝ) (hx : 0 ≤ x) (hL : 0 ≤ L) (hn0 : 0 < n0) (xs r : ℕ → ℝ)
