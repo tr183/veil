@@ -11,6 +11,9 @@ identifiers:
     value: "10.5281/zenodo.24815193"
     description: "Every version of the paper's archive; resolves to the latest."
   - type: doi
+    value: "10.5281/zenodo.24963352"
+    description: "Version 3 of the paper's archive (8 December 2026), with this package at release 44."
+  - type: doi
     value: "10.5281/zenodo.24927006"
     description: "Version 2 of the paper's archive (7 December 2026), with this package at release 42."
   - type: doi
