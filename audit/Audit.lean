@@ -178,6 +178,31 @@ import Veil.Sampling
 import Veil.SamplingControls
 import Veil.Safeguards
 import Veil.SafeguardsControls
+import Veil.InBriefII
+import Veil.InBriefIIB
+import Veil.InBriefIIControls
+import Veil.Interception
+import Veil.InterceptionControls
+import Veil.GenerationsII
+import Veil.GenerationsIIB
+import Veil.GenerationsIIControls
+import Veil.RegimeII
+import Veil.RegimeIIB
+import Veil.RegimeIIControls
+import Veil.LimitsII
+import Veil.LimitsIIB
+import Veil.LimitsIIControls
+import Veil.Building
+import Veil.BuildingControls
+import Veil.Contract
+import Veil.ContractB
+import Veil.ContractControls
+import Veil.SimulationsII
+import Veil.SimulationsIIB
+import Veil.SimulationsIIControls
+import Veil.Studies
+import Veil.StudiesB
+import Veil.StudiesControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -214,5 +239,6 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.Efficiency, `Veil.EfficiencyControls,
   `Veil.OutsideStock, `Veil.OutsideStockControls,
   `Veil.InBrief, `Veil.InBriefControls,
-  `Veil.Simulations, `Veil.SimulationsControls, `Veil.Sampling, `Veil.SamplingControls, `Veil.Safeguards, `Veil.SafeguardsControls]
+  `Veil.Simulations, `Veil.SimulationsControls, `Veil.Sampling, `Veil.SamplingControls, `Veil.Safeguards, `Veil.SafeguardsControls,
+  `Veil.InBriefII, `Veil.InBriefIIB, `Veil.InBriefIIControls, `Veil.Interception, `Veil.InterceptionControls, `Veil.GenerationsII, `Veil.GenerationsIIB, `Veil.GenerationsIIControls, `Veil.RegimeII, `Veil.RegimeIIB, `Veil.RegimeIIControls, `Veil.LimitsII, `Veil.LimitsIIB, `Veil.LimitsIIControls, `Veil.Building, `Veil.BuildingControls, `Veil.Contract, `Veil.ContractB, `Veil.ContractControls, `Veil.SimulationsII, `Veil.SimulationsIIB, `Veil.SimulationsIIControls, `Veil.Studies, `Veil.StudiesB, `Veil.StudiesControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]

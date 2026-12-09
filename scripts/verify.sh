@@ -61,7 +61,7 @@ MODULES="Veil.Gate Veil.Ledger Veil.Continuation Veil.TopSum Veil.RoleLottery Ve
   Veil.Panels4 Veil.Panels4Controls Veil.Stock3 Veil.Stock3Controls Veil.Streamline Veil.StreamlineControls
   Veil.Review7 Veil.Review7Controls
   Veil.Review8 Veil.Review8Controls Veil.Review9 Veil.Review9Controls Veil.Review10 Veil.Review10Controls
-  Veil.Review11 Veil.Review11Controls Veil.Review12 Veil.Review12Controls Veil.Efficiency Veil.EfficiencyControls Veil.OutsideStock Veil.OutsideStockControls Veil.InBrief Veil.InBriefControls Veil.Simulations Veil.SimulationsControls Veil.Sampling Veil.SamplingControls Veil.Safeguards Veil.SafeguardsControls VeilCtl.Restart VeilAudit.Core"
+  Veil.Review11 Veil.Review11Controls Veil.Review12 Veil.Review12Controls Veil.Efficiency Veil.EfficiencyControls Veil.OutsideStock Veil.OutsideStockControls Veil.InBrief Veil.InBriefControls Veil.Simulations Veil.SimulationsControls Veil.Sampling Veil.SamplingControls Veil.Safeguards Veil.SafeguardsControls Veil.InBriefII Veil.InBriefIIB Veil.InBriefIIControls Veil.Interception Veil.InterceptionControls Veil.GenerationsII Veil.GenerationsIIB Veil.GenerationsIIControls Veil.RegimeII Veil.RegimeIIB Veil.RegimeIIControls Veil.LimitsII Veil.LimitsIIB Veil.LimitsIIControls Veil.Building Veil.BuildingControls Veil.Contract Veil.ContractB Veil.ContractControls Veil.SimulationsII Veil.SimulationsIIB Veil.SimulationsIIControls Veil.Studies Veil.StudiesB Veil.StudiesControls VeilCtl.Restart VeilAudit.Core"
 NMOD=$(echo $MODULES | wc -w | tr -d ' ')
 V="$ROOT/.lake/verify"
 mkdir -p "$V"
