@@ -20,5 +20,5 @@ identifiers:
     value: "10.5281/zenodo.24815194"
     description: "Version 1 of the paper's archive (6 December 2026)."
 repository-code: "https://github.com/tr183/veil"
-version: "49"
+version: "50"
 date-released: "2026-12-09"
