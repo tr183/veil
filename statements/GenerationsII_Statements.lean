@@ -184,6 +184,8 @@ theorem beta_lower (N₀ B : ℕ) (A₁ A₂ : ℝ) (hA₁ : 0 < A₁) (hA1 : A�
       LevelsII.betaSum N₀ B T := by
   sorry
 
+set_option maxRecDepth 1000000 in
+
 /-- **Section 10's work lasts fewer than `32,680` rounds on evidence alone (Section 8, after Proposition 8.3).** With
 the round's work `W = 100·1125000/3873413` (`29.04`), `γ·(m/n) = 6/100000` and `L = 9/1000`, the floors on the least
 valid bounds `β(N_t)` after `N_t = 866 + 10·t` draws, none blind, exceed `L` already over `32,680` rounds. -/
