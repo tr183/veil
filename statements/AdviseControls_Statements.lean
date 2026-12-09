@@ -6,14 +6,16 @@ beginning `(helper)`. The statements file was made from this module by replacing
 import Mathlib
 import Veil.Advise
 import Veil.MeasuredII
+import Veil.Leftovers
 
 /-!
 # Veil.AdviseControls: negative controls for `Veil.Advise`
 
 Each control shows what goes wrong when one of the advice's premises is dropped: a greedy choice in place of the
 search, an objective that is not monotone, a safeguard that moves two terms entered as two, certificates on one
-term multiplied as if independent, a cost below zero in the bound on what an open block can take, and audits at a
-rate of zero.
+term multiplied as if independent, two safeguards that interact composed by the best certificate, a cost below zero
+in the bound on what an open block can take, and audits at a rate of zero. Each checks the arithmetic of its stated
+example.
 -/
 
 namespace Veil.AdviseControls
@@ -61,6 +63,18 @@ taking the best (`Veil.Advise.best_le`), never the product (Section S5.1; `Veil.
 theorem stacking_overclaims :
     let P : Bool → ℝ := fun b => if b then 1 / 10 else 1 - 1 / 10
     ∑ ω, P ω * (if ω && ω then 1 else 0) = 1 / 10 ∧ (1 / 10 : ℝ) * (1 / 10) < 1 / 10 := by
+  sorry
+
+/-- **Safeguards that interact are certified together, not composed by the best certificate** (the catalog's Section
+3.4, the row "Both"; `Veil.Leftovers.worked_menu_table`). Composed term by term by the best certificate, narrower
+permissions and the stake-backed restriction would claim a repeat charge of `32` and other charges of `58`, a bound of
+`90`: below every row of the table and within the tolerance `100`. Measured together, they certify `103`, above the
+tolerance, because enforcing both raises the other charges. -/
+theorem both_composed_overclaims :
+    min (Veil.Leftovers.menuRow 1).1 (Veil.Leftovers.menuRow 2).1 +
+        min (Veil.Leftovers.menuRow 1).2.1 (Veil.Leftovers.menuRow 2).2.1 = 90 ∧
+      (∀ i, 90 < Veil.Leftovers.menuTotal i) ∧ Veil.Leftovers.menuTotal 3 = 103 ∧
+      100 < Veil.Leftovers.menuTotal 3 := by
   sorry
 
 /-- **Control for `level_affordable`: costs must not be negative.** Two blocks, one level each, costing `2` and `−1`:

@@ -5,6 +5,7 @@ beginning `(helper)`. The statements file was made from this module by replacing
 -/
 import Mathlib
 import Veil.Menu2
+import Veil.Rest
 
 /-!
 # Veil.Advise: advising the safeguards, and the advice's optimality
@@ -17,13 +18,17 @@ the type of harm, the budget, and the thresholds. The safeguards are grouped in 
 model, or the few terms that one safeguard moves together. A block's *local configuration* is the level of each
 safeguard on it (two levels for one that is on or off; more for one that comes in amounts: seats, draws of a common
 cause, plants per round, a cap, a deposit). A local configuration has a cost in an ordered monoid `M` (one
-coordinate per scarce resource, honest work refused and delay among them) and a value in a preorder `V b` (the
-certified value of the block's terms; lower is better; a premise that fails is a higher value).
+coordinate per scarce resource: money, compute, reviewer time; under the least-hazard rule honest work refused and
+delay are reported, not capped) and a value in a preorder `V b` (the certified value of the block's terms; lower is
+better; a premise that fails is a higher value).
 
 The advice: in each block keep the *frontier*, the local configurations no other one beats on both cost and value;
 among the configurations drawn from the frontiers that meet the budget and the thresholds, take one of least
 objective. The objective is any function monotone in the cost and in every block's value: the least certified
-bound, then the least cost (`boundThenCost`), or the least cost that keeps the bound within a target.
+bound, then the least cost (`boundThenCost`), or the least cost that keeps the bound within a target. The regime's
+own order after the bound, the worst-off position's floor and then total work, is not monotone in the safeguards
+(Proposition 10.7(e)), so it is applied in a second stage, to every configuration of least bound (`two_stage`).
+One level split in advance over the levels covers every configuration the advice may choose (`level_split`).
 
 The main result (`advise_spec`, `advise_eq_none_iff`): the advice meets the budget and the thresholds, and no
 configuration of the safeguards, at any levels, that meets them has a smaller objective; and the advice is empty only
@@ -195,9 +200,9 @@ theorem budgetFeas_downClosed {ι : Type*} (C : M) (F : ι → (∀ b, V b) → 
     (hF : ∀ j, Monotone (F j)) : DownClosed (budgetFeas C F τ) := by
   exact fun _ _ _ _ hm hw h => ⟨hm.trans h.1, fun j => (hF j hw).trans (h.2 j)⟩
 
-/-- **The least bound, then the least cost**: the advice's order for choosing safeguards, with the total cost `κ` as
-the second key. (Section S5.4's tie-break, the worst-off position's floor and then total work, is the least plan's,
-which chooses the work served once the safeguards are given.) -/
+/-- **The least bound, then the least cost**: the order of the advice's first stage, with the total cost `κ` as the
+second key. The regime's order after the bound, the worst-off position's floor and then total work, is applied in the
+second stage (`two_stage`), with cost last. -/
 def boundThenCost {N : Type*} [LinearOrder N] (F : (∀ b, V b) → ℝ) (κ : M → N) :
     M → (∀ b, V b) → ℝ ×ₗ N :=
   fun m w => toLex (F w, κ m)
@@ -322,6 +327,55 @@ theorem certified_least {α ι γ : Type*} [Preorder γ] (S : Finset α) (I : Fi
   obtain ⟨i, hi, h⟩ := hcover σ hσ
   exact (hℓ i hi).trans h
 
+/-- **One level, split in advance over the levels, covers every configuration** (Proposition 10.23; the catalog's
+Section 3.2). Let the level be split over every level `l` of every catalogued safeguard before any qualification data
+are seen, the certificate of level `l` failing with chance at most `δ l` under the law `P`. If every configuration's
+certified bound holds whenever no level's certificate fails, as it does when the bound is monotone in the terms and
+certificates on one term combine by the best, then the chance that the bound of some configuration fails, the advised
+one or any other, chosen by any rule from any data, is at most `Σ_l δ l`: the split runs over the levels, not over
+the configurations, and rerunning the advice on the same certificates spends nothing more. -/
+theorem level_split {X L C : Type} [Fintype X] [Fintype L] [Fintype C] (P : X → ℝ) (hP : ∀ x, 0 ≤ P x)
+    (fail : L → X → Bool) (δ : L → ℝ) (hδ : ∀ l, Rest.massOf P (fun x => fail l x = true) ≤ δ l)
+    (holds : C → X → Bool) (h : ∀ c x, (∀ l, fail l x = false) → holds c x = true) :
+    Rest.massOf P (fun x => ∃ c, holds c x = false) ≤ ∑ l, δ l := by
+  unfold Rest.massOf at hδ ⊢
+  have hnn : ∀ x l, 0 ≤ (if fail l x = true then P x else 0) := fun x l => by
+    split_ifs
+    · exact hP x
+    · exact le_refl 0
+  calc ∑ x, (if ∃ c, holds c x = false then P x else 0)
+      ≤ ∑ x, ∑ l, (if fail l x = true then P x else 0) := by
+        apply Finset.sum_le_sum
+        intro x _
+        split_ifs with hx
+        · obtain ⟨c, hc⟩ := hx
+          have hl : ∃ l, fail l x = true := by
+            by_contra hn
+            have hall : ∀ l, fail l x = false := fun l => by
+              cases hf : fail l x
+              · rfl
+              · exact absurd ⟨l, hf⟩ hn
+            rw [h c x hall] at hc
+            exact Bool.noConfusion hc
+          obtain ⟨l, hl⟩ := hl
+          calc P x = (if fail l x = true then P x else 0) := by simp [hl]
+            _ ≤ ∑ l', (if fail l' x = true then P x else 0) :=
+              Finset.single_le_sum (f := fun l' => if fail l' x = true then P x else 0)
+                (fun l' _ => hnn x l') (Finset.mem_univ l)
+        · exact Finset.sum_nonneg fun l' _ => hnn x l'
+    _ = ∑ l, ∑ x, (if fail l x = true then P x else 0) := Finset.sum_comm
+    _ ≤ ∑ l, δ l := Finset.sum_le_sum fun l _ => hδ l
+
+/-- **The second stage: the regime's order after the bound, by listing** (Proposition 10.23). Among a finite,
+nonempty set `S` of configurations, those within the resources, one has the least bound `F` and, among those of least
+bound, the least key, for any key whatever, monotone or not: the worst-off position's floor (negated), then total
+work, then cost. It is found by listing every configuration of least bound; the frontiers cannot be used for this key,
+which is not monotone in the safeguards (Proposition 10.7(e)). -/
+theorem two_stage {α N : Type*} [LinearOrder N] (S : Finset α) (hS : S.Nonempty) (F : α → ℝ) (key : α → N) :
+    ∃ a ∈ S, ∀ b ∈ S, F a < F b ∨ (F a = F b ∧ key a ≤ key b) := by
+  obtain ⟨a, ha, hmin⟩ := S.exists_min_image (fun a => toLex (F a, key a)) hS
+  exact ⟨a, ha, fun b hb => Prod.Lex.toLex_le_toLex.mp (hmin b hb)⟩
+
 /-! ## How much of a safeguard that comes in amounts -/
 
 /-- **The largest affordable level is the best.** For a safeguard whose value is no worse as its level rises
@@ -366,12 +420,14 @@ theorem escape_mono {s s' ρ ρ' : ℝ} {k k' : ℕ} (hs : s ≤ s') (hs' : s' �
   have h3 : ρ ^ k ≤ 1 := pow_le_one₀ hρ0 (hρ.trans hρ')
   exact oplus_mono hs (h1.trans h2) hs' h3
 
-/-- **The round's charge rises with each term** (Sections 2 and 6): `γ ῑ E + U`, for a potency, an escape chance,
+/-- **The round's charge rises with each term** (Sections 2 and 6; Proposition 10.23(e)): `γ ῑ E + U` rises with
+the potency `γ`, the escape chance `ῑ`, the exposure `E`, and the other charges `U`, for a potency, an escape chance,
 and an exposure never negative. -/
-theorem charge_mono {γ γ' ι ι' E U U' : ℝ} (hγ0 : 0 ≤ γ) (hγ : γ ≤ γ') (hι0 : 0 ≤ ι) (hι : ι ≤ ι') (hE : 0 ≤ E)
-    (hU : U ≤ U') : γ * ι * E + U ≤ γ' * ι' * E + U' := by
-  have : γ * ι ≤ γ' * ι' := mul_le_mul hγ hι hι0 (hγ0.trans hγ)
-  nlinarith [mul_le_mul_of_nonneg_right this hE]
+theorem charge_mono {γ γ' ι ι' E E' U U' : ℝ} (hγ0 : 0 ≤ γ) (hγ : γ ≤ γ') (hι0 : 0 ≤ ι) (hι : ι ≤ ι')
+    (hE : 0 ≤ E) (hE' : E ≤ E') (hU : U ≤ U') : γ * ι * E + U ≤ γ' * ι' * E' + U' := by
+  have h1 : γ * ι ≤ γ' * ι' := mul_le_mul hγ hι hι0 (hγ0.trans hγ)
+  have h2 : γ * ι * E ≤ γ' * ι' * E' := mul_le_mul h1 hE' hE (mul_nonneg (hγ0.trans hγ) (hι0.trans hι))
+  linarith
 
 /-- **A sum of routes is monotone** when each route's bound is: the total certified hazard over every route of the
 catalog. -/
@@ -408,8 +464,9 @@ theorem max_meter_covers {X G B : ℝ} (h : X ≤ G ∨ X ≤ B) : X ≤ max G B
 
 /-- **Unforeseeable audits bound the excess over all time.** Each round is audited with chance `r ∈ (0, 1]`, and an
 excess found removes the operator. If its `j`-th excess round (counting from `0`) contributes at most `E (1 − r)^j` in
-expectation, `E = (c − 1)A` being the most a governor at the boundary lets one round exceed, the operator's expected
-total excess over all time is at most `E / r`, whichever rounds it picks (Proposition 12.21). -/
+expectation, `E` here being the most the governor lets one round exceed (the paper's `(g − 1)E`, for an admitted
+exposure `E` and a governor's factor `g`), the operator's expected total excess over all time is at most `E / r`,
+whichever rounds it picks (Proposition 12.21(3)). -/
 theorem audit_excess_le {r E : ℝ} (hr0 : 0 < r) (hr1 : r ≤ 1) (x : ℕ → ℝ) (hx0 : ∀ j, 0 ≤ x j)
     (hx : ∀ j, x j ≤ E * (1 - r) ^ j) : Summable x ∧ ∑' j, x j ≤ E / r := by
   have hg : Summable fun j : ℕ => E * (1 - r) ^ j :=
@@ -420,9 +477,9 @@ theorem audit_excess_le {r E : ℝ} (hr0 : 0 < r) (hr1 : r ≤ 1) (x : ℕ → �
     _ = E / r := by
       rw [tsum_mul_left, tsum_geometric_of_lt_one (by linarith) (by linarith), sub_sub_cancel, div_eq_mul_inv]
 
-/-- **The capture charge rises with the entry rate and falls with longer-lasting terms** (Proposition 10.21(b)'s
+/-- **The capture charge rises with the entry rate and falls as terms end faster** (Proposition 10.21(b)'s
 last bound, `Σ_t b_t^{m*} / ((m* − 1)! τ^{m* − 1})`, term by term): for `0 ≤ b ≤ b'` and `0 < τ' ≤ τ`,
-`b^m / τ^(m − 1) ≤ b'^m / τ'^(m − 1)` (Proposition 10.24). -/
+`b^m / τ^(m − 1) ≤ b'^m / τ'^(m − 1)`, where `τ` is the rate at which terms end (Proposition 10.24(c)). -/
 theorem capture_charge_mono {b b' τ τ' : ℝ} (m : ℕ) (hb : 0 ≤ b) (hbb : b ≤ b') (hτ' : 0 < τ') (hττ : τ' ≤ τ) :
     b ^ m / τ ^ (m - 1) ≤ b' ^ m / τ' ^ (m - 1) := by
   have hb' : 0 ≤ b' := hb.trans hbb
