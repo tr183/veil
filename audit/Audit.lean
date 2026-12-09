@@ -170,6 +170,8 @@ import Veil.Efficiency
 import Veil.EfficiencyControls
 import Veil.OutsideStock
 import Veil.OutsideStockControls
+import Veil.InBrief
+import Veil.InBriefControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -204,5 +206,6 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.Review9Controls, `Veil.Review10, `Veil.Review10Controls, `Veil.Review11, `Veil.Review11Controls,
   `Veil.Review12, `Veil.Review12Controls,
   `Veil.Efficiency, `Veil.EfficiencyControls,
-  `Veil.OutsideStock, `Veil.OutsideStockControls]
+  `Veil.OutsideStock, `Veil.OutsideStockControls,
+  `Veil.InBrief, `Veil.InBriefControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
