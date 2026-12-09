@@ -105,10 +105,13 @@ Veil.Building.signed_lapse_half
 Veil.Building.slot_rows
 Veil.Building.slot_switch
 Veil.Building.standby_date
+Veil.Building.stepdown_conditions
 Veil.Building.stepdown_refused
 Veil.Building.stepdown_served
 Veil.Building.three_misses
 Veil.Building.worked_closing
+Veil.BuildingControls.cycle_bound_needs_cycle
+Veil.BuildingControls.naive_kernel_closes_own_case
 Veil.BuildingControls.population_share_no_floor
 Veil.Capstone.capstone
 Veil.Capstone.capstone_cap
@@ -158,9 +161,11 @@ Veil.Contract.appeal_selection
 Veil.Contract.positive_debits_finite
 Veil.Contract.reversal_lower
 Veil.Contract.reversal_two_worlds
+Veil.Contract.rule_serves_full
 Veil.Contract.rule_service_mono
 Veil.Contract.welfare_at_profile
 Veil.ContractControls.common_share_lowers_service
+Veil.ContractControls.least_plan_may_refuse
 Veil.Counts.capture_needs_units
 Veil.Counts.copied_writer_undercounts
 Veil.Counts.effects_le_shares
@@ -441,6 +446,9 @@ Veil.GenerationsIIB.worked_scale_table
 Veil.GenerationsIIB.worked_scale_text
 Veil.GenerationsIIB.worked_trend_constant_use
 Veil.GenerationsIIB.year_of_365_days
+Veil.GenerationsIIControls.cleared_needs_m_le_n
+Veil.GenerationsIIControls.equal_spending_not_least
+Veil.GenerationsIIControls.held_needs_margin
 Veil.Guarantee.cap_rounds_mean
 Veil.Guarantee.guarantee_with_removal
 Veil.Guarantee.harmWithin_const
@@ -573,7 +581,10 @@ Veil.InBriefControls.slowed_count_outlasts_term
 Veil.InBriefControls.stopped_count_never_lapses
 Veil.InBriefII.blind_floor_any_checks
 Veil.InBriefII.candidates_card_le
+Veil.InBriefII.commit_then_draw
+Veil.InBriefII.floors_summable_iff
 Veil.InBriefII.harm_le_capital
+Veil.InBriefII.lasts_needs_faster
 Veil.InBriefII.least_by_enumeration
 Veil.InBriefII.least_in_candidates
 Veil.InBriefII.no_certificate_below_floor
@@ -585,7 +596,9 @@ Veil.InBriefIIB.worked_estimated_set_miss
 Veil.InBriefIIB.worked_halving_reservation
 Veil.InBriefIIB.worked_independent_spells
 Veil.InBriefIIControls.act_before_debit_overstates
+Veil.InBriefIIControls.floor_needs_common_miss
 Veil.InBriefIIControls.one_time_capital_not_lives
+Veil.InBriefIIControls.steered_draw_not_independent
 Veil.Install.abel_dini
 Veil.Install.abel_dini_needs_unbounded
 Veil.Install.botSum_eq_sup_theta
@@ -651,6 +664,9 @@ Veil.Interception.worked_term_signal
 Veil.Interception.worked_thr_markov_sixty
 Veil.Interception.worked_unit_halts
 Veil.Interception.zero_event_least
+Veil.InterceptionControls.certify_needs_truth
+Veil.InterceptionControls.charges_need_sum_le_one
+Veil.InterceptionControls.zero_event_needs_kappa_pos
 Veil.Kernel.cover_nat
 Veil.Kernel.cover_real
 Veil.Kernel.gone_blocks
@@ -1089,6 +1105,7 @@ Veil.Menu2.row_261_mean_reserve
 Veil.Menu2.row_263_doubled
 Veil.Menu2.row_265_share
 Veil.Menu2.row_265_suspended
+Veil.Menu2.row_267_lesser_cap
 Veil.Menu2.row_267_share
 Veil.Menu2.row_267_stock
 Veil.Menu2.row_269_family
@@ -1913,6 +1930,8 @@ Veil.SimulationsIIB.worked_lock_hidden
 Veil.SimulationsIIB.worked_published_counts
 Veil.SimulationsIIB.worked_screen
 Veil.SimulationsIIB.worked_shared_controls
+Veil.SimulationsIIControls.all_attempt_needs_round_model
+Veil.SimulationsIIControls.two_at_once_needs_common_blind
 Veil.Spillover.added_review_le
 Veil.Spillover.botSum_const
 Veil.Spillover.box_dominance_common_point
@@ -2138,6 +2157,9 @@ Veil.StudiesB.study7_screen
 Veil.StudiesB.study8_reopen
 Veil.StudiesB.study8_share
 Veil.StudiesB.true_rate_le
+Veil.StudiesControls.no_observer_at_bound
+Veil.StudiesControls.study1_least_tight
+Veil.StudiesControls.study6_least_tight
 Veil.Survival.certificate_is_not_a_floor
 Veil.Survival.floor_needs_every_history
 Veil.Survival.harm_exceeds_budget_on_tree

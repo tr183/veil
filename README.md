@@ -435,6 +435,8 @@ appendices (`Veil.Contract`), supplement Section S1 (`Veil.SimulationsII`) and S
 (`Veil.Studies`), each with a second part where needed and with its controls. Propositions S8.1 to S8.3 of release
 45 are now Propositions 5.7, 12.19 and 12.20 of the paper. `statements/CITED.txt` is rewritten from the paper; no
 earlier statement or proof is changed; `scripts/verify.sh` and `audit/Audit.lean` include the new modules.
+The workbook in `menu/` gains the column Kind (Section S5.6 of the supplement) and carries the wording of Section
+S5.5 as of 9 December 2026 (`menu/README.md`).
 
 The paper of 5 December 2026 also renamed symbols; the Lean names and docstrings keep the earlier ones:
 
