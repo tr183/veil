@@ -205,13 +205,13 @@ theorem spread_cost_eq {F : ℕ} (hF : 0 < F) (T : ℝ) (hT : 0 < T) :
 
 /-! ## Comparators (Sections 12 and 13) -/
 
-/-- Lever 159: a seat chosen by the requester passes every attempt, so the escape chance with one chosen seat among
+/-- Safeguard E7: a seat chosen by the requester passes every attempt, so the escape chance with one chosen seat among
 `k` is `s + (1 - s) ρ^(k-1)`, never below the drawn `s + (1 - s) ρ^k`. -/
 theorem chosen_seat_ge (s ρ : ℝ) (k : ℕ) (hs0 : 0 ≤ s) (hs1 : s ≤ 1) (hρ0 : 0 ≤ ρ) (hρ1 : ρ ≤ 1) :
     s + (1 - s) * ρ ^ (k + 1) ≤ s + (1 - s) * ρ ^ k := by
   sorry
 
-/-- Lever 145: a class taken first waits at most `T + Y0u / Ω`; a reserve of rate `Ωr ≤ Ω` gives it
+/-- Safeguard G7: a class taken first waits at most `T + Y0u / Ω`; a reserve of rate `Ωr ≤ Ω` gives it
 `T + Y0u / Ωr`, never less. -/
 theorem priority_wait_le (T Y0u Ω Ωr : ℝ) (hY : 0 ≤ Y0u) (hr : 0 < Ωr) (hrΩ : Ωr ≤ Ω) :
     T + Y0u / Ω ≤ T + Y0u / Ωr := by

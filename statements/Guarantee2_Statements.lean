@@ -1,6 +1,6 @@
 /-
 veil: the guarantee's routes, the least-hazard rule's numbers, and the statements added on 5 December (Sections 5, 7,
-10 and 14; supplement Sections S2, S3 and S5). STATEMENTS, 5 December 2026.
+10 and 14; supplement Sections S2 and S3, and the catalog's Section 3). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Guarantee2.lean` repeats every definition and statement word for
 word. Its helper lemmas are not stated here. This file was made from the proof file by replacing each proof with
 `sorry`.
@@ -334,23 +334,23 @@ theorem hazard_lower_tie_tight (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : �
 
 end Cuts
 
-/-! ## K. Sections S5.3 and S5.4: the value on a finite menu and on a continuum -/
+/-! ## K. The catalog's Sections 3.3 and 3.4: the value on a finite menu and on a continuum -/
 
-/-- **Section S5.4, the value on a finite menu.** On a finite nonempty menu of configurations with certified bounds
-`0 ≤ P i < 1` and nonnegative service values `B i`, there is a worth `V₀` such that, for every worth `V ≥ V₀` of a
-surviving world, every configuration that maximizes `(1 − P)·(V + B)` has the least bound. -/
+/-- **The catalog's Section 3.4, the value on a finite menu.** On a finite nonempty menu of configurations with
+certified bounds `0 ≤ P i < 1` and nonnegative service values `B i`, there is a worth `V₀` such that, for every worth `V
+≥ V₀` of a surviving world, every configuration that maximizes `(1 − P)·(V + B)` has the least bound. -/
 theorem finite_menu_least_attained {κ : Type} [Fintype κ] [Nonempty κ] (P B : κ → ℝ)
     (hP : ∀ i, 0 ≤ P i ∧ P i < 1) (hB : ∀ i, 0 ≤ B i) :
     ∃ V₀ : ℝ, ∀ V ≥ V₀, ∀ i, (∀ j, (1 - P j) * (V + B j) ≤ (1 - P i) * (V + B i)) → ∀ j, P i ≤ P j := by
   sorry
 
-/-- **Section S5.4, the continuum.** With `P(x) = x²` and `B(x) = x` for `0 ≤ x ≤ 1/2`, for every worth `V ≥ 0` some
-configuration beats the one of least bound (`x = 0`): the least bound is never taken. -/
+/-- **The catalog's Section 3.4, the continuum.** With `P(x) = x²` and `B(x) = x` for `0 ≤ x ≤ 1/2`, for every worth `V
+≥ 0` some configuration beats the one of least bound (`x = 0`): the least bound is never taken. -/
 theorem continuum_least_not_attained (V : ℝ) (hV : 0 ≤ V) :
     ∃ x ∈ Set.Icc (0 : ℝ) (1 / 2), (1 - 0 ^ 2) * (V + 0) < (1 - x ^ 2) * (V + x) := by
   sorry
 
-/-- **Section S5.4, the switches of the value over the menu's rows (`examples/menu_value_switch.py`,
+/-- **The catalog's Section 3.4, the switches of the value over the menu's rows (`examples/menu_value_switch.py`,
 `examples/menu_value_all_rows.py`).** With the bounds per million and the service per 100 arrivals of the table
 (simpler configuration `140, 96`; narrower permissions `98, 95`; stake-backed restriction `92, 92`; both measures
 `103, 90`), the value `(1 − P)(V + B)` ranks the simpler configuration above narrower permissions exactly while
@@ -365,12 +365,12 @@ theorem menu_switches :
       (23711185 / 1000 : ℝ) ≤ 497935 / 21 ∧ (497935 / 21 : ℝ) < 23711195 / 1000 := by
   sorry
 
-/-- **Section S5.3, the menu's numbers (`examples/menu_choice.py`).** Per million: the simpler configuration's total
-`80 + 60 = 140` exceeds the tolerance `100`; a stake-backed repeat charge qualifies at most at `100 − 60 = 40`, half of
-`80`; a repeat charge of `32` gives `92`; with the other charges at `75` the total is `107` and the repeat charge would
-need to be at most `25`; the admitted laws give `60 + (9/20)·80 = 96` and `75 + (1/4)·80 = 95`, and the worse of each,
-`75 + (9/20)·80 = 111`. Against a rival at `98`, a repeat charge of `32` is strictly smaller exactly while the other
-charges are below `66`, and within the tolerance exactly while they are at most `68`. -/
+/-- **The catalog's Section 3.3, the menu's numbers (`examples/menu_choice.py`).** Per million: the simpler
+configuration's total `80 + 60 = 140` exceeds the tolerance `100`; a stake-backed repeat charge qualifies at most at
+`100 − 60 = 40`, half of `80`; a repeat charge of `32` gives `92`; with the other charges at `75` the total is `107` and
+the repeat charge would need to be at most `25`; the admitted laws give `60 + (9/20)·80 = 96` and `75 + (1/4)·80 = 95`,
+and the worse of each, `75 + (9/20)·80 = 111`. Against a rival at `98`, a repeat charge of `32` is strictly smaller
+exactly while the other charges are below `66`, and within the tolerance exactly while they are at most `68`. -/
 theorem worked_menu_choice :
     (80 + 60 : ℝ) = 140 ∧ (100 : ℝ) < 140 ∧ (100 - 60 : ℝ) = 80 / 2 ∧ (32 + 60 : ℝ) = 92 ∧ (32 + 75 : ℝ) = 107 ∧
       (100 : ℝ) < 107 ∧ (100 - 75 : ℝ) = 25 ∧ (60 + 9 / 20 * 80 : ℝ) = 96 ∧ (75 + 1 / 4 * 80 : ℝ) = 95 ∧

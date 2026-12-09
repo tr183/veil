@@ -1,5 +1,5 @@
 /-
-veil: release 47, the program of experiments in Lean, continued (supplement Sections S4.1 to S4.12 and S5.4). PROOFS, 9 December 2026.
+veil: release 47, the program of experiments in Lean, continued (supplement Sections S4.1 to S4.12, and the catalog's Section 3.4). PROOFS, 9 December 2026.
 The statements are those of statements/StudiesB_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 -/
@@ -7,11 +7,11 @@ import Veil.Studies
 import Veil.Review8
 
 /-!
-# The program of experiments in Lean, continued (supplement Sections S4.1 to S4.12 and S5.4)
+# The program of experiments in Lean, continued (supplement Sections S4.1 to S4.12, and the catalog's Section 3.4)
 
 veil: release 47. The second half of `Veil.Studies`: the remaining study cards of Section S4.11, its reporting rules,
-the zero-event bounds of the earlier runs (Sections S4.1 to S4.10), and the two claims of Section S5.4 about the value
-`(1 − P)(V + B)` that no earlier release states.
+the zero-event bounds of the earlier runs (Sections S4.1 to S4.10), and the two claims of the catalog's Section 3.4
+about the value `(1 − P)(V + B)` that no earlier release states.
 
 * Studies 3 and 11: four positions pass together with chance `65.6%` if independent and at least `60%` whatever their
   dependence, attained (`four_positions`); the per-position plans (`study3_plans`); the sign test, whose power is
@@ -25,7 +25,7 @@ the zero-event bounds of the earlier runs (Sections S4.1 to S4.10), and the two 
   rises (`observed_interval`, `observer_sensitivity`, `marker_not_outcome`).
 * Sections S4.1 to S4.10: the earlier runs' zero-event bounds, the endorser's sizes, and Hoeffding's size
   (`earlier_runs`, `endorser_sizes`, `hoeffding_size`).
-* Section S5.4: the continuum's maximizer and the full ranking of the four rows (`continuum_maximizer`,
+* The catalog's Section 3.4: the continuum's maximizer and the full ranking of the four rows (`continuum_maximizer`,
   `menu_ranking`).
 -/
 
@@ -797,15 +797,15 @@ theorem hoeffding_size :
   · have := Real.exp_lt_exp.mpr k2
     linarith
 
-/-! ## Section S5.4: the value over a continuum and over the four rows -/
+/-! ## The catalog's Section 3.4: the value over a continuum and over the four rows -/
 
 /-- The maximizer of `(1 − x²)(V + x)` on `x ≥ 0`: `1/(V + √(V² + 3))`, the positive root of `1 − 2Vx − 3x² = 0`. -/
 noncomputable def contMax (V : ℝ) : ℝ := 1 / (V + Real.sqrt (V ^ 2 + 3))
 
-/-- **The continuum's maximizer is near `1/(2V)` (Section S5.4).** With `P(x) = x²` and `B(x) = x` for `0 ≤ x ≤ 1/2`
-and a worth `V ≥ 1`, the value `(1 − x²)(V + x)` has a unique maximizer on `[0, 1/2]`, `x* = contMax V`; it lies in
-`[1/(2V + 3/(2V)), 1/(2V))`, and its bound `x*²` in `[1/(2V + 3/(2V))², 1/(4V²))`: the bound taken is positive and
-approaches the least bound, `0`, as `V` grows, without reaching it. -/
+/-- **The continuum's maximizer is near `1/(2V)` (the catalog's Section 3.4).** With `P(x) = x²` and `B(x) = x` for `0 ≤
+x ≤ 1/2` and a worth `V ≥ 1`, the value `(1 − x²)(V + x)` has a unique maximizer on `[0, 1/2]`, `x* = contMax V`; it
+lies in `[1/(2V + 3/(2V)), 1/(2V))`, and its bound `x*²` in `[1/(2V + 3/(2V))², 1/(4V²))`: the bound taken is positive
+and approaches the least bound, `0`, as `V` grows, without reaching it. -/
 theorem continuum_maximizer (V : ℝ) (hV : 1 ≤ V) :
     0 < contMax V ∧ contMax V ≤ 1 / 2 ∧
     (∀ y ∈ Set.Icc (0 : ℝ) (1 / 2), (1 - y ^ 2) * (V + y) ≤ (1 - contMax V ^ 2) * (V + contMax V)) ∧
@@ -858,9 +858,9 @@ theorem continuum_maximizer (V : ℝ) (hV : 1 ≤ V) :
     have e : (1 / (2 * V)) ^ 2 = 1 / (4 * V ^ 2) := by rw [div_pow, one_pow, mul_pow]; norm_num
     linarith
 
-/-- **The full ranking over the four rows (Section S5.4).** With the table's bounds per million and service per 100
-(simpler configuration `140, 96`; narrower permissions `98, 95`; stake-backed restriction `92, 92`; both measures
-`103, 90`), the value `(1 − P)(V + B)` ranks the simpler configuration strictly above the other three while
+/-- **The full ranking over the four rows (the catalog's Section 3.4).** With the table's bounds per million and service
+per 100 (simpler configuration `140, 96`; narrower permissions `98, 95`; stake-backed restriction `92, 92`; both
+measures `103, 90`), the value `(1 − P)(V + B)` ranks the simpler configuration strictly above the other three while
 `0 ≤ V < 497,935/21`, narrower permissions strictly above the other three while `497,935/21 < V < 499,859`, and the
 stake-backed restriction strictly above the other three while `V > 499,859`; both measures together are never first.
 (The adjacent switches are `Veil.Guarantee2.menu_switches`.) -/

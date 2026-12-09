@@ -1,10 +1,10 @@
 /-
 veil: W20, the leftovers of the statistics of certification and of release 20 (the removal counts of Section S3's
 measurement 6, the judges' error at which removal stops paying and the shape of the two levels in Section S3, the
-Neyman-Pearson step of the power minima in Section 7, the menu table of Section S5.4, Proposition S2.1 at a zero floor
-and with unbounded demand, Propositions S3.1 and S3.2 in a finite model with an adaptive adversary, the race summed
-over its chains and the confidence level's existence from a compact set of plans in Section 10). STATEMENTS, 5 December
-2026.
+Neyman-Pearson step of the power minima in Section 7, the menu table of the catalog's Section 3.4, Proposition S2.1 at a
+zero floor and with unbounded demand, Propositions S3.1 and S3.2 in a finite model with an adaptive adversary, the race
+summed over its chains and the confidence level's existence from a compact set of plans in Section 10). STATEMENTS, 5
+December 2026.
 Every proof here is `sorry`. The proof file `Veil/Leftovers.lean` repeats every statement word for word; its helper
 lemmas and helper definitions (docstrings beginning `(helper)`) are not repeated here.
 Counts that need logarithms are decided in natural numbers: the KL statistic of a count is the logarithm of a ratio of
@@ -350,10 +350,10 @@ theorem np_below_stays_below {p x0 δ β : ℝ} (hp0 : 0 ≤ p) (hpx : p ≤ x0)
     ∀ n ≤ n0, npPower n x0 δ p < β ∧ Veil.MeasuredIII.testPower n x0 δ p < β := by
   sorry
 
-/-! ## C2. The table of two rules on one menu (supplement Section S5.4) -/
+/-! ## C2. The table of two rules on one menu (the catalog's Section 3.4) -/
 
-/-- (definition) The rows of the table of Section S5.4, as (repeat charge, other charges, service, review), the
-charges per million, the service in useful completions per 100 arrivals and the review in reviewer-minutes per 100
+/-- (definition) The rows of the table of the catalog's Section 3.4, as (repeat charge, other charges, service, review),
+the charges per million, the service in useful completions per 100 arrivals and the review in reviewer-minutes per 100
 arrivals: `0` the simpler configuration, `1` narrower permissions, `2` the stake-backed re-entry restriction,
 `3` both measures. -/
 def menuRow : Fin 4 → ℕ × ℕ × ℕ × ℕ
@@ -370,9 +370,9 @@ level `90`, review within the budget `100`. -/
 def menuMeets (i : Fin 4) : Bool :=
   decide (menuTotal i ≤ 100) && decide (90 ≤ (menuRow i).2.2.1) && decide ((menuRow i).2.2.2 ≤ 100)
 
-/-- **Section S5.4, the table and the two rules (`examples/menu_choice.py`).** The totals are `140, 98, 92, 103`;
-narrower permissions and the stake-backed restriction meet all three requirements and the other two rows exceed the
-tolerance; all four are within the review budget. The least-hazard rule takes the stake-backed restriction: its
+/-- **The catalog's Section 3.4, the table and the two rules (`examples/menu_choice.py`).** The totals are `140, 98, 92,
+103`; narrower permissions and the stake-backed restriction meet all three requirements and the other two rows exceed
+the tolerance; all four are within the review budget. The least-hazard rule takes the stake-backed restriction: its
 bound `92` is the least of the four, strictly, and it meets the service level. The tolerance-then-service rule takes
 narrower permissions: among the rows within the tolerance it alone has the most service, `95`, at a bound of `98`.
 Both measures together have the smallest repeat charge, `28`, and exceed the tolerance, though each measure alone

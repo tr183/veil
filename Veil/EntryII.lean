@@ -24,7 +24,7 @@ G. The items closed in the second commit: the pooled-reward optima for forty and
    lower bound that Section 11 uses, a clean record cannot certify early; and Section 4's complexity claims in a
    counting model: the reduction from 3-SAT is linear in size, a candidate gate is checked, and the polynomial case
    decided, in a number of steps bounded by a polynomial in the input's size. The model counts inspected visits and
-   list lookups; the link to Turing machines and to the class NP is not formalised.
+   list lookups; the link to Turing machines and to the class NP is not formalized.
 Chances in D are real numbers attached to rounds (a law on the round of surfacing); in F the probability claim on
 completion is stated for any measure.
 -/
@@ -1110,9 +1110,9 @@ theorem worked_evidence_allocation :
     (60 ≤ 100 ∧ 20 ≤ 80 ∧ 60 ≤ 65) ∧ (80 < 100 ∧ 65 < 80) ∧ 80 - 65 = 15 ∧ 60 - 20 = 40 := by
   decide
 
-/-- **The least bound over the registered rivals (Section 11; Section S5.2).** For any bounds on a set of rivals that
-could have been run, the least bound over a nonempty registered subset is never below the least over all; with exact
-chances `80`, `90` and `40` per million, registering the first two selects `80`, twice the omitted `40`. -/
+/-- **The least bound over the registered rivals (Section 11; the catalog's Section 3.2).** For any bounds on a set of
+rivals that could have been run, the least bound over a nonempty registered subset is never below the least over all;
+with exact chances `80`, `90` and `40` per million, registering the first two selects `80`, twice the omitted `40`. -/
 theorem least_over_registered {ι : Type} (all reg : Finset ι) (hsub : reg ⊆ all) (hne : reg.Nonempty)
     (bound : ι → ℝ) :
     all.inf' (hne.mono hsub) bound ≤ reg.inf' hne bound ∧

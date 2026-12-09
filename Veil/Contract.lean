@@ -431,7 +431,7 @@ theorem appeal_selection_ends :
 /-- **What a share of reversals bounds (Section 14.6, "Remedies").** If a second decision reverses a wrongful finding
 with chance `ρ_w ≤ 1` and a sound one with chance `ρ_r < 1`, and the share reversed is `o = w·ρ_w + (1 − w)·ρ_r`, then
 the share wrongful is at least `(o − ρ_r)/(1 − ρ_r)`. (The upper bound `w ≤ o/ρ_w` is
-`Veil.Menu2.row_256_reversals`.) -/
+`Veil.Menu2.safeguard_F30_reversals`.) -/
 theorem reversal_lower (w ρw ρr o : ℝ) (hw : 0 ≤ w) (hρw : ρw ≤ 1) (hρr : ρr < 1)
     (ho : o = w * ρw + (1 - w) * ρr) : (o - ρr) / (1 - ρr) ≤ w := by
   rw [div_le_iff₀ (by linarith)]

@@ -16,6 +16,7 @@ Veil.Advise.front_lo_le
 Veil.Advise.frontier_optimal
 Veil.Advise.largest_affordable_best
 Veil.Advise.level_affordable
+Veil.Advise.level_split
 Veil.Advise.max_meter_covers
 Veil.Advise.min_combine_mono
 Veil.Advise.omission_mono
@@ -29,9 +30,11 @@ Veil.Advise.pass_eq_oplus
 Veil.Advise.prune_sound
 Veil.Advise.sum_routes_mono
 Veil.Advise.switch_mono
+Veil.Advise.two_stage
 Veil.Advise.unadmitted_charge
 Veil.AdviseControls.affordable_needs_nonneg
 Veil.AdviseControls.audit_needs_rate
+Veil.AdviseControls.both_composed_overclaims
 Veil.AdviseControls.greedy_not_optimal
 Veil.AdviseControls.nonmonotone_breaks_frontier
 Veil.AdviseControls.split_lever_overclaims

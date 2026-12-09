@@ -4,7 +4,7 @@ and 5, Proposition 10.15(b); Appendix D, round 5). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Guarantee3.lean` repeats every definition and statement word for
 word. Its helper lemmas are not stated here. This file was made from the proof file by replacing each proof with
 `sorry`.
-Part A: Proposition 10.17(2) as restated on 5 December. A sequence of bounds valid for every `n` at once is modelled
+Part A: Proposition 10.17(2) as restated on 5 December. A sequence of bounds valid for every `n` at once is modeled
 with records `ℕ → Bool` (`true` an event) and every finite horizon: for every horizon `H` and rate `x`, the records of
 `H` draws on which some bound up to `H` lies below `x` have chance at most `δ`. That holds for all `H` exactly when the
 infinite-sequence statement does (the events increase with `H`). The sequence `1 − δ^(1/n)` while clean and `1` after

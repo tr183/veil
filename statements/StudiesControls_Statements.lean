@@ -1,12 +1,12 @@
 /-
-veil: release 47, negative controls for `Veil.Studies` and `Veil.StudiesB` (supplement Sections S4 and S5.4). STATEMENTS, 9 December 2026.
+veil: release 47, negative controls for `Veil.Studies` and `Veil.StudiesB` (supplement Section S4 and the catalog's Section 3.4). STATEMENTS, 9 December 2026.
 Every proof here is `sorry`. The proof file `Veil/StudiesControls.lean` repeats every statement word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 -/
 import Veil.StudiesB
 
 /-!
-# Negative controls for `Veil.Studies` and `Veil.StudiesB` (supplement Sections S4 and S5.4)
+# Negative controls for `Veil.Studies` and `Veil.StudiesB` (supplement Section S4 and the catalog's Section 3.4)
 
 veil: release 47. Each control is a true statement, the negation of a nearby claim: a premise of a statement of the
 two modules dropped (every other premise kept), or a least size raised by one. Its docstring names the instance.

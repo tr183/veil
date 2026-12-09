@@ -71,7 +71,8 @@ theorem split_lever_overclaims :
 
 /-- **Certificates on one term do not multiply.** Two checks that each miss with chance `1/10` may miss on the same
 event, and so together with chance `1/10`, not the product `1/100`: the advice combines certificates on one term by
-taking the best (`Veil.Advise.best_le`), never the product (Section S5.1; `Veil.MeasuredII.joint_miss_attained`). -/
+taking the best (`Veil.Advise.best_le`), never the product (the catalog's Section 3.1;
+`Veil.MeasuredII.joint_miss_attained`). -/
 theorem stacking_overclaims :
     let P : Bool → ℝ := fun b => if b then 1 / 10 else 1 - 1 / 10
     ∑ ω, P ω * (if ω && ω then 1 else 0) = 1 / 10 ∧ (1 / 10 : ℝ) * (1 / 10) < 1 / 10 := by

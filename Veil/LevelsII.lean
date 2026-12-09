@@ -220,9 +220,9 @@ theorem topSum_lp_min {ι : Type} [Fintype ι] [DecidableEq ι] (m : ℕ) (e : �
 noncomputable def cedLower {ι : Type} [Fintype ι] (E : ℝ) (c : ι → ℝ) (i : ι) : ℝ :=
   min (c i) (E / Fintype.card ι)
 
-/-- **At `m = n` the cap's guarantee is the conditional equal division lower bound (Section 6; supplement S6).** With
-every party counted, the cap rule gives each party `cedLower K D`, and its allocation is a division of the estate `K`:
-its total is at most `K` when `K ≥ 0` and the demands are nonnegative (`Top_n` is the total). -/
+/-- **At `m = n` the cap's guarantee is the conditional equal division lower bound (Section 6; supplement Section S5).**
+With every party counted, the cap rule gives each party `cedLower K D`, and its allocation is a division of the estate
+`K`: its total is at most `K` when `K ≥ 0` and the demands are nonnegative (`Top_n` is the total). -/
 theorem cap_guarantee_ced {ι : Type} [Fintype ι] [DecidableEq ι] (K : ℝ) (D : ι → ℝ) (hK : 0 ≤ K)
     (hD : ∀ p, 0 ≤ D p) (hn : 0 < Fintype.card ι) :
     capRule (Fintype.card ι) K D = cedLower K D ∧ ∑ p, capRule (Fintype.card ι) K D p ≤ K := by

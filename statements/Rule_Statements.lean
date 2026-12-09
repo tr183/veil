@@ -365,7 +365,7 @@ def repairGame : Viability.LedgerGame (Fin 4) Bool where
     else if w = 2 then (if a then 1 / 1000 else 1 / 50)
     else 0
 
-/-- **The least worst-case allowance takes the repair (Propositions 5.2 and 5.3 on finding 8's example).** For two
+/-- **The least worst-case allowance takes the repair (Proposition 5.3 on finding 8's example).** For two
 rounds from the start the least allowance that suffices is `11/1000`. Refusing first, as the round's own least plan
 does, needs `1/50`. Serving the repair and then following the round-by-round plan needs no more than that plan does
 from the start, which is Proposition 5.4's test for the step. -/

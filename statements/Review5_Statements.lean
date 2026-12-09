@@ -2,7 +2,8 @@
 veil: the propositions of the fifth review (Sections 10, 11 and 12, supplement Section S2). STATEMENTS, 5 December
 2026. Every proof here is `sorry`. The proof file `Veil/Review5.lean` repeats every definition and statement word for
 word, helper lemmas included. This file was made from the proof file by replacing each proof with `sorry`.
-Propositions 10.12, 11.3, 11.10, 12.18 and S2.3, their worked numbers, and menu rows 287 and 290.
+Propositions 10.12, 11.3, 11.10, 12.18 and S2.3, their worked numbers, and the safeguards I9 and I11 of the catalog's
+Section 3.5.
 -/
 import Veil.Guarantee2
 import Veil.Gate
@@ -684,7 +685,7 @@ theorem common_caps_term (m : ℕ) (γ θ : R → ℝ) (hm : m ≤ Fintype.card 
 
 end Resources
 
-/-! ## F. The worked sealed round and the menu rows 287 to 290 -/
+/-! ## F. The worked sealed round and the safeguards I9 and I11 of the catalog's Section 3.5 -/
 
 section Rows
 
@@ -699,9 +700,20 @@ theorem worked_sealed_round (u : ι → ℝ) (hn : Fintype.card ι = 100) (hu : 
     ∀ e ∈ slackSet 6 (1 / 1000) wIota (fun _ => 0) u (fun _ => 0) (fun _ => 1) 0, ∀ p, e p = 0 := by
   sorry
 
-/-- **Menu row 287.** A potency certified at the largest exposure the adversary can pool, `γ ≥ γ*(Z̄)` with
+/-- **Safeguard I9.** A potency certified at the largest exposure the adversary can pool, `γ ≥ γ*(Z̄)` with
 `Z̄ ≥ Top_m(e) + R`, keeps the deliberate term of (H): the chance of a severe harm is at most `γ·ῑ·Z` (premises of
 `pooled_potency_bound`, `ῑ ≥ 0`). -/
+theorem safeguard_I9_pooled_scale (P : ℝ → ℝ) (m : ℕ) (e : ι → ℝ) (A : Finset ι) (r R ib Zb γ : ℝ) (μ Z' : Ω → ℝ)
+    (hm : m ≤ Fintype.card ι) (he : ∀ p, 0 ≤ e p) (hA : A.card ≤ m) (hr0 : 0 ≤ r) (hr : r ≤ R)
+    (hZb : topSum m e + R ≤ Zb) (hib : 0 ≤ ib) (hγ : gammaStar P Zb ≤ γ)
+    (hP0 : P 0 = 0) (hP : ∀ z, 0 ≤ z → z ≤ Zb → 0 ≤ P z) (hbdd : BddAbove ((fun z => P z / z) '' Set.Ioc 0 Zb))
+    (hμ0 : ∀ ω, 0 ≤ μ ω) (hZ0 : ∀ ω, 0 ≤ Z' ω) (hZ : ∀ ω, Z' ω ≤ ∑ p ∈ A, e p + r)
+    (hE : ∑ ω, μ ω * Z' ω ≤ ib * (∑ p ∈ A, e p + r)) :
+    ∑ ω, μ ω * P (Z' ω) ≤ γ * ib * (∑ p ∈ A, e p + r) := by
+  sorry
+
+/-- (bridge) The name of `safeguard_I9_pooled_scale` through release 48 (safeguard I9, row 287 of the supplement's
+Section S5.5 in the paper's version 3), kept so that citations of it resolve. -/
 theorem row_381_pooled_scale (P : ℝ → ℝ) (m : ℕ) (e : ι → ℝ) (A : Finset ι) (r R ib Zb γ : ℝ) (μ Z' : Ω → ℝ)
     (hm : m ≤ Fintype.card ι) (he : ∀ p, 0 ≤ e p) (hA : A.card ≤ m) (hr0 : 0 ≤ r) (hr : r ≤ R)
     (hZb : topSum m e + R ≤ Zb) (hib : 0 ≤ ib) (hγ : gammaStar P Zb ≤ γ)
@@ -711,10 +723,22 @@ theorem row_381_pooled_scale (P : ℝ → ℝ) (m : ℕ) (e : ι → ℝ) (A : F
     ∑ ω, μ ω * P (Z' ω) ≤ γ * ib * (∑ p ∈ A, e p + r) := by
   sorry
 
-/-- **Menu row 290.** Exposure metered per resource, the deliberate term taken as `ῑ·Top_m` of the potency-weighted
+/-- **Safeguard I11.** Exposure metered per resource, the deliberate term taken as `ῑ·Top_m` of the potency-weighted
 sum, and the potencies tested at the vertices of the pooled box `Π_r [0, Top_m(e_{·,r})]` for a `P` convex in each
 resource: the chance of a severe harm is at most `ῑ·Top_m(Σ_r γ_r e_{·,r})` (premises of `vector_chance_bound` and
 `vertex_test`). -/
+theorem safeguard_I11_vector [DecidableEq R] (m : ℕ) (ib : ℝ) (γ : R → ℝ) (e : ι → R → ℝ) (A : Finset ι)
+    (P : (R → ℝ) → ℝ) (μ : Ω → ℝ) (z' : Ω → R → ℝ) (hib : 0 ≤ ib) (hγ : ∀ r, 0 ≤ γ r) (he : ∀ p r, 0 ≤ e p r)
+    (hm : m ≤ Fintype.card ι) (hA : A.card ≤ m) (hμ0 : ∀ ω, 0 ≤ μ ω) (hz0 : ∀ ω r, 0 ≤ z' ω r)
+    (hz : ∀ ω r, z' ω r ≤ ∑ p ∈ A, e p r) (hE : ∀ r, ∑ ω, μ ω * z' ω r ≤ ib * ∑ p ∈ A, e p r)
+    (hconv : ∀ z : R → ℝ, (∀ r, 0 ≤ z r ∧ z r ≤ topSum m (fun p => e p r)) → ∀ a,
+      ConvexOn ℝ (Set.Icc 0 (topSum m (fun p => e p a))) (fun t => P (Function.update z a t)))
+    (hvert : ∀ v : R → ℝ, (∀ r, v r = 0 ∨ v r = topSum m (fun p => e p r)) → P v ≤ ∑ r, γ r * v r) :
+    ∑ ω, μ ω * P (z' ω) ≤ ib * topSum m (fun p => ∑ r, γ r * e p r) := by
+  sorry
+
+/-- (bridge) The name of `safeguard_I11_vector` through release 48 (safeguard I11, row 290 of the supplement's
+Section S5.5 in the paper's version 3), kept so that citations of it resolve. -/
 theorem row_384_vector [DecidableEq R] (m : ℕ) (ib : ℝ) (γ : R → ℝ) (e : ι → R → ℝ) (A : Finset ι)
     (P : (R → ℝ) → ℝ) (μ : Ω → ℝ) (z' : Ω → R → ℝ) (hib : 0 ≤ ib) (hγ : ∀ r, 0 ≤ γ r) (he : ∀ p r, 0 ≤ e p r)
     (hm : m ≤ Fintype.card ι) (hA : A.card ≤ m) (hμ0 : ∀ ω, 0 ≤ μ ω) (hz0 : ∀ ω r, 0 ≤ z' ω r)

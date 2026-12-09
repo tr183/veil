@@ -1,6 +1,8 @@
 /- veil: the axiom audit of the release, from a separate file. Expected: for both tags, axiom_declarations=0,
-sorryAx_dependents=0, extern_or_implemented_by=0, nonallowlisted=0; the only unsafe entries are the compiler's
-`_unsafe_rec` copies of recursive definitions. -/
+sorryAx_dependents=0, nonallowlisted=0; the only extern or implemented_by entries are the compiler's `ctorIdx` of the
+inductive types declared in Veil/ (18 at release 47, none under the tag `restart`), and the only unsafe entries are
+their `ctorIdx._impl` and the compiler's `_unsafe_rec` copies of recursive definitions (108 at release 47), as
+scripts/check_audit.py requires. -/
 import VeilAudit.Core
 import Veil.Gate
 import Veil.Ledger

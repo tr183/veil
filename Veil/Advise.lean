@@ -387,7 +387,7 @@ theorem largest_affordable_best (n B : ℕ) (cst : ℕ → ℕ) (value : ℕ →
   exact hv (hi.2 ⟨hj, hjB⟩)
 
 /-- **Combining certificates on one term: the best, not the product.** Several certified bounds on one term combine
-into the least of them; a product would claim more than two certificates give (Section S5.1;
+into the least of them; a product would claim more than two certificates give (the catalog's Section 3.1;
 `Veil.MeasuredII.joint_miss_attained`). The least of a base value and the values of the levels chosen is no more than
 each of them. -/
 theorem best_le {ι : Type*} (s : Finset ι) (base : ℝ) (val : ι → ℝ) (i : ι) (hi : i ∈ s) :

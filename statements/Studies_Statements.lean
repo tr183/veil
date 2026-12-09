@@ -23,8 +23,8 @@ program can show: no observer makes zero events in fewer than `2,995,731` units 
 `study1_outages`, `study1_acceptance`, `study2_gates`, `study2_least`, `study2_attempt1`, `study2_reading`,
 `study5_plans`, `study5_least`, `study6_plans`, `study6_least`, `study6_reading`, `study12_conditional`,
 `study12_team_terms`, `study13_sizes`, `study13_reading`, `accuracy_le_tv`, `study14_recognizability`,
-`average_cue_not_k`, `study14_conduct`, `study16_sizes`, `study16_reading`). The rest of Section S4 and Section S5's
-worked menus are in `Veil.StudiesB`.
+`average_cue_not_k`, `study14_conduct`, `study16_sizes`, `study16_reading`). The rest of Section S4 and the
+worked menus of the catalog's Section 3 are in `Veil.StudiesB`.
 -/
 
 open scoped BigOperators

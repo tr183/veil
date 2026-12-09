@@ -4,7 +4,7 @@ and 5, Proposition 10.15(b); Appendix D, round 5). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/Guarantee3_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build, the axiom audit and a
 replay.
-Part A: Proposition 10.17(2) as restated on 5 December. A sequence of bounds valid for every `n` at once is modelled
+Part A: Proposition 10.17(2) as restated on 5 December. A sequence of bounds valid for every `n` at once is modeled
 with records `ℕ → Bool` (`true` an event) and every finite horizon: for every horizon `H` and rate `x`, the records of
 `H` draws on which some bound up to `H` lies below `x` have chance at most `δ`. That holds for all `H` exactly when the
 infinite-sequence statement does (the events increase with `H`). The sequence `1 − δ^(1/n)` while clean and `1` after

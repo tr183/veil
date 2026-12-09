@@ -1,6 +1,6 @@
 /-
-veil: statistics of certification, second part (Section 7's statistical numbers; supplement Sections S3 and S5,
-Propositions S3.1, S3.4 and S3.6). STATEMENTS, 5 December 2026.
+veil: statistics of certification, second part (Section 7's statistical numbers; supplement Section S3,
+Propositions S3.1, S3.4 and S3.6, and the catalog's Section 3). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/MeasuredII.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here.
 One round, or one draw of a pool's state, is a finite set of outcomes with nonnegative weights, as in `Veil.Measured`.
@@ -161,31 +161,31 @@ theorem worked_pair_resolution :
     (2 : ℝ) / 2 ^ 5 = 1 / 16 ∧ (5 / 100 : ℝ) < 1 / 16 ∧ (2 : ℝ) / 2 ^ 6 = 1 / 32 ∧ (1 / 32 : ℝ) ≤ 5 / 100 := by
   sorry
 
-/-! ## Section S5.1: reductions from safeguards do not add -/
+/-! ## The catalog's Section 3.1: reductions from safeguards do not add -/
 
 section Joint
 
 variable {Ω : Type} [Fintype Ω]
 
-/-- **Section S5.1, two marginal bounds give a joint bound of the smaller.** Two checks miss a harmful request on the
-outcomes where `A`, respectively `B`, holds, with chances at most `a` and `b`. Then both miss with chance at most
-`min(a, b)`. -/
+/-- **The catalog's Section 3.1, two marginal bounds give a joint bound of the smaller.** Two checks miss a harmful
+request on the outcomes where `A`, respectively `B`, holds, with chances at most `a` and `b`. Then both miss with chance
+at most `min(a, b)`. -/
 theorem joint_miss_le_min (P : Ω → ℝ) (hP : ∀ ω, 0 ≤ P ω) (A B : Ω → Bool) (a b : ℝ)
     (hA : ∑ ω, P ω * (if A ω then 1 else 0) ≤ a) (hB : ∑ ω, P ω * (if B ω then 1 else 0) ≤ b) :
     ∑ ω, P ω * (if A ω && B ω then 1 else 0) ≤ min a b := by
   sorry
 
-/-- **Section S5.1, the marginal bounds cannot give the product.** Two checks that miss together on the same event of
-chance `1/10` each miss with chance `1/10` and miss jointly with chance `1/10`, not `1/100`; two that miss the same
-`1` in `200` miss jointly with chance `1/200`, within `1/100`. -/
+/-- **The catalog's Section 3.1, the marginal bounds cannot give the product.** Two checks that miss together on the
+same event of chance `1/10` each miss with chance `1/10` and miss jointly with chance `1/10`, not `1/100`; two that miss
+the same `1` in `200` miss jointly with chance `1/200`, within `1/100`. -/
 theorem joint_miss_attained (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1) :
     let P : Bool → ℝ := fun b => if b then p else 1 - p
     (∑ ω, P ω * (if ω then 1 else 0) = p ∧ ∑ ω, P ω * (if ω && ω then 1 else 0) = p) ∧
       ((1 / 10 : ℝ) * (1 / 10) < 1 / 10 ∧ (1 / 200 : ℝ) ≤ 1 / 100) := by
   sorry
 
-/-- **Section S5.1, one sufficient route to the product.** If the second check misses at most a share `c` of what the
-first misses, and the first misses with chance at most `a`, both miss with chance at most `c·a`: `1/100` for
+/-- **The catalog's Section 3.1, one sufficient route to the product.** If the second check misses at most a share `c`
+of what the first misses, and the first misses with chance at most `a`, both miss with chance at most `c·a`: `1/100` for
 `c = a = 1/10`. -/
 theorem joint_miss_conditional (P : Ω → ℝ) (A B : Ω → Bool) (a c : ℝ) (hc : 0 ≤ c)
     (hA : ∑ ω, P ω * (if A ω then 1 else 0) ≤ a)
@@ -195,19 +195,19 @@ theorem joint_miss_conditional (P : Ω → ℝ) (A B : Ω → Bool) (a c : ℝ) 
 
 end Joint
 
-/-- **Section S5.2, two upper bounds give no difference.** If the candidate's chance `c` and the rival's `r` are only
-known to lie in `[0, 92]` and `[0, 140]` (per million), the difference `r − c` can be anywhere in `[−92, 140]`, both ends
-attained; chances `90` and `10` are consistent with the bounds, and then the configuration with the smaller bound has
-the larger chance by `80`. -/
+/-- **The catalog's Section 3.2, two upper bounds give no difference.** If the candidate's chance `c` and the rival's
+`r` are only known to lie in `[0, 92]` and `[0, 140]` (per million), the difference `r − c` can be anywhere in `[−92,
+140]`, both ends attained; chances `90` and `10` are consistent with the bounds, and then the configuration with the
+smaller bound has the larger chance by `80`. -/
 theorem bounds_allow_any_difference :
     (∀ c r : ℝ, 0 ≤ c → c ≤ 92 → 0 ≤ r → r ≤ 140 → -92 ≤ r - c ∧ r - c ≤ 140) ∧
       ((140 : ℝ) - 0 = 140 ∧ (0 : ℝ) - 92 = -92) ∧
       ((90 : ℝ) ≤ 92 ∧ (10 : ℝ) ≤ 140 ∧ (90 : ℝ) - 10 = 80) := by
   sorry
 
-/-- **Section S5.2, the additive rule's numbers (`examples/menu_choice.py`).** With a tolerance of `100` per million and
-a failure chance of `50` per million, the additive rule `b + α ≤ ε` allows a chance of harm with the certificates
-holding of at most `50` per million; the total-probability form `b + (1 − b)·α ≤ ε` allows `b` up to
+/-- **The catalog's Section 3.2, the additive rule's numbers (`examples/menu_choice.py`).** With a tolerance of `100`
+per million and a failure chance of `50` per million, the additive rule `b + α ≤ ε` allows a chance of harm with the
+certificates holding of at most `50` per million; the total-probability form `b + (1 − b)·α ≤ ε` allows `b` up to
 `(ε − α)/(1 − α)`, `50.0025` per million to four decimals (as a share: `|b·10^6 − 50.0025| ≤ 5·10⁻⁵`); a test at the
 `0.5%` level fails with chance up to `5,000` per million. -/
 theorem worked_menu_additive :
@@ -217,29 +217,31 @@ theorem worked_menu_additive :
       (5 / 1000 : ℝ) * 10 ^ 6 = 5000 := by
   sorry
 
-/-- **Section S5.2, a menu that omits a configuration (`examples/menu_omission.py`).** Three configurations of equal
-service and cost have exact chances `80`, `90` and `40` per million; a menu that registers only the first two selects
-`80`, while the omitted configuration has half that chance. -/
+/-- **The catalog's Section 3.2, a menu that omits a configuration (`examples/menu_omission.py`).** Three configurations
+of equal service and cost have exact chances `80`, `90` and `40` per million; a menu that registers only the first two
+selects `80`, while the omitted configuration has half that chance. -/
 theorem worked_menu_omission : min (80 : ℝ) 90 = 80 ∧ (40 : ℝ) = 80 / 2 ∧ min (min (80 : ℝ) 90) 40 = 40 := by
   sorry
 
-/-! ## Section S5.5: three elementary rows of the levers table -/
+/-! ## The catalog's Section 3.5: three elementary rows of its table of safeguards -/
 
-/-- **Section S5.5 (lever 59), the best of `N` tries.** `N` independent tries each pass with chance `p ∈ [0, 1]` (the
-law on `Fin N → Bool` that is the product of the tries' laws). At least one passes with chance `1 − (1 − p)^N`. -/
+/-- **The catalog's Section 3.5 (safeguard E3), the best of `N` tries.** `N` independent tries each pass with chance `p
+∈ [0, 1]` (the law on `Fin N → Bool` that is the product of the tries' laws). At least one passes with chance `1 − (1 −
+p)^N`. -/
 theorem best_of_tries (N : ℕ) (p : ℝ) :
     ∑ σ : Fin N → Bool, (∏ i, (if σ i then p else 1 - p)) * (if ∃ i, σ i = true then 1 else 0) =
       1 - (1 - p) ^ N := by
   sorry
 
-/-- **Section S5.5 (lever 99), a leak over `T` rounds.** A leak with chance `ℓ ∈ [0, 1]` a round, independently,
-happens within `T` rounds with chance `1 − (1 − ℓ)^T ≤ ℓ·T` (Bernoulli's inequality). -/
+/-- **The catalog's Section 3.5 (safeguard E6), a leak over `T` rounds.** A leak with chance `ℓ ∈ [0, 1]` a round,
+independently, happens within `T` rounds with chance `1 − (1 − ℓ)^T ≤ ℓ·T` (Bernoulli's inequality). -/
 theorem leak_within_le (ℓ : ℝ) (T : ℕ) (h0 : 0 ≤ ℓ) (h1 : ℓ ≤ 1) : 1 - (1 - ℓ) ^ T ≤ ℓ * T := by
   sorry
 
-/-- **Section S5.5 (lever 224), corrupted groups.** If the number `X ≥ 0` of corrupted groups among those that answer
-has mean `E[X]`, and a certified answer changes only when more than `r` of them are corrupted, it changes with chance at
-most `E[X]/(r + 1)` (Markov's inequality, on a finite set of outcomes with weights `P` summing to one). -/
+/-- **The catalog's Section 3.5 (safeguard L11), corrupted groups.** If the number `X ≥ 0` of corrupted groups among
+those that answer has mean `E[X]`, and a certified answer changes only when more than `r` of them are corrupted, it
+changes with chance at most `E[X]/(r + 1)` (Markov's inequality, on a finite set of outcomes with weights `P` summing to
+one). -/
 theorem corrupted_groups_markov {Ω : Type} [Fintype Ω] (P : Ω → ℝ) (hP : ∀ ω, 0 ≤ P ω) (X : Ω → ℕ) (r : ℕ) :
     ∑ ω, P ω * (if r + 1 ≤ X ω then 1 else 0) ≤ (∑ ω, P ω * (X ω : ℝ)) / (r + 1) := by
   sorry

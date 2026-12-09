@@ -13,7 +13,7 @@ Propositions 11.8 and 11.9; Proposition 13.4 with the reach, 13.5(3), and the sp
 registry with a clock; the revocation and capture statements of Section 12; Proposition 7.16(a); the uniqueness
 of the leximin allocation on a convex set (Proposition 10.5, item 1); Proposition 12.8 with names in several units
 under one count; the attained Markov step of Proposition 13.10; the refusals of a unanimous panel (Section 14.5); and
-the kernel's version clause (Section S5, row 189).
+the kernel's version clause (the catalog's Section 3.5, safeguard O14).
 -/
 import Mathlib
 import Veil.Gate
@@ -881,7 +881,7 @@ theorem unanimous_refusal_mono (q f : ℝ) (hq0 : 0 ≤ q) (hq1 : q ≤ 1) (hf0 
       ∀ k, meets k → 1 - (1 - q - (1 - q) * f) ^ k₀ ≤ 1 - (1 - q - (1 - q) * f) ^ k := by
   sorry
 
-/-! ### Section S5, row 189: the kernel refuses a decision older than the least version -/
+/-! ### The catalog's Section 3.5, safeguard O14: the kernel refuses a decision older than the least version -/
 
 open Veil.KernelLimits in
 /-- The kernel's state with the least version a decision may name; it is raised only by a recorded change. -/
@@ -917,31 +917,32 @@ def kernelEvents : List (VEvent n) → List (Veil.KernelLimits.Event n)
   | .ev _ e :: es => e :: kernelEvents es
   | .change _ :: es => kernelEvents es
 
-/-- **Row 189, the clause.** An event under a version older than the least is refused. -/
+/-- **Safeguard O14, the clause.** An event under a version older than the least is refused. -/
 theorem vstep_refuses_stale (P : Veil.Kernel.Params n) (s : VState n) (v : ℕ) (e : Veil.KernelLimits.Event n)
     (h : v < s.minVersion) : vstep P s (.ev v e) = none := by
   sorry
 
-/-- **Row 189, the least version never falls.** -/
+/-- **Safeguard O14, the least version never falls.** -/
 theorem vstep_minVersion_mono (P : Veil.Kernel.Params n) (s s' : VState n) (e : VEvent n)
     (h : vstep P s e = some s') : s.minVersion ≤ s'.minVersion := by
   sorry
 
-/-- **Row 189, items 1 to 4 kept.** Every accepted versioned trace runs the kernel of `Veil.KernelLimits` on its kernel
-events to the same kernel state, with the least version never lower: so conservation (`run_conserves`), the invariant
-(`run_inv`), cover (`run_cover`) and the holds (`held_blocks`, `gone_blocks`) hold for it as they do for the kernel. -/
+/-- **Safeguard O14, items 1 to 4 kept.** Every accepted versioned trace runs the kernel of `Veil.KernelLimits` on its
+kernel events to the same kernel state, with the least version never lower: so conservation (`run_conserves`), the
+invariant (`run_inv`), cover (`run_cover`) and the holds (`held_blocks`, `gone_blocks`) hold for it as they do for the
+kernel. -/
 theorem vrun_kernel (P : Veil.Kernel.Params n) : ∀ (es : List (VEvent n)) (s s' : VState n),
     vrun P s es = some s' →
       Veil.KernelLimits.run P s.kernel (kernelEvents es) = some s'.kernel ∧ s.minVersion ≤ s'.minVersion := by
   sorry
 
-/-- **Row 189, conservation and spending through a versioned trace.** From a fresh ledger, an accepted versioned
+/-- **Safeguard O14, conservation and spending through a versioned trace.** From a fresh ledger, an accepted versioned
 trace allots at most what remained, as the kernel does (`Veil.KernelLimits.run_spent_le`). -/
 theorem vrun_spent_le (P : Veil.Kernel.Params n) (es : List (VEvent n)) (s s' : VState n) (h0 : s.kernel.spent = 0)
     (h : vrun P s es = some s') : s'.kernel.spent ≤ s.kernel.remaining := by
   sorry
 
-/-- **Row 189, the invariant through a versioned trace** (`Veil.KernelLimits.run_inv`). -/
+/-- **Safeguard O14, the invariant through a versioned trace** (`Veil.KernelLimits.run_inv`). -/
 theorem vrun_inv (P : Veil.Kernel.Params n) (es : List (VEvent n)) (s s' : VState n)
     (hI : Veil.KernelLimits.Inv P s.kernel) (h : vrun P s es = some s') : Veil.KernelLimits.Inv P s'.kernel := by
   sorry
