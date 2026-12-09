@@ -172,6 +172,12 @@ import Veil.OutsideStock
 import Veil.OutsideStockControls
 import Veil.InBrief
 import Veil.InBriefControls
+import Veil.Simulations
+import Veil.SimulationsControls
+import Veil.Sampling
+import Veil.SamplingControls
+import Veil.Safeguards
+import Veil.SafeguardsControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -207,5 +213,6 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.Review12, `Veil.Review12Controls,
   `Veil.Efficiency, `Veil.EfficiencyControls,
   `Veil.OutsideStock, `Veil.OutsideStockControls,
-  `Veil.InBrief, `Veil.InBriefControls]
+  `Veil.InBrief, `Veil.InBriefControls,
+  `Veil.Simulations, `Veil.SimulationsControls, `Veil.Sampling, `Veil.SamplingControls, `Veil.Safeguards, `Veil.SafeguardsControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
