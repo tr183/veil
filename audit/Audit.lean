@@ -203,6 +203,8 @@ import Veil.SimulationsIIControls
 import Veil.Studies
 import Veil.StudiesB
 import Veil.StudiesControls
+import Veil.Advise
+import Veil.AdviseControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -240,5 +242,6 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.OutsideStock, `Veil.OutsideStockControls,
   `Veil.InBrief, `Veil.InBriefControls,
   `Veil.Simulations, `Veil.SimulationsControls, `Veil.Sampling, `Veil.SamplingControls, `Veil.Safeguards, `Veil.SafeguardsControls,
-  `Veil.InBriefII, `Veil.InBriefIIB, `Veil.InBriefIIControls, `Veil.Interception, `Veil.InterceptionControls, `Veil.GenerationsII, `Veil.GenerationsIIB, `Veil.GenerationsIIControls, `Veil.RegimeII, `Veil.RegimeIIB, `Veil.RegimeIIControls, `Veil.LimitsII, `Veil.LimitsIIB, `Veil.LimitsIIControls, `Veil.Building, `Veil.BuildingControls, `Veil.Contract, `Veil.ContractB, `Veil.ContractControls, `Veil.SimulationsII, `Veil.SimulationsIIB, `Veil.SimulationsIIControls, `Veil.Studies, `Veil.StudiesB, `Veil.StudiesControls]
+  `Veil.InBriefII, `Veil.InBriefIIB, `Veil.InBriefIIControls, `Veil.Interception, `Veil.InterceptionControls, `Veil.GenerationsII, `Veil.GenerationsIIB, `Veil.GenerationsIIControls, `Veil.RegimeII, `Veil.RegimeIIB, `Veil.RegimeIIControls, `Veil.LimitsII, `Veil.LimitsIIB, `Veil.LimitsIIControls, `Veil.Building, `Veil.BuildingControls, `Veil.Contract, `Veil.ContractB, `Veil.ContractControls, `Veil.SimulationsII, `Veil.SimulationsIIB, `Veil.SimulationsIIControls, `Veil.Studies, `Veil.StudiesB, `Veil.StudiesControls,
+  `Veil.Advise, `Veil.AdviseControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
