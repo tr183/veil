@@ -296,9 +296,9 @@ theorem ceiling_lifetime (μ : Measure Ω) [IsProbabilityMeasure μ] (ℱ : Meas
 
 /-- **Exact hazards: harm is certain exactly when their sum diverges.** If in every round the chance of a harm on the
 histories free of harm is exactly `q t ∈ [0, 1)` (`Pr(harm in t, free) = q t·Pr(free)`), then the chance of no harm
-within `T` rounds is `∏_{t<T} (1 − q t)`, and a harm is certain exactly when `∑ q t = ∞`. This is the "exactly when"
-of Section 10's *Containment*: lowering the potency changes whether harm is certain exactly when the floors become
-summable. -/
+within `T` rounds is `∏_{t<T} (1 − q t)`, and a harm is certain exactly when `∑ q t = ∞`. The hazards are exact:
+with floors alone, a divergent sum makes harm certain (`harm_floor_general`), and a summable floor decides nothing
+without a ceiling, whose sum bounds the chance of a harm ever (`ceiling_lifetime`); Section 10's *Containment*. -/
 theorem certain_iff_not_summable (μ : Measure Ω) [IsProbabilityMeasure μ] (G : ℕ → Set Ω)
     (hG : ∀ t, MeasurableSet (G t)) (q : ℕ → ℝ) (hq0 : ∀ t, 0 ≤ q t) (hq1 : ∀ t, q t < 1)
     (hexact : ∀ t, μ.real (G t ∩ Free G t) = q t * μ.real (Free G t)) :

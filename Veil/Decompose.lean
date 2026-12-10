@@ -24,7 +24,8 @@ each side the excess is at most the weight times the two ranges (`cut_price_prod
 *The size of a subsystem.* With subsystem cost `c e^{α S}` and overhead `a` each, the total
 `(n / S)(c e^{α S} + a)` has a single minimizer over `S > 0`, the root of `c e^{α S}(α S − 1) = a`, which exists
 and is unique, and is the Lambert form `(α S − 1) e^{α S − 1} = a / (e c)` (`size_optimal`, `size_root_exists`,
-`size_root_unique`, `size_balance_lambert`; Proposition 10.26(b)).
+`size_root_unique`, `size_balance_lambert`; Proposition 10.26(b)). With an overhead that grows with the size, the
+best size need not be the whole (`growing_overhead_least_at_one`).
 
 *Ledgers.* Ledgers of subsystems compose: with every harm attributed to some ledger, each ledger's cover, the joint
 spend within `L₀` on every path, and the certificates' failure within `δ`, the chance of a severe harm is at most
@@ -341,6 +342,19 @@ theorem size_balance_lambert {c α a S : ℝ} (hc : 0 < c) :
       _ = (α * S - 1) * Real.exp (α * S) * c := by rw [div_mul_cancel₀ _ he]
       _ = c * Real.exp (α * S) * (α * S - 1) := by ring
   rw [h]
+
+/-- **A growing overhead does not put the best size at the whole (Proposition 10.26(b)).** With `c = α = 1` and the
+overhead `a(S) = S`, size `1` costs no more than any size `S > 0`. -/
+theorem growing_overhead_least_at_one {n S : ℝ} (hn : 0 < n) (hS : 0 < S) :
+    sizeCost n 1 1 1 1 ≤ sizeCost n 1 1 S S := by
+  unfold sizeCost
+  have h1 : S ≤ Real.exp (S - 1) := by linarith [Real.add_one_le_exp (S - 1)]
+  have h2 : Real.exp 1 * S ≤ Real.exp S := by
+    calc Real.exp 1 * S ≤ Real.exp 1 * Real.exp (S - 1) := mul_le_mul_of_nonneg_left h1 (Real.exp_pos 1).le
+      _ = Real.exp S := by rw [← Real.exp_add]; ring_nf
+  simp only [one_mul, mul_one, div_one]
+  rw [div_mul_eq_mul_div, le_div_iff₀ hS]
+  nlinarith [mul_le_mul_of_nonneg_left h2 hn.le]
 
 end Size
 

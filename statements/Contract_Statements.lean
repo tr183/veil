@@ -25,7 +25,8 @@ findings wrongful when appeals are selected (`appeal_selection`, `appeal_selecti
 bounds (`reversal_lower`, `reversal_two_worlds`).
 
 Appendix D, D.1 to D.6: the pair form and the direction of rounding (`appD_pair_form`, `appD_rounding`); the room's
-level (`appD_room_level`); the class reopened at `π₁ = 0.12` (`appD_reopen`); the draws for `s̄` at its registered
+level where no demand binds (`appD_room_level`); the class reopened at `π₁ = 0.12` (`appD_reopen`); the draws for
+`s̄` at its registered
 level (`appD_draws_registered`); the differential test's bound (`appD_differential`); the numbers under weaker
 premises (`appD_sensitivity`).
 -/
@@ -253,10 +254,11 @@ theorem appD_rounding :
     ⌈(9 / 5 : ℝ)⌉₊ ≤ ⌈(6 / 5 : ℝ)⌉₊ ∧ ¬ (⌈(9 / 5 : ℝ)⌉₊ ≤ ⌊(6 / 5 : ℝ)⌋₊) := by
   sorry
 
-/-- **The room's level equals the common cap when every party is charged (Appendix D.3, round 0).** With the class
-charged at every party, a newcomer's unit of room costs `c + u₀`; with seven established tenants and one newcomer
-(`N = 1`) whose bound `u₀` is the eighth entry of `u`, the room's level `a/(c·m + U + N(c + u₀))` at `m = 7` has the
-denominator `8c + Σ_p u_p` of the common cap. -/
+/-- **The room's level has the common cap's denominator when every party is charged (Appendix D.3, round 0).** With
+the class charged at every party, a newcomer's unit of room costs `c + u₀`; with seven established tenants and one
+newcomer (`N = 1`) whose bound `u₀` is the eighth entry of `u`, the room's level `a/(c·m + U + N(c + u₀))` at `m = 7`
+has the denominator `8c + Σ_p u_p` of the common cap when no demand binds. In round 0 T2's demand binds; the cap
+there is Proposition 10.1's over the eight positions (`Veil.Program.cap_leximin`, `Veil.BottleneckII.appB_caps`). -/
 theorem appD_room_level (a c : ℝ) (u : Fin 8 → ℝ) :
     a / (c * 7 + ∑ p : Fin 7, u (Fin.castSucc p) + 1 * (c + u (Fin.last 7))) = a / (8 * c + ∑ p, u p) := by
   sorry

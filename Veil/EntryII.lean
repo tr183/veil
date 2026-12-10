@@ -1412,10 +1412,10 @@ theorem clean_record_bound (M n : ℕ) (hn : n ≤ M) (x δ : ℝ) (hx0 : 0 ≤ 
     _ ≤ δ := hvalid
 
 set_option maxRecDepth 100000 in
-/-- **No procedure certifies `1/100` at level `1/6000` on a clean record of fewer than `866` trials (Section 11).**
-With `x = 1/100` and `δ = 1/6000`, a procedure as in `clean_record_bound` that has seen no event in its first
-`n ≤ 865` trials has certified by then with chance at most `(1/6000)/(99/100)^n < 1`; and `866` trials suffice for the
-fixed count, `(99/100)^866 ≤ 1/6000`. -/
+/-- **No procedure is sure to certify `1/100` at level `1/6000` on a clean record of fewer than `866` trials
+(Section 11).** With `x = 1/100` and `δ = 1/6000`, a procedure as in `clean_record_bound` that has seen no event in
+its first `n ≤ 865` trials has certified by then with chance at most `(1/6000)/(99/100)^n < 1`; and `866` trials
+suffice for the fixed count, `(99/100)^866 ≤ 1/6000`. -/
 theorem clean_record_866 (M : ℕ) (cert : ℕ → (Fin M → Bool) → ℝ) (h0 : ∀ m h, 0 ≤ cert m h)
     (hmono : ∀ n h, n ≤ M → cert n h ≤ cert M h)
     (hadapt : ∀ n (h h' : Fin M → Bool), (∀ i : Fin M, (i : ℕ) < n → h i = h' i) → cert n h = cert n h')

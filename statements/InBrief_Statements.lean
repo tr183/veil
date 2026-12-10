@@ -12,8 +12,9 @@ An admission names a decision and passes only under one registered for its party
 refused. Issuing, renewing, and revoking move no allowance, and a revocation is final. Part C (item 5): the chip's
 lapse. A chip whose count runs at least at a rate `r` of real time lets no use through after `t₀ + T/r` on its own
 count, or, going by fresh signed time with one honest answer, after `E + 2R + c(1/r - 1) ≤ E + 2R + I(1/r - 1)`, a bound
-approached as closely as one likes; with more than `f` answers, at most `f` of them from faulty servers, one is
-honest (Section 12).
+approached as closely as one likes for a suitable time of sending the nonce, while at a given nonce time `t₀` every
+use comes before `t₀ + I/r` (`signed_time_lapse_at`); with more than `f` answers, at most `f` of them from faulty
+servers, one is honest (Section 12).
 -/
 import Veil.Ledger
 import Veil.Rest
@@ -345,6 +346,15 @@ with `σ = M + R` (so honest), a count at exactly the rate `r`, and a use the ch
 theorem signed_time_lapse_sharp (R E I r η : ℝ) (hI : 0 < I) (hr0 : 0 < r) (hη : 0 < η) :
     ∃ t₀ σ M L t : ℝ, t₀ ≤ σ ∧ σ ≤ M + R ∧ L = M - R ∧ t₀ ≤ t ∧
       L + r * (t - t₀) < E ∧ r * (t - t₀) < I ∧ E + 2 * R + r * (t - t₀) * (1 / r - 1) - η < t := by
+  sorry
+
+/-- **At a given nonce time (Proposition 12.20, after part 3).** With the count `c` from `t₀` running at least at a rate
+`r > 0` of real time, a use at real time `t ≥ t₀` with `c t < I` comes before `t₀ + I/r`; and a use later than
+`E + 2R + c t (1/r − 1) − η` needs a nonce sent after `E + 2R − I − η`. -/
+theorem signed_time_lapse_at (t₀ E R I r η : ℝ) (c : ℝ → ℝ) (hr0 : 0 < r)
+    (hc : ∀ t, t₀ ≤ t → r * (t - t₀) ≤ c t) (t : ℝ) (ht : t₀ ≤ t) (hI : c t < I)
+    (hlate : E + 2 * R + c t * (1 / r - 1) - η < t) :
+    t < t₀ + I / r ∧ E + 2 * R - I - η < t₀ := by
   sorry
 
 /-- **More than `f` answers (item 5; Section 12).** If the chip holds more than `f` answers, the set `A`, and at most

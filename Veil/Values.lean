@@ -167,8 +167,9 @@ theorem exclude_lowers (m : ℕ) (c : ℝ) (u h D e : ι → ℝ) (q : ι) (hc :
   linarith
 
 /-- **The value of a test of a stake (Section 9.3).** A stake worth `V` a round when it works, which it does with
-chance `w`, costs `C ≥ 0` a round. Deciding with the test's answer is worth `w·max (V − C) 0` a round, deciding
-without it `max (w·V − C) 0`. Their difference is `min (w·(V − C)) ((1 − w)·C)` if `C < V`, and `0` otherwise. -/
+chance `w`, costs `C ≥ 0` a round. Deciding with an answer that is never wrong is worth `w·max (V − C) 0` a round,
+deciding without it `max (w·V − C) 0`. Their difference is `min (w·(V − C)) ((1 − w)·C)` if `C < V`, and `0`
+otherwise. -/
 theorem voi_eq (w V C : ℝ) (hw0 : 0 ≤ w) (hw1 : w ≤ 1) (hC : 0 ≤ C) :
     w * max (V - C) 0 - max (w * V - C) 0 = if C < V then min (w * (V - C)) ((1 - w) * C) else 0 := by
   split_ifs with hCV

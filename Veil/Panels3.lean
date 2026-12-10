@@ -4111,9 +4111,10 @@ theorem reach_worked :
 
 /-- **Proposition 13.16(1) (removal of a whole lineage, Section 13).** On a finite space with chances `P ≥ 0`, let
 each of the `N_L` parties that run a lineage be found against wrongfully (`F i`) with chance at most `w`. Under the
-rule that removes every party that runs the lineage when one is found against, an honest member is removed wrongfully
-with chance at most `N_L·w` (Boole's inequality); under the rule that removes only the party found against, with
-chance at most `w`. -/
+rule that removes every party that runs the lineage when one is found against, an honest member is removed through a
+wrongful finding with chance at most `N_L·w` (Boole's inequality); a right finding against a party of the lineage
+that is the adversary's removes the honest member too, and `lineage_removal_all_le` adds its chance. Under the rule
+that removes only the party found against, an honest member is removed with chance at most `w`. -/
 theorem lineage_removal_le {Ω : Type*} [Fintype Ω] (NL : ℕ) (P : Ω → ℝ) (hP : ∀ ω, 0 ≤ P ω)
     (F : Fin NL → Ω → Prop) [∀ i, DecidablePred (F i)] (w : ℝ)
     (hw : ∀ i, ∑ ω, (if F i ω then P ω else 0) ≤ w) :
@@ -4159,6 +4160,25 @@ theorem lineage_removal_eq {Ω : Type*} [Fintype Ω] (NL : ℕ) (P : Ω → ℝ)
         exact absurd ⟨j, hj⟩ h).symm
   rw [Finset.sum_congr rfl fun ω _ => hpt ω, Finset.sum_comm]
   simp [hw]
+
+/-- **Proposition 13.16(1), every finding (Section 13).** On a finite space with chances `P ≥ 0`, let `F i` be the
+event that party `i` of the lineage is found against wrongfully, each with chance at most `w`, and `C` the event that
+some party of the lineage is found against rightly. Under the rule that removes every party that runs the lineage when
+one is found against, an honest member is removed with chance at most `N_L·w + P(C)`. -/
+theorem lineage_removal_all_le {Ω : Type*} [Fintype Ω] (NL : ℕ) (P : Ω → ℝ) (hP : ∀ ω, 0 ≤ P ω)
+    (F : Fin NL → Ω → Prop) [∀ i, DecidablePred (F i)] (C : Ω → Prop) [DecidablePred C] (w : ℝ)
+    (hw : ∀ i, ∑ ω, (if F i ω then P ω else 0) ≤ w) :
+    ∑ ω, (if (∃ i, F i ω) ∨ C ω then P ω else 0) ≤ NL * w + ∑ ω, (if C ω then P ω else 0) := by
+  have h1 := (lineage_removal_le NL P hP F w hw).1
+  have hpt : ∀ ω, (if (∃ i, F i ω) ∨ C ω then P ω else 0) ≤
+      (if ∃ i, F i ω then P ω else 0) + (if C ω then P ω else 0) := by
+    intro ω
+    by_cases hF : ∃ i, F i ω <;> by_cases hC : C ω <;> simp [hF, hC, hP ω]
+  calc ∑ ω, (if (∃ i, F i ω) ∨ C ω then P ω else 0)
+      ≤ ∑ ω, ((if ∃ i, F i ω then P ω else 0) + (if C ω then P ω else 0)) :=
+        Finset.sum_le_sum fun ω _ => hpt ω
+    _ = ∑ ω, (if ∃ i, F i ω then P ω else 0) + ∑ ω, (if C ω then P ω else 0) := Finset.sum_add_distrib
+    _ ≤ NL * w + ∑ ω, (if C ω then P ω else 0) := by linarith
 
 /-- **Proposition 13.16(2), the chance within `T` rounds (Section 13).** If an honest member's chance of a wrongful
 loss is `ρ` in each round given none before (at every reachable history of the process), its chance of one within `T`

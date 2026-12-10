@@ -218,6 +218,14 @@ theorem lineage_eq_needs_disjoint :
     (∑ ω : Bool, (if ∃ _i : Fin 2, ω = true then (1 / 2 : ℝ) else 0)) ≠ (2 : ℕ) * (1 / 2) := by
   sorry
 
+/-- **Control for `Veil.Panels3.lineage_removal_le`: it bounds removal through wrongful findings only.** Two parties,
+no wrongful finding (`w = 0`), and a right finding against the adversary's party with chance `1`: the whole-lineage
+rule removes the honest member with chance `1 > N_L·w = 0` (`Veil.Panels3.lineage_removal_all_le` adds that chance). -/
+theorem lineage_removal_needs_wrongful :
+    (∑ _ω : Unit, (if (∃ _i : Fin 2, False) ∨ True then (1 : ℝ) else 0)) = 1 ∧
+      ¬ ((1 : ℝ) ≤ ((2 : ℕ) : ℝ) * 0) := by
+  sorry
+
 /-- **Control for `Veil.Panels3.excuse_factor_iff`: `κ_x > 0` is needed.** At `κ_o = 1`, `κ_x = 0`, `π_x = 1/2`,
 `h_x = 0`, the factor is `1 ≤ 1` while the stated limit on `π_x` is `0 < 1/2`. -/
 theorem excuse_needs_kx :

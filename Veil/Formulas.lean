@@ -224,8 +224,9 @@ theorem share_identity (s x : ℝ) : s * (1 - x) + (1 - s) * x = oplus s x - s *
 
 /-- **The square-root law.** For a value `V ≥ 0` a unit of the floor, `a = log(1/δ) > 0`, and a price `π ≥ 0` a draw,
 the floor's clean-record lower bound `a/(N + a)` (Proposition 8.3(a)) and the draws together cost at least
-`2 √(V a π) − π a`, whatever `N ≥ 0`; `N + a = √(V a/π)` attains it (Proposition 8.12(a); `examples/formulas.py`,
-part C). -/
+`2 √(V a π) − π a`, whatever `N ≥ 0` (Proposition 8.12(a); `examples/formulas.py`, part C). For `π > 0`,
+`N + a = √(V a/π)` attains it when that is at least `a`; for `π = 0` the bound is `0`, attained only when
+`V = 0`. Attainment is not part of this statement. -/
 theorem draws_sqrt_law {V a π N : ℝ} (hV : 0 ≤ V) (ha : 0 < a) (hπ : 0 ≤ π) (hN : 0 ≤ N) :
     2 * Real.sqrt (V * a * π) - π * a ≤ V * a / (N + a) + π * N := by
   have hNa : 0 < N + a := by linarith
@@ -341,8 +342,8 @@ theorem rates_add {χ L W ζ ρ g : ℝ} (hχ : 0 < χ) (hL : 0 < L) (hζ : 0 < 
   constructor <;> intro h <;> linarith
 
 /-- **A `⊕` charge is summable exactly when each term's is** (Proposition 8.10(a)). For chances `aₜ, bₜ ∈ [0, 1]` and weights `cₜ ≥ 0`
-(potency times work), `∑ cₜ (aₜ ⊕ bₜ)` is finite iff `∑ cₜ aₜ` and `∑ cₜ bₜ` are: the floor and the seat term must each
-meet the rate on their own. -/
+(potency times work), `∑ cₜ (aₜ ⊕ bₜ)` is finite iff `∑ cₜ aₜ` and `∑ cₜ bₜ` are: the floor and the seat term, each
+weighted by potency times work, must each be summable on its own. -/
 theorem summable_oplus_iff {a b c : ℕ → ℝ} (ha0 : ∀ t, 0 ≤ a t) (ha1 : ∀ t, a t ≤ 1) (hb0 : ∀ t, 0 ≤ b t)
     (hb1 : ∀ t, b t ≤ 1) (hc : ∀ t, 0 ≤ c t) :
     Summable (fun t => c t * oplus (a t) (b t)) ↔

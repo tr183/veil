@@ -22,15 +22,17 @@ module proves how that choice depends on what it is given:
   makes them substitutes and the worst of two routes complements; with complements and costs that add, the greatest
   configuration a price supports only grows as the price falls (10.29);
 * stability: the least bound moves no more than the bounds do, and the advice computed before a move is within twice
-  the move of the least after it; `⊕` is subhomogeneous, so a ratio error passes through a route as a factor, and the
-  seats raise it to their number (10.30);
+  the move of the least after it; `⊕` is subhomogeneous, so a ratio error passes through a route as a factor, a
+  scaled estimate above `1` included, and the seats raise it to their number; the advice stays least when each
+  pair's factors fit within the margin, ties included (10.30);
 * certification: planned values no better than certified ones bound the least from below, and the advice on planned
   values that uses measured levels only is least; the clean-record bound's derivative; square-root allocation of
-  hours; the cost of splitting the level over `n` (10.31);
+  hours; the cost of splitting the level over `n`, in real and in whole draws (10.31);
 * practice: a worse measurement cannot lower the least bound, a certificate of optimality is sound, and rounding
   costs down to a grid costs at most one step a safeguard (10.33).
 
-Every statement is about real numbers and finite sets; `⊕` is `Veil.Advise.oplus`.
+Every statement is about real numbers and finite sets; `⊕` is `Veil.Advise.oplus`. A cost function `c` is the
+text's `cost`, and a price `υ` is the text's `υ`.
 -/
 
 open Finset Veil.Advise
@@ -114,18 +116,35 @@ factor `K^k` is attained. -/
 theorem seats_amplify (K ρ : ℝ) (k : ℕ) : (K * ρ) ^ k = K ^ k * ρ ^ k := by
   sorry
 
+/-- **A ratio error passes through `⊕` (Proposition 10.30(b)), a scaled estimate above `1` included.** For chances
+`x, y, xh, yh` and `K ≥ 1`, if `x ≤ K xh` and `y ≤ K yh`, then `x ⊕ y ≤ K (xh ⊕ yh)`. With the true values and the
+estimates exchanged, it is also the lower side. The proof uses `x, y ≤ 1` but not `x, y ≥ 0`. -/
+theorem oplus_ratio_le {x y xh yh K : ℝ} (_hx0 : 0 ≤ x) (hx1 : x ≤ 1) (_hy0 : 0 ≤ y) (hy1 : y ≤ 1)
+    (hxh0 : 0 ≤ xh) (hxh1 : xh ≤ 1) (hyh0 : 0 ≤ yh) (hyh1 : yh ≤ 1) (hK : 1 ≤ K)
+    (hx : x ≤ K * xh) (hy : y ≤ K * yh) : oplus x y ≤ K * oplus xh yh := by
+  sorry
+
 /-! ## Proposition 10.27: what the advice depends on -/
 
 section Finite
 variable {ι : Type*}
 
 /-- **A ratio error costs at most its spread (Proposition 10.27(c)).** If every feasible configuration's true bound
-lies within `[α, β]` times the bound the advice was computed on (the text's `r̲` and `r̄`), the advice is within
+lies within `[α, β]` times the bound the advice was computed on (the text's `K̲` and `K̄`), the advice is within
 `β/α` of the true least. -/
 theorem regret_le_ratio (F : Finset ι) (Φ Φh : ι → ℝ) {α β : ℝ} (hα : 0 < α) (hβ : 0 ≤ β)
     (hlo : ∀ σ ∈ F, α * Φh σ ≤ Φ σ) (hhi : ∀ σ ∈ F, Φ σ ≤ β * Φh σ)
     {σh : ι} (hσ : σh ∈ F) (hmin : ∀ τ ∈ F, Φh σh ≤ Φh τ) :
     ∀ τ ∈ F, Φ σh ≤ (β / α) * Φ τ := by
+  sorry
+
+/-- **The advice stays least under ratio errors (Proposition 10.30(b)), ties on the estimates included.** If every
+feasible configuration's true bound is within its factor `K σ > 0` of its estimate on both sides, and
+`K σh * K τ * Φh σh ≤ Φh τ` for every other feasible `τ`, then `σh` is least for the true bounds. -/
+theorem stays_least (F : Finset ι) (Φ Φh K : ι → ℝ) (hK : ∀ σ ∈ F, 0 < K σ)
+    (hup : ∀ σ ∈ F, Φ σ ≤ K σ * Φh σ) (hdn : ∀ σ ∈ F, Φh σ ≤ K σ * Φ σ)
+    {σh : ι} (hσ : σh ∈ F) (hcond : ∀ τ ∈ F, τ ≠ σh → K σh * K τ * Φh σh ≤ Φh τ) :
+    ∀ τ ∈ F, Φ σh ≤ Φ τ := by
   sorry
 
 /-- **The level of potency does not enter the choice (Proposition 10.27(b)).** With one class, a part `P` that no
@@ -136,7 +155,7 @@ theorem potency_invariant (F : Finset ι) (A : ι → ℝ) {γ : ℝ} (hγ : 0 <
   sorry
 
 /-- **Potency errors by class bound the ratio error (Proposition 10.27(c)).** Potencies by class, each true one
-within `[α, β]` times the one entered (the text's `r̲` and `r̄`), with `α ≤ 1 ≤ β` and a part `P ≥ 0` that no potency
+within `[α, β]` times the one entered (the text's `K̲` and `K̄`), with `α ≤ 1 ≤ β` and a part `P ≥ 0` that no potency
 multiplies: every configuration's true bound lies within `[α, β]` times its estimate. -/
 theorem potency_ratio_bounds {κ : Type*} (C : Finset κ) (γ γh A : κ → ℝ) (P : ℝ) {α β : ℝ}
     (hA : ∀ c ∈ C, 0 ≤ A c) (hP : 0 ≤ P) (hα1 : α ≤ 1) (hβ1 : 1 ≤ β)
@@ -184,7 +203,7 @@ theorem optimistic_stop (F : Finset ι) (Φmix Φact : ι → ℝ) (hle : ∀ σ
   sorry
 
 /-- **The sandwich (Proposition 10.31(a)).** The least mixed bound is at most the least once all is measured, which
-is at most the least over the configurations of measured levels only (a subset `S`). -/
+is at most the least over the configurations of measured levels only (a subset `S`; that least is the text's `Φ*_meas`). -/
 theorem certification_sandwich (F S : Finset ι) (hS : S.Nonempty) (hSF : S ⊆ F) (Φmix Φact : ι → ℝ)
     (hle : ∀ σ ∈ F, Φmix σ ≤ Φact σ) :
     F.inf' (hS.mono hSF) Φmix ≤ F.inf' (hS.mono hSF) Φact ∧
@@ -206,7 +225,7 @@ theorem schedule_lower (F : Finset ι) (hF : F.Nonempty) (c Φ : ι → ℝ) {υ
     T * (F.inf' hF (fun τ => Φ τ + υ * c τ) - υ * B) ≤ ∑ t, Φ (s t) := by
   sorry
 
-/-! ## Propositions 10.32 and 10.33: the gadgets of the reductions, and a certificate of optimality -/
+/-! ## Proposition 10.33: a certificate of optimality, and costs rounded to a grid -/
 
 /-- **A certificate of optimality is sound (Proposition 10.33(c)).** Cells that cover every feasible configuration,
 each with a lower bound below the bound of each of its feasible members, and a number `L` (the text's `Φ̲`) below every
@@ -274,20 +293,34 @@ theorem clean_bound_deriv {z N : ℝ} (hN : N ≠ 0) :
   sorry
 
 /-- **Square-root allocation (Proposition 10.31(c)).** For hours `y i > 0`, `(∑ s)² / ∑ y ≤ ∑ s² / y`
-(Cauchy–Schwarz): with `s i = √(w_i z_i / r_i)`, the least sampled part for a total of `Y` hours is `(∑ s)²/Y`,
+(Cauchy–Schwarz): with `s i = √(w_i z_i / Ṅ_i)` (the text's `Ṅ_i` draws an hour), the least sampled part for a total of `Y` hours is `(∑ s)²/Y`,
 attained at `y ∝ s`. -/
 theorem sqrt_allocation {τ : Type*} (T : Finset τ) (s y : τ → ℝ) (hy : ∀ i ∈ T, 0 < y i) :
     (∑ i ∈ T, s i) ^ 2 / ∑ i ∈ T, y i ≤ ∑ i ∈ T, s i ^ 2 / y i := by
   sorry
 
-/-- **The even split's overhead (Proposition 10.31(d)).** The share `δ/n` costs `ln n` beyond `ln(1/δ)`. -/
+/-- **The even split's overhead (Proposition 10.31(d)).** The share `δ/n`, over `n` levels (the text's `|𝓛|`),
+costs `ln n` beyond `ln(1/δ)`. -/
 theorem split_overhead {n δ : ℝ} (hn : 0 < n) (hδ : 0 < δ) :
     Real.log (1 / (δ / n)) = Real.log (1 / δ) + Real.log n := by
   sorry
 
-/-- **One more level (Proposition 10.31(d)).** Splitting over `n + 1` in place of `n` costs the `n` levels at most
+/-- **One more level (Proposition 10.31(d)).** Splitting over `n + 1` levels in place of `n` (the text's `|𝓛|`)
+costs the `n` levels at most
 one unit of `ln` in all: `n ln((n+1)/n) ≤ 1`. -/
 theorem add_level_cost {n : ℝ} (hn : 0 < n) : n * Real.log ((n + 1) / n) ≤ 1 := by
+  sorry
+
+/-- **A count rounded up rises by less than one draw more than the real count (Proposition 10.31(d)).** -/
+theorem ceil_rise_lt (a b : ℝ) : (((⌈b⌉ - ⌈a⌉ : ℤ)) : ℝ) < b - a + 1 := by
+  sorry
+
+/-- **One more level, in whole draws (Proposition 10.31(d)).** With `xt > 0` (the text's `x̃`) and the whole count
+`⌈ln(M/δ)/xt⌉` for each of the `M` levels split before, splitting over `M + 1` levels in place of `M` raises the `M`
+whole counts by less than `M + 1/xt` in all. -/
+theorem add_level_cost_whole {δ xt : ℝ} {M : ℕ} (hM : 0 < M) (hδ : 0 < δ) (hxt : 0 < xt) :
+    (M : ℝ) * (((⌈Real.log (((M : ℝ) + 1) / δ) / xt⌉ - ⌈Real.log ((M : ℝ) / δ) / xt⌉ : ℤ)) : ℝ)
+      < (M : ℝ) + 1 / xt := by
   sorry
 
 end Veil.AdviseProps

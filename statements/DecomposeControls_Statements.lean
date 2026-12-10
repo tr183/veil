@@ -181,4 +181,13 @@ theorem reallocation_on_schedule :
     (∑ ω : Path, if harmSched ω = true then (1 / 8 : ℚ) else 0) = 1 / 4 := by
   sorry
 
+/-! ## Proposition 10.25: a class counted by its worst route is one route -/
+
+/-- **A class counted by its worst route is one route (Proposition 10.25).** One subsystem's two options give its
+routes in two classes `(1, 0)` and `(0, 1)`, the same internal bound `1` when each part counts its own routes; with the
+other subsystem's routes at `(1, 0)`, the whole has bound `1` with the first option and `2` with the second. -/
+theorem class_is_one_route :
+    ((1 : ℚ) + 0 = 0 + 1) ∧ max (1 : ℚ) 1 + max (0 : ℚ) 0 = 1 ∧ max (0 : ℚ) 1 + max (1 : ℚ) 0 = 2 := by
+  sorry
+
 end Veil.DecomposeControls

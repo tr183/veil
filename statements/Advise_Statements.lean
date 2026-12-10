@@ -245,8 +245,11 @@ theorem add_combine_mono {ι N : Type*} [AddCommMonoid N] [Preorder N] [IsOrdere
   sorry
 
 /-- **A search stopped early certifies how far it is from the best.** If every candidate lies under some node `i` of
-a set `I` whose bound `lb i` is no more than the objective of each candidate under it, the least of the bounds is no
-more than the objective of every candidate: the advice found is within its own value less that least bound. -/
+a set `I` whose bound `lb i` is no more than the objective of each candidate under it, any `ℓ` no more than every
+node's bound is no more than the objective of every candidate. With the advice's own region among the nodes, `ℓ` can
+be the smaller of the advice's objective and the least of the bounds of the parts left open, so the least objective
+lies between `ℓ` and the advice's; with a real-valued objective, the advice exceeds the least by at most its own
+objective less `ℓ` (Proposition 10.23(d)). -/
 theorem certified_least {α ι γ : Type*} [Preorder γ] (S : Finset α) (I : Finset ι) (Φ : α → γ) (lb : ι → γ)
     (ℓ : γ) (hcover : ∀ σ ∈ S, ∃ i ∈ I, lb i ≤ Φ σ) (hℓ : ∀ i ∈ I, ℓ ≤ lb i) : ∀ σ ∈ S, ℓ ≤ Φ σ := by
   sorry
