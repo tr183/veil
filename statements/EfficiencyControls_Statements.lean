@@ -67,6 +67,15 @@ rounds of round `0`'s charge meets `1 + 2 = 3` rounds of it. -/
 theorem reservation_short_strict : (2 : ℝ) < ∑ k ∈ Finset.range 2, (2 : ℝ) ^ k := by
   sorry
 
+/-- **`growing_use_floor_le_iff` counts the growth of use (control).** With `χ₀ = 1`, the other factors falling by
+`ζ = 1/2`, potency constant (`ρ = 1`), use growing by `g = 3/2` a round and `L = 1`, the level computed without the
+growth of use, `L(1 − ζρ)/χ₀ = 1/2`, overspends the allowance by the third round: the floors of the work `(1/2)(3/2)^t`
+in rounds `0` to `2` sum to `37/32`. The level that counts the growth is `L(1 − ζρg)/χ₀ = 1/4`. -/
+theorem ignoring_use_growth_overspends :
+    ∑ t ∈ Finset.range 3, (1 : ℝ) * 1 ^ t * (1 / 2) ^ t * (1 * (1 - 1 / 2 * 1) / 1 * (3 / 2) ^ t) = 37 / 32 ∧
+      (1 : ℝ) < 37 / 32 := by
+  sorry
+
 end
 
 end Veil.EfficiencyControls

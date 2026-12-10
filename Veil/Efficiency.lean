@@ -20,11 +20,18 @@ every horizon exactly when `W ≤ L(1 − ζρ)/φ₀` (Proposition 8.1(c) with 
 `Veil.Sustain.floor_total_le_iff`); with `ζρ ≥ 1`, no work above a positive level lasts
 (Proposition 8.1(b), `Veil.no_work_floor_forever`); a reservation for `T` rounds at round 0's potency covers `T` rounds
 of charge where `∑_{k<T} ρ^k ≥ T` fall due. Part D, worked: `2^9 < 1000 < 2^10`, so dividing uncovered compute by
-`1,000` buys between `9` and `10` halving times.
+`1,000` buys between `9` and `10` halving times. Part E, potency that grows and use that grows (Proposition 8.8(d) of
+the paper's version 4; release 51): if the floor per unit of work in round `t` is `χ₀ ρ^t ζ^t` and the work grows by `g`
+a round from `W₀`, with `ζρg < 1`, the floors of the work `W₀ g^t` stay within `L` for every horizon exactly when
+`W₀ ≤ L(1 − ζρg)/χ₀`; with `ζρg ≥ 1` no work of at least `W₀ g^t` with `W₀ > 0` lasts (Proposition 8.1(c) and (b) with
+`ζρg` for the factor); with a round of a day and a year of `365.25` days, as in `Veil.GenerationsIIB`, use that doubles
+each year asks the other factors to fall `65.1` times a year at a halving time of `8` months, and `33.6` and `1473.2`
+times at `22` and `2` months.
 -/
 import Mathlib
 import Veil.Generations
 import Veil.Sustain
+import Veil.GenerationsIIB
 
 open scoped BigOperators
 open Filter Topology
@@ -248,6 +255,75 @@ theorem worked_thousand : (2 : ℝ) ^ 9 < 1000 ∧ (1000 : ℝ) < 2 ^ 10 ∧
     norm_num
   · rw [Real.logb_lt_iff_lt_rpow (by norm_num) (by norm_num)]
     norm_num
+
+/-! ## E. Potency that grows and use that grows (Proposition 8.8(d)) -/
+
+/-- **Proposition 8.8(d)(i), potency and use that grow (E1).** If the floor per unit of work in round `t` is
+`χ₀ ρ^t ζ^t` (potency per unit grown by `ρ ≥ 0` a round, the other factors fallen by `ζ ≥ 0`) and the work grows by
+`g ≥ 0` a round from `W₀`, with `ζρg < 1` and `L ≥ 0`, the floors of the work `W₀ g^t` stay within `L` for every horizon
+exactly when `W₀ ≤ L(1 − ζρg)/χ₀` (Proposition 8.1(c) with `ζρg` for its factor, `Veil.Sustain.floor_total_le_iff`). -/
+theorem growing_use_floor_le_iff (χ₀ ζ ρ g L W₀ : ℝ) (hχ₀ : 0 < χ₀) (hζ : 0 ≤ ζ) (hρ : 0 ≤ ρ) (hg : 0 ≤ g)
+    (hζρg : ζ * ρ * g < 1) (hL : 0 ≤ L) :
+    (∀ T : ℕ, ∑ t ∈ Finset.range T, χ₀ * ρ ^ t * ζ ^ t * (W₀ * g ^ t) ≤ L) ↔
+      W₀ ≤ L * (1 - ζ * ρ * g) / χ₀ := by
+  have e : ∀ t : ℕ, χ₀ * ρ ^ t * ζ ^ t * (W₀ * g ^ t) = χ₀ * (ζ * ρ * g) ^ t * W₀ := fun t => by
+    rw [mul_pow, mul_pow]; ring
+  simp only [e]
+  exact Veil.Sustain.floor_total_le_iff χ₀ (ζ * ρ * g) L W₀ hχ₀ (mul_nonneg (mul_nonneg hζ hρ) hg) hζρg hL
+
+/-- **Proposition 8.8(d)(ii), potency and use that grow (E2).** If the floor per unit of work in round `t` is
+`χ₀ ρ^t ζ^t` with `ζ, ρ ≥ 0` and `ζρg ≥ 1`, no policy keeps the work of every round at least `W₀ g^t` with `W₀ > 0`:
+for any certified hazards `h t ≥ χ₀ ρ^t ζ^t · w t` and any work `w t ≥ W₀ g^t` in every round, the partial sums of the
+hazards exceed every `L` (Proposition 8.1(b) with `ζρg` for its factor, `Veil.no_work_floor_forever`). -/
+theorem growing_use_no_forever (χ₀ ζ ρ g W₀ L : ℝ) (w h : ℕ → ℝ) (hχ₀ : 0 < χ₀) (hζ : 0 ≤ ζ) (hρ : 0 ≤ ρ)
+    (hζρg : 1 ≤ ζ * ρ * g) (hW0 : 0 < W₀) (hh : ∀ t, χ₀ * ρ ^ t * ζ ^ t * w t ≤ h t) (hW : ∀ t, W₀ * g ^ t ≤ w t) :
+    ∃ T, L < ∑ t ∈ Finset.range T, h t := by
+  have hx : 0 ≤ ζ * ρ * g := by linarith
+  have hns : ¬ Summable (fun t : ℕ => χ₀ * (ζ * ρ * g) ^ t) := by
+    intro hs
+    obtain ⟨t, ht⟩ := (hs.tendsto_atTop_zero.eventually (gt_mem_nhds hχ₀)).exists
+    have h1 : 1 ≤ (ζ * ρ * g) ^ t := one_le_pow₀ hζρg
+    nlinarith
+  refine Veil.no_work_floor_forever (fun t => χ₀ * (ζ * ρ * g) ^ t) (fun _ => W₀) h W₀ L
+    (fun t => mul_nonneg hχ₀.le (pow_nonneg hx t)) hns hW0 (fun t => ?_) (fun _ => le_rfl)
+  have hc : 0 ≤ χ₀ * ρ ^ t * ζ ^ t := mul_nonneg (mul_nonneg hχ₀.le (pow_nonneg hρ t)) (pow_nonneg hζ t)
+  calc χ₀ * (ζ * ρ * g) ^ t * W₀ = χ₀ * ρ ^ t * ζ ^ t * (W₀ * g ^ t) := by rw [mul_pow, mul_pow]; ring
+    _ ≤ χ₀ * ρ ^ t * ζ ^ t * w t := mul_le_mul_of_nonneg_left (hW t) hc
+    _ ≤ h t := hh t
+
+/-- **Proposition 8.8(d)(iii), potency and use that grow, the yearly factors (E3).** With a round of a day and a year of
+`365.25` days, as in `Veil.GenerationsIIB.worked_efficiency_year`: use that doubles each year grows by `2^(4/1461)` a
+day; at constant potency and use the floor must fall `11.51`-fold a year; with potency per unit of compute growing
+`2.83` times a year (halving every `8` months) and use doubling each year, the other factors must fall `65.1` times a
+year, and at `22` and `2` months `33.6` and `1473.2` times, twice the `16.8` and `736.6` of constant use (each to the
+digits shown). -/
+theorem worked_growing_use_year :
+    ((2 : ℝ) ^ ((4 : ℝ) / 1461)) ^ ((1461 : ℝ) / 4) = 2 ∧
+      |(150 / 149 : ℝ) ^ ((1461 : ℝ) / 4) - 1151 / 100| ≤ 1 / 200 ∧
+      |(150 / 149 : ℝ) ^ ((1461 : ℝ) / 4) * GenerationsIIB.rhoDay 8 ^ ((1461 : ℝ) / 4) * 2 - 651 / 10| ≤ 1 / 20 ∧
+      |(150 / 149 : ℝ) ^ ((1461 : ℝ) / 4) * GenerationsIIB.rhoDay 22 ^ ((1461 : ℝ) / 4) * 2 - 336 / 10| ≤ 1 / 20 ∧
+      |(150 / 149 : ℝ) ^ ((1461 : ℝ) / 4) * GenerationsIIB.rhoDay 2 ^ ((1461 : ℝ) / 4) * 2 - 14732 / 10|
+        ≤ 1 / 20 := by
+  refine ⟨?_, GenerationsIIB.worked_efficiency_year.1, ?_⟩
+  · rw [← Real.rpow_mul (by norm_num)]
+    norm_num
+  obtain ⟨y1, y2⟩ := GenerationsIIB.year_factor_bounds
+  have h8 : GenerationsIIB.rhoDay 8 ^ ((1461 : ℝ) / 4) = ((2 : ℝ) ^ (3 : ℕ)) ^ ((1 : ℝ) / (2 : ℕ)) := by
+    rw [GenerationsIIB.rhoDay_year 8 (by norm_num), ← GenerationsIIB.two_rpow_div]; norm_num
+  have h22 : GenerationsIIB.rhoDay 22 ^ ((1461 : ℝ) / 4) = ((2 : ℝ) ^ (6 : ℕ)) ^ ((1 : ℝ) / (11 : ℕ)) := by
+    rw [GenerationsIIB.rhoDay_year 22 (by norm_num), ← GenerationsIIB.two_rpow_div]; norm_num
+  have h2 : GenerationsIIB.rhoDay 2 ^ ((1461 : ℝ) / 4) = 64 := by
+    rw [GenerationsIIB.rhoDay_year 2 (by norm_num), show (12 : ℝ) / 2 = ((6 : ℕ) : ℝ) by norm_num, Real.rpow_natCast]
+    norm_num
+  obtain ⟨s1, s2⟩ := GenerationsIIB.root_bracket ((2 : ℝ) ^ (3 : ℕ)) (282842 / 100000) (282843 / 100000) 2
+    (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+  obtain ⟨t1, t2⟩ := GenerationsIIB.root_bracket ((2 : ℝ) ^ (6 : ℕ)) (145947 / 100000) (145949 / 100000) 11
+    (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num)
+  rw [h8, h22, h2]
+  generalize (150 / 149 : ℝ) ^ ((1461 : ℝ) / 4) = Y at y1 y2 ⊢
+  generalize ((2 : ℝ) ^ (3 : ℕ)) ^ ((1 : ℝ) / (2 : ℕ)) = s at s1 s2 ⊢
+  generalize ((2 : ℝ) ^ (6 : ℕ)) ^ ((1 : ℝ) / (11 : ℕ)) = u at t1 t2 ⊢
+  refine ⟨?_, ?_, ?_⟩ <;> rw [abs_le] <;> constructor <;> nlinarith
 
 end
 

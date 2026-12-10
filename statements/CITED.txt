@@ -261,6 +261,8 @@ Veil.Efficiency.delay_in_halvings
 Veil.Efficiency.efficiency_floor_le_iff
 Veil.Efficiency.efficiency_no_forever
 Veil.Efficiency.floor_not_summable
+Veil.Efficiency.growing_use_floor_le_iff
+Veil.Efficiency.growing_use_no_forever
 Veil.Efficiency.halving_buys_one_period
 Veil.Efficiency.never_cross_tendsto_zero
 Veil.Efficiency.persistent_cover_crosses
@@ -268,11 +270,13 @@ Veil.Efficiency.reservation_short
 Veil.Efficiency.shared_efficiency_share
 Veil.Efficiency.survival_tendsto_zero
 Veil.Efficiency.survival_tendsto_zero_of_not_summable
+Veil.Efficiency.worked_growing_use_year
 Veil.Efficiency.worked_thousand
 Veil.EfficiencyControls.ceiling_needs_strict
 Veil.EfficiencyControls.cross_needs_floor
 Veil.EfficiencyControls.cross_needs_growth
 Veil.EfficiencyControls.ignoring_efficiency_overspends
+Veil.EfficiencyControls.ignoring_use_growth_overspends
 Veil.EfficiencyControls.outsider_only_efficiency
 Veil.EfficiencyControls.reservation_short_strict
 Veil.EfficiencyControls.survival_needs_divergence
