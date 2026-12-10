@@ -1,6 +1,6 @@
 /-
 veil: the guarantee's routes, the least-hazard rule's numbers, and the statements added on 5 December (Sections 5, 7,
-10 and 14; supplement Sections S2 and S3, and the catalog's Section 3). PROOFS, 5 December 2026.
+10 and 14; Appendix G and supplement Section S3, and the catalog's Section 3). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/Guarantee2_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build, the axiom audit and a
 replay.
@@ -639,7 +639,7 @@ theorem robust_level_zero_rho_worked :
       ¬ ((1 : ℝ) ≤ 1 * 1 * (1 - 1 / 2) * 1) := by
   norm_num
 
-/-! ## J. Proposition S2.1, the marginal costs of a cut -/
+/-! ## J. Proposition G.1, the marginal costs of a cut -/
 
 section Cuts
 
@@ -671,7 +671,7 @@ theorem update_back (e : ι → ℝ) (p : ι) (δ : ℝ) :
   rw [Function.update_self, Function.update_idem, sub_add_cancel, Function.update_eq_self]
 
 open Veil.Tiers in
-/-- **Proposition S2.1, a cut above the `m`-th largest exposure.** Lowering a party's exposure from above the `m`-th
+/-- **Proposition G.1, a cut above the `m`-th largest exposure.** Lowering a party's exposure from above the `m`-th
 largest exposure `v`, not below `v`, saves `c + u_p` a unit. -/
 theorem hazard_lower_top (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι) (hv : IsMth m e v)
     (hδ : 0 ≤ δ) (hpv : v ≤ e p - δ) :
@@ -683,7 +683,7 @@ theorem hazard_lower_top (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p 
   linarith
 
 open Veil.Tiers in
-/-- **Proposition S2.1, a cut below the `m`-th largest exposure.** Lowering a party's exposure from below the `m`-th
+/-- **Proposition G.1, a cut below the `m`-th largest exposure.** Lowering a party's exposure from below the `m`-th
 largest exposure `v` saves `u_p` a unit. -/
 theorem hazard_lower_below (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι) (hv : IsMth m e v)
     (hp : e p < v) (hδ : 0 ≤ δ) :
@@ -696,7 +696,7 @@ theorem hazard_lower_below (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (
   linarith
 
 open Veil.Tiers in
-/-- **Proposition S2.1, a cut at a tie with a party left out.** If a party is at the `m`-th largest exposure `v` and
+/-- **Proposition G.1, a cut at a tie with a party left out.** If a party is at the `m`-th largest exposure `v` and
 more than `m` parties are at or above `v`, lowering it saves `u_p` a unit, by any amount: another party at `v` takes
 the place it frees. -/
 theorem hazard_lower_tie_spare (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι) (hv : IsMth m e v)
@@ -731,7 +731,7 @@ theorem hazard_lower_tie_spare (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : �
   linarith
 
 open Veil.Tiers in
-/-- **Proposition S2.1, a cut at a tie with every party at `v` among the `m` largest.** If a party is at the `m`-th
+/-- **Proposition G.1, a cut at a tie with every party at `v` among the `m` largest.** If a party is at the `m`-th
 largest exposure `v`, exactly `m` parties are at or above `v`, and every party below `v` is at most `v − δ`, lowering
 it by `δ` saves `c + u_p` a unit. (That `v` is then the `m`-th largest exposure follows.) -/
 theorem hazard_lower_tie_tight (m : ℕ) (c : ℝ) (u e : ι → ℝ) (v δ : ℝ) (p : ι)

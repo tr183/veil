@@ -84,9 +84,9 @@ theorem cap_unique_needs_m_pos :
       (∑ p, ![1, 1] p : ℝ) < ∑ p, ![1, 2] p := by
   sorry
 
-/-- **Proposition S2.1: the saving of a cut is read from the `m`-th largest exposure, not from the common level.** With
+/-- **Proposition G.1: the saving of a cut is read from the `m`-th largest exposure, not from the common level.** With
 `m = 2`, `c = 1`, `u = 0` and `e = (1, 1, 2)`, cutting the third party from `2` to `3/2` saves `1/2`, `c` a unit,
-though every unit moved lies at or below the common level `2` of the example of S2.1's proof. -/
+though every unit moved lies at or below the common level `2` of the example of G.1's proof. -/
 theorem cut_below_level_costs_c :
     hazard 2 1 (fun _ : Fin 3 => 0) ![1, 1, 3 / 2] = hazard 2 1 (fun _ => 0) ![1, 1, 2] - 1 / 2 := by
   sorry

@@ -94,7 +94,7 @@ theorem separator_without_attestation :
   intro good P
   exact data_route_minimal good P ⟨⟨false, true⟩, by simp [P], rfl, by simp [good]⟩
 
-/-! ## Proposition S2.3(3): a resource capped at zero -/
+/-! ## Proposition G.3(3): a resource capped at zero -/
 
 /-- **A resource capped at zero** (control): with `X̄ = 0`, `Ȳ = κ = 1` and `γ = (0, 0)` the bound holds on the box,
 while `γ_x ≥ κȲ` fails; `bilinear_one_coeff` needs `X̄ > 0`. -/

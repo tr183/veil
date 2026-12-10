@@ -1,8 +1,8 @@
 /-
-veil: release 45, Section 0 of the paper's version 4, In brief, in Lean. STATEMENTS, 9 December 2026.
+veil: release 45, Section 1.1 of the paper's version 4, In brief, in Lean. STATEMENTS, 9 December 2026.
 Every proof here is `sorry`. The proof file `Veil/InBrief.lean` repeats every statement word for word. This file was
 made from the proof file by replacing each proof with `sorry`.
-Three claims of Section 0 that no earlier release states in the form Section 0 gives them. Part A (item 1): one
+Three claims of Section 1.1 that no earlier release states in the form Section 1.1 gives them. Part A (item 1): one
 allowance is needed. A bound on the chance of any harm that holds whatever the harms' dependence is at least the sum
 of their certified chances, up to one (`sum_needed`), and charges that sum past the allowance can be realized
 (`sum_exceeds`); an allowance restarted every round, or earned back at each catch, covers every round while the chance

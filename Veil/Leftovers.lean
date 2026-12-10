@@ -1,7 +1,7 @@
 /-
 veil: W20, the leftovers of the statistics of certification and of release 20 (the removal counts of Section S3's
 measurement 6, the judges' error at which removal stops paying and the shape of the two levels in Section S3, the
-Neyman-Pearson step of the power minima in Section 7, the menu table of the catalog's Section 3.4, Proposition S2.1 at a
+Neyman-Pearson step of the power minima in Section 7, the menu table of the catalog's Section 3.4, Proposition G.1 at a
 zero floor and with unbounded demand, Propositions S3.1 and S3.2 in a finite model with an adaptive adversary, the race
 summed over its chains and the confidence level's existence from a compact set of plans in Section 10). PROOFS, 5
 December 2026.
@@ -1593,13 +1593,13 @@ theorem worked_menu_table :
   refine ⟨by decide, by decide, by decide, by decide, by decide, by decide, by decide, by decide, by decide,
     by decide, by decide, by decide⟩
 
-/-! ## C3. Proposition S2.1 at a zero floor, and unbounded demand (supplement Proposition S2.1) -/
+/-! ## C3. Proposition G.1 at a zero floor, and unbounded demand (Proposition G.1) -/
 
 section Tiers
 
 open Veil.Tiers
 
-/-- (helper) The tiers of Proposition S2.1 from a threshold `t` that bounds the costs as in `Veil.Tiers.caseA` (the
+/-- (helper) The tiers of Proposition G.1 from a threshold `t` that bounds the costs as in `Veil.Tiers.caseA` (the
 last steps of `Veil.Tiers.three_tiers`). -/
 theorem c_tiers_of_t {ι : Type} (c φ v t : ℝ) (u D e : ι → ℝ) (hlv : ∀ p, min (D p) φ ≤ e p) (heD : ∀ p, e p ≤ D p)
     (hfl : ∀ q, e q < D q → φ ≤ e q)
@@ -1634,7 +1634,7 @@ theorem c_tiers_of_t {ι : Type} (c φ v t : ℝ) (u D e : ι → ℝ) (hlv : �
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
-/-- **Proposition S2.1 at a zero floor.** Under the premises of `Veil.Tiers.three_tiers`, let the floor be `φ = 0`.
+/-- **Proposition G.1 at a zero floor.** Under the premises of `Veil.Tiers.three_tiers`, let the floor be `φ = 0`.
 Then there are a hazard price `λ > 0`, `t₂ = α/λ` and the `m`-th largest exposure `v` such that the three tiers hold
 as in `three_tiers`, and, when the common level `ℓ = max φ v` is positive, the floor satisfies
 `ϖ + α·n_F ≤ λ·U_F`, with `n_F` and `U_F` the number and the sum of `u p` of the floor-tier parties (`u p > t₂`) whose
@@ -1828,7 +1828,7 @@ theorem c_le_topSum_single (m : ℕ) (hm0 : 0 < m) (hm : m ≤ Fintype.card ι) 
     Finset.single_le_sum (fun q _ => hx q) (hpA (Finset.mem_singleton_self p))
   exact h1.trans (le_topSum m x A hA)
 
-/-- **A demand above `a/c` is never reached (supplement Proposition S2.1, "unbounded demand").** With `c > 0`, every
+/-- **A demand above `a/c` is never reached (Proposition G.1, "unbounded demand").** With `c > 0`, every
 `u p ≥ 0` and `0 < m ≤ n`, every exposure `e ≥ 0` within the allotment `a` has `e p ≤ a/c` for every party: a single
 party's exposure is among the adversary's `m` largest. So a demand above `a/c` never binds; it acts as an unbounded
 demand. -/
@@ -1840,9 +1840,9 @@ theorem exposure_le_allot (m : ℕ) (c a : ℝ) (u e : ι → ℝ) (hc : 0 < c) 
   rw [le_div_iff₀ hc]
   nlinarith
 
-/-- **With unbounded demand the program of Proposition S2.1 is that of Proposition 10.2.** Let `c > 0`, every
+/-- **With unbounded demand the program of Proposition G.1 is that of Proposition 10.2.** Let `c > 0`, every
 `u p ≥ 0`, `0 < m ≤ n`, and every demand above `a/c`. For a feasible `e` (`e ≥ 0`, within the allotment): (1) its
-floor of Proposition S2.1 (the largest `ψ` with `min (D p) ψ ≤ e p` for every `p`) is its least exposure; and
+floor of Proposition G.1 (the largest `ψ` with `min (D p) ψ ≤ e p` for every `p`) is its least exposure; and
 (2) `e` maximizes `ϖ·ψ + α·Σ_p e' p` over every feasible `e'` with demand `D` and every level `ψ` of `e'` exactly when
 it maximizes it over every `e' ≥ 0` within the allotment and every `ψ ≤ min_p e' p`, the program of
 Proposition 10.2 (where demand does not bind). -/
@@ -1881,7 +1881,7 @@ theorem unbounded_demand_same_program (m : ℕ) (c a ϖ α φ : ℝ) (u D e : ι
     exact h.2 (show e q ∈ {ψ : ℝ | ∀ p, min (D p) ψ ≤ e p} from fun p =>
       (min_le_right _ _).trans (hq p (Finset.mem_univ p)))
 
-/-- **With unbounded demand the full tier is empty (supplement Proposition S2.1).** Under the premises of
+/-- **With unbounded demand the full tier is empty (Proposition G.1).** Under the premises of
 `Veil.Tiers.three_tiers`, with every demand above `a/c` in place of the binding allotment and nonnegative demands:
 there are a hazard price `λ > 0`, `t₂ = α/λ` and the `m`-th largest exposure `v` such that no party has
 `u p < t₂ − c` (the full tier is empty), every party with `u p > t₂` is served the floor `φ`, which is the least

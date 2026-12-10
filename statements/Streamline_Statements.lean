@@ -1,7 +1,7 @@
 /-
 veil: the paper's statements without the premises their proofs do not use (the edits of 5 December 2026 that drop
 a premise or mark it optional: Propositions 7.1, 7.21, 9.9, 10.8(a), 11.1, 13.1 and 13.8, the proof of 13.4(b), 13.9;
-with 13.3, which inherits 13.1's premises, S3.6(3), and S2.1 without the premise that the allotment binds).
+with 13.3, which inherits 13.1's premises, S3.6(3), and G.1 without the premise that the allotment binds).
 STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Streamline.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here.
@@ -245,13 +245,13 @@ theorem rate_bounds_access_by_nothing_no_hr0 (r ε : ℝ) (hr1 : r ≤ 1) (hε :
     ∃ N A S : ℕ, S ≤ A ∧ A ≤ N ∧ 0 < A ∧ (S : ℝ) / A = 1 ∧ r ≤ (S : ℝ) / A ∧ (S : ℝ) / N < ε := by
   sorry
 
-/-! ## Proposition S2.1: three tiers, without the premise that the allotment binds -/
+/-! ## Proposition G.1: three tiers, without the premise that the allotment binds -/
 
 section Tiers
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
-/-- **Proposition S2.1 without `a < hazard D`** (`Veil.Tiers.three_tiers` without `hbind`). The other premises imply
+/-- **Proposition G.1 without `a < hazard D`** (`Veil.Tiers.three_tiers` without `hbind`). The other premises imply
 that the allotment binds: if serving every demand in full were feasible, `D` itself would be a feasible allocation
 whose objective at the level `φ` exceeds that of `e` (some party has `e p < D p`, since `φ` is the greatest floor of
 `e`), against the optimality of `e`. The conclusion is that of `Veil.Tiers.three_tiers`. -/

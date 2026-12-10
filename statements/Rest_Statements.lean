@@ -1,12 +1,12 @@
 /-
-veil: the results left after the work packages (Sections 4 to 9, 11, 12 and 13 and Section S2 of the supplement).
+veil: the results left after the work packages (Sections 4 to 9, 11, 12 and 13 and Appendix G).
 STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Rest.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here. This file was made from the proof file by replacing each
 proof with `sorry`.
 Contents: Proposition 4.4 part 1 and a decision procedure for its test; the sharpness of the mimicry bound; the
 sharpness of Proposition 5.6(2); Corollary 5.2's second form for observations of any kind; the factor two of the union
-bound over parties and lineages; the least bound of Proposition 8.1(d); the S2 instance's breakpoints; Propositions
+bound over parties and lineages; the least bound of Proposition 8.1(d); the Appendix G instance's breakpoints; Propositions
 7.6, 7.4 (all but Ville's inequality), 7.7(b), 7.9 and 7.12(2)(iii) in the panel model of Proposition 7.3; the
 reserved-seat escape bound; Section 12's panel figures; the requalification charge; the score lemmas of Section 9.3;
 Propositions 11.8 and 11.9; Proposition 13.4 with the reach, 13.5(3), and the spillover figures; Proposition 12.7 on a
@@ -172,15 +172,15 @@ theorem union_term_two_attained :
 
 end UnionTerm
 
-/-! ### Supplement S2: the checked instance and its breakpoints -/
+/-! ### Appendix G: the checked instance and its breakpoints -/
 
-/-- The instance of Section S2 (`examples/tiers_sweep.py`): `n = 5`, `m = 3`, `c = 249/1000`, allotment `1`. -/
+/-- The instance of Appendix G (`examples/tiers_sweep.py`): `n = 5`, `m = 3`, `c = 249/1000`, allotment `1`. -/
 def tiersC : ℚ := 249 / 1000
 
-/-- The records `u` of the S2 instance. -/
+/-- The records `u` of the Appendix G instance. -/
 def tiersU : Fin 5 → ℚ := ![1121 / 1000, 729 / 500, 16 / 125, 231 / 200, 61 / 500]
 
-/-- The demands `D` of the S2 instance. -/
+/-- The demands `D` of the Appendix G instance. -/
 def tiersD : Fin 5 → ℚ := ![1287 / 1000, 441 / 1000, 259 / 250, 1413 / 1000, 277 / 250]
 
 /-- Structure A (weights below the first breakpoint): parties 3 and 5 served in full, 1 and 4 at `x`, 2 at `0`. -/
@@ -198,7 +198,7 @@ def tiersEC : Fin 5 → ℚ := fun _ => 1000 / 4731
 /-- The program's objective `J(e; ϖ) = ϖ·F(e) + ((1 − ϖ)/n)·Σ_p e_p`, given the floor `F` and the total. -/
 def tiersJ (F S w : ℚ) : ℚ := w * F + (1 - w) / 5 * S
 
-/-- **Supplement S2, the four structures are feasible.** Each allocation meets `0 ≤ e ≤ D` and costs exactly the
+/-- **Appendix G, the four structures are feasible.** Each allocation meets `0 ≤ e ≤ D` and costs exactly the
 allotment `1`: `c` times the sum of its three largest entries (each other entry is at most each of the three) plus
 `Σ_p u_p e_p`. -/
 theorem tiers_breakpoints_feasible :
@@ -214,7 +214,7 @@ theorem tiers_breakpoints_feasible :
       tiersC * (3 * (1000 / 4731)) + ∑ p, tiersU p * tiersEC p = 1 := by
   sorry
 
-/-- **Supplement S2, the floors.** Every party gets at least `min(D_p, F)`, and some party gets exactly `F` with
+/-- **Appendix G, the floors.** Every party gets at least `min(D_p, F)`, and some party gets exactly `F` with
 demand above it, so `F` is the allocation's floor: `0` for A, `φ = 4959/99575` for B, `ψ = 147233/1090000` for B2 and
 `θ = 1000/4731` for C. -/
 theorem tiers_breakpoints_floors :
@@ -225,9 +225,9 @@ theorem tiers_breakpoints_floors :
       (∀ p, min (tiersD p) (1000 / 4731) ≤ tiersEC p) ∧ tiersEC 0 = 1000 / 4731 ∧ 1000 / 4731 < tiersD 0 := by
   sorry
 
-/-- **Supplement S2, the breakpoints.** With the floors and totals of the four structures, the objective lines of A
+/-- **Appendix G, the breakpoints.** With the floors and totals of the four structures, the objective lines of A
 and B cross at `ϖ = 391/13016 ≈ 0.0300`, of B and B2 at `2852/4737 ≈ 0.6021`, and of B2 and the common cap at
-`ϖ*_D = 2876/4731 ≈ 0.6079`, which is also `r/(1 + r)` for Proposition S2.2's ratio `r` at B2. Among the four
+`ϖ*_D = 2876/4731 ≈ 0.6079`, which is also `r/(1 + r)` for Proposition G.2's ratio `r` at B2. Among the four
 structures, A is best on `[0, 391/13016]`, B on `[391/13016, 2852/4737]`, B2 on `[2852/4737, 2876/4731]` and the
 common cap on `[2876/4731, 1]`. The floors print as `0.0498` and `0.1351` and the cap as `0.2114`. (Optimality over
 every feasible allocation, the linear programs of the script, is not part of this statement.) -/

@@ -139,9 +139,9 @@ theorem topSum_11h : topSum 2 (![1, 1, 3 / 2] : Fin 3 → ℝ) = 5 / 2 := by
   · have := le_topSum 2 (![1, 1, 3 / 2] : Fin 3 → ℝ) {0, 2} (by decide)
     simp at this; norm_num at this; linarith
 
-/-- **Proposition S2.1: the saving of a cut is read from the `m`-th largest exposure, not from the common level.** With
+/-- **Proposition G.1: the saving of a cut is read from the `m`-th largest exposure, not from the common level.** With
 `m = 2`, `c = 1`, `u = 0` and `e = (1, 1, 2)`, cutting the third party from `2` to `3/2` saves `1/2`, `c` a unit,
-though every unit moved lies at or below the common level `2` of the example of S2.1's proof. -/
+though every unit moved lies at or below the common level `2` of the example of G.1's proof. -/
 theorem cut_below_level_costs_c :
     hazard 2 1 (fun _ : Fin 3 => 0) ![1, 1, 3 / 2] = hazard 2 1 (fun _ => 0) ![1, 1, 2] - 1 / 2 := by
   simp only [hazard, topSum_112, topSum_11h]

@@ -195,9 +195,9 @@ theorem worked_logsq_panels (Z : ℝ) (hZ : ∑' i : ℕ, logSqTerm (i + 2) ≤ 
         1 / 100 * (1 / (Z * ((10 ^ 6 + 1 : ℕ) : ℝ) * Real.log ((10 ^ 6 + 1 : ℕ) : ℝ) ^ 2)) ↔ 18 ≤ k) := by
   sorry
 
-/-! ## Supplement Section S2: the example of a common level above the `m`-th largest exposure, for every weight -/
+/-! ## Appendix G: the example of a common level above the `m`-th largest exposure, for every weight -/
 
-/-- **Proposition S2.1's example, for every weight `ϖ` (supplement Section S2).** Three parties, `m = 2`, `c = 1`,
+/-- **Proposition G.1's example, for every weight `ϖ` (Appendix G).** Three parties, `m = 2`, `c = 1`,
 records `u = 0`, demands `(1, 1, 10)` and allotment `a_t = 3`. For every `ϖ ∈ [0, 1)` (with `α = (1 − ϖ)/3`) the
 allocation `e = (1, 1, 2)` is feasible, its floor is `2`, it maximizes `ϖ·ψ + α·Σ_p e'_p` over every feasible `e'` and
 every floor `ψ` that `e'` meets, it is the only allocation that attains that maximum, and its second largest exposure

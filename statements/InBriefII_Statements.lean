@@ -1,8 +1,8 @@
 /-
-veil: release 47, Section 0 of the paper (In brief) and Sections 2, 3, 5 and 6, in Lean. STATEMENTS, 9 December 2026.
+veil: release 47, Section 1.1 of the paper (In brief) and Sections 2, 3, 5 and 6, in Lean. STATEMENTS, 9 December 2026.
 Every proof here is `sorry`. The proof file `Veil/InBriefII.lean` repeats every statement word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
-Five claims of Section 0 that no earlier release states in the form Section 0 gives them. Part A (item 7): the
+Five claims of Section 1.1 that no earlier release states in the form Section 1.1 gives them. Part A (item 7): the
 blind-round floor holds of the law, whatever the number and design of the checks (`blind_floor_any_checks`), so no
 certificate valid for the world's laws goes below it (`no_certificate_below_floor`), and only a check that does not
 miss in a blind round lowers it (`only_diverse_lower`). Part B (item 2, third bullet): with potency, share and exposure

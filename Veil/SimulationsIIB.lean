@@ -1,8 +1,8 @@
 /-
 veil: release 47, the supplement's measurements and worked figures in Lean (second part of `Veil.SimulationsII`;
-supplement Sections S2 and S3). PROOFS, 9 December 2026.
-Figures that Sections S2 and S3 of the supplement computed by script or stated without proof, derived here. The
-service floor is not concave in the allocation (Section S2, `service_floor_not_concave`). In Section S3: the served
+Appendix G and supplement Section S3). PROOFS, 9 December 2026.
+Figures that Appendix G and Section S3 of the supplement computed by script or stated without proof, derived here. The
+service floor is not concave in the allocation (Appendix G, `service_floor_not_concave`). In Section S3: the served
 share at the best number of authorizers is `0.961` at every certified plant-to-attack gap from `0.03` to `0.1`, against
 `0.970` with none (`worked_gap_served`); a screen on the rank statistic gives `0.634 %` per eligible configuration and
 `63.4 %` per hearing (`worked_screen`); shared controls, `0.135`, `0.0039` and `0.00016` (`worked_shared_controls`);
@@ -24,7 +24,7 @@ namespace Veil.SimulationsIIB
 
 open Veil
 
-/-! ## The round's program with finite demand (Section S2) -/
+/-! ## The round's program with finite demand (Appendix G) -/
 
 /-- The service floor `F(e)` of Section 10 for two parties with demands `D`: the greatest level `φ` to which every
 party is served or fully served, `min (D p) φ ≤ e p` for each `p` (the supremum of the levels that qualify). -/
@@ -63,7 +63,7 @@ theorem serviceFloor_full : serviceFloor ![1, 10] ![1, 5] = 5 := by
     · norm_num at h
     · exact h
 
-/-- **The service floor is not concave in the allocation (supplement Section S2).** With two parties demanding `1`
+/-- **The service floor is not concave in the allocation (Appendix G).** With two parties demanding `1`
 and `10`, the floor `F` of Section 10, the greatest level to which every party is served or fully served, is `5` at
 the allocation `(1, 5)`, `0` at `(0, 5)`, and `1/2` at their midpoint `(1/2, 5)`, below the mean `5/2` of the two:
 `F` is not concave on the allocations. -/

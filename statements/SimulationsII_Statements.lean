@@ -1,7 +1,7 @@
 /-
-veil: release 47, the supplement's simulations in Lean, second part (supplement Sections S1.2 and S5). STATEMENTS,
+veil: release 47, the supplement's simulations in Lean, second part (supplement Sections S1 and S5). STATEMENTS,
 9 December 2026.
-Findings that Section S1.2 of the supplement left to simulation, proved here, the dynamic programs and Monte Carlo runs
+Findings that Section S1 of the supplement left to simulation, proved here, the dynamic programs and Monte Carlo runs
 kept as checks of them. The ledger: under free replacement, when the round's cap depends on the round alone (the
 constant, geometric and front-loaded rules), no adversary harms within `T` rounds with a chance above
 `1 − ∏_t (1 − H_m(t))`, and all `m` parties attempting every round attains it (`all_attempt_worst`,

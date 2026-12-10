@@ -1,8 +1,8 @@
 /-
-veil: the propositions of the fifth review (Sections 10, 11 and 12, supplement Section S2). STATEMENTS, 5 December
+veil: the propositions of the fifth review (Sections 10, 11 and 12, Appendix G). STATEMENTS, 5 December
 2026. Every proof here is `sorry`. The proof file `Veil/Review5.lean` repeats every definition and statement word for
 word, helper lemmas included. This file was made from the proof file by replacing each proof with `sorry`.
-Propositions 10.12, 11.3, 11.10, 12.18 and S2.3, their worked numbers, and the safeguards I9 and I11 of the catalog's
+Propositions 10.12, 11.3, 11.10, 12.18 and G.3, their worked numbers, and the safeguards I9 and I11 of the catalog's
 Section 3.5.
 -/
 import Veil.Guarantee2
@@ -569,13 +569,13 @@ theorem worked_weights_as_data :
 
 end Data
 
-/-! ## E. Proposition S2.3, exposure in several resources -/
+/-! ## E. Proposition G.3, exposure in several resources -/
 
 section Resources
 
 variable {ι R Ω : Type} [Fintype ι] [DecidableEq ι] [Fintype R] [Fintype Ω]
 
-/-- **Proposition S2.3(1), the worst case over the adversary's parties.** With nonnegative exposures `e p r` over the
+/-- **Proposition G.3(1), the worst case over the adversary's parties.** With nonnegative exposures `e p r` over the
 resources and potencies `γ r ≥ 0`, and `m ≤ n`, the largest over sets of at most `m` parties of
 `Σ_{p ∈ A} Σ_r γ_r e_{p,r}` is `Top_m` of the potency-weighted sums. -/
 theorem vector_worst_case (m : ℕ) (γ : R → ℝ) (e : ι → R → ℝ) (hγ : ∀ r, 0 ≤ γ r) (he : ∀ p r, 0 ≤ e p r)
@@ -584,7 +584,7 @@ theorem vector_worst_case (m : ℕ) (γ : R → ℝ) (e : ι → R → ℝ) (hγ
       (topSum m fun p => ∑ r, γ r * e p r) := by
   sorry
 
-/-- **Proposition S2.3(1), the chance bound.** Let the adversary hold a set `A` of at most `m ≤ n` parties, pooling
+/-- **Proposition G.3(1), the chance bound.** Let the adversary hold a set `A` of at most `m ≤ n` parties, pooling
 `z_r = Σ_{p ∈ A} e_{p,r}`, and let the escaped part `z'` under a law `μ ≥ 0` have `0 ≤ z' ≤ z` and mean at most
 `ῑ·z_r` in each resource, `ῑ ≥ 0`. If a severe harm follows with chance `P(z')`, and `P(z) ≤ Σ_r γ_r z_r` on the box
 `B = Π_r [0, Top_m(e_{·,r})]` with `γ ≥ 0`, then every `z'` lies in `B` and the chance is at most
@@ -598,13 +598,13 @@ theorem vector_chance_bound (m : ℕ) (ib : ℝ) (γ : R → ℝ) (e : ι → R 
     ∑ ω, μ ω * P (z' ω) ≤ ib * topSum m (fun p => ∑ r, γ r * e p r) := by
   sorry
 
-/-- **Proposition S2.3(1), the upper comparison.** For `γ ≥ 0` and `m ≤ n`,
+/-- **Proposition G.3(1), the upper comparison.** For `γ ≥ 0` and `m ≤ n`,
 `Top_m(Σ_r γ_r e_{·,r}) ≤ Σ_r γ_r Top_m(e_{·,r})`. -/
 theorem topSum_weighted_le (m : ℕ) (γ : R → ℝ) (e : ι → R → ℝ) (hγ : ∀ r, 0 ≤ γ r) (hm : m ≤ Fintype.card ι) :
     topSum m (fun p => ∑ r, γ r * e p r) ≤ ∑ r, γ r * topSum m (fun p => e p r) := by
   sorry
 
-/-- **Proposition S2.3(1), the lower comparison.** For `γ ≥ 0` and `e ≥ 0`, each `γ_r Top_m(e_{·,r})` is at most
+/-- **Proposition G.3(1), the lower comparison.** For `γ ≥ 0` and `e ≥ 0`, each `γ_r Top_m(e_{·,r})` is at most
 `Top_m(Σ_r γ_r e_{·,r})`, so `Σ_r γ_r Top_m(e_{·,r}) ≤ k·Top_m(Σ_r γ_r e_{·,r})` with `k` resources: the
 weighted `Top_m` is at least `1/k` of the sum of the per-resource terms. -/
 theorem topSum_weighted_ge (m : ℕ) (γ : R → ℝ) (e : ι → R → ℝ) (hγ : ∀ r, 0 ≤ γ r) (he : ∀ p r, 0 ≤ e p r) :
@@ -612,7 +612,7 @@ theorem topSum_weighted_ge (m : ℕ) (γ : R → ℝ) (e : ι → R → ℝ) (h�
     ∑ r, γ r * topSum m (fun p => e p r) ≤ (Fintype.card R : ℝ) * topSum m (fun p => ∑ r, γ r * e p r) := by
   sorry
 
-/-- **Proposition S2.3(1), the gap of `k`.** With `m = 1`, parties `(1, 0)` and `(0, 1)` and unit potencies, the
+/-- **Proposition G.3(1), the gap of `k`.** With `m = 1`, parties `(1, 0)` and `(0, 1)` and unit potencies, the
 weighted `Top_1` is `1` and the sum of the per-resource terms is `2`. -/
 theorem worked_vector_gap :
     topSum 1 (fun p : Fin 2 => ∑ r : Fin 2, (1 : ℝ) * ![![1, 0], ![0, 1]] p r) = 1 ∧
@@ -629,7 +629,7 @@ theorem sum_update [DecidableEq R] (γ z : R → ℝ) (a : R) (t : ℝ) :
     ∑ r, γ r * Function.update z a t r = ∑ r, γ r * z r + γ a * (t - z a) := by
   sorry
 
-/-- **Proposition S2.3(2), the vertex test.** On the box `B = Π_r [0, Z̄_r]` (`Z̄ ≥ 0`), if `P` is convex in each
+/-- **Proposition G.3(2), the vertex test.** On the box `B = Π_r [0, Z̄_r]` (`Z̄ ≥ 0`), if `P` is convex in each
 resource separately (on `[0, Z̄_r]`, the others fixed in `B`), then `P(z) ≤ Σ_r γ_r z_r` holds on `B` exactly when it
 holds at the `2^k` vertices of `B`. -/
 theorem vertex_test [DecidableEq R] (Zb γ : R → ℝ) (P : (R → ℝ) → ℝ) (hZb : ∀ r, 0 ≤ Zb r)
@@ -639,7 +639,7 @@ theorem vertex_test [DecidableEq R] (Zb γ : R → ℝ) (P : (R → ℝ) → ℝ
       ∀ v : R → ℝ, (∀ r, v r = 0 ∨ v r = Zb r) → P v ≤ ∑ r, γ r * v r := by
   sorry
 
-/-- **Proposition S2.3(2), convexity is needed.** On `[0, 2]²` with `γ = (1/2, 1/2)`, the threshold `P = 1` where
+/-- **Proposition G.3(2), convexity is needed.** On `[0, 2]²` with `γ = (1/2, 1/2)`, the threshold `P = 1` where
 `x + y ≥ 1` and `0` elsewhere passes at the four vertices and fails at `(1/2, 1/2)`. -/
 theorem vertex_test_needs_convexity :
     (∀ v : Fin 2 → ℝ, (∀ r, v r = 0 ∨ v r = 2) →
@@ -648,7 +648,7 @@ theorem vertex_test_needs_convexity :
       (if 1 ≤ (![1 / 2, 1 / 2] : Fin 2 → ℝ) 0 + (![1 / 2, 1 / 2] : Fin 2 → ℝ) 1 then (1 : ℝ) else 0) := by
   sorry
 
-/-- **Proposition S2.3(3), resources needed together.** For `P(x, y) = κxy` (any real `κ`; the paper's `κ ≥ 0` is not
+/-- **Proposition G.3(3), resources needed together.** For `P(x, y) = κxy` (any real `κ`; the paper's `κ ≥ 0` is not
 needed) on `[0, X̄] × [0, Ȳ]`
 (`X̄, Ȳ ≥ 0`) and potencies `γ_x, γ_y ≥ 0`, the bound `κxy ≤ γ_x x + γ_y y` holds on the box exactly when
 `κX̄Ȳ ≤ γ_x X̄ + γ_y Ȳ`. -/
@@ -656,17 +656,17 @@ theorem bilinear_coeff (κ X Y gx gy : ℝ) (hX : 0 ≤ X) (hY : 0 ≤ Y) (hgx :
     (∀ x y : ℝ, 0 ≤ x → x ≤ X → 0 ≤ y → y ≤ Y → κ * x * y ≤ gx * x + gy * y) ↔ κ * X * Y ≤ gx * X + gy * Y := by
   sorry
 
-/-- **Proposition S2.3(3), with `γ_y = 0`.** For `X̄ > 0`, `Ȳ ≥ 0` and `γ_x ≥ 0`, the bound holds on the box exactly
+/-- **Proposition G.3(3), with `γ_y = 0`.** For `X̄ > 0`, `Ȳ ≥ 0` and `γ_x ≥ 0`, the bound holds on the box exactly
 when `γ_x ≥ κȲ`: one resource's potency is set by the other's pooled cap. -/
 theorem bilinear_one_coeff (κ X Y gx : ℝ) (hX : 0 < X) (hY : 0 ≤ Y) (hgx : 0 ≤ gx) :
     (∀ x y : ℝ, 0 ≤ x → x ≤ X → 0 ≤ y → y ≤ Y → κ * x * y ≤ gx * x + 0 * y) ↔ κ * Y ≤ gx := by
   sorry
 
-/-- **Proposition S2.3(4), the split.** For `j ≤ m`, `j(m − j) ≤ ⌊m²/4⌋`, with equality at `j = ⌊m/2⌋`. -/
+/-- **Proposition G.3(4), the split.** For `j ≤ m`, `j(m − j) ≤ ⌊m²/4⌋`, with equality at `j = ⌊m/2⌋`. -/
 theorem split_product (m : ℕ) : IsGreatest {k | ∃ j ≤ m, k = j * (m - j)} (m ^ 2 / 4) := by
   sorry
 
-/-- **Proposition S2.3(4), a bundle cap does not bound the pool.** If each of `m` parties may hold only one of two
+/-- **Proposition G.3(4), a bundle cap does not bound the pool.** If each of `m` parties may hold only one of two
 resources, at caps `θ_x, θ_y ≥ 0`, and `j ≤ m` of them hold the first, the pool `x ≤ jθ_x`, `y ≤ (m − j)θ_y` has
 `xy ≤ ⌊m²/4⌋θ_xθ_y`; without the bundle cap the pool reaches `mθ_x·mθ_y = m²θ_xθ_y`. The share `⌊m²/4⌋/m²` is `0`
 at `m = 1`, `2/9` at `m = 3`, `1/4` at every even `m ≥ 2`, and at least `2/9` for every `m ≥ 2`. -/
@@ -677,7 +677,7 @@ theorem bundle_cap_pool (m j : ℕ) (hj : j ≤ m) (θx θy x y : ℝ) (hθx : 0
     (∀ n : ℕ, 2 ≤ n → 2 * n ^ 2 ≤ 9 * (n ^ 2 / 4)) := by
   sorry
 
-/-- **Section S2, common caps per resource.** With a common cap `θ_r` in each resource and demand not binding, the
+/-- **Appendix G, common caps per resource.** With a common cap `θ_r` in each resource and demand not binding, the
 weighted term of (1) is `m·Σ_r γ_r θ_r` (`m ≤ n`). -/
 theorem common_caps_term (m : ℕ) (γ θ : R → ℝ) (hm : m ≤ Fintype.card ι) :
     topSum m (fun _ : ι => ∑ r, γ r * θ r) = m * ∑ r, γ r * θ r := by

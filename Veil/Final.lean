@@ -1,8 +1,8 @@
 /-
-veil: the remaining statements of Propositions 10.17 and 11.5 and of Section S2, and Proposition 11.1 in its sharp
+veil: the remaining statements of Propositions 10.17 and 11.5 and of Appendix G, and Proposition 11.1 in its sharp
 form (Proposition 11.5(d)-(f) with the worked rectangle, the start and the gap; Proposition 11.1, parts 1 and 2;
 Proposition 10.17(3) with divisible exposure and (4); the renewal plans of Appendix D, round 5; the optimum of the
-checked instance of Section S2). PROOFS, 5 December 2026.
+checked instance of Appendix G). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/Final_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
 `sorry` and leaving the helper lemmas out. The proofs are checked here: the word-for-word check, a build, the axiom
@@ -1362,13 +1362,13 @@ theorem worked_renewal_least :
 
 end Afford
 
-/-! ## Section S2: the checked instance, optimal over every feasible allocation -/
+/-! ## Appendix G: the checked instance, optimal over every feasible allocation -/
 
 section Sweep
 
 open Veil
 
-/-- The instance of Section S2 (`examples/tiers_sweep.py`): `n = 5` parties, the adversary holds `m = 3`,
+/-- The instance of Appendix G (`examples/tiers_sweep.py`): `n = 5` parties, the adversary holds `m = 3`,
 `c = 249/1000`, allotment `1`. -/
 noncomputable def s4C : ℝ := 249 / 1000
 
@@ -1580,7 +1580,7 @@ theorem s4_feasible_C : s4Feasible s4EC ∧ ∀ p, min (s4D p) (1000 / 4731) ≤
     rw [hs, s4C]; linarith
   · fin_cases p <;> norm_num [s4EC, s4D]
 
-/-- **The checked instance, optimal over every feasible allocation (Section S2, after Proposition S2.2,
+/-- **The checked instance, optimal over every feasible allocation (Appendix G, after Proposition G.2,
 examples/tiers_sweep.py).** With `n = 5`, `m = 3`, `c = 249/1000`, allotment `1` and the
 records and demands of `s4U` and `s4D`, the largest role-lottery value `ϖ F(e) + ((1 − ϖ)/5) Σ_p e_p` over every
 feasible allocation is attained by structure A for `ϖ ∈ [0, 391/13016]`, by B for `ϖ ∈ [391/13016, 2852/4737]`, by B2
@@ -1608,7 +1608,7 @@ theorem tiers_sweep_optimal :
     | exact ⟨h3.trans (le_of_eq (by norm_num [s4J, s4EC, Fin.sum_univ_five])),
         h4.trans (le_of_eq (by norm_num [s4J, s4EC, Fin.sum_univ_five]))⟩
 
-/-- **The breakpoints and the printed figures (Section S2).** The values of neighboring structures cross exactly at
+/-- **The breakpoints and the printed figures (Appendix G).** The values of neighboring structures cross exactly at
 `391/13016 ≈ 0.0300`, `2852/4737 ≈ 0.6021` and `2876/4731 ≈ 0.6079`; the floors are `0.0498`, `0.1351` and the cap
 `0.2114` to four places. -/
 theorem tiers_sweep_breakpoints :
