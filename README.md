@@ -4,7 +4,8 @@ Lean 4 statements and proofs for the paper "Enforcement at Bottlenecks under a V
 consequential action must pass, under rules chosen behind a veil of ignorance.
 
 DOI: [10.5281/zenodo.24815193](https://doi.org/10.5281/zenodo.24815193), for every version of the paper's archive; it resolves
-to the latest. Version 3, with this package at release 44: [10.5281/zenodo.24963352](https://doi.org/10.5281/zenodo.24963352).
+to the latest. Version 4, with this package at release 54: [10.5281/zenodo.25049690](https://doi.org/10.5281/zenodo.25049690).
+Version 3, with this package at release 44: [10.5281/zenodo.24963352](https://doi.org/10.5281/zenodo.24963352).
 Version 2, with this package at release 42: [10.5281/zenodo.24927006](https://doi.org/10.5281/zenodo.24927006).
 Version 1: [10.5281/zenodo.24815194](https://doi.org/10.5281/zenodo.24815194).
 

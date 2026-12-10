@@ -11,6 +11,9 @@ identifiers:
     value: "10.5281/zenodo.24815193"
     description: "Every version of the paper's archive; resolves to the latest."
   - type: doi
+    value: "10.5281/zenodo.25049690"
+    description: "Version 4 of the paper's archive (10 December 2026), with this package at release 54."
+  - type: doi
     value: "10.5281/zenodo.24963352"
     description: "Version 3 of the paper's archive (8 December 2026), with this package at release 44."
   - type: doi
@@ -21,4 +24,4 @@ identifiers:
     description: "Version 1 of the paper's archive (6 December 2026)."
 repository-code: "https://github.com/tr183/veil"
 version: "54"
-date-released: "2026-12-09"
+date-released: "2026-12-10"
