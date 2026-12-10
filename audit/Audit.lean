@@ -207,6 +207,14 @@ import Veil.StudiesB
 import Veil.StudiesControls
 import Veil.Advise
 import Veil.AdviseControls
+import Veil.AdviseProps
+import Veil.AdvisePropsControls
+import Veil.AdviseScale
+import Veil.AdviseScaleControls
+import Veil.Decompose
+import Veil.DecomposeControls
+import Veil.Formulas
+import Veil.FormulasControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -245,5 +253,5 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.InBrief, `Veil.InBriefControls,
   `Veil.Simulations, `Veil.SimulationsControls, `Veil.Sampling, `Veil.SamplingControls, `Veil.Safeguards, `Veil.SafeguardsControls,
   `Veil.InBriefII, `Veil.InBriefIIB, `Veil.InBriefIIControls, `Veil.Interception, `Veil.InterceptionControls, `Veil.GenerationsII, `Veil.GenerationsIIB, `Veil.GenerationsIIControls, `Veil.RegimeII, `Veil.RegimeIIB, `Veil.RegimeIIControls, `Veil.LimitsII, `Veil.LimitsIIB, `Veil.LimitsIIControls, `Veil.Building, `Veil.BuildingControls, `Veil.Contract, `Veil.ContractB, `Veil.ContractControls, `Veil.SimulationsII, `Veil.SimulationsIIB, `Veil.SimulationsIIControls, `Veil.Studies, `Veil.StudiesB, `Veil.StudiesControls,
-  `Veil.Advise, `Veil.AdviseControls]
+  `Veil.Advise, `Veil.AdviseControls, `Veil.AdviseProps, `Veil.AdvisePropsControls, `Veil.AdviseScale, `Veil.AdviseScaleControls, `Veil.Decompose, `Veil.DecomposeControls, `Veil.Formulas, `Veil.FormulasControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]

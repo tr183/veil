@@ -1,5 +1,5 @@
 name = "veil"
-description = "Lean 4 statements and proofs for the paper Enforcement at Bottlenecks under a Veil of Ignorance (December 6, 2026)"
+description = "Lean 4 statements and proofs for the paper Enforcement at Bottlenecks under a Veil of Ignorance (6 December 2026)"
 license = "Apache-2.0"
 defaultTargets = ["Veil", "VeilCtl", "VeilAudit"]
 

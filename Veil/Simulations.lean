@@ -1,9 +1,9 @@
 /-
-veil: release 46, the supplement's simulations in Lean (Section S1.1). PROOFS, 9 December 2026.
+veil: release 46, the supplement's simulations in Lean (Section S5, "The simulations as checks"). PROOFS, 9 December 2026.
 The statements are those of statements/Simulations_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 Findings that Section S1 of the supplement supported by simulation or by exact computation in Python, proved here,
-the simulations kept as checks of them (Section S1.1). The ledger: in the worked example with demand above the cap,
+the simulations kept as checks of them (Section S5, "The simulations as checks"). The ledger: in the worked example with demand above the cap,
 every party attempting every round comes within `0.7%` of `L` (`worked_all_attempt`). Authorizers: an attempt steered
 to the adversary's own seats passes with certainty (`steered_escape_certain`, `worked_steered`). Generations: work
 `(1 + x)` times the sustained level breaks the allowance exactly when `ζ^T < x/(1 + x)` (`work_above_breaks_iff`),
@@ -22,9 +22,9 @@ namespace Veil.Simulations
 
 open Veil
 
-/-! ## Authorizers (Section S1.1, "Authorizers") -/
+/-! ## Authorizers (Section S5, "The simulations as checks", "Authorizers") -/
 
-/-- **An adversary that steers its attempt to its own seats escapes with certainty (Section S1.1, "Authorizers").**
+/-- **An adversary that steers its attempt to its own seats escapes with certainty (Section S5, "The simulations as checks", "Authorizers").**
 Let the seats be `Fin N`, those in `A` the adversary's (each passing every attempt) and the rest honest (each passing
 with chance `ρ`). If the adversary chooses which `k` seats review its attempt and holds at least `k`, it can choose
 `k` distinct seats of its own, and all `k` pass with chance `1`, whatever `ρ`: authorizers must be drawn by the
@@ -39,16 +39,16 @@ theorem steered_escape_certain {N k : ℕ} (A : Finset (Fin N)) (hA : k ≤ A.ca
   intro j _
   rw [ite_eq_left (hBA (B.orderEmbOfFin_mem hBc j))]
 
-/-- **The steered attempt, worked (Section S1.1, "Authorizers").** In the worked example three authorizers drawn
+/-- **The steered attempt, worked (Section S5, "The simulations as checks", "Authorizers").** In the worked example three authorizers drawn
 independently each pass with chance `ρ_A = 77/500`, so all three pass with chance `(77/500)^3 = 0.003652264`, printed
 `0.0037`; a steered attempt passes with chance `1`. -/
 theorem worked_steered : (77 / 500 : ℝ) ^ 3 = 0.003652264 ∧ (0.00365 : ℝ) < (77 / 500) ^ 3 ∧
     (77 / 500 : ℝ) ^ 3 < 0.0037 := by
   norm_num
 
-/-! ## Generations (Section S1.1, "Generations") -/
+/-! ## Generations (Section S5, "The simulations as checks", "Generations") -/
 
-/-- **Work above the sustained level breaks the allowance, and when (Section S1.1, "Generations").** With geometric harm
+/-- **Work above the sustained level breaks the allowance, and when (Section S5, "The simulations as checks", "Generations").** With geometric harm
 floors `φ₀ζ^t` (`φ₀ > 0`, `0 ≤ ζ < 1`), hazards equal to them, and constant work `(1 + ε)` times the sustained level
 `L(1 − ζ)/φ₀` of `Veil.geometric_work_sustained` (`L > 0`, `ε > 0`), the cumulative hazard over `T` rounds exceeds `L`
 exactly when `ζ^T < ε/(1 + ε)`. Since `ζ^T` falls to zero, every such work breaks the allowance at a finite round. -/
@@ -78,9 +78,9 @@ theorem work_above_breaks_iff (φ₀ ζ L ε : ℝ) (hφ₀ : 0 < φ₀) (hL : 0
     have : 0 < L * (ε - ζ ^ T * (1 + ε)) := mul_pos hL (by linarith)
     linarith
 
-/-! ## Removal (Section S1.1, "Removal") -/
+/-! ## Removal (Section S5, "The simulations as checks", "Removal") -/
 
-/-- **An adversary that foresees blind rounds defeats removal (Section S1.1, "Removal"; premise (7)).** Let a round be
+/-- **An adversary that foresees blind rounds defeats removal (Section S5, "The simulations as checks", "Removal"; premise (7)).** Let a round be
 blind with chance `s`, `0 < s < 1`, and let an adversary attack only in blind rounds, where every attempt escapes and
 none is caught, an escaped attempt harming with chance `g ∈ (0, 1]`. Whatever came before, each round then harms with
 chance `s·g` and catches nothing, the process `Veil.InBrief.everyRound (s·g)`. Its chance of a harm within `T` rounds is
@@ -93,7 +93,7 @@ theorem seer_harms_surely (s g : ℝ) (hs0 : 0 < s) (hs1 : s < 1) (hg0 : 0 < g) 
   have h := (InBrief.restart_earn_back (s * g) (s * g) hsg0 hsg1 le_rfl).2.2.2.2.1
   exact (h.eventually (lt_mem_nhds hb)).exists
 
-/-! ## The finite world (Section S1.1, "The whole calculation", Table S1.1) -/
+/-! ## The finite world (Section S5, "The simulations as checks", "The whole calculation", Table S1.1) -/
 
 /-- The chance of a marker a unit of the adversarial party's work in the finite world of Section S1: an attempt
 escapes when the round is blind (chance `s`) or both reviewers pass it (joint chance `J`), and an escaped attempt marks
@@ -165,7 +165,7 @@ theorem worked_correlation :
       (1 / 210 : ℝ) < 0.005 := by
   norm_num
 
-/-! ## The ledger, worked (Section S1.1, "The ledger") -/
+/-! ## The ledger, worked (Section S5, "The simulations as checks", "The ledger") -/
 
 /-- The escape chance of one attempt in the worked example of Section 7: blind rounds of chance `1/100`, and three
 authorizers each passing with chance `77/500` outside them (Proposition 7.1). -/
@@ -181,7 +181,7 @@ noncomputable def workedCap : ℝ := 9 / 1000 / 100 / (1 / 1000 * workedIota * 6
 noncomputable def workedNoHarmRound : ℝ :=
   1 / 100 * (1 - 1 / 1000 * workedCap) ^ 6 + (1 - 1 / 100) * (1 - (77 / 500) ^ 3 * (1 / 1000 * workedCap)) ^ 6
 
-/-- **The worked ledger, every party attempting every round (Section S1.1, "The ledger").** In the worked example of
+/-- **The worked ledger, every party attempting every round (Section S5, "The simulations as checks", "The ledger").** In the worked example of
 Section 7 with `T = 100`, `ε = 1/100`, `δ = 1/1000` (so `L = 9/1000`) and demand above the cap, the adversary whose
 six parties all attempt in every round, a caught party replaced at no cost, harms within the hundred rounds with
 chance `1 − q^100`, `q` the chance of no harm in a round; this lies in `[0.00894195, 0.00894205)`, printed
@@ -192,10 +192,10 @@ theorem worked_all_attempt :
   unfold workedNoHarmRound workedCap workedIota
   norm_num
 
-/-! ## Generations, worked (Section S1.1, "Generations") -/
+/-! ## Generations, worked (Section S5, "The simulations as checks", "Generations") -/
 
 set_option exponentiation.threshold 8000 in
-/-- **Work `0.1%` above the sustained level, the three cases checked (Section S1.1, "Generations").** At `ε = 1/1000`,
+/-- **Work `0.1%` above the sustained level, the three cases checked (Section S5, "The simulations as checks", "Generations").** At `ε = 1/1000`,
 for any `φ₀ > 0` and `L > 0`, the cumulative hazard first exceeds `L` after `688` rounds at `ζ = 99/100`, after `6,906`
 at `ζ = 999/1000`, and after `10` at `ζ = 1/2`: it exceeds `L` at that round and not one round earlier (nor, the
 partial sums rising, at any earlier round). -/

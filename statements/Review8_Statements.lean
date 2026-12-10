@@ -1,10 +1,10 @@
 /-
-veil: W23, the propositions of the eighth review (Sections 10, 12, Appendix D and S4.11). STATEMENTS, 5 December 2026.
+veil: W23, the propositions of the eighth review (Sections 10 and 12, Appendix D, and the program of experiments, Section 2). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Review8.lean` repeats every definition and statement word for word,
 helper lemmas included. This file was made from the proof file by replacing each proof with `sorry`.
 Propositions 10.7(e), 10.17(2) and (5), 10.13(a), 12.2(5), the guarantee with removal with the lives counted over the
 horizon, the level criterion signed and clipped, and Appendix D.4's confirmation keyed on the case, and
-Section S4.11's attempts that share one level.
+The program of experiments, Section 2's attempts that share one level.
 -/
 import Veil.Guarantee3
 import Veil.Guarantee2
@@ -577,7 +577,7 @@ theorem case_implies_party : ∀ (l : List CaseEntry) (c : List (Fin 8 × ℕ)),
 
 end CaseKeyed
 
-/-! ## I. Section S4.11, rules of reporting: attempts share one level -/
+/-! ## I. The program of experiments, Section 2, rules of reporting: attempts share one level -/
 
 section Attempts
 

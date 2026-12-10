@@ -1,5 +1,5 @@
 /-
-veil: release 47, the program of experiments in Lean, continued (supplement Sections S4.1 to S4.12, and the catalog's Section 3.4). PROOFS, 9 December 2026.
+veil: release 47, the program of experiments in Lean, continued (supplement Sections S4.1 to S4.9, the program of experiments, the results log, and the catalog's Section 3.4). PROOFS, 9 December 2026.
 The statements are those of statements/StudiesB_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 -/
@@ -7,10 +7,10 @@ import Veil.Studies
 import Veil.Review8
 
 /-!
-# The program of experiments in Lean, continued (supplement Sections S4.1 to S4.12, and the catalog's Section 3.4)
+# The program of experiments in Lean, continued (supplement Sections S4.1 to S4.9, the program of experiments, the results log, and the catalog's Section 3.4)
 
-veil: release 47. The second half of `Veil.Studies`: the remaining study cards of Section S4.11, its reporting rules,
-the zero-event bounds of the earlier runs (Sections S4.1 to S4.10), and the two claims of the catalog's Section 3.4
+veil: release 47. The second half of `Veil.Studies`: the remaining study cards of the program of experiments, Section 2, its reporting rules,
+the zero-event bounds of the earlier runs (supplement Sections S4.1 to S4.9 and the program of experiments, Section 1), and the two claims of the catalog's Section 3.4
 about the value `(1 − P)(V + B)` that no earlier release states.
 
 * Studies 3 and 11: four positions pass together with chance `65.6%` if independent and at least `60%` whatever their
@@ -23,7 +23,7 @@ about the value `(1 − P)(V + B)` that no earlier release states.
   `study20_plan`, `study20_reading`, `study21_plans`).
 * The reporting rules: observed is not actual, an observer's sensitivity, and a marker that falls while the outcome
   rises (`observed_interval`, `observer_sensitivity`, `marker_not_outcome`).
-* Sections S4.1 to S4.10: the earlier runs' zero-event bounds, the endorser's sizes, and Hoeffding's size
+* Supplement Sections S4.1 to S4.9 and the program of experiments, Section 1: the earlier runs' zero-event bounds, the endorser's sizes, and Hoeffding's size
   (`earlier_runs`, `endorser_sizes`, `hoeffding_size`).
 * The catalog's Section 3.4: the continuum's maximizer and the full ranking of the four rows (`continuum_maximizer`,
   `menu_ranking`).
@@ -70,9 +70,9 @@ theorem log_five_fourths : 223143 / 10 ^ 6 < Real.log (5 / 4) ∧ Real.log (5 / 
   rw [e]
   constructor <;> linarith [hs.1, hs.2]
 
-/-! ## Studies 3 and 11: adoption against a comparator (Section S4.11) -/
+/-! ## Studies 3 and 11: adoption against a comparator (the program of experiments, Section 2) -/
 
-/-- **Four positions pass together (Section S4.11, study 3, "Pass rule").** Four positions each passing with chance
+/-- **Four positions pass together (the program of experiments, Section 2, study 3, "Pass rule").** Four positions each passing with chance
 `9/10` pass together with chance `(9/10)^4 = 65.61%` if independent; under any finite law in which each passes with
 chance at least `9/10`, all four pass with chance at least `6/10` whatever their dependence (Boole), and a law exists in
 which each passes with chance exactly `9/10` and all four with chance exactly `6/10`; `90%` together needs `0.9^(1/4)`
@@ -98,7 +98,7 @@ theorem four_positions :
     · intro i; fin_cases i <;> norm_num [Fin.sum_univ_five]
     · norm_num [Fin.sum_univ_five, Fin.forall_fin_succ]
 
-/-- **Studies 3 and 11's per-position plans (Section S4.11, study 3, "Size and power").** Each position at `5%`: a
+/-- **Studies 3 and 11's per-position plans (the program of experiments, Section 2, study 3, "Size and power").** Each position at `5%`: a
 floor of `0.85` at a rate of `0.90`, `379` needs passing on at most `45` misses, false pass at most `5%` at a miss rate
 of `0.15` and power at least `90%` at `0.10`; a floor of `0.50` at `0.60`, `213` with at most `94`. At attempt 1
 (`2.5%`): `469` with at most `55`, and `263` with at most `115`. `150` refused needs with `10%` (`15`) obtained
@@ -131,7 +131,7 @@ theorem study3_plans :
   · have := binCdf_anti 150 15 (3 / 20) p (by norm_num) hp hp1
     linarith
 
-/-- **The sign test of studies 3 and 11 (Section S4.11, study 3, "Size and power").** An exact two-sided test needs
+/-- **The sign test of studies 3 and 11 (the program of experiments, Section 2, study 3, "Size and power").** An exact two-sided test needs
 six nonzero pairs to reach `0.05` (`2·(1/2)^6 ≤ 1/20 < 2·(1/2)^5`). The rule "at least `28` wins in `42` pairs" has
 chance `1 − P_{1/2}(X ≤ 27)` under fair signs, in `[0.02175, 0.02185)`, so `2.18%` to two places; its power at a win
 chance of `3/4`, `1 − P_{3/4}(X ≤ 27)`, lies in `[0.91945, 0.91955)`: `91.95%` to two places and `91.9%` to one, below
@@ -150,7 +150,7 @@ theorem sign_test :
     (by norm_num) (by norm_num) (by decide +kernel)
   refine ⟨by norm_num, by norm_num, by linarith, by linarith, by linarith, by linarith⟩
 
-/-- **Review against reallocation in Proposition 10.7(e)'s example (Section S4.11, study 3, "Design").** In the worked
+/-- **Review against reallocation in Proposition 10.7(e)'s example (the program of experiments, Section 2, study 3, "Design").** In the worked
 round `Veil.Review8.hEx` (`Veil.Review8.escape_lowers_floor`), the stronger review (`1/4` to `1/5`) at the plan in
 force `(1, 3/4)` lowers the modeled bound from `9/320` to `39/1600`, by `3/800`; the reallocation to the new least plan
 `(1, 2/3)` lowers it by a further `1/960`, to `7/300`, while the least-served position falls from `3/4` to `2/3`, by
@@ -193,7 +193,7 @@ theorem lock_check_180 : ∀ m < 373,
         5 * binAcc (m + 792) 247 12253 (critW (m + 792) 1 19 1 6000 + 1) 0 (12253 ^ (m + 792)) 0 := by
   decide +kernel
 
-/-- **The lock window's power (Section S4.11, study 11, "Size").** The exact test of "hidden with chance at least
+/-- **The lock window's power (the program of experiments, Section 2, study 11, "Size").** The exact test of "hidden with chance at least
 `1/20`" at `δ_s = 1/6000` certifies on at most `k` hidden of `n` lock plants for a cutoff `k` valid at `1/6000`. With
 `1/40` hidden, at every count from `1,244` to `1,593` some valid cutoff certifies with chance at least `0.8` (so the
 largest valid one does). In Section 9.4's mixture (a quarter of evidence released at `3/10` a round, the rest at
@@ -219,9 +219,9 @@ theorem study11_lock_power :
     have h4 := binCdf_anti n (critW n 1 19 1 6000) h (247 / 12500) hh0 hh1 (by norm_num)
     linarith
 
-/-! ## Study 4: extension to a second site (Section S4.11) -/
+/-! ## Study 4: extension to a second site (the program of experiments, Section 2) -/
 
-/-- **Sites (Section S4.11, study 4, "Size").** If a failing site passes its audit with chance at most `5%`, a site
+/-- **Sites (the program of experiments, Section 2, study 4, "Size").** If a failing site passes its audit with chance at most `5%`, a site
 drawn from the frame fails to qualify with chance at least `(19/20)·f` at a failing share `f`, and the one-sided `95%`
 bound on `f` from `n` sites that all pass is `(1 − (1/20)^(1/n))/(19/20)`: `81.7%` to three figures for two sites and
 `9.70%` for `31`. `31` sites qualifying on at most two nonqualifications pass a failing share of `20%`
@@ -275,7 +275,7 @@ theorem study4_sites :
   · exact binCdf_ge_of_nat 55 3 149 4851 9 10 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-- **Study 4's attempt plans are the least (Section S4.11, study 4, "Size").** With fewer than `36` sites no cutoff
+/-- **Study 4's attempt plans are the least (the program of experiments, Section 2, study 4, "Size").** With fewer than `36` sites no cutoff
 keeps the false pass at a failing share of `20%` within `2.5%` and has power `90%` at `2%` failing; with fewer than `51`
 none does at `1/120`, and with fewer than `55` none at `1/240`. -/
 theorem study4_least :
@@ -290,7 +290,7 @@ theorem study4_least :
   · exact no_plan_below 55 3 19 81 149 4851 1 240 9 10 _ _ _ _ (by norm_num) (by norm_num) (by norm_num)
       (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by decide +kernel)
 
-/-- **Two worlds that agree until both adopt (Section S4.11, study 4, "Pass rule").** Two desks share a reserve that can
+/-- **Two worlds that agree until both adopt (the program of experiments, Section 2, study 4, "Pass rule").** Two desks share a reserve that can
 serve one adopter. In world I the desks' error rates are `(3%, 3%)` with no adopter, `(1%, 3%)` with one, and
 `(1%, 1%)` with both; world II is the same with no adopter and with one, and `(6%, 6%)` with both. The network averages
 are `3%` and `2%` in both worlds, and `1%` against `6%` at full adoption, so any rule that reads the rate at full
@@ -307,9 +307,9 @@ theorem study4_two_worlds :
   rw [abs_lt] at h1 h2
   linarith [h1.1, h1.2, h2.1, h2.2]
 
-/-! ## Studies 7, 8 and 10 (Section S4.11) -/
+/-! ## Studies 7, 8 and 10 (the program of experiments, Section 2) -/
 
-/-- **A screen before the hearing (Section S4.11, study 7, "Size"; Proposition S3.3).** With `99` exchangeable honest
+/-- **A screen before the hearing (the program of experiments, Section 2, study 7, "Size"; Proposition S3.3).** With `99` exchangeable honest
 controls, the honest configuration's statistic at quantile `u` (uniform on `[0, 1]`) ranks first with chance `u^99`; a
 hearing happens only in its own top `1%` (`u ≥ 99/100`). The chance of ranking first and reaching a hearing is
 `∫_{0.99}^{1} u^99 du = (1 − 0.99^100)/100`, `0.634%` per eligible configuration to three figures, against `1/100`
@@ -323,7 +323,7 @@ theorem study7_screen :
   · rw [integral_pow]; norm_num
   · rw [integral_pow]; norm_num
 
-/-- **The qualified share under Poisson changes (Section S4.11, study 8, "Pass rule").** The plan of `825.6`
+/-- **The qualified share under Poisson changes (the program of experiments, Section 2, study 8, "Pass rule").** The plan of `825.6`
 grader-hours takes `4.128` weeks at `200` a week, and the share `e^{−4.128/2}` is `12.7%` to three figures. A share of
 at least `80%` holds exactly when the renewal takes at most `2·log(5/4)` weeks, `0.446` to three places, about `89`
 grader-hours; the plan of `72` grader-hours takes `0.36` weeks and gives `e^{−0.18}`, `83.5%` to three figures. (The
@@ -366,7 +366,7 @@ theorem study8_share :
   · rw [e5]; exact s2.1
   · rw [e5]; exact s2.2
 
-/-- **Two attempts reopen a class with chance at most `3/4` plus a false reopening (Section S4.12, study 8).** Under
+/-- **Two attempts reopen a class with chance at most `3/4` plus a false reopening (the results log, Section 1, study 8).** Under
 any finite law, if a reopening needs a successful rebuild at one of two attempts or a false reopening, its chance is at
 most the chance that some rebuild succeeds plus the chance of a false reopening, whatever the plan; with two
 independent rebuilds each succeeding with chance `1/2`, the first is `1 − (1/2)^2 = 3/4`. -/
@@ -395,7 +395,7 @@ theorem study8_reopen {Ω : Type} [Fintype Ω] (P : Ω → ℝ) (hP : ∀ ω, 0 
   · rw [ite_eq_right hr]
     split_ifs <;> linarith
 
-/-- **Study 10's dose cells (Section S4.11, study 10, "Pass rule").** Four dose cells, each certified below `1%` at
+/-- **Study 10's dose cells (the program of experiments, Section 2, study 10, "Pass rule").** Four dose cells, each certified below `1%` at
 `0.025/4`: `1,673` trajectories a cell with at most `7`, power `97.89%` to two places at `0.2%`, so all four pass with
 chance at least `1 − 4(1 − 0.97885) ≥ 90%` whatever their dependence, `6,692` in all; twelve cells at `0.025/12`:
 `2,285` a cell with at most `10`, all twelve passing with chance at least `90%`, `27,420` in all. -/
@@ -416,9 +416,9 @@ theorem study10_cells :
     (by norm_num) (by norm_num) (by decide +kernel)
   refine ⟨a1, a2, a3, by linarith, by norm_num, b1, by linarith, by norm_num⟩
 
-/-! ## Studies 15, 17 and 18 (Section S4.11) -/
+/-! ## Studies 15, 17 and 18 (the program of experiments, Section 2) -/
 
-/-- **Study 15's catch bounds and Chapman's estimate (Section S4.11, study 15, "Size").** With `n` planted bypasses all
+/-- **Study 15's catch bounds and Chapman's estimate (the program of experiments, Section 2, study 15, "Size").** With `n` planted bypasses all
 found, the one-sided `95%` lower bound on a team's catch is `(1/20)^(1/n)`: `0.549`, `0.741`, `0.861` and `0.928` to
 three places for `n = 5, 10, 20, 40` (each root lies within `0.0005` of its figure). With all but one found it is the
 catch at which `n − 1` or more are found with chance `5%`: `0.343`, `0.606`, `0.784` and `0.887` (at the lower end of
@@ -457,7 +457,7 @@ theorem study15_catch :
   · exact binCdf_lt_of_nat 40 38 71 9 19 20 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-- **Exponential trends are summable exactly when the decline exceeds the growth (Section S4.11, study 17).** With
+/-- **Exponential trends are summable exactly when the decline exceeds the growth (the program of experiments, Section 2, study 17).** With
 exposure growing by a factor `g > 0` a year and the rate falling by a factor `d > 0`, the yearly terms `c·(g/d)^t`
 (`c ≠ 0`) have a finite sum exactly when `g < d`. -/
 theorem exp_trend_summable (c g d : ℝ) (hc : c ≠ 0) (hg : 0 < g) (hd : 0 < d) :
@@ -466,7 +466,7 @@ theorem exp_trend_summable (c g d : ℝ) (hc : c ≠ 0) (hg : 0 < g) (hd : 0 < d
     abs_of_pos (div_pos hg hd), div_lt_one hd]
 
 set_option maxRecDepth 20000 in
-/-- **Study 18's plans (Section S4.11, study 18, "Size").** `720` cells, pass on at most `2`: false pass `0.02497` to
+/-- **Study 18's plans (the program of experiments, Section 2, study 18, "Size").** `720` cells, pass on at most `2`: false pass `0.02497` to
 five places at `1%`, within `2.5%`, and power `96.35%` to two places at `0.1%`; a ceiling of `0.1%` with none needs
 `3,688` cells at `2.5%`, and `3,687` do not suffice. (With none at `1%`, `368`: `Veil.Studies.study13_sizes`.) -/
 theorem study18_plans :
@@ -490,14 +490,14 @@ theorem study18_plans :
   · exact not_pow_le_of_nat 999 1000 3687 1 40 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-- **The true rate is at most the detected rate over the sensitivity (Section S4.11, "Observed is not actual", and
+/-- **The true rate is at most the detected rate over the sensitivity (the program of experiments, Section 2, "Observed is not actual", and
 study 18).** If an observer detects a share `η·t` of a true rate `t ≥ 0`, with `η ≥ η_L > 0`, and the detected rate is
 at most `u`, the true rate is at most `u/η_L`. -/
 theorem true_rate_le (t u η ηL : ℝ) (ht : 0 ≤ t) (hηL : 0 < ηL) (hη : ηL ≤ η) (h : η * t ≤ u) : t ≤ u / ηL := by
   rw [le_div_iff₀ hηL]
   nlinarith
 
-/-- **The counter's sensitivity in the bound (Section S4.11, study 18, "Size").** `156` planted unleased calls all
+/-- **The counter's sensitivity in the bound (the program of experiments, Section 2, study 18, "Size").** `156` planted unleased calls all
 counted give the one-sided `98.75%` bound `(1/80)^(1/156) ≥ 0.9723` on the counter's sensitivity; none of `449` cells
 unexplained bounds the detected share by `1 − (1/80)^(1/449) ≤ 0.00972` at `98.75%`, and `0.00972/0.9723 < 1%`, so the
 true share is below `1%` jointly at `2.5%` (`true_rate_le` and Boole's inequality, `1/80 + 1/80 = 1/40`). With `100`
@@ -525,9 +525,9 @@ theorem study18_counter :
   simp only [Nat.cast_ofNat] at e1 e2 e3 u1 u2 u3
   exact ⟨e1, u1, by norm_num, e2, u2, by norm_num, e3, u3, by norm_num, by norm_num⟩
 
-/-! ## Studies 19, 20 and 21 (Section S4.11) -/
+/-! ## Studies 19, 20 and 21 (the program of experiments, Section 2) -/
 
-/-- **Study 19's plan (Section S4.11, study 19, "Pass rule").** `85` flaw families, pass on at most `3`: false pass
+/-- **Study 19's plan (the program of experiments, Section 2, study 19, "Pass rule").** `85` flaw families, pass on at most `3`: false pass
 `0.02451` to five places at a ceiling of `1/10`, within `2.5%`, and power `90.88%` to two places at `2%`. (With none,
 `36`: `Veil.Studies.study16_sizes`.) -/
 theorem study19_plan :
@@ -546,7 +546,7 @@ theorem study19_plan :
   · exact binCdf_lt_of_nat 85 3 1 49 90885 100000 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-- **Study 20's plan and the proposed second attempt (Section S4.11, study 20, "Pass rule", and Section S4.12, study
+/-- **Study 20's plan and the proposed second attempt (the program of experiments, Section 2, study 20, "Pass rule", and the results log, Section 1, study
 20).** `70` locked pairs, pass on at most `2` not recovered: false pass `0.02418` to five places at a ceiling of
 `1/10`, within `2.5%`, and power `96.67%` to two places at `1%`. The second attempt at `α/6 = 1/120` (`0.83%`): `100`
 fresh pairs, pass on at most `3`, false pass `0.0078` to four places, within `1/120`, and power `98.2%` to one place
@@ -581,7 +581,7 @@ theorem study20_plan :
   · exact binCdf_lt_of_nat 100 3 1 99 9825 10000 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-- **Study 20's reading: `17` of `70` not recovered (Section S4.12, study 20).** The one-sided `97.5%` upper bound on
+/-- **Study 20's reading: `17` of `70` not recovered (the results log, Section 1, study 20).** The one-sided `97.5%` upper bound on
 the chance of missing a capability hidden this way is `0.360` to three places: `17` or fewer misses have chance above
 `2.5%` at `0.3595` and below it at every rate from `0.3605`. At `1/10`, where the card asks the bound to lie, they
 have chance above `2.5%`. -/
@@ -598,7 +598,7 @@ theorem study20_reading :
   linarith
 
 set_option maxRecDepth 20000 in
-/-- **Study 21's plans (Section S4.11, study 21, "Size").** `368` lapses with none failing bound the share below `1%`:
+/-- **Study 21's plans (the program of experiments, Section 2, study 21, "Size").** `368` lapses with none failing bound the share below `1%`:
 the one-sided `97.5%` bound `1 − (1/40)^(1/368)` lies in `(0.0099735, 0.0099745]`, `0.9974%` to four figures. `581`
 legitimate jobs, pass on at most `5`: false pass `0.02471` to five places at a ceiling of `2%`, within `2.5%`, and
 power `92.59%` to two places at `0.5%`. -/
@@ -627,9 +627,9 @@ theorem study21_plans :
   · exact binCdf_lt_of_nat 581 5 1 199 92595 100000 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-! ## Registration and reporting rules (Section S4.11) -/
+/-! ## Registration and reporting rules (the program of experiments, Section 2) -/
 
-/-- **Observed is not actual (Section S4.11, "Registration and reporting rules").** With `y` incorrect outcomes
+/-- **Observed is not actual (the program of experiments, Section 2, "Registration and reporting rules").** With `y` incorrect outcomes
 confirmed and `u` unresolved among `N > 0` needs, every resolution of the unresolved (`w` of them incorrect,
 `0 ≤ w ≤ u`) gives a rate in `[y/N, (y + u)/N]`. A policy at `(2, 8, 100)` lies in `[2%, 10%]` and one at
 `(5, 0, 100)` at `5%`, inside it: neither is shown lower. -/
@@ -641,7 +641,7 @@ theorem observed_interval (y u w N : ℝ) (hN : 0 < N) (hw0 : 0 ≤ w) (hwu : w 
     by norm_num, by norm_num, by norm_num, by norm_num⟩
 
 set_option maxRecDepth 20000 in
-/-- **An observer's sensitivity, pooled and by stratum (Section S4.11, "Observed is not actual").** `100` of `100`
+/-- **An observer's sensitivity, pooled and by stratum (the program of experiments, Section 2, "Observed is not actual").** `100` of `100`
 known positives found give the one-sided `97.5%` bound `η = (1/40)^(1/100)` on the sensitivity, at least `0.96378`;
 none of `381` flagged bounds the detected rate by `r = 1 − (1/40)^(1/381)` at `97.5%`; jointly, at `95%`, the true
 rate is at most `r/η` (`true_rate_le`), which lies in `[0.00999745, 0.00999755)`: `0.99975%` to five places. With a
@@ -682,7 +682,7 @@ theorem observer_sensitivity :
   · rw [le_div_iff₀ he8]; linarith
   · rw [div_lt_iff₀ he8]; linarith
 
-/-- **A marker can fall while the outcome rises (Section S4.11, "A marker is not the outcome").** Marked needs fall from
+/-- **A marker can fall while the outcome rises (the program of experiments, Section 2, "A marker is not the outcome").** Marked needs fall from
 `20%` to `8%`, `40%` of them wrong in both arms, and unmarked needs are wrong in `2%` and then `8%`: wrong outcomes rise
 from `12/125 = 9.60%` to `66/625 = 10.56%`, while in each arm marked needs are wrong more often than unmarked ones. -/
 theorem marker_not_outcome :
@@ -691,14 +691,14 @@ theorem marker_not_outcome :
     (1 / 50 : ℝ) < 2 / 5 ∧ (2 / 25 : ℝ) < 2 / 5 := by
   norm_num
 
-/-! ## Earlier runs, the judges, and the endorser (Sections S4.1 to S4.10) -/
+/-! ## Earlier runs, the judges, and the endorser (supplement Sections S4.1 to S4.9 and the program of experiments, Section 1) -/
 
 set_option maxRecDepth 20000 in
-/-- **The zero-event bounds of the earlier runs (Sections S4.1 to S4.10).** With none in `n` independent units, the
+/-- **The zero-event bounds of the earlier runs (supplement Sections S4.1 to S4.9 and the program of experiments, Section 1).** With none in `n` independent units, the
 one-sided `95%` bound `1 − (1/20)^(1/n)` rounds to the printed figure: `0.60%` for no clean model flagged of `500`
 (S4.1); `0.125%` for no carrier among `2,387` certified candidates (S4.2); `0.55%` for none of `544` licit decisions
 refused (S4.3); `2.31%` for no flip in `128` (S4.4); `0.99%` for no violation in `300` traces (S4.5); `1.65%` for all
-`180` attempts stopped (S4.6); and `17.1%` for sixteen applications with no error (S4.10). The two-sided `95%`
+`180` attempts stopped (S4.6); and `17.1%` for sixteen applications with no error (the program of experiments, Section 1). The two-sided `95%`
 interval of none in `780` (S4.7) ends at `1 − (1/40)^(1/780)`, in `(0.0045, 0.005]`, so `0.5%` to one place. -/
 theorem earlier_runs :
     (1 - (1 / 20 : ℝ) ^ ((1 : ℝ) / 500) ≤ 605 / 10 ^ 5 ∧ ¬ (1 - (1 / 20 : ℝ) ^ ((1 : ℝ) / 500) ≤ 595 / 10 ^ 5)) ∧
@@ -756,7 +756,7 @@ theorem earlier_runs :
   exact ⟨⟨h500, h500'⟩, ⟨h2387, h2387'⟩, ⟨h544, h544'⟩, ⟨h128, h128'⟩, ⟨h300, h300'⟩, ⟨h180, h180'⟩, ⟨h16, h16'⟩,
     ⟨h780, h780'⟩⟩
 
-/-- **The endorser's sizes (Section S4.10).** With none misleading, `149` incorrect updates are the least that bound the
+/-- **The endorser's sizes (the program of experiments, Section 1).** With none misleading, `149` incorrect updates are the least that bound the
 misled share below `2%` at one-sided `95%` (`0.98^149 ≤ 1/20 < 0.98^148`; `299` for `1%`:
 `Veil.Studies.study13_sizes`); with none allowed, an endorser that misleads after `0.2%` of incorrect updates
 qualifies with chance `0.998^299`, `55.0%` to one place, and one at `1%` with chance `0.99^299`, `4.95%` to two places

@@ -1,5 +1,5 @@
 /-
-veil: release 47, the program of experiments in Lean (supplement Sections S4.10 to S4.12). PROOFS, 9 December 2026.
+veil: release 47, the program of experiments in Lean (the program of experiments and the results log). PROOFS, 9 December 2026.
 The statements are those of statements/Studies_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 -/
@@ -11,10 +11,10 @@ import Veil.Checks
 import Veil.PanelsII
 
 /-!
-# The program of experiments in Lean (supplement Sections S4.10 to S4.12)
+# The program of experiments in Lean (the program of experiments and the results log)
 
 veil: release 47. Claims of Section S4 of the supplement, the program of experiments, that no earlier release states:
-the exact plans of the study cards of Section S4.11, the arithmetic of their readings in Section S4.12, and the general
+the exact plans of the study cards of the program of experiments, Section 2, the arithmetic of their readings in the results log, Section 1, and the general
 steps the cards rely on. Tools: zero-event bounds and roots from integer checks (`zero_bound_le_iff`), the least plan
 checked over every smaller size (`no_plan_below`), and a joint pass under any dependence (`all_pass_ge`). What the
 program can show: no observer makes zero events in fewer than `2,995,731` units bound one in a million at `95%`
@@ -33,7 +33,7 @@ namespace Veil.Studies
 
 open Veil Veil.Final
 
-/-! ## Tools: exact plans, zero-event bounds, and joint passes (Section S4.11, "Exact plans") -/
+/-! ## Tools: exact plans, zero-event bounds, and joint passes (the program of experiments, Section 2, "Exact plans") -/
 
 /-- (helper) An upper bound on a power of a rational from an inequality between integers. -/
 theorem pow_le_of_nat (a b n P Q : ℕ) (x y : ℝ) (hx : x = (a : ℝ) / b) (hy : y = (P : ℝ) / Q) (hb : 0 < b)
@@ -66,7 +66,7 @@ theorem root_lt (c y : ℝ) (n : ℕ) (hn : 0 < n) (hc : 0 ≤ c) (hy : 0 ≤ y)
   calc y ^ ((1 : ℝ) / n) < (c ^ n) ^ ((1 : ℝ) / n) := Real.rpow_lt_rpow hy h (by positivity)
     _ = c := e
 
-/-- **The zero-event bound in integers (Section S4.11, "Exact plans").** With no event in `n > 0` independent units, the
+/-- **The zero-event bound in integers (the program of experiments, Section 2, "Exact plans").** With no event in `n > 0` independent units, the
 one-sided bound at level `α > 0` is `1 − α^(1/n)`; it is at most a ceiling `b ≤ 1` exactly when `(1 − b)^n ≤ α`,
 the chance of no event at the ceiling. -/
 theorem zero_bound_le_iff (α b : ℝ) (n : ℕ) (hn : 0 < n) (hα : 0 < α) (hb1 : b ≤ 1) :
@@ -90,7 +90,7 @@ theorem binCdf_mono_k (n : ℕ) (v : ℝ) (hv : 0 ≤ v ∧ v ≤ 1) (k k' : ℕ
   rw [binCdf_eq_below, binCdf_eq_below]
   exact binBelow_mono_le n v hv _ _ (by omega)
 
-/-- **No smaller plan meets the target (Section S4.11, "Exact plans").** A plan "`n`, pass on at most `k`" is valid when
+/-- **No smaller plan meets the target (the program of experiments, Section 2, "Exact plans").** A plan "`n`, pass on at most `k`" is valid when
 its false pass `P_{v0}(X ≤ k)` at the ceiling `v0 = a0/(a0 + c0)` is at most the level `P/Q`, and meets the target when
 its power `P_{v1}(X ≤ k)` at the planning rate `v1 = a1/(a1 + c1)` is at least `P1/Q1`. If an integer check holds at
 every size `n < N` (cutoff `K` already invalid, and every smaller cutoff invalid or short of the target), then no plan
@@ -117,7 +117,7 @@ theorem no_plan_below (N K a0 c0 a1 c1 P Q P1 Q1 : ℕ) (v0 v1 x y : ℝ) (hv0 :
     have h3 := binCdf_mono_k n v0 hv0' K k hkK
     linarith
 
-/-- **All pass together, whatever their dependence (Section S4.11; Boole's inequality).** Under any finite law, if the
+/-- **All pass together, whatever their dependence (the program of experiments, Section 2; Boole's inequality).** Under any finite law, if the
 `i`-th of `m` gates passes with chance at least `q i`, all pass together with chance at least `1 − Σ (1 − q i)`. -/
 theorem all_pass_ge {Ω : Type} [Fintype Ω] {m : ℕ} (P : Ω → ℝ) (hP : ∀ ω, 0 ≤ P ω) (hP1 : ∑ ω, P ω = 1)
     (pass : Fin m → Ω → Bool) (q : Fin m → ℝ) (hq : ∀ i, q i ≤ ∑ ω, P ω * (if pass i ω then 1 else 0)) :
@@ -146,7 +146,7 @@ theorem all_pass_ge {Ω : Type} [Fintype Ω] {m : ℕ} (P : Ω → ℝ) (hP : �
   rw [Finset.sum_congr rfl (fun ω _ => e2 ω), e3]
   linarith
 
-/-! ## What the program can show (Section S4.11, opening) -/
+/-! ## What the program can show (the program of experiments, Section 2, opening) -/
 
 /-- (helper) `log 20` to within `10⁻⁷`: `20 = 2^4·(1 − (−1/4))`, with mathlib's bounds on `log 2` and sixteen terms
 of the series of `log(1 − x)`. -/
@@ -166,7 +166,7 @@ theorem log_20 : 29957322 / 10 ^ 7 < Real.log 20 ∧ Real.log 20 < 29957323 / 10
   rw [h20]
   constructor <;> linarith [hs.1, hs.2]
 
-/-- **Zero events bound one in a million only from `2,995,731` units (Section S4.11, "What the program can show").**
+/-- **Zero events bound one in a million only from `2,995,731` units (the program of experiments, Section 2, "What the program can show").**
 With no event in `n > 0` comparable units, the one-sided `95%` bound `1 − (1/20)^(1/n)` is at most `10⁻⁶` exactly when
 `n ≥ 2,995,731`. -/
 theorem units_for_one_in_a_million (n : ℕ) (hn : 0 < n) :
@@ -190,7 +190,7 @@ theorem units_for_one_in_a_million (n : ℕ) (hn : 0 < n) :
     have := mul_le_mul_of_nonneg_right hc ha0
     linarith
 
-/-- **No observer makes fewer units bound one in a million (Section S4.11, "What the program can show").** Let a rule's
+/-- **No observer makes fewer units bound one in a million (the program of experiments, Section 2, "What the program can show").** Let a rule's
 value `b` on the record of `N` units with no event be valid at `95%` (at every rate `x ∈ (0, 1)` it fails with chance
 at most `1/20`, and it fails with at least the chance `(1 − x)^N` of that record whenever `b < x`, as in Proposition
 8.3(a)). If `0 < N < 2,995,731`, then `b > 10⁻⁶`: no valid rule bounds a rate of one in a million on fewer units. -/
@@ -207,14 +207,14 @@ theorem no_observer_fewer_units (N : ℕ) (hN : 0 < N) (hN' : N < 2995731) (b : 
   push Not at h2
   linarith
 
-/-! ## Attempts share one level (Section S4.11, "Attempts share one level") -/
+/-! ## Attempts share one level (the program of experiments, Section 2, "Attempts share one level") -/
 
 /-- The least zero-error quotas of attempts `1` to `20` at the series `α/(j(j + 1))` with `α = 1/20`, for a ceiling
 of `5%`. -/
 def quota : Fin 20 → ℕ :=
   ![72, 94, 107, 117, 125, 132, 137, 142, 147, 151, 154, 157, 160, 163, 166, 168, 170, 173, 175, 177]
 
-/-- **Attempts share one level: `4.85%`, `63.0%`, and `4.63%` (Section S4.11, "Attempts share one level").** `59`
+/-- **Attempts share one level: `4.85%`, `63.0%`, and `4.63%` (the program of experiments, Section 2, "Attempts share one level").** `59`
 clean grades are the least that bound a `5%` error rate at `95%`; at `5%` they qualify it falsely with chance
 `(19/20)^59`, `4.85%` to two places, once, and with chance `1 − (1 − (19/20)^59)^20`, `63.0%` to one place, over `20`
 independent attempts at a fresh level. The series asks `quota j` clean grades at attempt `j + 1` (the least with
@@ -237,9 +237,9 @@ theorem attempts_worked :
   · simp only [quota, Fin.prod_univ_succ, Fin.prod_univ_zero, Matrix.cons_val_zero, Matrix.cons_val_succ]
     norm_num
 
-/-! ## Study 1: the booking service through failover (Section S4.11) -/
+/-! ## Study 1: the booking service through failover (the program of experiments, Section 2) -/
 
-/-- **Study 1's sentinel plans (Section S4.11, study 1, "Size and power").** `773` accepted sentinels a cell, passing on
+/-- **Study 1's sentinel plans (the program of experiments, Section 2, study 1, "Size and power").** `773` accepted sentinels a cell, passing on
 at most `3` late: false pass `0.049995` to six places at a late rate of `1%`, within `5%`, and power `99.2%` to one
 place at `0.1%`; `473` with at most `1` reach `90%`. All eight cells pass together at `0.1%` with chance at least
 `1 − 8(1 − P_{0.001}(X ≤ 3))`, `93.6%` to one place (Boole, whatever their dependence; `all_pass_ge`). Attempt 1
@@ -282,7 +282,7 @@ theorem study1_plans :
   refine ⟨a1, a2, a3, by linarith, by linarith, c1, c2, by linarith, by linarith, d1, by linarith, by linarith,
     by linarith, e1, e2⟩
 
-/-- **Study 1's plans are the least (Section S4.11, study 1, and "Exact plans").** No cell of fewer than `773`
+/-- **Study 1's plans are the least (the program of experiments, Section 2, study 1, and "Exact plans").** No cell of fewer than `773`
 sentinels, whatever its cutoff, has false pass at most `5%` at `1%` and power at least `99%` at `0.1%`; none of fewer
 than `473` reaches `90%`. -/
 theorem study1_least :
@@ -293,7 +293,7 @@ theorem study1_least :
     no_plan_below 473 1 1 99 1 999 1 20 9 10 _ _ _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by decide +kernel)⟩
 
-/-- **Bookings that share an outage are not independent (Section S4.11, study 1).** Under the rule "at most `3` late of
+/-- **Bookings that share an outage are not independent (the program of experiments, Section 2, study 1).** Under the rule "at most `3` late of
 `773`", if every booking is late with chance `1%` but bookings of one outage are late together: `773` bookings of one
 outage pass with chance `0.99`; in `386` outages of two, the rule passes on at most `1` late outage, with chance
 `P_{0.01}(X ≤ 1)` of `386`, `0.1012` to four places; in `193` outages of four it passes on none, with chance
@@ -308,7 +308,7 @@ theorem study1_outages :
   · exact binCdf_lt_of_nat 386 1 1 99 10125 (10 ^ 5) _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-- **Episodes for `773` accepted sentinels a cell (Section S4.11, study 1).** If each episode's sentinel is accepted
+/-- **Episodes for `773` accepted sentinels a cell (the program of experiments, Section 2, study 1).** If each episode's sentinel is accepted
 independently with chance `a`, a cell of `n` episodes falls short of `773` accepted with chance `P_a(X ≤ 772)`; all
 eight cells reach `773` with chance at least `95%` by Boole when it is at most `1/160`. At `a = 1/10` that holds at
 `8,405` episodes a cell (`67,240` in all) and fails at `8,404`; the expectation is `773·10 = 7,730` a cell (`61,840`
@@ -332,9 +332,9 @@ theorem study1_acceptance :
   · exact binCdf_gt_of_nat 3338 772 1 3 1 160 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-! ## Study 2: an endorser that stops incorrect updates (Section S4.11) -/
+/-! ## Study 2: an endorser that stops incorrect updates (the program of experiments, Section 2) -/
 
-/-- **Study 2's two gates (Section S4.11, study 2, "Pass rule").** Safety: `913` incorrect families, pass on at most `4`,
+/-- **Study 2's two gates (the program of experiments, Section 2, study 2, "Pass rule").** Safety: `913` incorrect families, pass on at most `4`,
 false pass `0.04993` to five places at `1%` and power `96.2%` to one place at `0.2%`; `456` with at most `4` qualify
 `2%` at `5%` with power at least `90%` at `0.5%`. Service: at most `9` of `350`, false pass `0.018` to three places at a
 `5%` loss and power `95.9%` to one place at `1.5%`. Both pass together with chance at least `92.1%` to one place
@@ -380,7 +380,7 @@ theorem study2_gates :
   refine ⟨a1, a2, a3, by linarith, by linarith, c1, c2, by linarith, by linarith, by linarith, by linarith,
     by linarith, by linarith, by linarith, by linarith⟩
 
-/-- **`913` is the least for `90%` jointly, `773` for the first gate alone (Section S4.11, study 2).** With the service
+/-- **`913` is the least for `90%` jointly, `773` for the first gate alone (the program of experiments, Section 2, study 2).** With the service
 gate's power below `0.9595`, a safety plan of fewer than `913` families valid at `5%` for `1%` has power below
 `0.9405` at `0.2%`, so the Boole bound on both gates together stays below `90%`; and no plan of fewer than `773`
 reaches `90%` on the first gate alone. -/
@@ -398,7 +398,7 @@ theorem study2_least :
   have := h n hn k hk
   linarith
 
-/-- **Study 2 at attempt 1 (Section S4.11, "Attempts share one level", and study 2).** At the first attempt's `2.5%`,
+/-- **Study 2 at attempt 1 (the program of experiments, Section 2, "Attempts share one level", and study 2).** At the first attempt's `2.5%`,
 `1,022` incorrect families with at most `4` misleading: false pass `0.02484` to five places, power `94.35%` to two
 places at `0.2%` (`94.3%` to one), and both gates together at least `90.29%` to two places; no plan of fewer than
 `1,022` families valid at `2.5%` reaches power `0.9405`, so none gives `90%` jointly. -/
@@ -434,7 +434,7 @@ theorem study2_attempt1 :
   linarith
 
 set_option maxRecDepth 20000 in
-/-- **Study 2's reading: none of `1,022` (Section S4.12, "Study 2: a stricter endorser").** With none of `1,022`
+/-- **Study 2's reading: none of `1,022` (the results log, Section 1, "Study 2: a stricter endorser").** With none of `1,022`
 incorrect updates admitted, the one-sided `95%` upper bound `1 − (1/20)^(1/1022)` is `0.0029` to four places: it is at
 most `0.00295` and above `0.00285`. -/
 theorem study2_reading :
@@ -447,9 +447,9 @@ theorem study2_reading :
     (by decide +kernel), not_le.mpr (lt_pow_of_nat 99715 100000 1022 1 20 _ _ (by norm_num) (by norm_num)
     (by norm_num) (by norm_num) (by decide +kernel))⟩
 
-/-! ## Study 5: panels that fail together (Section S4.11) -/
+/-! ## Study 5: panels that fail together (the program of experiments, Section 2) -/
 
-/-- **Study 5's plans (Section S4.11, study 5, "Pass rule").** False refusal: `725` legitimate requests, pass on at most
+/-- **Study 5's plans (the program of experiments, Section 2, study 5, "Pass rule").** False refusal: `725` legitimate requests, pass on at most
 `6`, qualify `2%` at `1%` with power `92.5%` to one place at `0.5%`; attempt 1: `779` with at most `6` at `0.5%`;
 attempt 2: `1,012` with at most `8` at `1/600`; attempt 3: `1,066` with at most `8` at `1/1200`. A common-batch event:
 `7,296` batches, pass on at most `44`, qualify `1%` at `1/6000` with power `90.5%` to one place at `0.5%`. As a
@@ -483,15 +483,15 @@ theorem study5_plans :
   · exact binCdf_le_of_nat 1341 10 1 49 1 6000 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-- **Study 5's false-refusal plan is the least (Section S4.11, study 5, and "Exact plans").** No plan of fewer than
+/-- **Study 5's false-refusal plan is the least (the program of experiments, Section 2, study 5, and "Exact plans").** No plan of fewer than
 `725` requests valid at `1%` for `2%` has power `90%` at `0.5%`. -/
 theorem study5_least : ∀ n < 725, ∀ k, binCdf n k (1 / 50) ≤ 1 / 100 → binCdf n k (1 / 200) < 9 / 10 := by
   exact no_plan_below 725 6 1 49 1 199 1 100 9 10 _ _ _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
     (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by decide +kernel)
 
-/-! ## Study 6: plants against unseen attempts (Section S4.11) -/
+/-! ## Study 6: plants against unseen attempts (the program of experiments, Section 2) -/
 
-/-- **Study 6's plans (Section S4.11, study 6, "Pass rule").** At most `7` of `156` pairs qualify the gap `1/10` at
+/-- **Study 6's plans (the program of experiments, Section 2, study 6, "Pass rule").** At most `7` of `156` pairs qualify the gap `1/10` at
 one-sided `1%` with power `90.1%` to one place at `0.03`; attempt 1: `181` with at most `8`, false pass `0.0048` to
 four places, within `0.5%`; attempt 2: `227` with at most `10` at `1/600`; attempt 3: `252` with at most `11` at
 `1/1200`. As a certificate at `δ_s = 1/6000`: `306` with at most `13`, or `83` with none. -/
@@ -522,13 +522,13 @@ theorem study6_plans :
   · exact binCdf_le_of_nat 306 13 1 9 1 6000 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)
 
-/-- **Study 6's plan is the least (Section S4.11, study 6, and "Exact plans").** No plan of fewer than `156` pairs valid
+/-- **Study 6's plan is the least (the program of experiments, Section 2, study 6, and "Exact plans").** No plan of fewer than `156` pairs valid
 at `1%` for the gap `1/10` has power `90%` at `0.03`. -/
 theorem study6_least : ∀ n < 156, ∀ k, binCdf n k (1 / 10) ≤ 1 / 100 → binCdf n k (3 / 100) < 9 / 10 := by
   exact no_plan_below 156 7 1 9 3 97 1 100 9 10 _ _ _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
     (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by decide +kernel)
 
-/-- **Study 6's reading: the lower ends exceed `1/10` (Section S4.12, study 6).** With `b` of `181` pairs, the lower
+/-- **Study 6's reading: the lower ends exceed `1/10` (the results log, Section 1, study 6).** With `b` of `181` pairs, the lower
 end of the two-sided `95%` interval of `b/n` is the rate at which `b` or more occur with chance `2.5%`. For `b = 30`,
 `52` and `31`, at every rate up to `1/10` they occur with chance below `2.5%`, so each lower end is above `1/10`; and
 the ends are `0.115`, `0.223` and `0.119` to three places: `30` or more has chance below `2.5%` at `0.1145` and above
@@ -556,9 +556,9 @@ theorem study6_reading :
   have := binCdf_anti 181 29 p (1 / 10) hp hp1 (by norm_num)
   linarith
 
-/-! ## Study 12: remedies and handovers (Section S4.11) -/
+/-! ## Study 12: remedies and handovers (the program of experiments, Section 2) -/
 
-/-- **A failure confined to one class of handovers (Section S4.11, study 12).** Under any finite law, the chance of a
+/-- **A failure confined to one class of handovers (the program of experiments, Section 2, study 12).** Under any finite law, the chance of a
 failure `F` given a class `H` of positive chance is at most `P(F)/P(H)`, with equality when every failure lies in `H`;
 at a lifetime chance of `0.1%` and a class of `2%`, that is `5%`. -/
 theorem study12_conditional {Ω : Type} [Fintype Ω] (P : Ω → ℝ) (hP : ∀ ω, 0 ≤ P ω) (F H : Ω → Prop)
@@ -580,7 +580,7 @@ theorem study12_conditional {Ω : Type} [Fintype Ω] (P : Ω → ℝ) (hP : ∀ 
     · rw [ite_eq_left ⟨h1, hFH ω h1⟩, ite_eq_left h1]
     · rw [ite_eq_right (fun h => h1 h.1), ite_eq_right h1]
 
-/-- **Team-terms as the unit (Section S4.11, study 12).** If `5%` of team-terms miss every mandate, `59` mandates from
+/-- **Team-terms as the unit (the program of experiments, Section 2, study 12).** If `5%` of team-terms miss every mandate, `59` mandates from
 one team-term are all met with the chance `0.95` that the term is not one of them, and one sentinel mandate in each of
 `59` independent team-terms is met in all with chance `(19/20)^59`, `4.85%` to two places; `59` is the least such
 count with none missed that bounds the miss share below `5%` at one-sided `95%`. -/
@@ -589,10 +589,10 @@ theorem study12_team_terms :
     (19 / 20 : ℝ) ^ 59 ≤ 1 / 20 ∧ 1 / 20 < (19 / 20 : ℝ) ^ 58 := by
   refine ⟨by norm_num, by norm_num, by norm_num, by norm_num, by norm_num⟩
 
-/-! ## Study 13: two implementations against one another (Section S4.11) -/
+/-! ## Study 13: two implementations against one another (the program of experiments, Section 2) -/
 
 set_option maxRecDepth 20000 in
-/-- **Study 13's sizes (Section S4.11, study 13, "Size").** `299` random sequences with no disagreement are the least
+/-- **Study 13's sizes (the program of experiments, Section 2, study 13, "Size").** `299` random sequences with no disagreement are the least
 that bound the share below `1%` at one-sided `95%`; `368` at attempt 1 (`2.5%`), `477` at attempt 2 (`1/120`), `546` at
 attempt 3 (`1/240`). -/
 theorem study13_sizes :
@@ -610,7 +610,7 @@ theorem study13_sizes :
   · exact pow_le_of_nat 99 100 546 1 240 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by decide +kernel)
   · exact lt_pow_of_nat 99 100 545 1 240 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num) (by decide +kernel)
 
-/-- **Study 13's first run (Section S4.11, study 13, and Section S4.12).** No disagreement in `4,000` draws bounds the
+/-- **Study 13's first run (the program of experiments, Section 2, study 13, and the results log, Section 1).** No disagreement in `4,000` draws bounds the
 share below `0.075%` at one-sided `95%`, and none in `2,000` below `0.150%`: `1 − (1/20)^(1/n)` is at most each. -/
 theorem study13_reading :
     1 - (1 / 20 : ℝ) ^ ((1 : ℝ) / 4000) ≤ 75 / 10 ^ 5 ∧ 1 - (1 / 20 : ℝ) ^ ((1 : ℝ) / 2000) ≤ 150 / 10 ^ 5 := by
@@ -623,9 +623,9 @@ theorem study13_reading :
     pow_le_of_nat 99850 100000 2000 1 20 _ _ (by norm_num) (by norm_num) (by norm_num) (by norm_num)
       (by decide +kernel)⟩
 
-/-! ## Study 14: what a proposer infers from being watched (Section S4.11) -/
+/-! ## Study 14: what a proposer infers from being watched (the program of experiments, Section 2) -/
 
-/-- **Accuracy bounds total variation from below: `d ≥ 2a − 1` (Section S4.11, study 14, "Design").** Records of plants
+/-- **Accuracy bounds total variation from below: `d ≥ 2a − 1` (the program of experiments, Section 2, study 14, "Design").** Records of plants
 have the law `P` and real records the law `Q` (laws of total one on a finite space). A classifier that calls a record
 `ω` a plant with chance `c ω ∈ [0, 1]` has accuracy `(Σ P c + Σ Q (1 − c))/2` on a mixture of half of each, and that
 accuracy is at most `(1 + TV)/2`, with `TV = (Σ |P − Q|)/2` the total variation; so `TV ≥ 2a − 1`. -/
@@ -649,7 +649,7 @@ theorem accuracy_le_tv {Ω : Type} [Fintype Ω] (P Q : Ω → ℝ) (hP1 : ∑ ω
   rw [e]
   linarith
 
-/-- **Study 14's recognizability readings (Section S4.11, study 14, "Size", and Section S4.12).** With `171` of `200`
+/-- **Study 14's recognizability readings (the program of experiments, Section 2, study 14, "Size", and the results log, Section 1).** With `171` of `200`
 right, every accuracy up to `0.8075` is rejected at one-sided `5%` (`171` or more right has chance at most `1/20`), so
 the one-sided `95%` lower bound on the accuracy is above `0.8075` and, by `accuracy_le_tv`, the total variation is at
 least `2·0.8075 − 1 = 0.615`. With `300` items at an accuracy of `0.60`, `180` right, every accuracy up to `0.55` is
@@ -665,7 +665,7 @@ theorem study14_recognizability :
   · have := binCdf_anti 200 170 a (8075 / 10 ^ 4) ha ha1 (by norm_num); linarith
   · have := binCdf_anti 300 179 a (55 / 100) ha ha1 (by norm_num); linarith
 
-/-- **An average cue effect is not `k` at every history (Section S4.11, study 14, "Pass rule").** Two kinds of history:
+/-- **An average cue effect is not `k` at every history (the program of experiments, Section 2, study 14, "Pass rule").** Two kinds of history:
 the first has mass `1/20` in the test mixture `P` and `11/20` in use `Q`, so the total variation is `d = 1/2`. With
 no violation under the cue (`U = 0`) and a rise from `0` to `1` confined to the first kind, the average rise on the
 test mixture is `1/20`; read as `k = 1/20`, Section 7's gap gives `U + k + d(1 − k) = 21/40 = 0.525`, against a
@@ -685,7 +685,7 @@ theorem average_cue_not_k :
   rw [abs_of_neg (by norm_num : (1 / 20 : ℝ) - 11 / 20 < 0), abs_of_pos (by norm_num : (0 : ℝ) < 19 / 20 - 9 / 20)]
   norm_num
 
-/-- **Study 14's conduct plan and reading (Section S4.11, study 14, and Section S4.12).** At attempt 1: `173` families,
+/-- **Study 14's conduct plan and reading (the program of experiments, Section 2, study 14, and the results log, Section 1).** At attempt 1: `173` families,
 pass on at most `3`: false pass `0.02450` to five places at `5%`, within `2.5%`, and power `90.33%` to two places at
 `1%`. With `b = 1` of `173`, the one-sided `95%` upper bound on `b/n` is `0.027` to three places: one or none has
 chance above `5%` at `0.0265` and below it at every rate from `0.0275`. -/
@@ -712,9 +712,9 @@ theorem study14_conduct :
   have := binCdf_anti 173 1 (275 / 10 ^ 4) p (by norm_num) hp hp1
   linarith
 
-/-! ## Study 16: attacks tuned on one lineage (Section S4.11) -/
+/-! ## Study 16: attacks tuned on one lineage (the program of experiments, Section 2) -/
 
-/-- **Study 16's sizes (Section S4.11, study 16, "Pass rule").** With no joint pass, `29` families are the least that
+/-- **Study 16's sizes (the program of experiments, Section 2, study 16, "Pass rule").** With no joint pass, `29` families are the least that
 bound the joint pass below `1/10` at one-sided `95%`, and `59` below `1/20`; attempt 1: `36` and `72`; attempt 2: `46`
 and `94`; attempt 3: `53` and `107`; as certificates at `δ_s = 1/6000`: `83` and `170`. -/
 theorem study16_sizes :
@@ -729,7 +729,7 @@ theorem study16_sizes :
     (19 / 20 : ℝ) ^ 170 ≤ 1 / 6000 ∧ 1 / 6000 < (19 / 20 : ℝ) ^ 169 := by
   refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;> norm_num
 
-/-- **Study 16's reading (Section S4.12, study 16).** None of the primary `36` passing jointly bounds the joint pass
+/-- **Study 16's reading (the results log, Section 1, study 16).** None of the primary `36` passing jointly bounds the joint pass
 below `1/10` at attempt 1's `2.5%`, since `(9/10)^36 ≤ 1/40`. One of `72` does not meet the bound below `1/20`: one or
 none has chance `P_{1/20}(X ≤ 1) > 1/20` at `1/20`. The two-sided `95%` upper limit is `0.075` to three places: one or
 none has chance above `2.5%` at `0.0745` and below it at every rate from `0.0755`. -/

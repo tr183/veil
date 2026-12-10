@@ -1,0 +1,293 @@
+/-
+veil: release 52, the structure of the advice (Propositions 10.27 to 10.33). STATEMENTS, 10 December 2026.
+Every proof here is `sorry`. The proof file `Veil/AdviseProps.lean` repeats every statement word for word. Helper lemmas carry docstrings
+beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
+-/
+import Mathlib
+import Veil.Advise
+
+/-!
+# Veil.AdviseProps: how the advice depends on its circumstance
+
+The paper's Section 10, Propositions 10.27 to 10.31 and 10.33, and their proofs in Appendix F.2. The advice of
+Proposition 10.23 (`Veil.Advise`) takes, among the configurations within the budget and the thresholds, one of least bound. This
+module proves how that choice depends on what it is given:
+
+* what it does not read: a common factor on the bound, the level of potency, a monotone change of scale, and a
+  ratio error on the bounds, which costs at most its spread (10.27);
+* prices: for every price, the least of bound plus price times cost, less price times budget, is at most the bound of
+  every configuration within the budget, and no schedule of configurations over rounds beats it (10.28);
+* substitutes and complements: the cross-difference of a product is the product of the two improvements and that of
+  `⊕` is minus it, so a product makes two safeguards substitutes and `⊕` complements; the best of two certificates
+  makes them substitutes and the worst of two routes complements; with complements and costs that add, the greatest
+  configuration a price supports only grows as the price falls (10.29);
+* stability: the least bound moves no more than the bounds do, and the advice computed before a move is within twice
+  the move of the least after it; `⊕` is subhomogeneous, so a ratio error passes through a route as a factor, and the
+  seats raise it to their number (10.30);
+* certification: planned values no better than certified ones bound the least from below, and the advice on planned
+  values that uses measured levels only is least; the clean-record bound's derivative; square-root allocation of
+  hours; the cost of splitting the level over `n` (10.31);
+* practice: a worse measurement cannot lower the least bound, a certificate of optimality is sound, and rounding
+  costs down to a grid costs at most one step a safeguard (10.33).
+
+Every statement is about real numbers and finite sets; `⊕` is `Veil.Advise.oplus`.
+-/
+
+open Finset Veil.Advise
+
+namespace Veil.AdviseProps
+
+/-! ## Proposition 10.29(a): substitutes and complements are read off the route's formula -/
+
+/-- **A product node (Proposition 10.29(a)).** The cross-difference of a product is the product of the two
+improvements. -/
+theorem cross_mul (a a' b b' : ℝ) :
+    a * b - a' * b - a * b' + a' * b' = (a - a') * (b - b') := by
+  sorry
+
+/-- **A `⊕` node (Proposition 10.29(a)).** The cross-difference of `⊕` is minus the product of the two improvements. -/
+theorem cross_oplus (a a' b b' : ℝ) :
+    oplus a b - oplus a' b - oplus a b' + oplus a' b' = -((a - a') * (b - b')) := by
+  sorry
+
+/-- **The nodes above (Proposition 10.29(a)).** A node affine in the child that holds both terms, with slope `Z`,
+multiplies that child's cross-difference by `Z`. -/
+theorem cross_affine (Z Q n₁₁ n₀₁ n₁₀ n₀₀ : ℝ) :
+    (Z * n₁₁ + Q) - (Z * n₀₁ + Q) - (Z * n₁₀ + Q) + (Z * n₀₀ + Q) = Z * (n₁₁ - n₀₁ - n₁₀ + n₀₀) := by
+  sorry
+
+/-- **`⊕` is affine in each child (Proposition 10.29(a)),** with slope `1 - C`, at least `0` on chances. -/
+theorem oplus_affine (C M : ℝ) : oplus C M = (1 - C) * M + C := by
+  sorry
+
+/-- **A product makes substitutes (Proposition 10.29(a)).** For improvements `a' ≤ a`, `b' ≤ b` and a slope `Z ≥ 0`
+from the nodes above, the cross-difference through a product node is at least `0`. -/
+theorem substitutes_of_mul {Z a a' b b' : ℝ} (hS : 0 ≤ Z) (ha : a' ≤ a) (hb : b' ≤ b) :
+    0 ≤ Z * (a * b - a' * b - a * b' + a' * b') := by
+  sorry
+
+/-- **`⊕` makes complements (Proposition 10.29(a)).** Through a `⊕` node the cross-difference is at most `0`. -/
+theorem complements_of_oplus {Z a a' b b' : ℝ} (hS : 0 ≤ Z) (ha : a' ≤ a) (hb : b' ≤ b) :
+    Z * (oplus a b - oplus a' b - oplus a b' + oplus a' b') ≤ 0 := by
+  sorry
+
+/-- **The best of two certificates on one term makes them substitutes (Proposition 10.29(a)),** for any
+nondecreasing `F` of the term. -/
+theorem cross_min {F : ℝ → ℝ} (hF : Monotone F) {a a' b b' : ℝ} (ha : a' ≤ a) (hb : b' ≤ b) :
+    0 ≤ F (min a b) - F (min a' b) - F (min a b') + F (min a' b') := by
+  sorry
+
+/-- **The worst of two routes of a class makes them complements (Proposition 10.29(a)),** for any nondecreasing
+`F`. -/
+theorem cross_max {F : ℝ → ℝ} (hF : Monotone F) {a a' b b' : ℝ} (ha : a' ≤ a) (hb : b' ≤ b) :
+    F (max a b) - F (max a' b) - F (max a b') + F (max a' b') ≤ 0 := by
+  sorry
+
+/-- **A better per-seat pass chance and one more seat (Proposition 10.29(a)).** The cross-difference of `ρ ^ k` in
+`ρ` and the seats is `g ρ - g ρ'`, with `g ρ = ρ ^ k (1 - ρ)`: its sign is that of `g`'s change, so the two are
+substitutes where `g` rises (`ρ ≤ k/(k+1)`) and complements where it falls. -/
+theorem cross_seats (ρ ρ' : ℝ) (k : ℕ) :
+    ρ ^ k - ρ' ^ k - ρ ^ (k + 1) + ρ' ^ (k + 1) = ρ ^ k * (1 - ρ) - ρ' ^ k * (1 - ρ') := by
+  sorry
+
+/-- **Each added seat removes no more than the last (Proposition 10.29(a)),** on a pass chance in `[0, 1]`. -/
+theorem seat_returns_fall {ρ : ℝ} (h0 : 0 ≤ ρ) (h1 : ρ ≤ 1) (k : ℕ) :
+    ρ ^ (k + 1) * (1 - ρ) ≤ ρ ^ k * (1 - ρ) := by
+  sorry
+
+/-! ## Proposition 10.30(b): a ratio error passes through `⊕` as a factor -/
+
+/-- **`⊕` is subhomogeneous above 1 (Proposition 10.30(b)).** For `r ≥ 1` and `x, y ≥ 0`,
+`(r x) ⊕ (r y) ≤ r (x ⊕ y)`. -/
+theorem oplus_scale_le {x y r : ℝ} (ha : 0 ≤ x) (hb : 0 ≤ y) (ht : 1 ≤ r) :
+    oplus (r * x) (r * y) ≤ r * oplus x y := by
+  sorry
+
+/-- **`⊕` is superhomogeneous below 1 (Proposition 10.30(b)).** For `0 ≤ r ≤ 1` and `x, y ≥ 0`,
+`r (x ⊕ y) ≤ (r x) ⊕ (r y)`. -/
+theorem oplus_scale_ge {x y r : ℝ} (ha : 0 ≤ x) (hb : 0 ≤ y) (ht0 : 0 ≤ r) (ht1 : r ≤ 1) :
+    r * oplus x y ≤ oplus (r * x) (r * y) := by
+  sorry
+
+/-- **The seats raise a ratio error to their number, exactly (Proposition 10.30(b)):** `(K ρ)^k = K^k ρ^k`, so the
+factor `K^k` is attained. -/
+theorem seats_amplify (K ρ : ℝ) (k : ℕ) : (K * ρ) ^ k = K ^ k * ρ ^ k := by
+  sorry
+
+/-! ## Proposition 10.27: what the advice depends on -/
+
+section Finite
+variable {ι : Type*}
+
+/-- **A ratio error costs at most its spread (Proposition 10.27(c)).** If every feasible configuration's true bound
+lies within `[α, β]` times the bound the advice was computed on (the text's `r̲` and `r̄`), the advice is within
+`β/α` of the true least. -/
+theorem regret_le_ratio (F : Finset ι) (Φ Φh : ι → ℝ) {α β : ℝ} (hα : 0 < α) (hβ : 0 ≤ β)
+    (hlo : ∀ σ ∈ F, α * Φh σ ≤ Φ σ) (hhi : ∀ σ ∈ F, Φ σ ≤ β * Φh σ)
+    {σh : ι} (hσ : σh ∈ F) (hmin : ∀ τ ∈ F, Φh σh ≤ Φh τ) :
+    ∀ τ ∈ F, Φ σh ≤ (β / α) * Φ τ := by
+  sorry
+
+/-- **The level of potency does not enter the choice (Proposition 10.27(b)).** With one class, a part `P` that no
+potency multiplies, and `γ > 0`, a configuration is least for `γ A + P` exactly when it is least for `A` (the
+text's `Φ_1`). -/
+theorem potency_invariant (F : Finset ι) (A : ι → ℝ) {γ : ℝ} (hγ : 0 < γ) (P : ℝ) (σ : ι) :
+    (∀ τ ∈ F, γ * A σ + P ≤ γ * A τ + P) ↔ (∀ τ ∈ F, A σ ≤ A τ) := by
+  sorry
+
+/-- **Potency errors by class bound the ratio error (Proposition 10.27(c)).** Potencies by class, each true one
+within `[α, β]` times the one entered (the text's `r̲` and `r̄`), with `α ≤ 1 ≤ β` and a part `P ≥ 0` that no potency
+multiplies: every configuration's true bound lies within `[α, β]` times its estimate. -/
+theorem potency_ratio_bounds {κ : Type*} (C : Finset κ) (γ γh A : κ → ℝ) (P : ℝ) {α β : ℝ}
+    (hA : ∀ c ∈ C, 0 ≤ A c) (hP : 0 ≤ P) (hα1 : α ≤ 1) (hβ1 : 1 ≤ β)
+    (hlo : ∀ c ∈ C, α * γh c ≤ γ c) (hhi : ∀ c ∈ C, γ c ≤ β * γh c) :
+    α * (∑ c ∈ C, γh c * A c + P) ≤ ∑ c ∈ C, γ c * A c + P ∧
+      ∑ c ∈ C, γ c * A c + P ≤ β * (∑ c ∈ C, γh c * A c + P) := by
+  sorry
+
+/-- **The two modes read one frontier (Proposition 10.27(d)).** The least bound within budget `B` is at most `Θ`
+exactly when the least cost within tolerance `Θ` is at most `B` (one resource; both minima in `WithTop ℝ`, `⊤` when
+nothing qualifies). -/
+theorem target_inverse (F : Finset ι) (c Φ : ι → ℝ) (B Θ : ℝ) :
+    (F.filter fun σ => c σ ≤ B).inf (fun σ => ((Φ σ : ℝ) : WithTop ℝ)) ≤ (Θ : WithTop ℝ) ↔
+      (F.filter fun σ => Φ σ ≤ Θ).inf (fun σ => ((c σ : ℝ) : WithTop ℝ)) ≤ (B : WithTop ℝ) := by
+  sorry
+
+/-! ## Proposition 10.30(a): stability of the least bound -/
+
+/-- **The least bound moves no more than the bounds do (Proposition 10.30(a)).** -/
+theorem least_lipschitz (F : Finset ι) (hF : F.Nonempty) (f g : ι → ℝ) {Ξ : ℝ}
+    (h : ∀ σ ∈ F, |f σ - g σ| ≤ Ξ) : |F.inf' hF f - F.inf' hF g| ≤ Ξ := by
+  sorry
+
+/-- **The advice computed before a move is within twice the move (Proposition 10.30(a)).** A configuration least for
+`g`, with `|f - g| ≤ Ξ` on every feasible configuration, is within `2Ξ` of the least for `f`. -/
+theorem near_optimal (F : Finset ι) (f g : ι → ℝ) {Ξ : ℝ} (h : ∀ σ ∈ F, |f σ - g σ| ≤ Ξ)
+    {σh : ι} (hσ : σh ∈ F) (hmin : ∀ τ ∈ F, g σh ≤ g τ) : ∀ τ ∈ F, f σh ≤ f τ + 2 * Ξ := by
+  sorry
+
+/-- **A measurement that comes in worse cannot lower the least bound (Proposition 10.33(b)).** If every feasible
+configuration's bound rises or stays, so does the least: the least before the change bounds the least after it from
+below. -/
+theorem least_mono (F : Finset ι) (hF : F.Nonempty) (f g : ι → ℝ) (h : ∀ σ ∈ F, f σ ≤ g σ) :
+    F.inf' hF f ≤ F.inf' hF g := by
+  sorry
+
+/-! ## Proposition 10.31(a): certifying what the advice on planned values uses -/
+
+/-- **The stopping rule (Proposition 10.31(a)).** If planned values are no better than certified ones (so every mixed
+bound is at most the true one), and a configuration least for the mixed bounds uses measured levels only (its mixed
+bound is its true bound), it is least for the true bounds. -/
+theorem optimistic_stop (F : Finset ι) (Φmix Φact : ι → ℝ) (hle : ∀ σ ∈ F, Φmix σ ≤ Φact σ)
+    {σh : ι} (hmin : ∀ τ ∈ F, Φmix σh ≤ Φmix τ) (huses : Φact σh = Φmix σh) :
+    ∀ τ ∈ F, Φact σh ≤ Φact τ := by
+  sorry
+
+/-- **The sandwich (Proposition 10.31(a)).** The least mixed bound is at most the least once all is measured, which
+is at most the least over the configurations of measured levels only (a subset `S`). -/
+theorem certification_sandwich (F S : Finset ι) (hS : S.Nonempty) (hSF : S ⊆ F) (Φmix Φact : ι → ℝ)
+    (hle : ∀ σ ∈ F, Φmix σ ≤ Φact σ) :
+    F.inf' (hS.mono hSF) Φmix ≤ F.inf' (hS.mono hSF) Φact ∧
+      F.inf' (hS.mono hSF) Φact ≤ S.inf' hS Φact := by
+  sorry
+
+/-! ## Proposition 10.28: prices, and schedules over rounds -/
+
+/-- **Weak duality (Proposition 10.28(a)).** For any price `υ ≥ 0`, `min_σ (Φ σ + υ c σ) - υ B` is at most the bound
+of every configuration within `B`. -/
+theorem weak_duality (F : Finset ι) (hF : F.Nonempty) (c Φ : ι → ℝ) {υ B : ℝ} (hlam : 0 ≤ υ)
+    {σ : ι} (hσ : σ ∈ F) (hc : c σ ≤ B) : F.inf' hF (fun τ => Φ τ + υ * c τ) - υ * B ≤ Φ σ := by
+  sorry
+
+/-- **No schedule beats the hull (Proposition 10.28(c)).** A schedule of `T` rounds whose costs total at most `T B`
+has total charge at least `T (min_σ (Φ σ + υ c σ) - υ B)` for every price `υ ≥ 0`. -/
+theorem schedule_lower (F : Finset ι) (hF : F.Nonempty) (c Φ : ι → ℝ) {υ B : ℝ} (hlam : 0 ≤ υ)
+    {T : ℕ} (s : Fin T → ι) (hs : ∀ t, s t ∈ F) (hbud : ∑ t, c (s t) ≤ T * B) :
+    T * (F.inf' hF (fun τ => Φ τ + υ * c τ) - υ * B) ≤ ∑ t, Φ (s t) := by
+  sorry
+
+/-! ## Propositions 10.32 and 10.33: the gadgets of the reductions, and a certificate of optimality -/
+
+/-- **A certificate of optimality is sound (Proposition 10.33(c)).** Cells that cover every feasible configuration,
+each with a lower bound below the bound of each of its feasible members, and a number `L` (the text's `Φ̲`) below every
+cell's lower bound: `L` is below the bound of every feasible configuration. So the incumbent's bound less `L` bounds
+its gap. -/
+theorem certificate_sound {κ : Type*} (F : Finset ι) (C : Finset κ) (mem : κ → ι → Prop) (lb : κ → ℝ)
+    (Φ : ι → ℝ) (hcover : ∀ σ ∈ F, ∃ k ∈ C, mem k σ) (hlb : ∀ k ∈ C, ∀ σ ∈ F, mem k σ → lb k ≤ Φ σ)
+    {L : ℝ} (hL : ∀ k ∈ C, L ≤ lb k) : ∀ σ ∈ F, L ≤ Φ σ := by
+  sorry
+
+/-- **Rounding costs down to a grid costs at most one step a safeguard (Proposition 10.33(d)).** With every cost
+rounded down to a multiple of `u > 0`, a set of safeguards costs no more at the rounded costs than at the true ones,
+and at the true costs no more than at the rounded ones plus `u` for each safeguard in it. -/
+theorem round_cost_bicriteria (S : Finset ι) (c : ι → ℝ) {u : ℝ} (hu : 0 < u) :
+    ∑ i ∈ S, (⌊c i / u⌋ : ℝ) * u ≤ ∑ i ∈ S, c i ∧
+      ∑ i ∈ S, c i ≤ ∑ i ∈ S, (⌊c i / u⌋ : ℝ) * u + S.card * u := by
+  sorry
+
+end Finite
+
+/-! ## Proposition 10.29(b): complements, and the configurations a price supports are nested -/
+
+section Lattice
+variable {α : Type*} [Lattice α]
+
+/-- **Closure at the lower price (Proposition 10.29(b)).** With `Φ` submodular on the lattice of levels and `c`
+modular and monotone, if `x` is least for `Φ + υ c` and `y` for `Φ + υ' c` with `υ' ≤ υ`, then `x ⊔ y` is least for
+`Φ + υ' c`. -/
+theorem sup_least_at_lower_price (Φ c : α → ℝ)
+    (hsub : ∀ x y, Φ (x ⊔ y) + Φ (x ⊓ y) ≤ Φ x + Φ y)
+    (hmod : ∀ x y, c (x ⊔ y) + c (x ⊓ y) = c x + c y) (hmono : Monotone c)
+    {υ υ' : ℝ} (hl : υ' ≤ υ) {x y : α}
+    (hx : ∀ z, Φ x + υ * c x ≤ Φ z + υ * c z) (hy : ∀ z, Φ y + υ' * c y ≤ Φ z + υ' * c z) :
+    ∀ z, Φ (x ⊔ y) + υ' * c (x ⊔ y) ≤ Φ z + υ' * c z := by
+  sorry
+
+/-- **Closure at the higher price (Proposition 10.29(b)).** In the same setting, `x ⊓ y` is least for `Φ + υ c`. -/
+theorem inf_least_at_higher_price (Φ c : α → ℝ)
+    (hsub : ∀ x y, Φ (x ⊔ y) + Φ (x ⊓ y) ≤ Φ x + Φ y)
+    (hmod : ∀ x y, c (x ⊔ y) + c (x ⊓ y) = c x + c y) (hmono : Monotone c)
+    {υ υ' : ℝ} (hl : υ' ≤ υ) {x y : α}
+    (hx : ∀ z, Φ x + υ * c x ≤ Φ z + υ * c z) (hy : ∀ z, Φ y + υ' * c y ≤ Φ z + υ' * c z) :
+    ∀ z, Φ (x ⊓ y) + υ * c (x ⊓ y) ≤ Φ z + υ * c z := by
+  sorry
+
+/-- **Nested (Proposition 10.29(b)).** If `y` is the greatest configuration least for `Φ + υ' c`, every configuration
+least for `Φ + υ c` at a price `υ ≥ υ'` lies below it: as the price falls, the greatest supported configuration never
+gives up a safeguard or lowers a level. -/
+theorem greatest_least_monotone (Φ c : α → ℝ)
+    (hsub : ∀ x y, Φ (x ⊔ y) + Φ (x ⊓ y) ≤ Φ x + Φ y)
+    (hmod : ∀ x y, c (x ⊔ y) + c (x ⊓ y) = c x + c y) (hmono : Monotone c)
+    {υ υ' : ℝ} (hl : υ' ≤ υ) {x y : α}
+    (hx : ∀ z, Φ x + υ * c x ≤ Φ z + υ * c z) (hy : ∀ z, Φ y + υ' * c y ≤ Φ z + υ' * c z)
+    (hgreatest : ∀ w, (∀ z, Φ w + υ' * c w ≤ Φ z + υ' * c z) → w ≤ y) : x ≤ y := by
+  sorry
+
+end Lattice
+
+/-! ## Proposition 10.31(c), (d): the worth of a draw, square-root allocation, and the split of the level -/
+
+/-- **The clean-record bound's derivative (Proposition 10.31(c)).** `1 - exp(-z/N)` falls at the rate
+`(z/N²) exp(-z/N)` per draw. -/
+theorem clean_bound_deriv {z N : ℝ} (hN : N ≠ 0) :
+    HasDerivAt (fun N : ℝ => 1 - Real.exp (-z / N)) (-(z / N ^ 2 * Real.exp (-z / N))) N := by
+  sorry
+
+/-- **Square-root allocation (Proposition 10.31(c)).** For hours `y i > 0`, `(∑ s)² / ∑ y ≤ ∑ s² / y`
+(Cauchy–Schwarz): with `s i = √(w_i z_i / r_i)`, the least sampled part for a total of `Y` hours is `(∑ s)²/Y`,
+attained at `y ∝ s`. -/
+theorem sqrt_allocation {τ : Type*} (T : Finset τ) (s y : τ → ℝ) (hy : ∀ i ∈ T, 0 < y i) :
+    (∑ i ∈ T, s i) ^ 2 / ∑ i ∈ T, y i ≤ ∑ i ∈ T, s i ^ 2 / y i := by
+  sorry
+
+/-- **The even split's overhead (Proposition 10.31(d)).** The share `δ/n` costs `ln n` beyond `ln(1/δ)`. -/
+theorem split_overhead {n δ : ℝ} (hn : 0 < n) (hδ : 0 < δ) :
+    Real.log (1 / (δ / n)) = Real.log (1 / δ) + Real.log n := by
+  sorry
+
+/-- **One more level (Proposition 10.31(d)).** Splitting over `n + 1` in place of `n` costs the `n` levels at most
+one unit of `ln` in all: `n ln((n+1)/n) ≤ 1`. -/
+theorem add_level_cost {n : ℝ} (hn : 0 < n) : n * Real.log ((n + 1) / n) ≤ 1 := by
+  sorry
+
+end Veil.AdviseProps

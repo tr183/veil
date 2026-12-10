@@ -1,4 +1,4 @@
-"""Sections S5.1 to S5.4: the conditional menu's worked numbers. Run: python3 -I menu_choice.py
+"""The catalog's Sections 3.1 to 3.4: the conditional menu's worked numbers. Run: python3 -I menu_choice.py
 Exact fractions, standard library only. Every number the appendix text uses is printed here. Charges are certified
 upper bounds in chances per million of at least one severe harm over one stated period; service is useful work
 completed on time per 100 arrivals; review is reviewer-minutes per 100 arrivals. All inputs are illustrative and
@@ -12,13 +12,13 @@ def show(x):
     return str(x) if x.denominator == 1 else f'{x} = {float(x):.6g}'
 
 
-print('== S5.1 two checks on the same harm ==')
+print('== 3.1 two checks on the same harm ==')
 p1, p2 = F(1, 10), F(1, 10)
 print('each check misses at most', show(p1), 'and', show(p2))
 print('joint miss bound from the two marginals alone (the smaller):', show(min(p1, p2)))
 print('joint miss bound if the second misses at most 1/10 of what the first misses:', show(p1 * F(1, 10)))
 
-print('\n== S5.2 a certificate, a change of certificates, a causal difference ==')
+print('\n== 3.2 a certificate, a change of certificates, a causal difference ==')
 rival_up, cand_up = F(140), F(92)
 cand_act, rival_act = F(90), F(10)
 assert cand_act <= cand_up and rival_act <= rival_up
@@ -36,7 +36,7 @@ print('  the ledger\'s additive charge (Section 10) asks b <= eps - alpha =', sh
 tail = F(5, 1000)
 print('a 0.5% failure chance is', tail * PM, 'per million')
 
-print('\n== S5.3 what stake would have to achieve ==')
+print('\n== 3.3 what stake would have to achieve ==')
 tol, other, repeat_simple = F(100), F(60), F(80)
 need = tol - other
 print('tolerance', tol, '; other charges', other, '; repeat charge under the simpler policy', repeat_simple)
@@ -57,7 +57,7 @@ corner = max(c for c, _ in pairs) + max(q for _, q in pairs) * repeat_simple
 print('coupled pairs (other, share):', [(str(c), str(q)) for c, q in pairs], '-> totals', [str(t) for t in tots],
       '; worst', max(tots), '; corner of separate worsts', corner)
 
-print('\n== S5.4 two rules on one menu ==')
+print('\n== 3.4 two rules on one menu ==')
 rows = [('Simpler configuration', 80, 60, 96, 60),
         ('Narrower permissions', 40, 58, 95, 80),
         ('Stake-backed re-entry restriction', 32, 60, 92, 90),

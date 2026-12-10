@@ -1,5 +1,5 @@
 /-
-veil: release 47, the supplement's simulations in Lean, second part (supplement Sections S1.1 and S1.2). PROOFS,
+veil: release 47, the supplement's simulations in Lean, second part (supplement Sections S1.2 and S5). PROOFS,
 9 December 2026.
 Findings that Section S1.2 of the supplement left to simulation, proved here, the dynamic programs and Monte Carlo runs
 kept as checks of them. The ledger: under free replacement, when the round's cap depends on the round alone (the
@@ -25,7 +25,7 @@ namespace Veil.SimulationsII
 
 open Veil
 
-/-! ## The ledger: the worst strategy under free replacement (supplement Section S1.1, "The ledger") -/
+/-! ## The ledger: the worst strategy under free replacement (supplement Section S5, "The simulations as checks", "The ledger") -/
 
 /-- The chance of a harm in one round of Section S1's model in which `j` attempts are made: the round is blind with
 chance `s`, and then every attempt escapes; otherwise each attempt escapes with chance `c` (all its authorizers pass),
@@ -152,7 +152,7 @@ theorem harmWithin_eq_prod {α : Type} [Fintype α] (P : Process α) (harm : Lis
           rw [Finset.sum_add_distrib, ← Finset.mul_sum, Finset.sum_sub_distrib, P.total, hn, prod_shift]
           ring
 
-/-- **Under free replacement, no adversary beats every party attempting every round (supplement Section S1.1, "The
+/-- **Under free replacement, no adversary beats every party attempting every round (supplement Section S5, "The simulations as checks", "The
 ledger").** Let the adversary hold `m` parties at every round (a caught party is replaced at no cost), and let the
 round's cap depend on the round alone, as under the constant, geometric, and front-loaded rules, so that in round `t` an
 escaped attempt harms with chance `x t ∈ [0, 1]`. Whatever the adversary has seen, it chooses, perhaps at random, how
@@ -179,7 +179,7 @@ theorem all_attempt_worst {α : Type} [Fintype α] (P : Process α) (harm : List
     (fun t => roundHarm_le_one hs0 hs1 hc0 hc1 (hx1 t) m) hle T [] trivial
   simpa using this
 
-/-- **Every party attempting every round attains it (supplement Section S1.1, "The ledger").** In the model of
+/-- **Every party attempting every round attains it (supplement Section S5, "The simulations as checks", "The ledger").** In the model of
 `all_attempt_worst`, an adversary all of whose `m` parties attempt in every round, so that every round's chance of a
 harm is `H_m(t)` whatever came before, harms within `T` rounds with chance exactly `1 − ∏_{t < T} (1 − H_m(t))`. -/
 theorem all_attempt_attains {α : Type} [Fintype α] (P : Process α) (harm : List α → α → Bool) (m : ℕ) (s c : ℝ)
@@ -200,7 +200,7 @@ theorem worked_round_mem :
   exact ⟨roundHarm_nonneg (by norm_num) (by norm_num) (by norm_num) (by norm_num) worked_x_mem.1 worked_x_mem.2 6,
     roundHarm_le_one (by norm_num) (by norm_num) (by norm_num) (by norm_num) worked_x_mem.2 6⟩
 
-/-- **The worked ledger's worst adversary (supplement Section S1.1, "The ledger").** In the worked example of Section 7
+/-- **The worked ledger's worst adversary (supplement Section S5, "The simulations as checks", "The ledger").** In the worked example of Section 7
 with `T = 100`, `L = 9/1000`, demand above the cap, and the constant rule, under free replacement: every adversary
 whose round, given what it has seen, is a mixture of rounds with `j ≤ 6` attempts at the cap harms within the hundred
 rounds with chance at most `1 − q^100`, `q` the chance of no harm in a round when all six attempt; and the adversary
@@ -226,9 +226,9 @@ theorem worked_ledger_worst {α : Type} [Fintype α] (P : Process α) (harm : Li
   refine ⟨hb, ?_⟩
   rw [InBrief.everyRound_harmWithin, hq]
 
-/-! ## Removal: concurrent fronts (supplement Section S1.1, "Removal") -/
+/-! ## Removal: concurrent fronts (supplement Section S5, "The simulations as checks", "Removal") -/
 
-/-- The chance that `j` fronts attacking together in one round bring a harm (supplement Section S1.1, "Removal", the
+/-- The chance that `j` fronts attacking together in one round bring a harm (supplement Section S5, "The simulations as checks", "Removal", the
 model of `examples/removal_check.py`): the round is blind with chance `s`, and then every attack escapes and harms with
 chance `g`; otherwise each attack independently escapes, all its authorizers passing with chance `ρ`, and harms with
 chance `g`. -/
@@ -463,7 +463,7 @@ theorem one_front_close {s ρ g r : ℝ} (hs0 : 0 ≤ s) (hs1 : s ≤ 1) (hρ0 :
       rw [pow_succ (1 - frontsEta s ρ g)]
       nlinarith [h1, h2, hid]
 
-/-- **The worst adversary with `M` fronts, exactly (supplement Section S1.1, "Removal").** In the model of
+/-- **The worst adversary with `M` fronts, exactly (supplement Section S5, "The simulations as checks", "Removal").** In the model of
 `examples/removal_check.py`, with `M` fronts present at once and a blind round common to all of them (chances `s`,
 `ρ`, `g`, `r` in `[0, 1]`, and `η + κ > 0`), no strategy that chooses, round by round, how many fronts attack from the
 removals seen so far (waiting included) harms within any horizon `T` with a chance above `1 − θ^M`,
@@ -481,7 +481,7 @@ theorem fronts_worst_value {s ρ g r : ℝ} (hs0 : 0 ≤ s) (hs1 : s ≤ 1) (hρ
   · have := one_front_close hs0 hs1 hρ0 hρ1 hg0 hg1 hr0 hr1 hpos T M []
     linarith
 
-/-- **Two or more fronts at once are strictly worse (supplement Section S1.1, "Removal").** If moreover `0 < s < 1`, `g
+/-- **Two or more fronts at once are strictly worse (supplement Section S5, "The simulations as checks", "Removal").** If moreover `0 < s < 1`, `g
 > 0` and `κ > 0`, then from `ℓ` lives, attacking with `j` fronts together, `2 ≤ j ≤ ℓ`, gives a value strictly below `1
 − θ^ℓ` when every later state is valued as the worst adversary values it: the worst adversary attacks with one front at
 a time, as the dynamic program of `examples/removal_check.py` found in the six cases it computed. -/
@@ -523,7 +523,7 @@ theorem fronts_two_at_once_worse {s ρ g r : ℝ} (hs0 : 0 < s) (hs1 : s < 1) (h
 /-- The worked removal's power `g = (1 − s_J)·P(Bin(12, 423/500) ≥ 10)`, as `Veil.MeasuredII.worked_g_eq` gives it. -/
 noncomputable def workedPower : ℝ := 352497917568077544568419774128524869 / 488281250000000000000000000000000000
 
-/-- **The six cases of the dynamic program (supplement Section S1.1, "Removal"; `examples/removal_check.py`).** With
+/-- **The six cases of the dynamic program (supplement Section S5, "The simulations as checks", "Removal"; `examples/removal_check.py`).** With
 five fronts, `s = 1/100`, an escaped attempt harming with chance `γ = 1/1000`, `k ∈ {2, 3}` authorizers each passing
 with chance `77/500`, and the removal chance `r` the worked power `g`, `1/10`, or `1/100`: no strategy harms within any
 horizon with a chance above `1 − (κ/(η + κ))^5`, one front at a time comes within `(1 − η)^T` of it, and two or more
@@ -559,7 +559,7 @@ theorem worked_fronts_worst (k : ℕ) (hk : k = 2 ∨ k = 3) (r : ℝ) (hr : r =
   exact ⟨h1, h2, fun j ℓ hj hjℓ => fronts_two_at_once_worse (by norm_num) (by norm_num) hρ0 hρ1 (by norm_num)
     (by norm_num) hr0.le hr1 hκ hj hjℓ⟩
 
-/-- **The lives bounds of the Monte Carlo runs (supplement Section S1.1, "Removal"; `examples/removal_check.py`, part
+/-- **The lives bounds of the Monte Carlo runs (supplement Section S5, "The simulations as checks", "Removal"; `examples/removal_check.py`, part
 4).** With an escaped attempt harming with chance `1/20`, `s = 1/100` and authorizers passing with chance `77/500`, the
 bound `η/κ` per life over the lives is `5η/κ = 0.0048` for `k = 3`, `r = 0.7219` and five lives (with or without
 laundering), and `25η/κ = 0.1443` for `k = 2`, `r = 3/10` and the `25` lives expected with renewal at `1/100` a round
@@ -571,9 +571,9 @@ theorem worked_lives_bounds :
         (3 / 10)) - 1443 / 10000| ≤ 5 / 10 ^ 5 := by
   norm_num [abs_le]
 
-/-! ## Generations (supplement Section S1.1, "Generations") -/
+/-! ## Generations (supplement Section S5, "The simulations as checks", "Generations") -/
 
-/-- **The sustained work's partial sums (supplement Section S1.1, "Generations").** With the geometric allotments `L(1 −
+/-- **The sustained work's partial sums (supplement Section S5, "The simulations as checks", "Generations").** With the geometric allotments `L(1 −
 ζ)ζ^t`, `L > 0` and `0 < ζ < 1`, the hazards of the sustained work sum over `T` rounds to `L(1 − ζ^T)`, below `L` at
 every horizon, and tend to `L`: they reach it only in the limit. -/
 theorem geometric_partial_sums (L ζ : ℝ) (hL : 0 < L) (hζ0 : 0 < ζ) (hζ1 : ζ < 1) :
@@ -629,7 +629,7 @@ theorem prod_one_sub_bounds (p : ℕ → ℝ) (hp0 : ∀ t, 0 ≤ p t) (hp1 : �
       (Finset.sum_nonneg fun t _ => sq_nonneg (p t)) (hp0 n) (hp1 n) ih.1 ih.2
 
 set_option exponentiation.threshold 2100 in
-/-- **The exact chance of the generations check (supplement Section S1.1, "Generations"; `sim/check5_generations.py`).**
+/-- **The exact chance of the generations check (supplement Section S5, "The simulations as checks", "Generations"; `sim/check5_generations.py`).**
 Over `2,000` rounds of the geometric schedule `L(1 − ζ)ζ^t`, `L = 9/1000`, `ζ = 199/200`, with the adversary attempting
 with all six parties every round, the exact chance of a harm, `1 − ∏_t (1 − H_6(t))`, lies in `[0.0089545, 0.0089555)`,
 printed `0.008955`, within `L`. The proof brackets the product by Bonferroni's bounds and sums the rounds' chances in
@@ -735,9 +735,9 @@ theorem worked_generations_value :
   · nlinarith [mul_nonneg (sub_nonneg.mpr hSl) (by linarith : (0 : ℝ) ≤ 2 - S - 89950300 / 10 ^ 10)]
   · linarith
 
-/-! ## Authorizers (supplement Section S1.1, "Authorizers") -/
+/-! ## Authorizers (supplement Section S5, "The simulations as checks", "Authorizers") -/
 
-/-- **With unequal seats, an honest draw raises the captured share (supplement Section S1.1, "Authorizers").** When a
+/-- **With unequal seats, an honest draw raises the captured share (supplement Section S5, "The simulations as checks", "Authorizers").** When a
 panel is drawn from distinct units and units hold unequal seats, let `C > 0` captured seats and `R` honest seats remain
 undrawn. Drawing an honest unit removes its `c > 0` seats (`c ≤ R`) from the pool, and the captured share of the seats
 not yet drawn rises from `C/(C + R)` to `C/(C + (R − c))`. -/

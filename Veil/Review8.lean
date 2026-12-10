@@ -1,5 +1,5 @@
 /-
-veil: W23, the propositions of the eighth review (Sections 10, 12, Appendix D and S4.11). PROOFS, 5 December 2026.
+veil: W23, the propositions of the eighth review (Sections 10 and 12, Appendix D, and the program of experiments, Section 2). PROOFS, 5 December 2026.
 The statements are those of statements/Review8_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 Part A: Proposition 10.17(2), the exact condition for recovery and its strict form at `x ≥ k/m` (`Veil.Guarantee3`'s
@@ -8,7 +8,7 @@ and the least plans need not. Part C: Proposition 10.13(a), the slope of an affi
 qualifying subgradient can price a floor lower. Part D: Proposition 10.17(5), the cap-only installations, the equal
 share and the clipped rate `min(1, h + q̄)`. Part E: Proposition 12.2(5), admission against committed obligations.
 Part F: the guarantee with removal with the lives counted over the horizon only (`Veil.Capstone`). Part G: the level
-criterion, signed and clipped. Part H: Appendix D.4, a confirmation keyed on the case. Part I: Section S4.11, rules of
+criterion, signed and clipped. Part H: Appendix D.4, a confirmation keyed on the case. Part I: the program of experiments, Section 2, rules of
 reporting: attempts at one decision share one level (`Veil.Levers.telescope`), with the worked quotas.
 -/
 import Veil.Guarantee3
@@ -1249,7 +1249,7 @@ theorem case_implies_party : ∀ (l : List CaseEntry) (c : List (Fin 8 × ℕ)),
 
 end CaseKeyed
 
-/-! ## I. Section S4.11, rules of reporting: attempts share one level -/
+/-! ## I. The program of experiments, Section 2, rules of reporting: attempts share one level -/
 
 section Attempts
 

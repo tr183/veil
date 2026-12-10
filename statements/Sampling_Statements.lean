@@ -1,5 +1,5 @@
 /-
-veil: release 46, drawing without replacement with chances that differ (Section S1.1, "Authorizers"). STATEMENTS, 9 December 2026.
+veil: release 46, drawing without replacement with chances that differ (Section S5, "The simulations as checks", "Authorizers"). STATEMENTS, 9 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Sampling.lean` repeats every statement word for word. This file was
 made from the proof file by replacing each proof with `sorry`.
 A panel drawn uniformly without replacement from a pool, its seats passing an attempt independently with chances that
@@ -7,7 +7,7 @@ may differ from seat to seat, passes in full no more often than a panel of indep
 of the seats' mean chance (Hoeffding 1963, Theorem 4, for the product), proved through Chebyshev's sum inequality on
 the elementary symmetric sums (`draw_mixed_chances_le`); so the escape chance of such a panel is within the formula of
 Proposition 7.1 (`drawn_mixed_escape_le`). `Veil.Draws.draw_without_replacement_le` (release 9) is the case of one
-common chance for the honest seats. Section S1.1 of the supplement, "Authorizers".
+common chance for the honest seats. Section S5 of the supplement, "The simulations as checks", "Authorizers".
 -/
 import Mathlib
 
@@ -78,7 +78,7 @@ theorem esymm_le_choose_mul_pow (z : ι → ℝ) (hz : ∀ i, 0 ≤ z i) (s : Fi
     ∀ k, k ≤ s.card → esymm z s k ≤ (s.card.choose k : ℝ) * ((∑ i ∈ s, z i) / s.card) ^ k := by
   sorry
 
-/-- **Drawing without replacement passes no more often than drawing independently, whatever each seat's chance (Section S1.1, "Authorizers").**
+/-- **Drawing without replacement passes no more often than drawing independently, whatever each seat's chance (Section S5, "The simulations as checks", "Authorizers").**
 Let the seats of a pool be the finite type `ι`, seat `i` passing an attempt with chance `z i ≥ 0`, independently of
 the others (an adversarial seat with chance `1`, an honest one with the chance that it misses). A panel of `k` seats
 drawn uniformly without replacement passes the attempt in full with chance equal to the mean, over the `k`-element
@@ -90,7 +90,7 @@ theorem draw_mixed_chances_le {κ : Type*} [Fintype κ] [DecidableEq κ] (z : κ
       ((∑ i, z i) / Fintype.card κ) ^ k := by
   sorry
 
-/-- **The escape chance of a panel drawn without replacement is within the formula (Section S1.1, "Authorizers").**
+/-- **The escape chance of a panel drawn without replacement is within the formula (Section S5, "The simulations as checks", "Authorizers").**
 With blind rounds of chance `s ∈ [0, 1]`, the escape chance `s + (1 − s)·P` of a panel of `k` seats drawn uniformly
 without replacement, `P` the chance that all `k` pass, is at most `s + (1 − s)ρ^k` (Proposition 7.1), `ρ` the mean
 pass chance of a seat. -/

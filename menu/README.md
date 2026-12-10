@@ -1,7 +1,7 @@
 # The safeguard–failure workbook
 
-`safeguard_failure_matrix.xlsx` crosses the safeguards of the supplement's Section S5.5 (all 290 entries, numbered 1
-to 290, in their wording as of December 9, 2026) with 255 failure modes: FM-001 to FM-201 from a catalogue of failure
+`safeguard_failure_matrix.xlsx` crosses the safeguards of the catalog's Section 3.5 (version 3's Section S5.5) (all 290 entries, numbered 1
+to 290, in their wording as of 9 December 2026) with 255 failure modes: FM-001 to FM-201 from a catalog of failure
 modes, and FM-202 to FM-255 named in the paper and the supplement, each with its place given on the Mode equations
 sheet. A linked cell opens the term the safeguard could change or measure, its derivation and its assumptions; a cell
 marked `?` is an effect not identified. Of the 73,950 cells, 1,072 are linked. Sheets: Matrix; Read a cell; Local
