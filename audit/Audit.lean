@@ -265,6 +265,60 @@ import Veil.WeighedAccount
 import Veil.WeighedAccountControls
 import Veil.Judgment
 import Veil.JudgmentControls
+import Veil.LedgerSpace
+import Veil.LedgerSpaceControls
+import Veil.JointDraws
+import Veil.JointDrawsControls
+import Veil.LateGrading
+import Veil.LateGradingControls
+import Veil.ReviewAdds
+import Veil.ReviewAddsControls
+import Veil.FindingsLimit
+import Veil.FindingsLimitControls
+import Veil.PresentCount
+import Veil.PresentCountControls
+import Veil.UnitsPersist
+import Veil.UnitsPersistControls
+import Veil.SharesApart
+import Veil.SharesApartControls
+import Veil.Priority
+import Veil.PriorityControls
+import Veil.AdviceRest
+import Veil.AdviceRestControls
+import Veil.ScheduleRest
+import Veil.ScheduleRestControls
+import Veil.AdviceTree
+import Veil.AdviceTreeControls
+import Veil.StockRest
+import Veil.StockRestControls
+import Veil.PanelRest
+import Veil.PanelRestControls
+import Veil.QueueRest
+import Veil.QueueRestControls
+import Veil.TextRemarks
+import Veil.TextRemarksControls
+import Veil.PanelMoments
+import Veil.PanelMomentsControls
+import Veil.WearOut
+import Veil.WearOutControls
+import Veil.ShortBounds
+import Veil.ShortBoundsControls
+import Veil.ShortBoundsII
+import Veil.ShortBoundsIIControls
+import Veil.ShortBoundsIII
+import Veil.ShortBoundsIIIControls
+import Veil.GuardCounts
+import Veil.GuardCountsControls
+import Veil.TextRemarksII
+import Veil.TextRemarksIIControls
+import Veil.GreedyBudget
+import Veil.GreedyBudgetControls
+import Veil.StepCounts
+import Veil.StepCountsControls
+import Veil.FewBags
+import Veil.FewBagsControls
+import Veil.LastParts
+import Veil.LastPartsControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -315,5 +369,17 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.GrowingLevelControls, `Veil.AssumedAdversary, `Veil.AssumedAdversaryControls, `Veil.CaptureHorizon,
   `Veil.CaptureHorizonControls, `Veil.AdviceHardness, `Veil.AdviceHardnessControls, `Veil.StandingHold,
   `Veil.StandingHoldControls, `Veil.Tolerance, `Veil.ToleranceControls, `Veil.WeighedAccount,
-  `Veil.WeighedAccountControls, `Veil.Judgment, `Veil.JudgmentControls]
+  `Veil.WeighedAccountControls, `Veil.Judgment, `Veil.JudgmentControls,
+  `Veil.LedgerSpace, `Veil.LedgerSpaceControls, `Veil.JointDraws, `Veil.JointDrawsControls, `Veil.LateGrading,
+  `Veil.LateGradingControls, `Veil.ReviewAdds, `Veil.ReviewAddsControls, `Veil.FindingsLimit,
+  `Veil.FindingsLimitControls, `Veil.PresentCount, `Veil.PresentCountControls, `Veil.UnitsPersist,
+  `Veil.UnitsPersistControls, `Veil.SharesApart, `Veil.SharesApartControls, `Veil.Priority, `Veil.PriorityControls,
+  `Veil.AdviceRest, `Veil.AdviceRestControls, `Veil.ScheduleRest, `Veil.ScheduleRestControls, `Veil.AdviceTree,
+  `Veil.AdviceTreeControls, `Veil.StockRest, `Veil.StockRestControls, `Veil.PanelRest, `Veil.PanelRestControls,
+  `Veil.QueueRest, `Veil.QueueRestControls, `Veil.TextRemarks, `Veil.TextRemarksControls, `Veil.PanelMoments,
+  `Veil.PanelMomentsControls, `Veil.WearOut, `Veil.WearOutControls, `Veil.ShortBounds, `Veil.ShortBoundsControls,
+  `Veil.ShortBoundsII, `Veil.ShortBoundsIIControls, `Veil.ShortBoundsIII, `Veil.ShortBoundsIIIControls,
+  `Veil.GuardCounts, `Veil.GuardCountsControls, `Veil.TextRemarksII, `Veil.TextRemarksIIControls, `Veil.GreedyBudget,
+  `Veil.GreedyBudgetControls, `Veil.StepCounts, `Veil.StepCountsControls, `Veil.FewBags, `Veil.FewBagsControls,
+  `Veil.LastParts, `Veil.LastPartsControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]

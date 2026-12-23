@@ -73,6 +73,17 @@ MODULES="Veil.Gate Veil.Ledger Veil.Continuation Veil.TopSum Veil.RoleLottery Ve
   Veil.CaptureHorizonControls Veil.AdviceHardness Veil.AdviceHardnessControls Veil.StandingHold
   Veil.StandingHoldControls Veil.Tolerance Veil.ToleranceControls Veil.WeighedAccount Veil.WeighedAccountControls
   Veil.Judgment Veil.JudgmentControls
+  Veil.LedgerSpace Veil.LedgerSpaceControls Veil.JointDraws Veil.JointDrawsControls Veil.LateGrading
+  Veil.LateGradingControls Veil.ReviewAdds Veil.ReviewAddsControls Veil.FindingsLimit Veil.FindingsLimitControls
+  Veil.PresentCount Veil.PresentCountControls Veil.UnitsPersist Veil.UnitsPersistControls Veil.SharesApart
+  Veil.SharesApartControls Veil.Priority Veil.PriorityControls Veil.AdviceRest Veil.AdviceRestControls
+  Veil.ScheduleRest Veil.ScheduleRestControls Veil.AdviceTree Veil.AdviceTreeControls Veil.StockRest
+  Veil.StockRestControls Veil.PanelRest Veil.PanelRestControls Veil.QueueRest Veil.QueueRestControls Veil.TextRemarks
+  Veil.TextRemarksControls Veil.PanelMoments Veil.PanelMomentsControls Veil.WearOut Veil.WearOutControls
+  Veil.ShortBounds Veil.ShortBoundsControls Veil.ShortBoundsII Veil.ShortBoundsIIControls Veil.ShortBoundsIII
+  Veil.ShortBoundsIIIControls Veil.GuardCounts Veil.GuardCountsControls Veil.TextRemarksII Veil.TextRemarksIIControls
+  Veil.GreedyBudget Veil.GreedyBudgetControls Veil.StepCounts Veil.StepCountsControls Veil.FewBags
+  Veil.FewBagsControls Veil.LastParts Veil.LastPartsControls
   VeilCtl.Restart VeilAudit.Core"
 NMOD=$(echo $MODULES | wc -w | tr -d ' ')
 V="$ROOT/.lake/verify"
