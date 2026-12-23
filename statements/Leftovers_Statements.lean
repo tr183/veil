@@ -79,7 +79,7 @@ theorem klCertifies_iff (n y : ℕ) {p δ : ℝ} (hn : 0 < n) (hy : y ≤ n) (hp
 
 For each count `n` from `1` to `3,579`, the datum `u` is the largest count of removals that does not certify the need
 (`n` itself when none certifies). It does not depend on the true chance, so one list serves `18/25`, `1/10` and `1/50`.
-The data are those of `examples/extra_counts_exact.py`. -/
+The test is that of `examples/extra_counts.py`, part 1. Lean checks the list below and takes nothing from the script. -/
 
 /-- **Measurement 6 of Section S3, the cases a red team needs (`examples/extra_counts.py`).** With the need
 `r ≥ M/(T m_P (1 − ι₂)) = 250000/24163029` certified by the KL lower confidence bound at `δ_s = 1/6000`, and power

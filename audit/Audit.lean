@@ -215,6 +215,36 @@ import Veil.Decompose
 import Veil.DecomposeControls
 import Veil.Formulas
 import Veil.FormulasControls
+import Veil.Recovering
+import Veil.RecoveringControls
+import Veil.RecoveringII
+import Veil.RecoveringIIControls
+import Veil.RecoveringIII
+import Veil.RecoveringIIIControls
+import Veil.FourConditions
+import Veil.FourConditionsControls
+import Veil.JoinedLaw
+import Veil.JoinedLawControls
+import Veil.JoinedLawII
+import Veil.JoinedLawIIControls
+import Veil.HiddenFields
+import Veil.HiddenFieldsControls
+import Veil.StandbySeats
+import Veil.StandbySeatsControls
+import Veil.RemovalDebit
+import Veil.RemovalDebitControls
+import Veil.Substitution
+import Veil.SubstitutionControls
+import Veil.ServiceOrder
+import Veil.ServiceOrderControls
+import Veil.AdvicePlans
+import Veil.AdvicePlansControls
+import Veil.CapsPlants
+import Veil.CapsPlantsControls
+import Veil.Chooser
+import Veil.ChooserControls
+import Veil.Pause
+import Veil.PauseControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -253,5 +283,12 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.InBrief, `Veil.InBriefControls,
   `Veil.Simulations, `Veil.SimulationsControls, `Veil.Sampling, `Veil.SamplingControls, `Veil.Safeguards, `Veil.SafeguardsControls,
   `Veil.InBriefII, `Veil.InBriefIIB, `Veil.InBriefIIControls, `Veil.Interception, `Veil.InterceptionControls, `Veil.GenerationsII, `Veil.GenerationsIIB, `Veil.GenerationsIIControls, `Veil.RegimeII, `Veil.RegimeIIB, `Veil.RegimeIIControls, `Veil.LimitsII, `Veil.LimitsIIB, `Veil.LimitsIIControls, `Veil.Building, `Veil.BuildingControls, `Veil.Contract, `Veil.ContractB, `Veil.ContractControls, `Veil.SimulationsII, `Veil.SimulationsIIB, `Veil.SimulationsIIControls, `Veil.Studies, `Veil.StudiesB, `Veil.StudiesControls,
-  `Veil.Advise, `Veil.AdviseControls, `Veil.AdviseProps, `Veil.AdvisePropsControls, `Veil.AdviseScale, `Veil.AdviseScaleControls, `Veil.Decompose, `Veil.DecomposeControls, `Veil.Formulas, `Veil.FormulasControls]
+  `Veil.Advise, `Veil.AdviseControls, `Veil.AdviseProps, `Veil.AdvisePropsControls, `Veil.AdviseScale, `Veil.AdviseScaleControls, `Veil.Decompose, `Veil.DecomposeControls, `Veil.Formulas, `Veil.FormulasControls,
+  `Veil.Recovering, `Veil.RecoveringControls, `Veil.RecoveringII, `Veil.RecoveringIIControls, `Veil.RecoveringIII,
+  `Veil.RecoveringIIIControls, `Veil.FourConditions, `Veil.FourConditionsControls, `Veil.JoinedLaw,
+  `Veil.JoinedLawControls, `Veil.JoinedLawII, `Veil.JoinedLawIIControls, `Veil.HiddenFields,
+  `Veil.HiddenFieldsControls, `Veil.StandbySeats, `Veil.StandbySeatsControls, `Veil.RemovalDebit,
+  `Veil.RemovalDebitControls, `Veil.Substitution, `Veil.SubstitutionControls, `Veil.ServiceOrder,
+  `Veil.ServiceOrderControls, `Veil.AdvicePlans, `Veil.AdvicePlansControls, `Veil.CapsPlants,
+  `Veil.CapsPlantsControls, `Veil.Chooser, `Veil.ChooserControls, `Veil.Pause, `Veil.PauseControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]

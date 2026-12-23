@@ -75,13 +75,13 @@ for label, r in (("every refusal referred", F(199, 10000)), ("referral reads evi
             p_under = 0.0
         else:
             term, tot = math.exp(-mu), 0.0
-            for j in range(J + 1):
+            for j in range(J):
                 tot += term; term *= mu / (j + 1)
             p_under = tot
         # exact: the referrals are Binomial(T, r), one Bernoulli(r) a round (summed in logs, exact to print precision)
         rf = float(r)
         lg = [math.lgamma(T + 1) - math.lgamma(j + 1) - math.lgamma(T - j + 1) + j * math.log(rf)
-              + (T - j) * math.log1p(-rf) for j in range(J + 1)]
+              + (T - j) * math.log1p(-rf) for j in range(J)]
         mx = max(lg)
         p_exact = math.exp(mx) * sum(math.exp(x - mx) for x in lg)
         print(f"     T = {T:>9,}: chance the identity is still under the cap of {J}: {p_under:.3e} (Poisson); "

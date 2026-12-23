@@ -406,7 +406,7 @@ theorem a_power_zero (p δ r : ℝ) (hp0 : 0 < p) : klPower 0 p δ r = 0 := by
 
 For each count `n` from `1` to `3,579`, the datum `u` is the largest count of removals that does not certify the need
 (`n` itself when none certifies). It does not depend on the true chance, so one list serves `18/25`, `1/10` and `1/50`.
-The data are those of `examples/extra_counts_exact.py`. -/
+The test is that of `examples/extra_counts.py`, part 1. Lean checks the list below and takes nothing from the script. -/
 
 set_option maxRecDepth 100000 in
 /-- (helper) The data for `n = 1, …, 600`. -/

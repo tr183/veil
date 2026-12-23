@@ -3,7 +3,7 @@ veil: drawing authorizers, lineages, and the LP form of Top_m (Sections 6 and 7)
 Every proof here is `sorry`. The proof file `Veil/Draws.lean` repeats every definition and statement word for word.
 `draw_without_replacement_le` bounds a panel drawn without replacement by independent draws in the case in which every
 honest seat passes independently with one common chance; the general case is the paper's Proposition 7.3, a bound in the
-chances that distinct seats pass plants, which is not formalized here. Section 7 also gives an example of a drawing rule
+chances that distinct seats pass plants, which is in `Veil.Panels` (release 10). Section 7 also gives an example of a drawing rule
 that is much worse. Section 6 gives the deliberate term when work cannot move between lineages, and says that with every
 lineage possibly adversarial the round is a weighted budget whose leximin allocation is the common cap; and it names the
 `m`-th largest exposure as a minimizer of the linear-programming form of `Top_m`. `topSum` is that of `Veil.TopSum`.
@@ -21,7 +21,7 @@ ones pass it independently, each with chance `θ ∈ [0, 1]`, given the round's 
 `(S/N + (1 − S/N)·θ)^k`, the chance under `k` independent draws at the adversarial share `S/N`. This covers only the
 case in which honest seats pass independently with a common chance `θ`. It is not the paper's Proposition 7.3, which
 covers the general case (a bound in the chances `π_j` that `j` distinct seats pass a plant, with
-`q̄_k = A/(N' − k + 1)`) and is not formalized here; the paper notes that estimates for distinct seats can break the
+`q̄_k = A/(N' − k + 1)`) and is `Veil.Panels.draws_le`; the paper notes that estimates for distinct seats can break the
 bound of Proposition 7.2 for panels that mix honest and adversarial seats. -/
 theorem draw_without_replacement_le (N S k : ℕ) (θ : ℝ) (hS : S ≤ N) (hk : k ≤ N) (hθ0 : 0 ≤ θ) (hθ1 : θ ≤ 1) :
     ∑ j ∈ Finset.range (k + 1),
