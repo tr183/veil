@@ -21,7 +21,7 @@
 #   4. mathlib: up to date from its cache (or the local checkout), nothing of it rebuilt;
 #   5. build: each module with `lake build +<module>`, in dependency order, then every library (`lake build`);
 #      any error, or a "declaration uses sorry", fails it; other warnings are counted;
-#   6. the statements files elaborated with `lake env lean` (their proofs are `sorry`, as written before the proofs);
+#   6. the statements files elaborated with `lake env lean` (their proofs are `sorry`);
 #   7. the axiom audit from separate files: audit/Audit.lean on the release, audit/AuditCtl.lean on a planted sorry
 #      and axiom, decided by scripts/check_audit.py; only propext, Classical.choice and Quot.sound may appear;
 #   8. the negative control controls/RestartClaim.lean must FAIL to elaborate, with an unsolved goal;
@@ -68,6 +68,11 @@ MODULES="Veil.Gate Veil.Ledger Veil.Continuation Veil.TopSum Veil.RoleLottery Ve
   Veil.StandbySeatsControls Veil.RemovalDebit Veil.RemovalDebitControls Veil.Substitution Veil.SubstitutionControls
   Veil.ServiceOrder Veil.ServiceOrderControls Veil.AdvicePlans Veil.AdvicePlansControls Veil.CapsPlants
   Veil.CapsPlantsControls Veil.Chooser Veil.ChooserControls Veil.Pause Veil.PauseControls
+  Veil.BlindRace Veil.BlindRaceControls Veil.ReleaseCharge Veil.ReleaseChargeControls Veil.GrowingLevel
+  Veil.GrowingLevelControls Veil.AssumedAdversary Veil.AssumedAdversaryControls Veil.CaptureHorizon
+  Veil.CaptureHorizonControls Veil.AdviceHardness Veil.AdviceHardnessControls Veil.StandingHold
+  Veil.StandingHoldControls Veil.Tolerance Veil.ToleranceControls Veil.WeighedAccount Veil.WeighedAccountControls
+  Veil.Judgment Veil.JudgmentControls
   VeilCtl.Restart VeilAudit.Core"
 NMOD=$(echo $MODULES | wc -w | tr -d ' ')
 V="$ROOT/.lake/verify"

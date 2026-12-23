@@ -23,7 +23,7 @@ Worked example, common level over T = 100 (Prop 10.5.2 form, unlinked unit open,
    ledger alone 0.2904; removal with the foresight premise 0.6212 (paper 0.621); removal without it (blind part charged every round) 0.4635
    the robust form keeps 52% of removal's gain over the ledger alone
    break-even horizon: paper M/(mP kappa) = 1.433 rounds; robust M/(mP (1 - s) kappa') = 1.433 rounds
-   no records, no room, unlinked unit closed: ledger alone serves full demand for 44.8 rounds; removal with the premise forever after a one-time 2.40e-04; without it 147.2 rounds (one-time 1.68e-04, then 6.0e-05 a round)
+   no records, no room, unlinked unit closed: ledger alone serves full demand for 53.8 rounds (44.8 with that unit open); removal with the premise forever after a one-time 2.40e-04; without it 176.6 rounds (one-time 1.68e-04, then 5.0e-05 a round)
 
 ======== 3. Sequential certification by a betting e-process (Bernoulli, H0: rate >= x0)
    zero failures, maximal bet, x0 = 0.01: certifies at n = 866 (zero-failure count 866)

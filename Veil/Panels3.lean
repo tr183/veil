@@ -2683,10 +2683,10 @@ theorem worked_seat_vetoes :
   norm_num
 
 /-- **Worked numbers after Proposition 7.8.** With `f̄ = 2/100`, `λ = 1`, `ε_S = 1/1000`: the long-run rate
-`ℓ₀/ℓ₁` (printed `2.9%`) lies in `[0.02872, 0.02873)`; the first burst `ln(1/ε_S)/ℓ₁` (printed `9.8`) in
+`ℓ₀/ℓ₁` (printed `2.9%`) lies in `[0.02872, 0.02873)`; the first burst `ln(1/ε_S)/ℓ₁` (printed `9.9`) in
 `[9.8215, 9.8225)`; at seven seats of Section 12's pool, with honest seats refusing `1/100`, the union bound
-`7·((32/95)·ℓ₀/ℓ₁ + (1 − 32/95)/100)` (printed `0.114`) in `[0.1141, 0.1142)`; and at `ψ = 1/10` the one-time burst
-`((1 − ψ)/ψ)(1 + ln(1/ε_S)/ℓ₁)` (printed `97`) in `[97.39, 97.41)`. -/
+`7·((32/95)·ℓ₀/ℓ₁ + (1 − 32/95)/100)` (printed `0.115`) in `[0.1141, 0.1142)`; and at `ψ = 1/10` the one-time burst
+`((1 − ψ)/ψ)(1 + ln(1/ε_S)/ℓ₁)` (printed `98`) in `[97.39, 97.41)`. The paper prints each as a bound, rounded up. -/
 theorem worked_seat_rate :
     (0.02872 : ℝ) ≤ seatL0 1 (2 / 100) / seatL1 1 (2 / 100) ∧ seatL0 1 (2 / 100) / seatL1 1 (2 / 100) < 0.02873 ∧
     (9.8215 : ℝ) ≤ Real.log (1 / (1 / 1000)) / seatL1 1 (2 / 100) ∧
@@ -3367,16 +3367,18 @@ open Finset
 
 /-! ## Proposition 12.12 (a hold that lapses) -/
 
-/-- **Proposition 12.12(1), a hold that stands.** A release is an entry with `Q` approvals. If the honest seats
+/-- **Proposition 12.12(1)(a), a hold that stands.** A release is an entry with `Q` approvals. If the honest seats
 approve no release, every approval is the coalition's, so a coalition `C` whose members approve releases a held party
 only if `Q ≤ |C|`. -/
 theorem stands_release_le (Q : ℕ) (C approvers : Finset ℕ) (hhon : approvers ⊆ C) (hpass : Q ≤ approvers.card) :
     Q ≤ C.card := by
   exact hpass.trans (Finset.card_le_card hhon)
 
-/-- **Proposition 12.12(1), honest seats split.** The release and the upholding conflict and each needs `Q`
-approvals; `x` seats are lost (silent), so at most `N − x − C` honest seats vote, each for one of them (`a` for the
-release, `b` for the upholding). Then `2Q − N + x ≤ C`. This is `Veil.Levers.silent_conflict_le` with `h = x`. -/
+/-- **Proposition 12.12(1)(b), seats lost before the hold was made.** The hold is an entry that `Q` seats approved, and
+the release is another; no honest seat approves both. If the `x` lost seats approved neither, at most `N − x − C`
+honest seats approve, each one of the two (`a` the release, `b` the hold). Then `2Q − N + x ≤ C`. Where the seats were
+lost after the hold was made, `x` is `0` here, and the count is `2Q − N` (`Veil.StandingHold.release_needs`, on sets of
+seats). This is `Veil.Levers.silent_conflict_le` with `h = x`. -/
 theorem stands_split_le (N Q x C a b : ℤ) (hab : a + b ≤ N - x - C) (ha : Q ≤ C + a) (hb : Q ≤ C + b) :
     2 * Q - N + x ≤ C := by
   exact Veil.Levers.silent_conflict_le N Q x C a b hab ha hb
@@ -3401,9 +3403,10 @@ theorem lapse_release_iff_sets (N Q : ℕ) (X C : Finset ℕ) (hX : X ⊆ Finset
   rw [h1]
   omega
 
-/-- **Proposition 12.12(3).** With `Q + x ≤ N`: the split count of part 1 is the smaller of part 1's counts
-(`2Q − N + x ≤ Q`); the lapse count is below it exactly when `2N + 1 < 3Q + 2x`; and each lost seat lowers the lapse
-count by one and raises the split count by one. -/
+/-- **Proposition 12.12(3), seats lost before the hold was made.** With `Q + x ≤ N`: the count of part 1(b) is the
+smaller of part 1's counts (`2Q − N + x ≤ Q`); the lapse count is below it exactly when `2N + 1 < 3Q + 2x`; and each
+seat lost before the hold lowers the lapse count by one and raises the count of part 1(b) by one. For seats lost after
+the hold that count stays `2Q − N`: `Veil.StandingHold.lapse_below_standing`. -/
 theorem lapse_vs_stands (N Q x : ℤ) (hQx : Q + x ≤ N) :
     min Q (2 * Q - N + x) = 2 * Q - N + x ∧
     (N - Q + 1 - x < 2 * Q - N + x ↔ 2 * N + 1 < 3 * Q + 2 * x) ∧
@@ -3423,8 +3426,10 @@ theorem lapse_design (N f x : ℕ) (h : f + x ≤ N) : N - (N - f - x) + 1 - x =
   omega
 
 /-- **Proposition 12.12, the worked numbers** (`examples/relief_deadline.py`). `N = 100`, `Q = 67`: the harmful level
-is `34`; with two seats lost, lapse releases from `32` seats (the coalition of `32` releases), where a hold that stands
-needs `67`, or `36` with the honest seats split; with `31` seats lost, `3` captured seats release. -/
+is `34`; with two seats lost, lapse releases from `32` seats (the coalition of `32` releases). A hold that stands needs
+`67`, or, where no honest seat that approved it approves the release, `34`, and `36` only if the two seats were lost
+before the hold was made; without that rule no count of captured seats bounds a release (Proposition 12.12(1)). With
+`31` seats lost, `3` captured seats release under lapse. -/
 theorem worked_lapse :
     Veil.harmfulLevel 100 67 = 34 ∧ (100 : ℤ) - 67 + 1 - 2 = 32 ∧ (2 : ℤ) * 67 - 100 + 2 = 36 ∧
     (100 : ℤ) - 67 + 1 - 31 = 3 ∧ (100 - 2 - 32 < (67 : ℤ)) ∧ ¬ (100 - 1 - 32 < (67 : ℤ)) := by

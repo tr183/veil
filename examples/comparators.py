@@ -98,8 +98,13 @@ print(f"  all work first in, first out: wait <= {float(T + Y0/Om):.2f} rounds")
 print(f"  urgent first (strict priority): urgent wait <= T + Y0u/Omega = {float(T + Y0u/Om):.2f};"
       f" the rest <= (Omega T + Y0)/(Omega - Y1u) = {float((Om*T + Y0)/(Om - Y1u)):.2f}")
 for Omr in (F(5), F(10)):
+    if Y1 - Y1u <= Om - Omr:                          # Proposition 13.1 asks that the rest arrive no faster than served
+        rest = f"the rest <= T + (Y0-Y0u)/(Omega-Omega_r) = {float(T + (Y0-Y0u)/(Om-Omr)):.2f}"
+    else:
+        rest = (f"the rest have no bound (they may arrive at {float(Y1-Y1u):.0f} a round"
+                f" and {float(Om-Omr):.0f} a round are left)")
     print(f"  reserve of rate {float(Omr):.0f} for urgent work: urgent wait <= T + Y0u/Omega_r = {float(T + Y0u/Omr):.2f};"
-          f" the rest <= T + (Y0-Y0u)/(Omega-Omega_r) = {float(T + (Y0-Y0u)/(Om-Omr)):.2f}")
+          f" {rest}")
 
 print("\n== Lever 139: spreading the fall over factors whose stock buys a reciprocal cut (Proposition 8.4)")
 for cut in (10, 100, 10**4):

@@ -50,7 +50,7 @@ def exact_delay(eta, omega, D):
 print("\nProposition 7.21 bound eta/(eta+kappa) + D*eta, kappa = (1-eta)*omega, against L = 0.009:")
 print(" omega   D   bound        exact(const)  bound/L   factor below 'charged in delta at 1'")
 for omega in (F(1, 100), F(1, 20), F(1, 10), F(1, 2), F(9, 10)):
-    for D in (0, 1, 5):
+    for D in (0, 1, 5, 20):
         b = race(eta, omega) + D * eta
         ex = exact_delay(eta, omega, D)
         assert ex <= b
@@ -65,6 +65,12 @@ for R, x in ((10, 3), (10, 5), (20, 5)):
         miss = sum(comb(R, j) * tau_b ** j * (1 - tau_b) ** (R - j) for j in range(0, x))
         print(f"  R={R:2d} x={x}: ordinary escape closes the class with chance {float(false_close):.2e}; "
               f"a bypass passing replays with chance {float(tau_b):.1f} escapes the test with chance {float(miss):.2e}")
+
+# Replays run in one round share its state: a blind round passes all of them.
+clear = sum(comb(20, j) * (rho ** k) ** j * (1 - rho ** k) ** (20 - j) for j in range(5, 21))
+for where, blind in (("a round after the escape's", s), ("the escape's own round", s / iota)):
+    print(f"  all 20 replays in {where} (blind with chance {float(blind):.3f}): an ordinary escape closes the class at "
+          f"five passes with chance {float(blind + (1 - blind) * clear):.4f}")
 
 # What the bound does to the structural charge: a bypass class that exists unfound with chance p_b is charged
 # p_b in delta_str (the certificate fails, harm counted as certain); with closure, at most p_b * bound.

@@ -138,9 +138,9 @@ kap = (1 - iota[k]) * r
 print(f'break-even horizon: removal is at least as good once T >= M/(mP kappa) = {fl(M / (mP * kap), 2)} rounds')
 for room in (False, True):
     roomterm = N * (c + u0) if room else 0
-    D0 = c * m + U + roomterm
     for unl, nF in (('unlinked unit open', 1), ('unlinked unit closed', 0)):
         DR = c * nF + U + roomterm
+        D0 = DR + c * mP                          # Proposition 10.5(2)
         lvl_ledger = L / (T * D0)
         lvl_rem = L / (T * DR + M * c / kap)      # removal_level_feasible: affordable
         # exact level: largest l with T*DR*l + M*c*l/(c*l + kap) <= L, by bisection
@@ -173,7 +173,7 @@ for k in (2, 3):
     th = L * kap / (c * (M - L))                    # once_cap_iff
     print(f'k = {k}, no per-round terms (U = 0, no room, unlinked unit closed): every party at '
           f'min(1, {fl(th, 2)}) = {min(F(1), th)} forever; once-charge {sci(M * c / (c + kap))}. '
-          f'Ledger only: full service lasts {fl(L / (c * m), 1)} rounds.')
+          f'Ledger only: full service lasts {fl(L / (c * mP), 1)} rounds ({fl(L / (c * m), 1)} with that unit open).')
 c = gamma * iota[2]
 kap = (1 - iota[2]) * g
 print('per-round certified hazard per unit of work at the common level (k = 2):')

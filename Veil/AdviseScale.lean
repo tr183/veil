@@ -512,7 +512,8 @@ theorem cover_bound_zero_iff (E : Finset (V × V)) (S : Finset V) :
 
 /-- **The least is `0` exactly when a cover fits the budget.** At unit costs a configuration's cost is the number of
 safeguards on, so some configuration within the budget `k` has bound `0` exactly when the graph has a vertex cover of
-at most `k` vertices. Deciding it is therefore NP-hard, with every number `0` or `1`. -/
+at most `k` vertices. Vertex cover is NP-complete (Garey, Johnson, and Stockmeyer 1976;
+not stated or checked here), so deciding it is NP-hard, with every number `0` or `1`. -/
 theorem least_zero_iff_cover (E : Finset (V × V)) (k : ℕ) :
     (∃ S : Finset V, S.card ≤ k ∧ ∑ e ∈ E, offTerm S e.1 * offTerm S e.2 = 0) ↔
       ∃ S : Finset V, S.card ≤ k ∧ ∀ e ∈ E, e.1 ∈ S ∨ e.2 ∈ S := by

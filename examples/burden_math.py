@@ -112,11 +112,12 @@ print(f'   the robust form keeps {(lvlRob - lvl0) / (lvlR - lvl0):.0%} of remova
 mP = m - 1
 print(f'   break-even horizon: paper M/(mP kappa) = {5 / (mP * kap):.3f} rounds; robust M/(mP (1 - s) kappa\') ='
       f' {5 / (mP * (1 - s) * kap_c):.3f} rounds')
-# full service with no records, no room, the unlinked unit closed (all m units removal-backed)
+# full service with no records, no room, the unlinked unit closed (the mP units left are all removal-backed)
 once_paper = 5 * c2 / kap
 once_rob = 5 * c_clear / kap_c
-per_round_rob = g * s * m
-print(f'   no records, no room, unlinked unit closed: ledger alone serves full demand for {L / (c2 * m):.1f} rounds;'
+per_round_rob = g * s * mP
+print(f'   no records, no room, unlinked unit closed: ledger alone serves full demand for {L / (c2 * mP):.1f} rounds'
+      f' ({L / (c2 * m):.1f} with that unit open);'
       f' removal with the premise forever after a one-time {once_paper:.2e}; without it'
       f' {(L - once_rob) / per_round_rob:.1f} rounds (one-time {once_rob:.2e}, then {per_round_rob:.1e} a round)')
 

@@ -336,7 +336,7 @@ for p in (4, 5):
     assert admit(4, p, lim[p], "G2", f"r{rid}")
 dup = f"r{rid}"
 print(f"  duplicate delivery of {dup} to G2: one commitment (recognized by its request identifier, not logged again)")
-# S6 restarts by replaying the signed log through its kernel; S2 (seeded fault) reloads its configuration
+# S1 restarts by replaying the signed log through its kernel; S2 (seeded fault) reloads its configuration
 s1 = fresh()
 for e in log:
     if e["kind"] in ("newRound", "admit", "refer", "resolve", "exit"):

@@ -62,8 +62,8 @@ theorem clause_passes_minimal_iff {n : ℕ} (σ : Fin n → Bool) (C : List (Fin
 /-- **Some gate serves every task and stops every clause exactly when the formula is satisfiable (Section 4, after
 Theorem 4.1).** For variables `Fin n` and a list of clauses (lists of literals): some public gate passes, for every task
 `i`, one of its two routes (through `a_i` or through `b_i`) and stops every clause route, exactly when some assignment
-makes a literal of every clause true. With clauses of three literals this is the reduction from 3-SAT that makes the
-choice of routes NP-hard. -/
+makes a literal of every clause true. With clauses of three literals this is the map of the reduction from 3-SAT; that 3-SAT
+is NP-hard, and so the choice of routes, is cited and not checked here. -/
 theorem gate_exists_iff_sat {n : ℕ} (clauses : List (List (Fin n × Bool))) :
     (∃ g : Fin n × Bool → Bool,
       (∀ i, passes g [⟨(i, true), true⟩] = true ∨ passes g [⟨(i, false), true⟩] = true) ∧

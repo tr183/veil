@@ -43,7 +43,7 @@
   all work first in, first out: wait <= 3.50 rounds
   urgent first (strict priority): urgent wait <= T + Y0u/Omega = 1.50; the rest <= (Omega T + Y0)/(Omega - Y1u) = 3.89
   reserve of rate 5 for urgent work: urgent wait <= T + Y0u/Omega_r = 3.00; the rest <= T + (Y0-Y0u)/(Omega-Omega_r) = 3.67
-  reserve of rate 10 for urgent work: urgent wait <= T + Y0u/Omega_r = 2.00; the rest <= T + (Y0-Y0u)/(Omega-Omega_r) = 5.00
+  reserve of rate 10 for urgent work: urgent wait <= T + Y0u/Omega_r = 2.00; the rest have no bound (they may arrive at 14 a round and 10 a round are left)
 
 == Lever 139: spreading the fall over factors whose stock buys a reciprocal cut (Proposition 8.4)
   cut the floor     10-fold with 1 factor(s): each stock grows 10.00-fold (total spending 10.00 times one stock's start)

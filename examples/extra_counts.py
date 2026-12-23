@@ -5,6 +5,9 @@
 2. X2: the honest window bought per planted honest case: n_H = ceil(ln(1/delta_s)/(-ln(1 - epsW/Jbar))) cases certify
    a panel wrongful rate epsW/Jbar with none wrongful; the window is Jbar/(psi piH); their ratio.
 3. Under Proposition S3.2 the break-even condition for removal is M <= T mP (1 - s) kappa', kappa' = (1 - rho^k) r.
+4. The KL test of part 1 is for one look at a count fixed in advance: the chance, when r equals what B1 needs, that it
+   certifies at some count up to n when checked after every case (review 5), exact, by a dynamic
+   program over the running count.
 """
 import math
 
@@ -71,3 +74,38 @@ print(f'   in closed form, rounds per case ~ epsW/(ln(1/delta_s) psi piH): {epsW
 kc = (1 - rho ** 2) * 0.7219
 print(f'\n3. S3.2 break-even: M/(mP (1 - s) kappa\') = {M / (mP * (1 - s) * kc):.4f} rounds'
       f' (kappa\' = {kc:.4f}; the paper\'s M/(mP kappa) = {M / (mP * (1 - i2) * 0.7219):.4f})')
+
+
+def least_certifying(n):
+    """Least y with kl_lcb(y/n, n, DS) >= need_r (n + 1 if none); kl_lcb rises with y."""
+    lo, hi = 0, n + 1
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if mid <= n and kl_lcb(mid / n, n, DS) >= need_r:
+            hi = mid
+        else:
+            lo = mid + 1
+    return lo
+
+
+def ever_certified(N, p):
+    """P[some n <= N has at least least_certifying(n) removals among n cases], each removed with chance p."""
+    live, hit = [1.0], 0.0
+    for n in range(1, N + 1):
+        nxt = [0.0] * (len(live) + 1)
+        for k, m in enumerate(live):
+            nxt[k] += m * (1 - p)
+            nxt[k + 1] += m * p
+        for k in range(least_certifying(n), n + 1):
+            hit += nxt[k]
+            nxt[k] = 0.0
+        live = nxt
+    return hit
+
+
+print(f'\n4. The KL test of part 1 checked after every case, not once: removal chance exactly {need_r:.5f}')
+for N in (101, 3580):
+    once = binom_sf(least_certifying(N), N, need_r)
+    ever = ever_certified(N, need_r)
+    print(f'   to {N:,} cases: once at {N:,}, {once:.6f} ({once / DS:.2f} delta_s); '
+          f'after every case, {ever:.6f} ({ever / DS:.2f} delta_s)')

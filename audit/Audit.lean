@@ -245,6 +245,26 @@ import Veil.Chooser
 import Veil.ChooserControls
 import Veil.Pause
 import Veil.PauseControls
+import Veil.BlindRace
+import Veil.BlindRaceControls
+import Veil.ReleaseCharge
+import Veil.ReleaseChargeControls
+import Veil.GrowingLevel
+import Veil.GrowingLevelControls
+import Veil.AssumedAdversary
+import Veil.AssumedAdversaryControls
+import Veil.CaptureHorizon
+import Veil.CaptureHorizonControls
+import Veil.AdviceHardness
+import Veil.AdviceHardnessControls
+import Veil.StandingHold
+import Veil.StandingHoldControls
+import Veil.Tolerance
+import Veil.ToleranceControls
+import Veil.WeighedAccount
+import Veil.WeighedAccountControls
+import Veil.Judgment
+import Veil.JudgmentControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -290,5 +310,10 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.HiddenFieldsControls, `Veil.StandbySeats, `Veil.StandbySeatsControls, `Veil.RemovalDebit,
   `Veil.RemovalDebitControls, `Veil.Substitution, `Veil.SubstitutionControls, `Veil.ServiceOrder,
   `Veil.ServiceOrderControls, `Veil.AdvicePlans, `Veil.AdvicePlansControls, `Veil.CapsPlants,
-  `Veil.CapsPlantsControls, `Veil.Chooser, `Veil.ChooserControls, `Veil.Pause, `Veil.PauseControls]
+  `Veil.CapsPlantsControls, `Veil.Chooser, `Veil.ChooserControls, `Veil.Pause, `Veil.PauseControls,
+  `Veil.BlindRace, `Veil.BlindRaceControls, `Veil.ReleaseCharge, `Veil.ReleaseChargeControls, `Veil.GrowingLevel,
+  `Veil.GrowingLevelControls, `Veil.AssumedAdversary, `Veil.AssumedAdversaryControls, `Veil.CaptureHorizon,
+  `Veil.CaptureHorizonControls, `Veil.AdviceHardness, `Veil.AdviceHardnessControls, `Veil.StandingHold,
+  `Veil.StandingHoldControls, `Veil.Tolerance, `Veil.ToleranceControls, `Veil.WeighedAccount,
+  `Veil.WeighedAccountControls, `Veil.Judgment, `Veil.JudgmentControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
