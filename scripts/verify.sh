@@ -84,6 +84,11 @@ MODULES="Veil.Gate Veil.Ledger Veil.Continuation Veil.TopSum Veil.RoleLottery Ve
   Veil.ShortBoundsIIIControls Veil.GuardCounts Veil.GuardCountsControls Veil.TextRemarksII Veil.TextRemarksIIControls
   Veil.GreedyBudget Veil.GreedyBudgetControls Veil.StepCounts Veil.StepCountsControls Veil.FewBags
   Veil.FewBagsControls Veil.LastParts Veil.LastPartsControls
+  Veil.PolyTime Veil.HardProblems Veil.PolyTimeControls Veil.GateHardness Veil.GateSort Veil.TuringLink
+  Veil.GateHardnessControls Veil.AdviceNPTools Veil.AdviceNP Veil.AdviceNPSearch Veil.AdviceNPReadOnce
+  Veil.AdviceNPTuring Veil.AdviceNPControls Veil.AdviceCostTools Veil.AdviceCostBinary Veil.AdviceCostTables
+  Veil.AdviceCost Veil.AdviceCostSearch Veil.AdviceCostTerms Veil.AdviceCostChecker Veil.AdviceCostLedger
+  Veil.AdviceCostTuring Veil.AdviceCostControls
   VeilCtl.Restart VeilAudit.Core"
 NMOD=$(echo $MODULES | wc -w | tr -d ' ')
 V="$ROOT/.lake/verify"

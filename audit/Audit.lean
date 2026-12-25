@@ -319,6 +319,29 @@ import Veil.FewBags
 import Veil.FewBagsControls
 import Veil.LastParts
 import Veil.LastPartsControls
+import Veil.PolyTime
+import Veil.HardProblems
+import Veil.PolyTimeControls
+import Veil.GateHardness
+import Veil.GateSort
+import Veil.TuringLink
+import Veil.GateHardnessControls
+import Veil.AdviceNPTools
+import Veil.AdviceNP
+import Veil.AdviceNPSearch
+import Veil.AdviceNPReadOnce
+import Veil.AdviceNPTuring
+import Veil.AdviceNPControls
+import Veil.AdviceCostTools
+import Veil.AdviceCostBinary
+import Veil.AdviceCostTables
+import Veil.AdviceCost
+import Veil.AdviceCostSearch
+import Veil.AdviceCostTerms
+import Veil.AdviceCostChecker
+import Veil.AdviceCostLedger
+import Veil.AdviceCostTuring
+import Veil.AdviceCostControls
 import VeilCtl.Restart
 
 run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Veil.TopSum,
@@ -381,5 +404,10 @@ run_cmd VeilAudit.run "veil" #[`Veil.Gate, `Veil.Ledger, `Veil.Continuation, `Ve
   `Veil.ShortBoundsII, `Veil.ShortBoundsIIControls, `Veil.ShortBoundsIII, `Veil.ShortBoundsIIIControls,
   `Veil.GuardCounts, `Veil.GuardCountsControls, `Veil.TextRemarksII, `Veil.TextRemarksIIControls, `Veil.GreedyBudget,
   `Veil.GreedyBudgetControls, `Veil.StepCounts, `Veil.StepCountsControls, `Veil.FewBags, `Veil.FewBagsControls,
-  `Veil.LastParts, `Veil.LastPartsControls]
+  `Veil.LastParts, `Veil.LastPartsControls,
+  `Veil.PolyTime, `Veil.HardProblems, `Veil.PolyTimeControls, `Veil.GateHardness, `Veil.GateSort, `Veil.TuringLink,
+  `Veil.GateHardnessControls, `Veil.AdviceNPTools, `Veil.AdviceNP, `Veil.AdviceNPSearch, `Veil.AdviceNPReadOnce,
+  `Veil.AdviceNPTuring, `Veil.AdviceNPControls, `Veil.AdviceCostTools, `Veil.AdviceCostBinary, `Veil.AdviceCostTables,
+  `Veil.AdviceCost, `Veil.AdviceCostSearch, `Veil.AdviceCostTerms, `Veil.AdviceCostChecker, `Veil.AdviceCostLedger,
+  `Veil.AdviceCostTuring, `Veil.AdviceCostControls]
 run_cmd VeilAudit.run "restart" #[`VeilCtl.Restart]
