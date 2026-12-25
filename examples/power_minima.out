@@ -10,7 +10,7 @@ Section 7, 15/1000: truth p = 1/100, certify below x0 = 3/200, delta = 1/6000, p
    first n with the power: 10,010 (largest certifying count y = 108, power 0.801981; at n = 10,009: y = 107, power 0.773915)
    n from which the power holds at every larger n: 10,322 (at n = 10,321: y = 111, power 0.795473)
    n between the first and the last of these with power below the target: 176 (from 10,017 to 10,321)
-Section S3 item 4, five classes (delta_s/5 each, joint power 0.8): truth p = 1/100, certify below x0 = 3/200, delta = 1/30000, power >= 4/5^(1/5) = 0.956352; scan n = 14,000..24,694
+Section S10 item 4, five classes (delta_s/5 each, joint power 0.8): truth p = 1/100, certify below x0 = 3/200, delta = 1/30000, power >= 4/5^(1/5) = 0.956352; scan n = 14,000..24,694
    below the scan: the randomized Neyman-Pearson power at n = 13,999 is 0.898423 (to the fifth power 0.585336) < 0.8, and it cannot fall as n grows: no n < 14,000 has the power
    above the scan: with a = 23251/2000000, y = floor(a n) certifies with power >= the target at every n >= 24,694 (Chernoff)
    first n with the power: 16,332 (largest certifying count y = 185, power 0.957272; at n = 16,331: y = 184, power 0.950038)

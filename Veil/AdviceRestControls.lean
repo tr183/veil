@@ -40,7 +40,7 @@ theorem read_twice_magnifies : ¬ (Route.either (.term ()) (.term ())).ReadOnce 
   refine ⟨by simp [Route.ReadOnce, Route.terms], by simp [Route.Bare], ?_⟩
   simp only [Route.eval, oplus]; rw [abs_of_nonneg] <;> norm_num
 
-/-- **The routes that the least plan leaves at zero count (Proposition 10.30(b), Appendix F.2).** One party with unit
+/-- **The routes that the least plan leaves at zero count (Proposition 10.30(b), Section S6.2).** One party with unit
 demand: the least hazard over plans is the lesser of its escape chance and its outside rate. One configuration has
 `(1/10, 1/2)`, exact; the other is estimated at `(1/8, 1/4)`, its outside rate off by at most `5`, truly `1/20`. On the
 estimates both serve, so the routes their least plans charge are exact, and the first is least; truly the second is. -/

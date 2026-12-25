@@ -1115,7 +1115,7 @@ theorem strictTop_unique {n : ℕ} (x : Fin (n + 1) → ℝ) (i j : Fin (n + 1))
   linarith
 
 open Classical in
-/-- **Safeguard F29 (findings by rank among honest controls; Proposition S3.3(1)).** Let the statistics of a
+/-- **Safeguard F29 (findings by rank among honest controls; Proposition S10.3(1)).** Let the statistics of a
 configuration (entry `0`) and of `n` honest controls be exchangeable: for each `i` a bijection of the outcomes that
 keeps their law swaps entries `0` and `i`. Then the configuration is strictly above every control with chance at most
 `1/(n + 1)`, and exactly `1/(n + 1)` when ties have chance zero (some entry is always strictly the largest). -/
@@ -1173,7 +1173,7 @@ theorem row_254_rank {Ω : Type*} [Fintype Ω] {n : ℕ} (w : Ω → ℝ) (hw : 
         ((n : ℝ) + 1) * ∑ ω, (if strictTop (X ω) 0 then w ω else 0) = 1) := by
   exact safeguard_F29_rank w hw hw1 X σ hσw hσX
 
-/-- **Safeguard F29, the number of controls (Proposition S3.3(2)).** A trial cap `J̄` at the charge `ε_W/J̄` needs
+/-- **Safeguard F29, the number of controls (Proposition S10.3(2)).** A trial cap `J̄` at the charge `ε_W/J̄` needs
 `n ≥ J̄/ε_W − 1` controls: then `J̄/(n + 1) ≤ ε_W`. -/
 theorem safeguard_F29_controls (J εW : ℝ) (n : ℕ) (hε : 0 < εW) (hn : J / εW - 1 ≤ n) :
     J / ((n : ℝ) + 1) ≤ εW := by

@@ -1,5 +1,5 @@
 /-
-veil: release 57, the short bounds of Section S9.13 that the catalog uses: numbers (2), (3), (5), (6) and (7). PROOFS,
+veil: release 57, the short bounds of Section S5.13 that the catalog uses: numbers (2), (3), (5), (6) and (7). PROOFS,
 23 December 2026.
 The statements are those of statements/ShortBoundsII_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
@@ -15,7 +15,7 @@ import Veil.WearOut
 /-!
 # Veil.ShortBoundsII: margins, floors, shares and lives
 
-Statements of Section S9.13, "Short bounds that the catalog uses", by their numbers there. Rounds count from `0`.
+Statements of Section S5.13, "Short bounds that the catalog uses", by their numbers there. Rounds count from `0`.
 
 - (2) The margin of a stock. `Gated`: the gate of Proposition 11.4(a), with exposure `z t` that it does not count,
   holds its upper stock at most at `x − y`. `margin_chance`, `margin_failed_rounds`, `counted_at_the_ceiling`;
@@ -57,7 +57,7 @@ theorem uncounted_adds (X U r d e w : ℕ → ℝ) (ϱ ν : ℝ) (hX : ∀ t, X 
     rw [hX, hU, sum_range_succ]
     exact ⟨by linarith [(hd t).1, hw t], by nlinarith [(hd t).2]⟩
 
-/-- (definition) The setting of (2) in Section S9.13. `X` is the stock, `U` the gate's upper stock, `r` the recovery,
+/-- (definition) The setting of (2) in Section S5.13. `X` is the stock, `U` the gate's upper stock, `r` the recovery,
 `ν` the potency, at most `νb`, `e` the exposure that the gate counts, and `z` what runs and the gate does not count.
 The gate holds `U` at most at `x − y`. -/
 structure Gated (X U r ν e z : ℕ → Ω → ℝ) (ϱ νb x y : ℝ) : Prop where
@@ -70,7 +70,7 @@ structure Gated (X U r ν e z : ℕ → Ω → ℝ) (ϱ νb x y : ℝ) : Prop wh
   start : ∀ ω, 0 ≤ X 0 ω ∧ X 0 ω ≤ U 0 ω
   held : ∀ t ω, U t ω ≤ x - y
 
-/-- **The margin of a stock (Section S9.13(2)).** If the gate holds its upper stock at most at `x − y`, with `y > 0`,
+/-- **The margin of a stock (Section S5.13(2)).** If the gate holds its upper stock at most at `x − y`, with `y > 0`,
 the stock ever passes `x` with chance at most `νb E[∑ z t] / y`, whatever the gate does not count. -/
 theorem margin_chance {X U r ν e z : ℕ → Ω → ℝ} {ϱ νb x y : ℝ} (h : Gated X U r ν e z ϱ νb x y) (hϱ : 0 ≤ ϱ)
     (hy : 0 < y) (hz : ∀ t, Measurable (z t)) :
@@ -98,7 +98,7 @@ theorem margin_chance {X U r ν e z : ℕ → Ω → ℝ} {ϱ νb x y : ℝ} (h 
         meas_ge_le_lintegral_div (hS.const_mul _) (ENNReal.ofReal_pos.2 hy).ne' ENNReal.ofReal_ne_top
     _ = _ := by rw [lintegral_const_mul' _ _ ENNReal.ofReal_ne_top]
 
-/-- **The margin of a stock, by failed rounds (Section S9.13(2)).** Round `t` fails, `bad t`, with chance at most
+/-- **The margin of a stock, by failed rounds (Section S5.13(2)).** Round `t` fails, `bad t`, with chance at most
 `f t` (a bound given every past gives this), and only a round that fails adds to the stock what the gate does not
 count, `w t`, at most `b > 0`. Then the stock ever passes `x` with chance at most `∑ f t / (⌊y / b⌋ + 1)`. No
 independence is asked. -/
@@ -136,7 +136,7 @@ theorem margin_failed_rounds (X U r d e w : ℕ → Ω → ℝ) (ϱ νb x y b : 
         refine ENNReal.div_le_div_right (tsum_le_tsum fun t => ?_) _
         rw [lintegral_indicator_const (hbad t), one_mul]; exact hf t
 
-/-- **The margin of a stock, counted at the ceiling (Section S9.13(2)).** If on every path `z t ≤ (g − 1) e t`, a gate
+/-- **The margin of a stock, counted at the ceiling (Section S5.13(2)).** If on every path `z t ≤ (g − 1) e t`, a gate
 that counts `g νb` a unit keeps the stock at most `x` on every path. `Stock.gateAdm` is what the gate of Proposition
 11.4 admits. -/
 theorem counted_at_the_ceiling (X r ν z req : ℕ → ℝ) (ϱ νb x U₀ g : ℝ)
@@ -161,7 +161,7 @@ theorem counted_at_the_ceiling (X r ν z req : ℕ → ℝ) (ϱ νb x U₀ g : �
     have h6 := mul_le_mul_of_nonneg_left (hz t).2 hνb
     linarith
 
-/-- **The excess of audited operators (Section S9.13(2), with Proposition 12.21(3)).** Over `M` lives, let the exposure
+/-- **The excess of audited operators (Section S5.13(2), with Proposition 12.21(3)).** Over `M` lives, let the exposure
 `z j n` that life `j` runs uncounted in round `n` be at most `c`, in the text `(g − 1) E`, and let each round with an
 excess be found with chance at least `rate` given every past. In each life at most `ℓ` of it runs after the first
 finding. Then all of it is on average at most `M (c / rate + ℓ)`. If a finding ends the life at once, `ℓ = 0`
@@ -188,7 +188,7 @@ theorem excess_over_lives_lag [IsProbabilityMeasure μ] (M : ℕ) (F : Fin M →
           (hz j) (fun n => (hcheck j n).mono fun ω h h2 => h h2.1) (hlag j)
     _ = _ := by rw [sum_const, card_univ, Fintype.card_fin, nsmul_eq_mul]
 
-/-- **The excess of audited operators, where a finding ends the life at once (Section S9.13(2)).** Then all of it is on
+/-- **The excess of audited operators, where a finding ends the life at once (Section S5.13(2)).** Then all of it is on
 average at most `M c / rate`, in the text `M (g − 1) E / r`. -/
 theorem excess_over_lives [IsProbabilityMeasure μ] (M : ℕ) (F : Fin M → Filtration ℕ mΩ)
     (up excess found : Fin M → ℕ → Set Ω) (z : Fin M → ℕ → Ω → ℝ≥0∞) (hup : ∀ j n, MeasurableSet[F j n] (up j n))
@@ -208,7 +208,7 @@ end Margin
 
 section Floor
 
-/-- **The floor of the common cap (Section S9.13(3)).** Let every record `u p` be at most `u₀`, let the round have the
+/-- **The floor of the common cap (Section S5.13(3)).** Let every record `u p` be at most `u₀`, let the round have the
 positions `ι`, the places kept for newcomers included, and let the deliberate charge `K` be at most `c'` a unit of all
 exposure. The largest common level `θ` that fits the allotment `a` gives every position at least the lesser of its
 demand and `a / (n (c' + u₀))`. -/
@@ -241,7 +241,7 @@ theorem cap_floor {ι : Type*} [Fintype ι] [Nonempty ι] (K : (ι → ℝ) → 
   · rw [min_eq_right h2] at h1
     rw [min_eq_left ((hD p).2.trans h2), min_eq_left ((hD p).2.trans h1)]
 
-/-- **The floor, however many parties are the adversary's (Section S9.13(3)).** With the deliberate charge `c Top_m`,
+/-- **The floor, however many parties are the adversary's (Section S5.13(3)).** With the deliberate charge `c Top_m`,
 for any `m`, and `cI` a unit for all input within reach, `c' = c + cI`. With `cI = 0` this is `c' = c`, and with the
 potency for `c` it is the case in which the checks get no credit. -/
 theorem cap_floor_any_number {ι : Type} [Fintype ι] [DecidableEq ι] [Nonempty ι] (m : ℕ) (u D : ι → ℝ)
@@ -254,7 +254,7 @@ theorem cap_floor_any_number {ι : Type} [Fintype ι] [DecidableEq ι] [Nonempty
   have h1 := mul_le_mul_of_nonneg_left (Levers.more_topSum_le_sum e he m) hc
   linarith
 
-/-- **Without an allotment there is no floor (Section S9.13(3), last sentence).** Where refusing costs nothing, the
+/-- **Without an allotment there is no floor (Section S5.13(3), last sentence).** Where refusing costs nothing, the
 plan that serves no one has the least hazard, strictly, whatever the demands. -/
 theorem least_hazard_no_floor {ι : Type} [Fintype ι] [DecidableEq ι] (m : ℕ) (c : ℝ) (u : ι → ℝ) (hc : 0 ≤ c)
     (hu : ∀ p, 0 < u p) (e : ι → ℝ) (he : ∀ p, 0 ≤ e p) (hne : e ≠ 0) : hazard m c u 0 < hazard m c u e := by
@@ -272,7 +272,7 @@ theorem least_hazard_no_floor {ι : Type} [Fintype ι] [DecidableEq ι] (m : ℕ
   have := mul_nonneg hc h1
   linarith
 
-/-- **The numbers of (3) (Section S9.13), in Section 10's round.** The cap `a / (6c + U)` is `0.290`; with one more
+/-- **The numbers of (3) (Section S5.13), in Section 10's round.** The cap `a / (6c + U)` is `0.290`; with one more
 record at `u₀` it is `0.281`; with every record there `0.075`; with every party the adversary's `0.026`; with no
 credit for the checks `0.015`; with all input within reach `0.025` at `cI = c`, `0.020` with every record at `u₀` too,
 and `0.0009` at `cI = γ`. Each is stated as the interval that rounds to it. -/
@@ -311,7 +311,7 @@ theorem fails_and_known {Ω : Type*} {m mΩ : MeasurableSpace Ω} {μ : Measure 
         ofReal_integral_eq_lintegral_ofReal integrable_condExp.integrableOn (ae_restrict_of_ae h0)
     _ ≤ ∫⁻ ω in B, v ω ∂μ := lintegral_mono_ae ((ae_restrict_iff' (hm _ hB)).2 h)
 
-/-- **Shares of one level (Section S9.13(5)).** Round `t` takes `R t` new certificates, a number known before the
+/-- **Shares of one level (Section S5.13(5)).** Round `t` takes `R t` new certificates, a number known before the
 round's evidence; it may depend on the past. Given the past each is wrong with chance at most
 `δ / (2 (t + 1) (t + 2) R t)`, in the text `δ / (2 t (t + 1) R)` with rounds from `1`. Then all of them hold together
 but for chance `δ / 2`, however many claim. -/
@@ -360,7 +360,7 @@ theorem shares_of_one_level [IsProbabilityMeasure μ] (F : Filtration ℕ mΩ) (
     _ ≤ ∑' t : ℕ, ENNReal.ofReal (δ / 2 / ((t + 1) * (t + 2))) := tsum_le_tsum h2
     _ = _ := WearOut.split_allowance (δ / 2) (by positivity)
 
-/-- **The logarithms of (5) (Section S9.13).** `ln (2 · 100 · 101 · 10)` is `12.2` and `ln (2 · 10 ^ 6 (10 ^ 6 + 1))`
+/-- **The logarithms of (5) (Section S5.13).** `ln (2 · 100 · 101 · 10)` is `12.2` and `ln (2 · 10 ^ 6 (10 ^ 6 + 1))`
 is `28.3`, to one decimal. -/
 theorem worked_share_logs : 12.2 < Real.log (2 * 100 * 101 * 10) ∧ Real.log (2 * 100 * 101 * 10) < 12.25 ∧
     28.3 < Real.log (2 * 10 ^ 6 * (10 ^ 6 + 1)) ∧ Real.log (2 * 10 ^ 6 * (10 ^ 6 + 1)) < 28.35 := by
@@ -386,7 +386,7 @@ end OneLevel
 
 section Shares
 
-/-- **A party's share of a stock (Section S9.13(6)).** Each party `p` has a gate of its own, at the threshold `s p x`,
+/-- **A party's share of a stock (Section S5.13(6)).** Each party `p` has a gate of its own, at the threshold `s p x`,
 on its part of the upper stock, and the shares sum to at most `1`. The parts at the start sum to at least the stock
 then, and each is at most `s p x`: without that the claim fails (`ShortBoundsIIControls.start_above_its_share`). Then
 the stock is at most the sum of the parts, and at most `x`, in every round. -/
@@ -424,7 +424,7 @@ theorem share_of_stock {ι : Type*} [Fintype ι] (X r : ℕ → ℝ) (ν req : �
     _ = (∑ p, s p) * x := (sum_mul _ _ _).symm
     _ ≤ x := by nlinarith
 
-/-- **What a share is worth (Section S9.13(6)).** Party `p` can add `ϱ s x / νb` in every round, or any less: its gate
+/-- **What a share is worth (Section S5.13(6)).** Party `p` can add `ϱ s x / νb` in every round, or any less: its gate
 admits it, whatever came before and whatever the others do. -/
 theorem share_always_served (s ϱ νb x c₀ : ℝ) (req : ℕ → ℝ) (hϱ : 0 ≤ ϱ) (hϱ1 : ϱ ≤ 1) (hνb : 0 < νb)
     (hreq : ∀ t, 0 ≤ req t) (hc₀ : 0 ≤ c₀ ∧ c₀ ≤ s * x) (t : ℕ) (hle : req (t + 1) ≤ ϱ * (s * x) / νb) :
@@ -441,7 +441,7 @@ section Lives
 open RemovalDebit
 open GuaranteeStopped (forfeited certHeld)
 
-/-- **Lives: the first deposits charged once (Section S9.13(7), with Proposition 10.5).** Of `J` deposits the first
+/-- **Lives: the first deposits charged once (Section S5.13(7), with Proposition 10.5).** Of `J` deposits the first
 `Mstar`, a number fixed in advance, are charged once, and meet the premise of the race. The exposure of every later
 one is charged round by round: the allotment `a h` covers all their chances of a harm. Then the chance of a harm is at
 most the chance that a certificate fails plus `Mstar η / (η + κ) + L₀`, in which `J` does not enter. -/
@@ -494,7 +494,7 @@ theorem first_lives_charged_once {α : Type} [Fintype α] (P : Process α) (J Ms
       · rfl
       · exact sum_const_zero
 
-/-- (definition) The accounts of one holder (Section S9.13(7)). It starts with the capital `B`; in round `t` it takes
+/-- (definition) The accounts of one holder (Section S5.13(7)). It starts with the capital `B`; in round `t` it takes
 in `income t`, enters `enter t` identities, each with a deposit `b`, and ends `gone t` of those in force, by exit or
 removal, for which it gets back `refund t`, at most the share `1 − s` of their deposits. It never owes. -/
 structure Purse (B b s : ℝ) (free income refund : ℕ → ℝ) (enter gone : ℕ → ℕ) : Prop where
@@ -523,7 +523,7 @@ theorem identities_held {B b s : ℝ} {free income refund : ℕ → ℝ} {enter 
   push_cast
   linarith
 
-/-- **Lives: what a capital holds (Section S9.13(7)).** If each identity costs its holder at least the share `s` of a
+/-- **Lives: what a capital holds (Section S5.13(7)).** If each identity costs its holder at least the share `s` of a
 deposit `b`, at an exit as at a removal, the capital `B` holds at most `B / (s b)` identities over all time, those in
 force included. -/
 theorem identities_from_capital {B b s : ℝ} {free refund : ℕ → ℝ} {enter gone : ℕ → ℕ}
@@ -531,7 +531,7 @@ theorem identities_from_capital {B b s : ℝ} {free refund : ℕ → ℝ} {enter
     (∑ t ∈ range T, enter t : ℕ) ≤ B / (s * b) := by
   simpa using identities_held h hb hs hs1 T
 
-/-- **Lives: with an income (Section S9.13(7)).** With an income of at most `y` a round to each of `m` parties, at
+/-- **Lives: with an income (Section S5.13(7)).** With an income of at most `y` a round to each of `m` parties, at
 most `(B + T m y) / (s b)` over `T` rounds. -/
 theorem identities_with_income {B b s y : ℝ} {m : ℕ} {free income refund : ℕ → ℝ} {enter gone : ℕ → ℕ}
     (h : Purse B b s free income refund enter gone) (hb : 0 < b) (hs : 0 < s) (hs1 : s ≤ 1)

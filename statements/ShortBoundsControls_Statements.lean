@@ -7,7 +7,7 @@ import Mathlib
 import Veil.ShortBounds
 
 /-!
-# Veil.ShortBoundsControls: what the short bounds (1), (10), and (9) of Section S9.13 need, and their figures
+# Veil.ShortBoundsControls: what the short bounds (1), (10), and (9) of Section S5.13 need, and their figures
 
 **(1).** `false_certificate_attained`: at every level, every potency, and every `δ`, one class and one round attain
 the bound, and with the certificate false for certain the bound `L₀/ῑ`; `L₀ + δ'` alone is too low.
@@ -119,7 +119,7 @@ theorem oneRound_covered {a b δ : ℝ} (ha : 0 ≤ a ∧ a ≤ 1) (hb : 0 ≤ b
     (oneRound ha hb hδ g iota u hg hi0 hi1 hu).Covered (fun _ => 1) fun _ _ _ ω => if ω.1 = true then v else u := by
   sorry
 
-/-- **The bound of (1) is attained (Section S9.13(1)).** For every level `ῑ` in `(0, 1]`, every potency `c` in `[0,
+/-- **The bound of (1) is attained (Section S5.13(1)).** For every level `ῑ` in `(0, 1]`, every potency `c` in `[0,
 1]`, and every chance `δ` that the certificate is ever false, a ledger with one class and one round has an allowance
 of `c ῑ`, keeps every premise of `false_certificates`, and comes to harm with exactly the chance that the theorem
 allows. With the certificate false for certain it comes to harm with exactly `L₀/ῑ`, as `every_certificate_false`
@@ -133,7 +133,7 @@ theorem false_certificate_attained (iota c δ : ℝ) (hi0 : 0 < iota) (hi1 : iot
       (0 < c → 0 < δ → iota < 1 → X.L₀ + X.δ' < μ.real (⋃ t, X.S t)) := by
   sorry
 
-/-- **Own hazards that rest on the checks (Section S9.13(1)).** Let an own hazard be charged at `κ` a unit, the
+/-- **Own hazards that rest on the checks (Section S5.13(1)).** Let an own hazard be charged at `κ` a unit, the
 certificate be false with chance `δ`, and the own hazard be `κ'` where it is, `κ/ῑ ≤ κ' ≤ 1`. In a ledger with one
 class and one round the chance of a severe harm is then the bound of `false_certificates` plus `δ (κ' − κ/ῑ)`. So the
 bound fails as soon as the own hazard rises to more than `1/ῑ` times what is charged, and holds, with equality, at a
@@ -155,7 +155,7 @@ theorem worked_own_hazard : ∃ (μ : Measure (Bool × Bool)) (_ : IsProbability
         X.L₀ + X.δ' + ∑ j, X.δ j * min 1 (X.L₀ * ((1 - X.ib j) / X.ib j)) = 1 / 50 := by
   sorry
 
-/-- **A chance that rises after the count (Section S9.13(1), "The same for one count").** However many draws `n` are
+/-- **A chance that rises after the count (Section S5.13(1), "The same for one count").** However many draws `n` are
 taken before the class opens, each clean for certain, and whatever `s̄` and `ρ` the class is charged at: if every unit
 escapes the checks afterwards, the count adds `L₀ (1 − ῑ)/ῑ` in full, the most that any false certificate can. So
 `one_count` needs the chance to be the same after the count as during it. -/
@@ -221,7 +221,7 @@ noncomputable def openRounds (l N : ℕ) (iota : ℝ) (hi0 : 0 < iota) (hi1 : io
     rw [card_range] at h2
     exact_mod_cast h2
 
-/-- **The term of a certificate that is found is attained (Section S9.13(1)).** For every level `ῑ`, every `l`, and
+/-- **The term of a certificate that is found is attained (Section S5.13(1)).** For every level `ῑ`, every `l`, and
 every `N ≥ l`: a ledger whose one class has a false certificate for certain, found in round `0` with chance `w = 1`,
 and holds an exposure of `T̄ = 1` in the rounds `0` to `l`, keeps every premise of `found_and_closed`, and comes to
 harm with exactly the chance that theorem allows, `L₀ + δ γ (1 − ῑ) T̄ (1/w + l) = (l + 1)/(N + 1)`. -/
@@ -237,7 +237,7 @@ theorem found_and_closed_attained (l N : ℕ) (hN : l ≤ N) (iota : ℝ) (hi0 :
   sorry
 
 set_option exponentiation.threshold 1000 in
-/-- **The figures of Section 10's round (Section S9.13(1)).** At `L₀ = 9/1000`, `s̄ = 1/100`, and `ρ_A = 0.154`, so that
+/-- **The figures of Section 10's round (Section S5.13(1)).** At `L₀ = 9/1000`, `s̄ = 1/100`, and `ρ_A = 0.154`, so that
 `ῑ = 0.0335`: `L₀ (1 − ῑ)/ῑ` rounds to `0.260` and `L₀/ῑ` to `0.269`; and at `866` clean draws the most that a wrong
 count adds rounds to `1.8 × 10⁻⁸`. And `866` is the least number of clean draws at which
 `(1 − s̄)^n` is at most `1/6000`. -/
@@ -250,7 +250,7 @@ theorem worked_section_ten (L₀ s ρ ib : ℝ) (hL : L₀ = 9 / 1000) (hs : s =
 
 /-! ## 2. Work labeled low -/
 
-/-- **A hundred equal parties (Section S9.13(10)).** With a hundred parties of equal exposure `x > 0` labeled low, six
+/-- **A hundred equal parties (Section S5.13(10)).** With a hundred parties of equal exposure `x > 0` labeled low, six
 of them the adversary's, and a pooled share `r̄ = 1/100`, all the truly high work can be the adversary's: the six then
 hold `1/6` of their own exposure in it, and no allocation within the share gives any six parties more. -/
 theorem worked_hundred_parties (x : ℝ) (hx : 0 < x) :
@@ -261,7 +261,7 @@ theorem worked_hundred_parties (x : ℝ) (hx : 0 < x) :
       ∀ A : Finset (Fin 100), A.card = 6 → ∑ p ∈ A, H p ≤ 1 / 6 * ∑ _p ∈ A, x := by
   sorry
 
-/-- **Charging the pooled share by the unit (Section S9.13(10)).** The same round of a hundred equal parties, at any
+/-- **Charging the pooled share by the unit (Section S5.13(10)).** The same round of a hundred equal parties, at any
 charges `0 ≤ c_low < c_high`: there is truly high work within the certified `1/100` of the exposure labeled low whose
 deliberate charge is `c_low` a unit of `Top_6` plus `1/6` of the difference, while `c_low + (c_high − c_low)/100` a
 unit is less. -/
@@ -286,7 +286,7 @@ theorem chain_reaches (f g : Fin 3) : Relation.ReflTransGen chain f g ↔ f ≤ 
   sorry
 
 open Classical in
-/-- **The closure and the relation are both needed (Section S9.13(9)).** Function `0` is captured in round `0` for
+/-- **The closure and the relation are both needed (Section S5.13(9)).** Function `0` is captured in round `0` for
 certain, its holder seats `1` in round `1`, and the holder of `1` seats `2` in round `2`; a severe harm comes through
 `2` for certain, and through `0` and `1` never. Every premise of `seated_capture_charge` holds with `π = (1, 0, 0)`
 and `h = (0, 0, 1)`, and its bound, `1`, is the chance of the harm. With each function's own `h` in place of the sum,

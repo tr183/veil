@@ -10,7 +10,7 @@ import Veil.TextRemarks
 
 * `joint_pass_needed`: for `blind_in_part`, that each honest seat passes a plant with chance `c` is not enough.
 * `closeness_needed`: for `seat_tells_in_part`, a seat that can tell refuses honest requests alone.
-* `no_smaller_bound`: the paper's case (Section S9.11) in which a potency entered once at its mean, with a cap on the
+* `no_smaller_bound`: the paper's case (Section S5.11) in which a potency entered once at its mean, with a cap on the
   sum alone, brings a harm with chance `(2 − 1/N) L₀`: every premise of `entered_once_sum_capped` holds and its bound is
   reached.
 * `reserve_is_reached`: every premise of `reserve_first_one_level` holds, and the harm has chance `L + x_miss + δ`.
@@ -142,7 +142,7 @@ theorem chance_given_first (p : Bool × Bool → ℝ) (hp : ∀ i, 0 ≤ p i) (h
     · simp only [Set.indicator_apply, Set.mem_preimage, hb, ite_false]
   · exact ((measurable_from_top (f := g)).comp (comap_measurable _)).aestronglyMeasurable
 
-/-- **No smaller bound holds with a cap on the sum alone (Section 11; the case of Section S9.11).** For every `N ≥ 1`,
+/-- **No smaller bound holds with a cap on the sum alone (Section 11; the case of Section S5.11).** For every `N ≥ 1`,
 `γ > 0`, and `L₀ > 0` with `N L₀ ≤ 1` there is a law under which the potency is `N γ` with chance `1/N` and zero
 otherwise, so that the entry `γ` is its mean; a sign shows which before the first round, and the work spends the whole
 allowance on attempts in the first case and on own errors in the second. Every premise of

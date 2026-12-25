@@ -1,4 +1,4 @@
-"""Joint sensitivity and value of information (Section S3).
+"""Joint sensitivity and value of information (Section S10).
 Run: python3 -I sensitivity.py [N]   (needs numpy and scipy; default N = 400000, the run that made sensitivity.out)
 
 Premises are drawn independently and log-uniformly over a box around the worked values (on the odds scale for chances):

@@ -1,5 +1,5 @@
 /-
-veil: release 52, subsystems and their budgets (Propositions 5.8, 5.9, 10.25, and 10.26, and Lemma F.1). PROOFS,
+veil: release 52, subsystems and their budgets (Propositions 5.8, 5.9, 10.25, and 10.26, and Lemma S6.1). PROOFS,
 9 December 2026. The statements are those of statements/Decompose_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 It imports Mathlib alone.
@@ -10,7 +10,7 @@ import Mathlib
 # Veil.Decompose: the advice and the allowance by subsystems
 
 *Frontiers.* The frontier of a set is its minimal elements (`front`). Frontiers pass through any map that is
-monotone in each argument, within any feasible set closed downward (`front_image2`, Lemma F.1): so a subsystem
+monotone in each argument, within any feasible set closed downward (`front_image2`, Lemma S6.1): so a subsystem
 summarized by its frontier is a block of Proposition 10.23 at the next level (Proposition 10.25(a), (b), (d)). Merging
 frontiers of subsystems that share only resources is associative and commutative, and merging a list in any order
 gives the frontier of the sum (`merge_assoc`, `merge_comm`, `mergeAll_eq`, `mergeAll_perm`; Proposition 10.25(b)).
@@ -42,7 +42,7 @@ set_option linter.unusedSectionVars false
 
 namespace Veil.Decompose
 
-/-! ## Frontiers through a monotone map (Lemma F.1) -/
+/-! ## Frontiers through a monotone map (Lemma S6.1) -/
 
 section Frontier
 
@@ -76,7 +76,7 @@ theorem front_eq_of_covers {γ : Type*} [PartialOrder γ] {S T : Set γ} (h : Co
     obtain ⟨s, hs, hsy⟩ := h.2 y hy
     exact (hx.2 hs (hsy.trans hyx)).trans hsy
 
-/-- **Lemma F.1 (frontiers through a monotone map).** Let `f` be monotone in each argument, and `D` closed downward
+/-- **Lemma S6.1 (frontiers through a monotone map).** Let `f` be monotone in each argument, and `D` closed downward
 (the budget and the thresholds that become decidable at this node). If `P'` covers `P` and `Q'` covers `Q` from
 below, the feasible images of `P × Q` and of `P' × Q'` have the same frontier. With `P'`, `Q'` the frontiers of
 finite `P`, `Q` (`front_image2_fronts`), this is Proposition 10.25(a): a node's frontier is the frontier of the merged

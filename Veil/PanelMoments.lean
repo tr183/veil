@@ -1,6 +1,6 @@
 /-
 veil: release 57, panels beyond the certified share: a gap known as a mean, what pairs of seats certify, and a count of
-refusals answered by a hold (Section S9.7, after Propositions 7.3, 7.2, and 7.20a). PROOFS, 23 December 2026.
+refusals answered by a hold (Section S5.7, after Propositions 7.3, 7.2, and 7.20a). PROOFS, 23 December 2026.
 The statements are those of statements/PanelMoments_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 -/
@@ -368,7 +368,7 @@ theorem worked_gap : |(1 / 100 + (1 - 1 / 100) * (77 / 500) ^ 2 +
     linarith
 
 /-- (definition) The share of requests served at `k` seats when an honest seat's gap `d` is known as a mean only, in the
-model of Section S3, measurement 4: the target `0.015` over the bound of `mean_gap_chord`, capped at one, times the
+model of Section S10, measurement 4: the target `0.015` over the bound of `mean_gap_chord`, capped at one, times the
 honest requests that `k` seats pass, each refusing one in a hundred. A drawn seat's gap is `0.94 d`. -/
 noncomputable def meanGapServed (d : ℝ) (k : ℕ) : ℝ :=
   min 1 (0.015 / (1 / 100 + (1 - 1 / 100) * (77 / 500) ^ k + 94 / 100 * d * ((1 - (77 / 500) ^ k) / (1 - 77 / 500)))) *
@@ -393,7 +393,7 @@ theorem served_tail (d L u : ℝ) (k : ℕ) (hk : 6 ≤ k) (hd1 : d ≤ 1 / 10) 
   exact mul_le_mul ((min_le_right _ _).trans (div_le_div_of_nonneg_left (by norm_num) hL h2)) h3 (by positivity)
     (by positivity)
 
-/-- **The worked example's served shares with a mean gap (Section S3, measurement 4).** At the best number of seats a
+/-- **The worked example's served shares with a mean gap (Section S10, measurement 4).** At the best number of seats a
 mean gap of `0.03` leaves a served share of `0.3286`, at five seats, and one of `0.1` leaves `0.1185`, at four. -/
 theorem worked_gap_mean_served : (∀ k, 1 ≤ k → meanGapServed (3 / 100) k < 0.32857) ∧
     0.32856 < meanGapServed (3 / 100) 5 ∧ (∀ k, 1 ≤ k → meanGapServed (1 / 10) k < 0.11849) ∧

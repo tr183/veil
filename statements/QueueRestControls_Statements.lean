@@ -93,7 +93,7 @@ theorem longReview_flow (n : ℕ) :
   sorry
 
 /-- **Starts in order do not bound when a review ends (control for `Veil.QueueRest.fifo_wait`; the case after
-Proposition 13.1 in Section S9.13).** Two units are completed in every round while work waits (`Ω = 2`, `T = 0`), and
+Proposition 13.1 in Section S5.13).** Two units are completed in every round while work waits (`Ω = 2`, `T = 0`), and
 `Y₀ = 4`, `Y₁ = 1`. The reviews start in the order of admission, but a seat takes later work while the long review is
 unfinished. The bound for work admitted in round `0` is `0 + 1 + T + Y₀/Ω = 3`; the long review is unfinished then, and
 finished at `4`. -/

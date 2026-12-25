@@ -245,7 +245,7 @@ theorem late_excess_harm [IsProbabilityMeasure μ] (F : Filtration ℕ mΩ) (up 
     μ (⋃ n, up n ∩ {ω | 0 < x n ω} ∩ harm n) ≤ ENNReal.ofReal (γ * ((g - 1) * E / r + (g - 1) * E * d)) := by
   sorry
 
-/-- **Over `M` lives (Section S9.13(2)).** `M` operators' lives, each audited as in `late_excess`, that may overlap
+/-- **Over `M` lives (Section S5.13(2)).** `M` operators' lives, each audited as in `late_excess`, that may overlap
 and depend on one another in any way. The excess of all of them over all time is on average at most `M (g − 1) E / r`,
 and at most `M (g − 1) E d` more where a finding can come up to `d` rounds after its round. -/
 theorem late_excess_over_lives [IsProbabilityMeasure μ] (M : ℕ) (F : Fin M → Filtration ℕ mΩ)

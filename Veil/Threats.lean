@@ -1,6 +1,6 @@
 /-
 veil: the procedure selected, the cap owed, changes counted from the settlement, access before intake, and equal laws
-of observation (Propositions 5.6, 12.16, 12.17, S3.6 and the remark after Proposition 4.2). PROOFS, 5 December 2026.
+of observation (Propositions 5.6, 12.16, 12.17, S10.6 and the remark after Proposition 4.2). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/Threats_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
 `sorry`. The proofs are checked here: the word-for-word check, a build, the axiom audit and a replay.
@@ -17,7 +17,7 @@ Proposition 12.17: a test of each version against the one before admits a fall t
 versions; a test against the last settlement keeps every version within `G` of its settlement, and the falls approved
 explicitly cover the net fall less `G`. Version `0` counts as a settlement whether or not `S 0` holds, since
 `Nat.findGreatest` returns `0` when no version from `1` to `i` is a settlement.
-Proposition S3.6: access is the share that reaches intake times the rate among applicants, so bounds on both factors
+Proposition S10.6: access is the share that reaches intake times the rate among applicants, so bounds on both factors
 bound it; the rate among applicants alone bounds it by nothing, and can rise in every group while access falls.
 Section 4: where the harmful and the useful requests of a class have the same law of what a gate observes, every
 randomized gate passes the same share of the class's harmful mass as it serves of its useful mass.
@@ -542,9 +542,9 @@ theorem worked_ratchet :
     rw [Finset.sum_congr rfl hb]
     norm_num
 
-/-! ### Proposition S3.6 (access before intake) -/
+/-! ### Proposition S10.6 (access before intake) -/
 
-/-- **Proposition S3.6(1).** Of `N > 0` eligible people, `A > 0` reach intake and `S` are served on time: access
+/-- **Proposition S10.6(1).** Of `N > 0` eligible people, `A > 0` reach intake and `S` are served on time: access
 `S/N` is the share that reaches intake `A/N` times the rate among applicants `S/A`. -/
 theorem access_split (N A S : ℕ) (hN : 0 < N) (hA : 0 < A) :
     (S : ℚ) / N = ((A : ℚ) / N) * ((S : ℚ) / A) := by
@@ -552,7 +552,7 @@ theorem access_split (N A S : ℕ) (hN : 0 < N) (hA : 0 < A) :
   have hN' : (N : ℚ) ≠ 0 := by exact_mod_cast hN.ne'
   field_simp
 
-/-- **Proposition S3.6(2).** If the share that reaches intake is at least `α` and the rate among applicants at least
+/-- **Proposition S10.6(2).** If the share that reaches intake is at least `α` and the rate among applicants at least
 `r ≥ 0`, access is at least `α·r`. -/
 theorem access_lower (N A S : ℕ) (hN : 0 < N) (hA : 0 < A) (α r : ℚ) (hr0 : 0 ≤ r) (hα : α ≤ (A : ℚ) / N)
     (hr : r ≤ (S : ℚ) / A) : α * r ≤ (S : ℚ) / N := by
@@ -560,7 +560,7 @@ theorem access_lower (N A S : ℕ) (hN : 0 < N) (hA : 0 < A) (α r : ℚ) (hr0 :
   calc α * r ≤ ((A : ℚ) / N) * r := mul_le_mul_of_nonneg_right hα hr0
     _ ≤ ((A : ℚ) / N) * ((S : ℚ) / A) := mul_le_mul_of_nonneg_left hr (by positivity)
 
-/-- **Proposition S3.6(3), first sentence.** The rate among applicants bounds access from below by nothing: for every
+/-- **Proposition S10.6(3), first sentence.** The rate among applicants bounds access from below by nothing: for every
 `r ≤ 1` and every `ε > 0`, some counts `S ≤ A ≤ N` with `A > 0` have the rate among applicants `1`, at least `r`,
 and access below `ε`. -/
 theorem rate_bounds_nothing (r ε : ℚ) (hr : r ≤ 1) (hε : 0 < ε) :
@@ -572,7 +572,7 @@ theorem rate_bounds_nothing (r ε : ℚ) (hr : r ≤ 1) (hε : 0 < ε) :
   rw [Nat.cast_one]
   exact (one_div_lt hNpos hε).mpr hlt
 
-/-- **Proposition S3.6(3), second sentence.** A change can raise the rate among applicants in every group while
+/-- **Proposition S10.6(3), second sentence.** A change can raise the rate among applicants in every group while
 access falls in one group and in total: two groups of `50` eligible people, before the change `50` applicants and
 `40` served on time in each, after it `50` and `20` applicants with `45` and `18` served. -/
 theorem rate_rises_access_falls :
@@ -586,7 +586,7 @@ theorem rate_rises_access_falls :
   · norm_num
   · simp [Fin.sum_univ_two]; norm_num
 
-/-- **Proposition S3.6, the worked example.** The rate among applicants rises from `40/50` to `45/50` and `18/20`;
+/-- **Proposition S10.6, the worked example.** The rate among applicants rises from `40/50` to `45/50` and `18/20`;
 access in the second group falls from `40/50` to `18/50 = 36/100`; the total served on time falls from `80` to
 `63`; a share reaching intake of at least `40/100` and a rate of at least `90/100` give access at least `36/100`. -/
 theorem worked_intake :

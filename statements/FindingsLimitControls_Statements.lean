@@ -17,9 +17,9 @@ import Veil.FindingsLimit
 3. `rate_is_greatest`: no adversary that attempts at its first event with a chance above `1/Λ` can count on part (a),
    whatever its other requests. `free_requests_needed`: with requests such as an honest party sends, an attempt with
    any chance above zero is found more often than an honest party, so at the rate `1/Λ` part (a) fails, and the slower
-   adversary of Section S9.7 needs its raise.
+   adversary of Section S5.7 needs its raise.
 4. `harm_chance_needed`: attempts that never harm bring no harm.
-5. `harms_may_show`: the bound on the slower adversary's record in total variation (Section S9.7) holds for records
+5. `harms_may_show`: the bound on the slower adversary's record in total variation (Section S5.7) holds for records
    without a harm; where a harm shows in the record, it fails.
 -/
 
@@ -246,7 +246,7 @@ theorem harm_chance_needed (p : unitInterval) (a : ℕ → unitInterval)
 noncomputable def glaring : Setting Bool Bool :=
   steady (Measure.dirac false) (Measure.dirac true) id measurable_id {true} (measurableSet_singleton _)
 
-/-- **(control) The bound in total variation is about records without a harm** (Section S9.7: "the law of its record is
+/-- **(control) The bound in total variation is about records without a harm** (Section S5.7: "the law of its record is
 within `c π √((Λ - 1)/12)` of the honest one in total variation"). Let every attempt harm, and let the harm leave a
 sign that no honest party leaves. No attempt is without a harm, so the premise holds with `Λ = 1`, and the bound is
 zero for every `c`. The adversary that attempts at event `t` with chance `c/t`, its other requests such as an honest

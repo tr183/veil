@@ -1,5 +1,5 @@
 /-
-veil: release 57, short bounds of Section S9.13 and notes beside them, third part. STATEMENTS, 23 December 2026.
+veil: release 57, short bounds of Section S5.13 and notes beside them, third part. STATEMENTS, 23 December 2026.
 Every proof here is `sorry`. The proof file `Veil/ShortBoundsIII.lean` repeats every statement word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 -/
@@ -12,18 +12,18 @@ import Veil.Install
 import Veil.Streamline
 
 /-!
-# Veil.ShortBoundsIII: Section S9.13, items (4), (8), and (11), and notes beside them
+# Veil.ShortBoundsIII: Section S5.13, items (4), (8), and (11), and notes beside them
 
-1. *Outside terms and judgments.* `overstated_outside`: S9.13(4). `terms_too_high_planned`, `terms_too_high_assumed`:
+1. *Outside terms and judgments.* `overstated_outside`: S5.13(4). `terms_too_high_planned`, `terms_too_high_assumed`:
    what a plan costs that is least at outside terms stated too high, for the two adversaries of Section 10.
-   `three_numbers`: `max(a, O) ≤ H ≤ a + O` for a round's plan, with refusals and shares apart (Section S9.10).
+   `three_numbers`: `max(a, O) ≤ H ≤ a + O` for a round's plan, with refusals and shares apart (Section S5.10).
    `too_low_product`: Proposition 13.18(a), read on the product `γ ῑ`. `capital_count`: the count of parties when the
    capital is stated too low. `lineage_share_cap`, `worked_lineage_caps`: the common cap by the share of the lineages
    that may be adversarial.
-2. *S9.13(8), judges under a flood.* `judges_under_flood`, `largest_docket_enough`.
-3. *S9.13(11), one line each.* `units_to_finding`, `split_secret`, `captured_reader`, `out_of_pool`, `carriers_reach`,
+2. *S5.13(8), judges under a flood.* `judges_under_flood`, `largest_docket_enough`.
+3. *S5.13(11), one line each.* `units_to_finding`, `split_secret`, `captured_reader`, `out_of_pool`, `carriers_reach`,
    `review_makes_work`, `fund_pays_in_time`, `induced_finding`, `between_honest`.
-4. *A clean record and use without end (Section S9.8).* `clean_record_adds_nothing` for any prior,
+4. *A clean record and use without end (Section S5.8).* `clean_record_adds_nothing` for any prior,
    `ever_after_one_rate`, `ever_after_near`.
 5. *A quiet record (Section 5).* `quiet_record_not_summable`, `faster_watch_summable`.
 
@@ -35,13 +35,13 @@ open Finset MeasureTheory ProbabilityTheory
 
 namespace Veil.ShortBoundsIII
 
-/-! ### 1. Section S9.13(4): overstated danger outside -/
+/-! ### 1. Section S5.13(4): overstated danger outside -/
 
 section Outside
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
-/-- **Overstated danger outside (Section S9.13(4)).** In the setting of Proposition 10.7, let the adversary's work run
+/-- **Overstated danger outside (Section S5.13(4)).** In the setting of Proposition 10.7, let the adversary's work run
 only where the plan puts it, and let no honest work be refused wrongly. Let a plan `e` be least at the stated outside
 terms `λ', u°'`, which are at least the true ones `λ, u°`. Its true total is at most `C(D)`, the charge inside of
 serving every demand. -/
@@ -51,7 +51,7 @@ theorem overstated_outside (m : ℕ) (g ib : ℝ) (lam lam' u uo uo' D e : ι �
     Veil.riskHazard m g ib lam u uo D e ≤ Veil.hazard m (g * ib) u D := by
   sorry
 
-/-- **Outside terms stated too high, against the adversary whose work runs where the plan puts it (Section S9.13, "What
+/-- **Outside terms stated too high, against the adversary whose work runs where the plan puts it (Section S5.13, "What
 each judgment is worth").** Let the stated terms of the parties of `S` be `λ', u°'`, at least the true `λ, u°`, and the
 others' be true. A plan `e'` that is least at the stated terms has a true total above that of any plan `e`, the truly
 least one included, by at most the expression of Proposition 13.19(b) read at `e`. -/
@@ -66,7 +66,7 @@ theorem terms_too_high_planned (m : ℕ) (g ib fv : ℝ) (lam lam' u uo uo' D e 
           ∑ p ∈ S, (lam' p * uo' p - lam p * uo p) * (D p - (1 - fv) * e p)) := by
   sorry
 
-/-- **Outside terms stated too high, against the adversary that Section 10 assumes (Section S9.13, "What each judgment
+/-- **Outside terms stated too high, against the adversary that Section 10 assumes (Section S5.13, "What each judgment
 is worth").** The same, with `D − ῑ e`, and so with `D`, in place of `D − e` in the first term. -/
 theorem terms_too_high_assumed (m : ℕ) (g ib fv : ℝ) (lam lam' u uo uo' D e e' : ι → ℝ) (S : Finset ι) (hg : 0 ≤ g)
     (hib0 : 0 ≤ ib) (hib1 : ib ≤ 1) (hfv : 0 ≤ fv) (hl0 : ∀ p, 0 ≤ lam p) (hl : ∀ p, lam p ≤ lam' p)
@@ -81,7 +81,7 @@ theorem terms_too_high_assumed (m : ℕ) (g ib fv : ℝ) (lam lam' u uo uo' D e 
         Veil.topSum m fun p => (lam' p - lam p) * D p := by
   sorry
 
-/-- **The three numbers of a round, with refusals and shares apart (Section S9.10, on the inequality between them).**
+/-- **The three numbers of a round, with refusals and shares apart (Section S5.10, on the inequality between them).**
 For a plan `0 ≤ e ≤ D`, let `a = C(e) = γ ῑ Top_m(e) + ∑ u_p e_p` be the ledger's charge, and let the shares `λ_p` be
 any numbers at least `0`, one for each party, and `0 ≤ f̄_v ≤ 1`. Against the adversary that the rule assumes, with
 `O = Top_m(γ λ ∘ (D − ῑ e)) + ∑ λ_p u°_p (D_p − (1 − f̄_v) e_p)` for the exposure outside, `max(a, O) ≤ H ≤ a + O`.
@@ -114,7 +114,7 @@ theorem too_low_product {Ω : Type*} {mΩ : MeasurableSpace Ω} (μ : Measure Ω
     μ (⋃ t ∈ J, H t) ≤ ENNReal.ofReal (κ * (m' / m) * L₀) + ENNReal.ofReal δ' := by
   sorry
 
-/-- **Capital stated too low (Section S9.13, "What each judgment is worth").** `m = ⌊β/d⌋` parties are counted from a
+/-- **Capital stated too low (Section S5.13, "What each judgment is worth").** `m = ⌊β/d⌋` parties are counted from a
 stated capital `β` and a deposit `d > 0`, at least one. If the capital is in truth `r > 0` times the stated one, the
 count `m' = ⌊r β/d⌋` has `m'/m < r (1 + 1/m)`, the factor by which the bound of Proposition 13.18(a) can rise. -/
 theorem capital_count (β d r : ℝ) (_hd : 0 < d) (hr : 0 < r) (hm : 1 ≤ ⌊β / d⌋₊) :
@@ -151,7 +151,7 @@ theorem worked_lineage_caps :
 
 end Outside
 
-/-! ### 2. Section S9.13(8): judges under a flood -/
+/-! ### 2. Section S5.13(8): judges under a flood -/
 
 section Chances
 
@@ -163,7 +163,7 @@ theorem chance_le_of_past [IsProbabilityMeasure μ] (hm : m𝓕 ≤ mΩ) (W : Se
     (h : ∀ᵐ ω ∂μ, (μ⟦W|m𝓕⟧) ω ≤ V) : μ.real W ≤ V := by
   sorry
 
-/-- **Judges under a flood (Section S9.13(8)).** Trial `j < J` comes after the past `𝓕 j`, with a docket `Y j` that
+/-- **Judges under a flood (Section S5.13(8)).** Trial `j < J` comes after the past `𝓕 j`, with a docket `Y j` that
 stays in `[0, M]`; by Proposition 13.1 (`Veil.Streamline.review_under_flood`) that is so with `M = Y₀ + Y₁ T`. The
 chance of a wrongful finding, given the past, is at most `err y` at a docket of `y`. Let it be certified at each of
 finitely many bands of dockets that cover `[0, M]`: `err y ≤ v b` for `y` in band `b`. If `V` is the largest certified
@@ -177,7 +177,7 @@ theorem judges_under_flood [IsProbabilityMeasure μ] {B : Type*} (bands : Finset
   sorry
 
 /-- **One certificate at the largest docket does it where the error does not fall as the docket grows (Section
-S9.13(8)).** Then `err M` bounds the error of every trial, and the chance over `J` trials is at most `J err M`. That it
+S5.13(8)).** Then `err M` bounds the error of every trial, and the chance over `J` trials is at most `J err M`. That it
 fails where the error falls is `largest_docket_misleads` in the controls. -/
 theorem largest_docket_enough [IsProbabilityMeasure μ] (err : ℝ → ℝ) (M : ℝ) (hmono : MonotoneOn err (Set.Icc 0 M))
     (J : ℕ) (𝓕 : ℕ → MeasurableSpace Ω) (h𝓕 : ∀ j, 𝓕 j ≤ mΩ) (Y : ℕ → Ω → ℝ) (W : ℕ → Set Ω)
@@ -186,7 +186,7 @@ theorem largest_docket_enough [IsProbabilityMeasure μ] (err : ℝ → ℝ) (M :
     μ.real (⋃ j ∈ range J, W j) ≤ J * err M := by
   sorry
 
-/-! ### 3. Section S9.13(11): one line each -/
+/-! ### 3. Section S5.13(11): one line each -/
 
 /-- (helper) An event of the past and a next event of chance at least `r` given the past. -/
 theorem past_then_ge [IsProbabilityMeasure μ] (hm : m𝓕 ≤ mΩ) {A S : Set Ω} (hA : MeasurableSet[m𝓕] A)
@@ -229,7 +229,7 @@ theorem unitsRun_eq (S : ℕ → Set Ω) (ω : Ω) (n : ℕ) (hn : ω ∈ S n) (
     unitsRun S ω = n + 1 := by
   sorry
 
-/-- **Units run up to the first finding (Section S9.13(11)).** If each unit of a seat's work is sampled, and so found,
+/-- **Units run up to the first finding (Section S5.13(11)).** If each unit of a seat's work is sampled, and so found,
 with chance at least `r > 0` given every past, the units that it runs up to the first finding, the found one included,
 number at most `1/r` in mean; and exactly `1/r` where the chance is `r`. -/
 theorem units_to_finding [IsProbabilityMeasure μ] (F : Filtration ℕ mΩ) (S : ℕ → Set Ω)
@@ -242,13 +242,13 @@ theorem units_to_finding [IsProbabilityMeasure μ] (F : Filtration ℕ mΩ) (S :
 /-- (definition) A set `C` of seats can open a secret split so that any `t` seats open it. -/
 def Opens {N : ℕ} (t : ℕ) (C : Finset (Fin N)) : Prop := ∃ T ⊆ C, T.card = t
 
-/-- **A split secret (Section S9.13(11)).** Of `N` seats, any `t` open the secret. A coalition of `f` seats can neither
+/-- **A split secret (Section S5.13(11)).** Of `N` seats, any `t` open the secret. A coalition of `f` seats can neither
 read it nor, by staying away, keep the others from opening it, exactly when `f < t ≤ N − f`. -/
 theorem split_secret {N : ℕ} (t f : ℕ) (C : Finset (Fin N)) (hC : C.card = f) :
     (¬Opens t C ∧ Opens t Cᶜ) ↔ f < t ∧ t ≤ N - f := by
   sorry
 
-/-- **A request drawn to `k` seats (Section S9.13(11)).** If each draw lands on a captured seat with chance at most
+/-- **A request drawn to `k` seats (Section S5.13(11)).** If each draw lands on a captured seat with chance at most
 `q ≤ 1` given the draws before it, a captured seat reads the request with chance at most `1 − (1 − q)^k ≤ k q`. -/
 theorem captured_reader [IsProbabilityMeasure μ] (F : Filtration ℕ mΩ) (C : ℕ → Set Ω)
     (hC : ∀ n, MeasurableSet[F (n + 1)] (C n)) (q : ℝ) (hq1 : q ≤ 1) (k : ℕ)
@@ -263,13 +263,13 @@ theorem captured_reader_any [IsProbabilityMeasure μ] (C : ℕ → Set Ω) (q : 
     μ.real (⋃ i ∈ range k, C i) ≤ k * q := by
   sorry
 
-/-- **Seats that leave a pool and return (Section S9.13(11)).** If at most `a` seats leave in a round and at least the
+/-- **Seats that leave a pool and return (Section S5.13(11)).** If at most `a` seats leave in a round and at least the
 share `ϱ` of those out return, so that `x (t + 1) ≤ x t − ϱ x t + a`, at most `max(x₀, a/ϱ)` are ever out. -/
 theorem out_of_pool (x : ℕ → ℝ) (a ϱ : ℝ) (hϱ0 : 0 < ϱ) (hϱ1 : ϱ ≤ 1) (hx : ∀ t, x (t + 1) ≤ x t - ϱ * x t + a)
     (t : ℕ) : x t ≤ max (x 0) (a / ϱ) := by
   sorry
 
-/-- **A count that derivations raise (Section S9.13(11)).** `X 0 ≥ 0` carriers at the start, with a mean; derivation `n`
+/-- **A count that derivations raise (Section S5.13(11)).** `X 0 ≥ 0` carriers at the start, with a mean; derivation `n`
 raises the count by one on the event `R n`, of chance at most `p` given every past. The count reaches `x > 0` within `N`
 derivations with chance at most `(E[X 0] + p N)/x`. -/
 theorem carriers_reach [IsProbabilityMeasure μ] (F : Filtration ℕ mΩ) (X₀ : Ω → ℝ) (h0 : ∀ ω, 0 ≤ X₀ ω)
@@ -280,7 +280,7 @@ theorem carriers_reach [IsProbabilityMeasure μ] (F : Filtration ℕ mΩ) (X₀ 
   sorry
 
 omit mΩ in
-/-- **Review that makes work for itself (Section S9.13(11)).** In the setting of Proposition 13.1, let review add
+/-- **Review that makes work for itself (Section S5.13(11)).** In the setting of Proposition 13.1, let review add
 `w j ≥ 0` of new work in round `j`, at most `y` a round over every stretch, besides the work `a j` that comes from
 outside. While `Y₁ + y ≤ Ω`, the backlog never exceeds `Y₀ + (Y₁ + y) T`, and all work of the rounds up to `u` is done
 by every round `t ≥ u + 1 + T + Y₀/Ω`. -/
@@ -295,7 +295,7 @@ theorem review_makes_work (a w c Q : ℕ → ℝ) (Y0 Y1 y Ωr T : ℝ) (hQ0 : Q
   sorry
 
 omit mΩ in
-/-- **A fund that pays each remedy at its deadline (Section S9.13(11)).** Remedy `i` is of `a i ≥ 0` and due at `d i`;
+/-- **A fund that pays each remedy at its deadline (Section S5.13(11)).** Remedy `i` is of `a i ≥ 0` and due at `d i`;
 by time `t` the fund can have collected `K t ≥ 0`, which never falls. Some way to pay every remedy by its deadline,
 never having paid more than was collected, exists exactly when at every deadline the fund could have collected what fell
 due by then. And then paying each remedy at its deadline is such a way. -/
@@ -306,7 +306,7 @@ theorem fund_pays_in_time {n : ℕ} {T : Type*} [LinearOrder T] (a : Fin n → �
       ((∀ j, ∑ i with d i ≤ d j, a i ≤ K (d j)) → ∀ t, ∑ i with d i ≤ t, a i ≤ K t) := by
   sorry
 
-/-- **An act induced in a party's model (Section S9.13(11)).** In a round an act is induced on the event `I`, with
+/-- **An act induced in a party's model (Section S5.13(11)).** In a round an act is induced on the event `I`, with
 chance at most `x`; given that, the marks still lay it on the party, the event `L`, with chance at most `r`; and a
 finding is wrongful otherwise, that is, other than by an induced act that is laid on the party, with chance at most `w`.
 A wrongful finding, the event `W`, has chance at most `w + x r`. -/
@@ -315,7 +315,7 @@ theorem induced_finding [IsProbabilityMeasure μ] (I L W : Set Ω) (w x r : ℝ)
   sorry
 
 omit mΩ in
-/-- **A value between two honest ones (Section S9.13(11)).** Of `n ≥ 2 f + 1` answers at most `f` are faulty. Let `z` be
+/-- **A value between two honest ones (Section S5.13(11)).** Of `n ≥ 2 f + 1` answers at most `f` are faulty. Let `z` be
 the `(f + 1)`-th largest answer: at most `f` answers are above it, and at least `f + 1` are at least it. Then some
 honest answer is at most `z` and some honest answer is at least `z`. -/
 theorem between_honest {n : ℕ} (v : Fin n → ℝ) (faulty : Finset (Fin n)) (f : ℕ) (hn : 2 * f + 1 ≤ n)
@@ -326,13 +326,13 @@ theorem between_honest {n : ℕ} (v : Fin n → ℝ) (faulty : Finset (Fin n)) (
 
 end Chances
 
-/-! ### 4. What a clean record says of use without end (Section S9.8, after "What a prior belief changes") -/
+/-! ### 4. What a clean record says of use without end (Section S5.8, after "What a prior belief changes") -/
 
 section Prior
 
 variable {Ω : Type*} [mΩ : MeasurableSpace Ω] {μ : Measure Ω}
 
-/-- **For all time a clean record adds nothing (Section S9.8, after "What a prior belief changes").** A system fails
+/-- **For all time a clean record adds nothing (Section S5.8, after "What a prior belief changes").** A system fails
 each use with a chance `X` drawn from any prior on `[0, 1]`, and given `X` the first `n` uses are all clean with chance
 `(1 − X)^n`, for every `n`, as when the uses fail independently given `X`. Let `P = Pr(X = 0)` be the chance that it
 cannot fail. After `n` clean uses, the chance of a failure ever is `1 − P/Pr(n clean uses)`, which is the chance that
@@ -351,7 +351,7 @@ theorem clean_record_adds_nothing [IsProbabilityMeasure μ] (X : Ω → ℝ) (hX
 chance `x`, independently given `x`, and with chance `P` the system cannot fail. -/
 noncomputable def everAfter (P x : ℝ) (n : ℕ) : ℝ := (1 - P) * (1 - x) ^ n / (P + (1 - P) * (1 - x) ^ n)
 
-/-- **The formula for one rate (Section S9.8).** In the setting of `clean_record_adds_nothing`, let `X` be `0` or
+/-- **The formula for one rate (Section S5.8).** In the setting of `clean_record_adds_nothing`, let `X` be `0` or
 `x ∈ (0, 1]`. After `n` clean uses the chance of a failure ever is
 `(1 − P)(1 − x)^n / (P + (1 − P)(1 − x)^n)`. -/
 theorem ever_after_one_rate [IsProbabilityMeasure μ] (X : Ω → ℝ) (hX : Measurable X) (x : ℝ) (hx0 : 0 < x) (hx1 : x ≤ 1)
@@ -361,7 +361,7 @@ theorem ever_after_one_rate [IsProbabilityMeasure μ] (X : Ω → ℝ) (hX : Mea
     μ.real (noneOf F n ∩ ⋃ i, F i) / μ.real (noneOf F n) = everAfter (μ.real {ω | X ω = 0}) x n := by
   sorry
 
-/-- **It comes as close to `1 − P` as one likes, whatever the record (Section S9.8).** For every number `n` of clean
+/-- **It comes as close to `1 − P` as one likes, whatever the record (Section S5.8).** For every number `n` of clean
 uses, the chance of a failure ever tends to `1 − P` as the rate `x > 0` falls to zero. So for each `n` and each `ε > 0`
 some rate `x ∈ (0, 1)` leaves it above `1 − P − ε`. -/
 theorem ever_after_near (P : ℝ) (n : ℕ) :

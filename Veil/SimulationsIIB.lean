@@ -1,8 +1,8 @@
 /-
 veil: release 47, the supplement's measurements and worked figures in Lean (second part of `Veil.SimulationsII`;
-Appendix G and supplement Section S3). PROOFS, 9 December 2026.
-Figures that Appendix G and Section S3 of the supplement computed by script or stated without proof, derived here. The
-service floor is not concave in the allocation (Appendix G, `service_floor_not_concave`). In Section S3: the served
+Section S7 and supplement Section S10). PROOFS, 9 December 2026.
+Figures that Section S7 and Section S10 of the supplement computed by script or stated without proof, derived here. The
+service floor is not concave in the allocation (Section S7, `service_floor_not_concave`). In Section S10: the served
 share at the best number of authorizers is `0.961` at every certified plant-to-attack gap from `0.03` to `0.1`, against
 `0.970` with none (`worked_gap_served`); a screen on the rank statistic gives `0.634 %` per eligible configuration and
 `63.4 %` per hearing (`worked_screen`); shared controls, `0.135`, `0.0039` and `0.00016` (`worked_shared_controls`);
@@ -24,7 +24,7 @@ namespace Veil.SimulationsIIB
 
 open Veil
 
-/-! ## The round's program with finite demand (Appendix G) -/
+/-! ## The round's program with finite demand (Section S7) -/
 
 /-- The service floor `F(e)` of Section 10 for two parties with demands `D`: the greatest level `φ` to which every
 party is served or fully served, `min (D p) φ ≤ e p` for each `p` (the supremum of the levels that qualify). -/
@@ -63,7 +63,7 @@ theorem serviceFloor_full : serviceFloor ![1, 10] ![1, 5] = 5 := by
     · norm_num at h
     · exact h
 
-/-- **The service floor is not concave in the allocation (Appendix G).** With two parties demanding `1`
+/-- **The service floor is not concave in the allocation (Section S7).** With two parties demanding `1`
 and `10`, the floor `F` of Section 10, the greatest level to which every party is served or fully served, is `5` at
 the allocation `(1, 5)`, `0` at `(0, 5)`, and `1/2` at their midpoint `(1/2, 5)`, below the mean `5/2` of the two:
 `F` is not concave on the allocations. -/
@@ -89,7 +89,7 @@ theorem service_floor_not_concave :
   rw [hmid, h1, h0, hm] at h
   norm_num at h
 
-/-! ## What must be measured, and how (Section S3) -/
+/-! ## What must be measured, and how (Section S10) -/
 
 /-- The served share at `k` authorizers in the model of `examples/sample_sizes.py`, with the worked inputs (`s = 1/100`,
 `q = 6/100`, `γ = 1/1000`, `m = 6`, `a = 9/100000`, unit demand, refusals `f = 1/100` per authorizer) and honest
@@ -116,7 +116,7 @@ theorem gapServed_le_of_four (Δ : ℝ) {k : ℕ} (hk : 4 ≤ k) : gapServed Δ 
         mul_le_mul_of_nonneg_right (min_le_left _ _) (pow_nonneg (by norm_num) k)
     _ ≤ (99 / 100) ^ 4 := by rw [one_mul]; exact pow_le_pow_of_le_one (by norm_num) (by norm_num) hk
 
-/-- **The plant-to-attack gap (supplement Section S3, "The measurements, in order", item 4).** In the model of
+/-- **The plant-to-attack gap (supplement Section S10, "The measurements, in order", item 4).** In the model of
 `examples/sample_sizes.py`, at every certified gap `Δ` from `3/100` to `1/10` the best number of authorizers is four,
 with full service and the share `(99/100)^4 = 0.96059601`, printed `0.961`; with no gap three authorizers give full
 service and the share `(99/100)^3 = 0.970299`, printed `0.970`. -/
@@ -164,7 +164,7 @@ theorem worked_gap_served :
       norm_num
     · exact le_trans (gapServed_le_of_four 0 hk4) (by norm_num)
 
-/-- **A screen on the same statistic (supplement Section S3, after Proposition S3.3).** With the configuration's
+/-- **A screen on the same statistic (supplement Section S10, after Proposition S10.3).** With the configuration's
 statistic uniform and the largest of `99` honest controls having the law `u^99` (`Veil.Guarantee2.uniform_max_law`),
 a hearing only for a configuration whose statistic lies in its own top `1 %` finds it wrongly with chance
 `∫_{99/100}^1 u^99 du = (1 − (99/100)^100)/100`, `0.634 %` per eligible configuration, and `1 − (99/100)^100`,
@@ -180,7 +180,7 @@ theorem worked_screen :
   · rw [abs_le]; constructor <;> norm_num
   · rw [abs_le]; constructor <;> norm_num
 
-/-- **Shared controls (supplement Section S3, after Proposition S3.3).** With `199` shared controls, the chance that an
+/-- **Shared controls (supplement Section S10, after Proposition S10.3).** With `199` shared controls, the chance that an
 honest configuration carries more than twice the nominal chance `1/200`, that the largest control lies below
 `1 − 2/200`, is `(99/100)^199 = 0.1353`, printed `0.135`; five or more of `100` honest parties tested together are
 found against when the five largest of the `299` exchangeable statistics are all theirs, with chance
@@ -200,7 +200,7 @@ theorem worked_shared_controls :
       (by norm_num) (by norm_num) (by norm_num) (by decide +kernel)
     linarith
 
-/-- **Records from no severe harms, the fiftieth party (supplement Section S3, "Records").** The fiftieth party's
+/-- **Records from no severe harms, the fiftieth party (supplement Section S10, "Records").** The fiftieth party's
 share of `δ = 1/1000` is `δ/(2·50·51) = 1/5100000`, and with none observed `u_p = 10⁻⁷` takes `ln(5100000)·10⁷`
 units of exposure, between `1.544 × 10⁸` and `1.545 × 10⁸`, printed `1.5 × 10⁸` (the first party's `8.3 × 10⁷` and
 the hundredth's are `Veil.RoundII.worked_record_exposure`). -/
@@ -218,7 +218,7 @@ theorem worked_fiftieth_record :
     · rw [div_eq_mul_inv]; norm_num; rw [e]
       linarith
 
-/-- **Rounds of honest window per planted case (supplement Section S3, "Measuring what the decision uses", item 5).**
+/-- **Rounds of honest window per planted case (supplement Section S10, "Measuring what the decision uses", item 5).**
 With `ε_W = 1/100`, `δ_s = 1/6000`, `ψ = 1 − (99/100)^2` and `π_H = 1/100`, each planted honest case buys
 `ε_W/(ln(1/δ_s)·ψ·π_H) = 5.776` rounds of honest window, within `0.05` of the printed `5.8`. -/
 theorem worked_case_window :
@@ -239,7 +239,7 @@ theorem worked_case_window :
       linarith
     linarith
 
-/-- **The lock's mixture, hidden after `135` and `180` rounds (supplement Section S3, "The measurements, in order",
+/-- **The lock's mixture, hidden after `135` and `180` rounds (supplement Section S10, "The measurements, in order",
 item 8).** In Section 9.4's mixture, a quarter of delayed effects with chance `7/10` and three quarters with chance
 `49/50` of staying hidden each round, `135` rounds leave `0.0490` hidden, printed `0.049`, and `180` leave `0.0198`,
 printed `0.020` (that `135` is the least window meeting `1/20` is `Veil.Worked.worked_lock_numbers`). -/
@@ -248,7 +248,7 @@ theorem worked_lock_hidden :
       |(1 / 4 : ℝ) * (7 / 10) ^ 180 + 3 / 4 * (49 / 50) ^ 180 - 20 / 1000| ≤ 1 / 2000 := by
   constructor <;> (rw [abs_le]; constructor <;> norm_num)
 
-/-- **A pass rate does not identify the blind-round chance (supplement Section S3, "The harm floor's trend").** Any
+/-- **A pass rate does not identify the blind-round chance (supplement Section S10, "The harm floor's trend").** Any
 series of pass rates `p_t` in `[max(s₀, b₀), 1]` is fitted exactly by `p_t = s₀ + (1 − s₀)·b_t` with the blind-round
 chance fixed at `s₀ < 1` and chances `b_t ∈ [0, 1]`, and equally by `p_t = s_t + (1 − s_t)·b₀` with the independent
 pass chance fixed at `b₀ < 1` and blind-round chances `s_t ∈ [0, 1]`; a falling series is fitted by a falling `b`
@@ -274,14 +274,14 @@ theorem pass_rate_not_identifying (p : ℕ → ℝ) (s₀ b₀ : ℝ) (hs : s₀
     ring
   · exact div_le_div_of_nonneg_right (by linarith [ha htu]) h2.le
 
-/-- **When the harm floor's trend is summable (supplement Section S3, "The harm floor's trend").** With the rate
+/-- **When the harm floor's trend is summable (supplement Section S10, "The harm floor's trend").** With the rate
 falling by `D > 0` a year and use growing by `g > 0`, the harm floor times the work changes by `g/D` a year, and its
 sum over the years is finite exactly when `D > g`; at constant use (`g = 1`) any fall `D > 1` is summable. -/
 theorem trend_summable_iff (g D : ℝ) (hg : 0 < g) (hD : 0 < D) :
     Summable (fun t : ℕ => (g / D) ^ t) ↔ g < D := by
   rw [summable_geometric_iff_norm_lt_one, Real.norm_eq_abs, abs_of_pos (div_pos hg hD), div_lt_one hD]
 
-/-- **A fall like `t^(−α)` (supplement Section S3, "The harm floor's trend").** At constant use, a harm floor that
+/-- **A fall like `t^(−α)` (supplement Section S10, "The harm floor's trend").** At constant use, a harm floor that
 falls like `t^(−α)` is summable exactly when `α > 1`. -/
 theorem power_fall_summable_iff (α : ℝ) : Summable (fun t : ℕ => (t : ℝ) ^ (-α)) ↔ 1 < α := by
   rw [Real.summable_nat_rpow]
@@ -296,7 +296,7 @@ theorem binCdf_antitone (n k : ℕ) {a b : ℝ} (ha : 0 ≤ a) (hab : a ≤ b) (
   rw [e, e]
   exact Final.binom_cdf_antitoneOn n k ⟨ha, by linarith⟩ ⟨by linarith, hb⟩ hab
 
-/-- **What the published counts could certify (supplement Section S3, "The harm floor's trend").** At
+/-- **What the published counts could certify (supplement Section S10, "The harm floor's trend").** At
 `δ_s = 1/6000`, no success in `8,000` attempts certifies at best a rate between `1.085 × 10⁻³` and `1.09 × 10⁻³`,
 printed `1.09 × 10⁻³`: `(1 − x)^8000 ≤ 1/6000` holds at `x = 1.09 × 10⁻³` and fails at `1.085 × 10⁻³`; two successes
 in `2,800` certify at best a rate between `4.745 × 10⁻³` and `4.755 × 10⁻³`, printed `4.75 × 10⁻³`: the chance of at
@@ -316,7 +316,7 @@ theorem worked_published_counts :
   · set_option exponentiation.threshold 8100 in norm_num
   · set_option exponentiation.threshold 8100 in norm_num
 
-/-- **A tested load at `4/1000` (supplement Section S3, Proposition S3.4).** With a target of `1/100` and
+/-- **A tested load at `4/1000` (supplement Section S10, Proposition S10.4).** With a target of `1/100` and
 `ϑ = 1/1000` per point of load, a tested load whose bound is `4/1000` qualifies exactly the loads up to six points
 away (the bound `8/1000`, two points, is `Veil.MeasuredII.worked_load_envelope`). -/
 theorem worked_load_six_points : ∀ d : ℝ, 4 / 1000 + 1 / 1000 * d ≤ 1 / 100 ↔ d ≤ 6 := by

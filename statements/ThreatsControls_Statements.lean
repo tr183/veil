@@ -84,7 +84,7 @@ theorem settlement_total_needs_hG :
       f 0 - G - ∑ j ∈ (Finset.Icc 1 n).filter (fun i => i = 0), explicitFall (fun i => i = 0) f j ≤ f n := by
   sorry
 
-/-! ### Proposition S3.6 -/
+/-! ### Proposition S10.6 -/
 
 /-- A higher rate among applicants does not give higher access: in the worked example's second group, the rate rises
 from `40/50` to `18/20` while access falls from `40/50` to `18/50`. -/

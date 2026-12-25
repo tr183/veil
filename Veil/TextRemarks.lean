@@ -951,7 +951,7 @@ theorem reserve_the_chance [IsProbabilityMeasure μ] {𝓞 : ℕ → MeasurableS
     _ ≤ ∫⁻ _, ENNReal.ofReal Lown ∂μ := lintegral_mono_ae (hown.mono fun ω h => tsum_charge_le _ _ (fun t => hw t ω) h)
     _ = ENNReal.ofReal Lown := by rw [lintegral_const, measure_univ, mul_one]
 
-/-- **One chance in a hundred (Section S9.11).** Read `10⁻⁷` a call as one chance in `100` that the level can do the
+/-- **One chance in a hundred (Section S5.11).** Read `10⁻⁷` a call as one chance in `100` that the level can do the
 harm, and then `10⁻⁵` a call. After `900000` escaped calls the charges by the call reach `9/100`, and the chance itself,
 `1/100` times that of a harm in as many independent calls, is below `1/100`. -/
 theorem worked_one_in_a_hundred :

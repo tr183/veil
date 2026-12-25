@@ -1,6 +1,6 @@
 /-
 veil: the admission kernel with a limit for each party, written for native execution (Section 12; Appendix D; supplement
-Section S1). STATEMENTS, 5 December 2026.
+Section S8). STATEMENTS, 5 December 2026.
 The proof file `Veil/KernelExec.lean` repeats every definition word for word; it has no theorems. It imports nothing
 but Lean's core library, so that the program `veil-kernel` (VeilApp/Main.lean), which imports it, compiles to a native
 binary without compiling mathlib. Its step, `xstep`, is `Veil.KernelLimits.step` written over core's lists: a sum over

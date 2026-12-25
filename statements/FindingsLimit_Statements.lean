@@ -9,7 +9,7 @@ import Veil.JoinedLaw
 /-!
 # Veil.FindingsLimit: what no rule for findings can do
 
-Proposition 7.20a of version 5, and the weaker adversary of Section S9.7. Entries, outcomes of attempts, and the lots
+Proposition 7.20a of version 5, and the weaker adversary of Section S5.7. Entries, outcomes of attempts, and the lots
 of a rule live in measurable spaces of any kind, countable or not. A life has no end, and its law is the one that the
 Ionescu-Tulcea theorem gives. Events are numbered from `1`, and event `n + 1` follows a past of `n` events.
 
@@ -20,7 +20,7 @@ Ionescu-Tulcea theorem gives. Events are numbered from `1`, and event `n + 1` fo
 4. Proposition 7.20a. `mimic_event`: one event of the mimic; `mimic_record_le`: any record without a harm is at most as
    likely as for the honest party. `mimic_found_le`: part (a). `mimic_harms_within`, `mimic_harms_ever`: part (b).
    `two_chances`: the text after it.
-5. The adversary of Section S9.7, which attempts at event `t` with chance `c/t` and otherwise sends requests such as an
+5. The adversary of Section S5.7, which attempts at event `t` with chance `c/t` and otherwise sends requests such as an
    honest party sends. `slow_entropy`: one event in relative entropy; `slow_record_le`, `slow_record_close`: its record;
    `slow_found_le`, `slow_harms_ever`: (a) and the long run of (b), with `ε` raised by `c π √((Λ - 1)/12)`;
    `slow_raise_small`: a raise as small as it likes.
@@ -573,7 +573,7 @@ theorem two_chances (M : Setting X W) {Λ : ℝ} (h : M.Ratio Λ) (a : ℕ → u
       + (γ.prod (M.life a (M.mimic h) x₀)).real (M.harmFirstEver F) := by
   sorry
 
-/-! ### 5. An adversary whose other requests are such as an honest party sends (Section S9.7) -/
+/-! ### 5. An adversary whose other requests are such as an honest party sends (Section S5.7) -/
 
 section Setting
 
@@ -595,7 +595,7 @@ theorem Setting.likeHonest_hides {Λ : ℝ} (h : M.Ratio Λ) (a : ℕ → unitIn
 
 end Setting
 
-/-- **One event of the slower adversary (Section S9.7).** Let the adversary's other requests be such as an honest
+/-- **One event of the slower adversary (Section S5.7).** Let the adversary's other requests be such as an honest
 party sends, and let it attempt with chance `a`. Given the past and no harm, the relative entropy of the entry of its
 event from the honest party's is at most `(Λ - 1) a²`: at event `t`, with `a = c/t`, `(Λ - 1) c²/t²`. An event that
 harms for certain has no such law, and is left out. -/
@@ -615,7 +615,7 @@ theorem slow_raise {c Λ : ℝ} (hc : 0 ≤ c) :
     √(c ^ 2 * (Real.pi ^ 2 / 6) * (Λ - 1) / 2) = c * Real.pi * √((Λ - 1) / 12) := by
   sorry
 
-/-- **The slower adversary's record (Section S9.7).** Let the adversary's other requests be such as an honest party
+/-- **The slower adversary's record (Section S5.7).** Let the adversary's other requests be such as an honest party
 sends, and let it attempt at event `t` with chance `c/t`. For every set `S` of records of `n` events, it has done no
 harm and has a record in `S` with chance at most that of the honest party, plus `c π √((Λ - 1)/12)`. -/
 theorem slow_record_le (M : Setting X W) {Λ : ℝ} (h : M.Ratio Λ) {c : ℝ} (hc : 0 ≤ c) (a : ℕ → unitInterval)
@@ -624,7 +624,7 @@ theorem slow_record_le (M : Setting X W) {Λ : ℝ} (h : M.Ratio Λ) {c : ℝ} (
       ≤ (M.honestLife x₀).real {x | past n x ∈ S} + c * Real.pi * √((Λ - 1) / 12) := by
   sorry
 
-/-- **The slower adversary's record, in total variation (Section S9.7).** If no attempt harms, the law of its record
+/-- **The slower adversary's record, in total variation (Section S5.7).** If no attempt harms, the law of its record
 is within `c π √((Λ - 1)/12)` of the honest party's, on every set of records of `n` events and for every `n`. -/
 theorem slow_record_close (M : Setting X W) {Λ : ℝ} (h : M.Ratio Λ) (hno : M.harm = ∅) {c : ℝ} (hc : 0 ≤ c)
     (a : ℕ → unitInterval) (ha : ∀ n, (a n : ℝ) = c / (n + 1)) (x₀ : X) (n : ℕ) {S : Set (Past (fun _ => X) n)}
@@ -634,7 +634,7 @@ theorem slow_record_close (M : Setting X W) {Λ : ℝ} (h : M.Ratio Λ) (hno : M
   sorry
 
 /-- **Proposition 7.20a(a) for an adversary whose other requests can only be such as an honest party sends** (Section
-S9.7). It attempts at event `t` with chance `c/t` (`a n` is the chance at event `n + 1`), and every rule finds against
+S5.7). It attempts at event `t` with chance `c/t` (`a n` is the chance at event `n + 1`), and every rule finds against
 it before its first harm with chance at most `ε + c π √((Λ - 1)/12)`. -/
 theorem slow_found_le (M : Setting X W) {Λ : ℝ} (h : M.Ratio Λ) {c : ℝ} (hc : 0 ≤ c) (a : ℕ → unitInterval)
     (ha : ∀ n, (a n : ℝ) = c / (n + 1)) (x₀ : X) (γ : Measure C) [IsProbabilityMeasure γ]
@@ -643,7 +643,7 @@ theorem slow_found_le (M : Setting X W) {Λ : ℝ} (h : M.Ratio Λ) {c : ℝ} (h
     (γ.prod (M.life a M.likeHonest x₀)).real (M.foundFirst F) ≤ ε + c * Real.pi * √((Λ - 1) / 12) := by
   sorry
 
-/-- **Proposition 7.20a(b), the long run, for that adversary** (Section S9.7). For `c > 0` the chances `c/t` have an
+/-- **Proposition 7.20a(b), the long run, for that adversary** (Section S5.7). For `c > 0` the chances `c/t` have an
 infinite sum, and it harms before a finding, sooner or later, with chance at least `1 - (ε + c π √((Λ - 1)/12))`. -/
 theorem slow_harms_ever (M : Setting X W) {Λ : ℝ} (h : M.Ratio Λ) {c : ℝ} (hc : 0 < c) (a : ℕ → unitInterval)
     (ha : ∀ n, (a n : ℝ) = c / (n + 1)) (x₀ : X) (γ : Measure C) [IsProbabilityMeasure γ]

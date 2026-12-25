@@ -1,5 +1,5 @@
 /-
-veil: release 57, controls for `Veil.GuardCounts` (Section S8.9, and four remarks). PROOFS, 23 December 2026.
+veil: release 57, controls for `Veil.GuardCounts` (Section S4.9, and four remarks). PROOFS, 23 December 2026.
 The statements are those of statements/GuardCountsControls_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`. -/
 import Mathlib

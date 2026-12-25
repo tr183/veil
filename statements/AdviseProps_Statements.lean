@@ -9,7 +9,7 @@ import Veil.Advise
 /-!
 # Veil.AdviseProps: how the advice depends on its circumstance
 
-The paper's Section 10, Propositions 10.27 to 10.31 and 10.33, and their proofs in Appendix F.2. The advice of
+The paper's Section 10, Propositions 10.27 to 10.31 and 10.33, and their proofs in Section S6.2. The advice of
 Proposition 10.23 (`Veil.Advise`) takes, among the configurations within the budget and the thresholds, one of least bound. This
 module proves how that choice depends on what it is given:
 

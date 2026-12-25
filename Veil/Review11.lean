@@ -1,6 +1,6 @@
 /-
 veil: W26, the claims a citation sweep found only partly checked (Sections 7, 10, 11, Appendix D and supplement
-Section S3). PROOFS, 6 December 2026.
+Section S10). PROOFS, 6 December 2026.
 The statements are those of statements/Review11_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 Part A: Proposition 10.7(e), the least hazard `H*` rises with every input `γ`, `ῑ`, `λ`, `u` and `u°`
@@ -9,7 +9,7 @@ stock, the most a sound gate sustains for every recovery rate `r_lo ≥ 0`, the 
 (`Veil.Stock3`'s gate). Part C: Proposition 10.17(2)'s worked recovery counts by a draw, not only at it
 (`Veil.Guarantee3`). Part D: Section 7, the randomized Neyman–Pearson power is under `0.8` at the counts where
 `examples/power_minima.py` starts its scans, `2,000` and `8,000`, so it is under `0.8` at every smaller count
-(`Veil.Leftovers.np_below_stays_below`). Part E: supplement Section S3, measurement 6: at the true removal chance
+(`Veil.Leftovers.np_below_stays_below`). Part E: supplement Section S10, measurement 6: at the true removal chance
 `1/50` the KL test's power is below `0.8` at the `96` counts from `3,581` to `3,632`, `3,653` to `3,684` and `3,726`
 to `3,737` and at least `0.8` at the other counts from `3,581` to `3,738` (`Veil.Leftovers.klPower`). Part F:
 Appendix D's log has `60` kernel events (`Veil.BottleneckII.appBLog`).
@@ -341,7 +341,7 @@ theorem np_stays_below_at_start :
 
 end NeymanPearson
 
-/-! ## E. Supplement Section S3, measurement 6: where the power at `1/50` dips below `0.8` -/
+/-! ## E. Supplement Section S10, measurement 6: where the power at `1/50` dips below `0.8` -/
 
 section Dips
 
@@ -390,7 +390,7 @@ theorem low_of_scan (n0 n : ℕ) (L : List ℕ) (h0 : 0 < n0)
   rw [h50]
   exact a_low 1 50 (by norm_num) L n0 h0 h n h1 h2
 
-/-- **Measurement 6 of Section S3, where the power at `1/50` falls below `0.8` (`examples/extra_counts.py`).** With
+/-- **Measurement 6 of Section S10, where the power at `1/50` falls below `0.8` (`examples/extra_counts.py`).** With
 the need `250000/24163029` certified by the KL lower confidence bound at `δ_s = 1/6000` and a true removal chance
 `1/50`, the power is below `0.8` at every count from `3,581` to `3,632`, from `3,653` to `3,684` and from `3,726` to
 `3,737` (`96` counts), and at least `0.8` at every count from `3,633` to `3,652` and from `3,685` to `3,725`, and at

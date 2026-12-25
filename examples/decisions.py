@@ -1,4 +1,4 @@
-"""Decision relevance of the empirical premises (Section S3). Run: python3 -I decisions.py
+"""Decision relevance of the empirical premises (Section S10). Run: python3 -I decisions.py
 
 For each branch the paper recommends conditionally (removal on a channel, windows that outlast the horizon, full service
 by authorizers or by a deposit, tightening, seats below the harmful level, share limits for a successor, and the
@@ -28,16 +28,16 @@ W = dict(
     epsW=0.01,       # Section 7, "Wrongful findings" and Proposition 7.18
     qJ=0.25,         # Section 7, "Wrongful findings" and Proposition 7.18
     dJ=0.9,          # examples/removal.py; piJ = (1 - q) dJ = 423/500 (Section 7, removal worked example)
-    sJ=1e-4,         # removal example (examples/removal.py), Section S1
+    sJ=1e-4,         # removal example (examples/removal.py), Section S8
     piA=1.0,         # every refusal referred (Section 7, removal worked example)
     piH=1.0,
     M=5,             # lives (examples/removal.py)
     mP=5,            # priced fronts
-    T=100,           # horizon (Section 7 worked example; Section S1)
+    T=100,           # horizon (Section 7 worked example; Section S8)
     Kmax=12,         # panels of at most twelve judges (Section 7, removal worked example)
 )
 U_SEC10 = 90 * 1e-7 + 10 * 1e-5   # Section 10's records (Section 10 worked example)
-L_ALLOW = 9e-3                    # L = eps - delta (Section S1)
+L_ALLOW = 9e-3                    # L = eps - delta (Section S8)
 
 
 def rho(q, miss):

@@ -1,5 +1,5 @@
 /-
-veil: release 52, negative controls for `Veil.Decompose` (Propositions 5.8, 5.9, and 10.25, and Lemma F.1). STATEMENTS,
+veil: release 52, negative controls for `Veil.Decompose` (Propositions 5.8, 5.9, and 10.25, and Lemma S6.1). STATEMENTS,
 9 December 2026. Every proof here is `sorry`. The proof file `Veil/DecomposeControls.lean` repeats every statement word for word. Helper lemmas
 carry docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
 `sorry`. Each control drops one premise of a result in `Veil.Decompose` and shows that its conclusion fails, or
@@ -17,7 +17,7 @@ namespace Veil.DecomposeControls
 
 open Veil.Decompose
 
-/-! ## Lemma F.1 needs monotony and a feasible set closed downward -/
+/-! ## Lemma S6.1 needs monotony and a feasible set closed downward -/
 
 /-- **Without monotony, a frontier can discard the best point.** With `P = {0, 1}`, `Q = {0}`, and the map
 `a ↦ −a`, which is antitone, `−1` is on the frontier of the images, but it is not an image of the frontiers. -/

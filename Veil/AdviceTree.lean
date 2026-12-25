@@ -12,12 +12,12 @@ import Veil.Decompose
 
 Two propositions of the monograph whose released proofs (`Veil.Decompose`) left the subsystems themselves to the paper.
 
-1. *The advice by subsystems (Proposition 10.25, with Lemma F.1).* `Circumstance` holds the blocks, the terms they
+1. *The advice by subsystems (Proposition 10.25, with Lemma S6.1).* `Circumstance` holds the blocks, the terms they
    move, the routes, the thresholds, and the costs; `Circumstance.Internal`, `boundary`, `summary`, and `frontier` are
    the paper's words. (a): the summary of a subsystem is a function of its parts' summaries (`summary_of_parts`),
    monotone in each (`combine_mono`); a configuration is feasible exactly when its parts are and their summaries lie
    in a set closed downward (`feasible_iff_parts`); so the frontier is the frontier of what the parts' frontiers
-   combine to (`frontier_of_parts`, by `front_pi`, which is Lemma F.1 for any number of parts). (b): the induction up
+   combine to (`frontier_of_parts`, by `front_pi`, which is Lemma S6.1 for any number of parts). (b): the induction up
    any tree (`climb_eq`), and what the top reports (`tree_gives_advice`, `first_stage`). (c): `boundaries_empty_iff`,
    `separate_merge`, and `threshold_as_resource`. (d): `every_budget` and `change_moves_path`. (e): a threshold that
    crosses, required of one subsystem (`threshold_of_one_part`).
@@ -41,12 +41,12 @@ open Finset
 
 namespace Veil.AdviceTree
 
-/-! ## 1. Frontiers through a monotone map of several arguments (Lemma F.1) -/
+/-! ## 1. Frontiers through a monotone map of several arguments (Lemma S6.1) -/
 
-/-- **Lemma F.1 for any number of parts.** Let `P i` be a finite set in a preorder for each of finitely many `i`, let
+/-- **Lemma S6.1 for any number of parts.** Let `P i` be a finite set in a preorder for each of finitely many `i`, let
 `F` be monotone on their product, and let `D` be a set of the product closed downward. The minimal elements of the
 images of the points of the product that lie in `D` are those of the images of the points built from each part's
-minimal elements. (Lemma F.1 states it for `D` a set of the images closed downward. The preimage of such a set under
+minimal elements. (Lemma S6.1 states it for `D` a set of the images closed downward. The preimage of such a set under
 `F` is closed downward in the product, so this form contains that one.) -/
 theorem front_pi {ι : Type*} [Finite ι] {α : ι → Type*} [∀ i, Preorder (α i)] {γ : Type*} [PartialOrder γ]
     {F : (∀ i, α i) → γ} (hF : Monotone F) {D : Set (∀ i, α i)} (hD : IsLowerSet D) {P : ∀ i, Set (α i)}

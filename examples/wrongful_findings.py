@@ -3,12 +3,12 @@
 Run: python3 -I examples/wrongful_findings.py > examples/wrongful_findings.out
 
 Extends examples/panels.py (Proposition 7.18), examples/horizon.py (Proposition 7.22) and sim/check4_findings.py
-(Section S1, "Findings", part (d)). an outside instances are rebuilt from the paper's formulas.
+(Section S8, "Findings", part (d)). an outside instances are rebuilt from the paper's formulas.
 
 1. Proposition 7.18(1): a floor s_J on each trial's wrongful chance gives a NECESSARY
    limit J <= eps_W/s_J on the trials a union-bound budget can cover. It does not make that many trials safe: the
    count a budget covers is floor(eps_W/w), with w an upper certificate on the chosen panel's wrongful chance.
-2. Proposition 7.18(2) and Section S1: the floor 1 - (1 - s_J)^J on the lifetime chance needs
+2. Proposition 7.18(2) and Section S8: the floor 1 - (1 - s_J)^J on the lifetime chance needs
    trials that are independent, or a floor that holds given every history with no wrongful finding so far. A cause
    drawn once gives s_J at every trial and s_J ever.
 3. Proposition 7.22(b): the bound w E[N_t] holds whatever the cap, but the count N_t is
@@ -82,7 +82,7 @@ print(f'    eps_W/s_J = {int(epsW / sJ):,} is not reached by any panel: the most
 
 
 # ---------------------------------------------------------------------------------------------------------------- 2
-print('\n== 2. Proposition 7.18(2) and Section S1: the product floor needs a law across trials')
+print('\n== 2. Proposition 7.18(2) and Section S8: the product floor needs a law across trials')
 p = F(1, 10 ** 4)
 for Jn in (1, 10, 1000, 10 ** 6):
     # a cause drawn once (chance p): if present, every trial of the party is wrong; if absent, none is
@@ -92,7 +92,7 @@ for Jn in (1, 10, 1000, 10 ** 6):
     ok(marg == p and ever == p and (ever < indep or Jn == 1), 'persistent cause')
     print(f' a cause drawn once with chance {p}: every one of J = {Jn:,} trials is wrong with chance {p}, and the '
           f'lifetime chance is {p}; independent trials at the same chance give 1 - (1 - s_J)^J = {float(indep):.6f}')
-ok(abs(float(1 - (1 - p) ** 1000) - 0.0952) < 5e-5, 'Section S1\'s 0.095 is the independent-trials value')
+ok(abs(float(1 - (1 - p) ** 1000) - 0.0952) < 5e-5, 'Section S8\'s 0.095 is the independent-trials value')
 
 
 def survival(law, wrong, T, h=()):

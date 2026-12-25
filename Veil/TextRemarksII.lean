@@ -25,11 +25,11 @@ import Veil.AdviceTree
 3. *After Proposition 9.4: the types that a record admits.* `indifferent_fits`, `incentive_keeps_worst_case`,
    `later_histories_differ`.
 4. *After Proposition 9.9: its converse.* `floor_rule_exact`, `least_floor`, `converse_routes`.
-5. *Section S9.13: an arrival curve for vetoes.* `veto_curve` holds for all stretches at once; `veto_curve_of_refusals`
+5. *Section S5.13: an arrival curve for vetoes.* `veto_curve` holds for all stretches at once; `veto_curve_of_refusals`
    gives the `ρ` of the seats' refusals, however the seats of one request agree; `worked_bursts`.
-6. *Section S9.13: the world without the regime is a ceiling.* `terms_capped`, `no_regime_ceiling`, `capture_threshold`,
+6. *Section S5.13: the world without the regime is a ceiling.* `terms_capped`, `no_regime_ceiling`, `capture_threshold`,
    `worked_capture`.
-7. *Section S9.4: the width of the catalog's boundaries.* `boundaries_decompose`, `wide_boundary`,
+7. *Section S5.4: the width of the catalog's boundaries.* `boundaries_decompose`, `wide_boundary`,
    `worked_wide_boundary`; the graph's treewidth is a premise, computed by the examples.
 8. *Three short ones.* `rate_given_missed`: Proposition 13.2 with no independence. `common_part_unique`: the joint
    passes at two sizes fix the common part `s` and the pass chance `ρ`. `blind_le_two_plants`: two plants bound the
@@ -581,7 +581,7 @@ theorem least_floor (pwb Gb pcb Gcb X : ℝ) (hpw : 0 ≤ pwb) (hpc : 0 < pcb) (
       · linarith [le_max_right 0 (pwb * (Gb - X) / pcb)]
   exact ⟨(h1 _).2 le_rfl, fun b hb => (h1 b).1 hb⟩
 
-/-! ### 5. Section S9.13: an arrival curve for vetoes -/
+/-! ### 5. Section S5.13: an arrival curve for vetoes -/
 
 section Vetoes
 
@@ -650,7 +650,7 @@ theorem stretch_breach [IsProbabilityMeasure μ] (ℱ : Filtration ℕ mΩ) (Z :
           rw [← ENNReal.ofReal_pow hρ0, ← ENNReal.ofReal_div_of_pos (Real.exp_pos _), Real.exp_neg, div_eq_mul_inv]
   exact ENNReal.toReal_le_of_le_ofReal (mul_nonneg (pow_nonneg hρ0 x) (Real.exp_pos _).le) h5
 
-/-- **An arrival curve for vetoes, for all stretches at once (Section S9.13).** Refusals bring `Z_j` units of review in
+/-- **An arrival curve for vetoes, for all stretches at once (Section S5.13).** Refusals bring `Z_j` units of review in
 round `j`, known by the end of the round; `ℱ j` is the past before it. For some `θ > 0`, `y`, and `ρ < 1`, let
 `E[e^{θ(Z_j − y)} | the past] ≤ ρ` in every round of a term of `N` (these factors having means). Then, for `δ_c > 0`,
 with chance at least `1 − δ_c` the work of every stretch of `x` rounds in the term, wherever it starts, is at most
@@ -863,7 +863,7 @@ theorem one_round [IsProbabilityMeasure μ] (𝒢 : Filtration ℕ mΩ) {k : ℕ
     rw [h9, Pi.smul_apply, smul_eq_mul, pow_succ']
     exact mul_le_mul_of_nonneg_left h10 hq0
 
-/-- **The `ρ` that the seats' refusals give, however the seats of one request agree (Section S9.13).** Each round has
+/-- **The `ρ` that the seats' refusals give, however the seats of one request agree (Section S5.13).** Each round has
 `n` requests, read one after another; `𝒢 t` is what came before request `t`, counted over all rounds. Each request has
 `k ≥ 1` seats, each of which refuses it with chance at most `f` given what came before it; what the seats of one request
 have to do with each other is free. A refusal brings `R ≥ 0` reviews. With `ρ = (1 − f + f e^{θ R k})^n e^{−θ y} < 1`,
@@ -934,7 +934,7 @@ theorem pow_upp {a b z : ℝ} {m n : ℕ} (h : z ^ m ≤ a) (hz : 0 ≤ z) (h2 :
     z ^ k ≤ b := by
   rw [hk, pow_mul]; exact (pow_le_pow_left₀ (pow_nonneg hz m) h n).trans h2
 
-/-- **The worked bursts (Section S9.13).** `100` requests a round, `3` seats that each refuse with chance at most
+/-- **The worked bursts (Section S5.13).** `100` requests a round, `3` seats that each refuse with chance at most
 `0.0694`, `3` reviews a refusal, a term of `100` rounds, and `δ_c = 1/10000`. At a rate of `80` some `θ > 0` gives a
 burst of at most `305`, however the seats of one request agree, and one of at most `95` where all seats refuse apart
 (`ρ = (1 − f + f e^{θR})^{nk} e^{−θy}`). If one cause can refuse all requests of a round at once with chance `0.194`,
@@ -1022,7 +1022,7 @@ theorem worked_bursts :
 
 end Vetoes
 
-/-! ### 6. Section S9.13: the world without the regime is a ceiling -/
+/-! ### 6. Section S5.13: the world without the regime is a ceiling -/
 
 section Ceiling
 
@@ -1032,7 +1032,7 @@ variable {ι : Type} [Fintype ι] [DecidableEq ι]
 noncomputable def noRegime (m : ℕ) (g : ℝ) (uo D : ι → ℝ) : ℝ := Install.topSum m (fun p => g * D p) + ∑ p, uo p * D p
 
 omit [Fintype ι] [DecidableEq ι] in
-/-- **A party's two terms (Section S9.13).** For either adversary of Section 10 and `0 ≤ e_p ≤ D_p`, the adversarial
+/-- **A party's two terms (Section S5.13).** For either adversary of Section 10 and `0 ≤ e_p ≤ D_p`, the adversarial
 entry of a party is at most `γ D_p`, and its own term is at most `max(u_p, u°_p) D_p`; only `ῑ, λ_p, f̄_v ∈ [0, 1]` and
 `γ, u°_p ≥ 0` are used. -/
 theorem terms_capped (g ib fv : ℝ) (lam u uo D e : ι → ℝ) (p : ι) (hg : 0 ≤ g) (_hib0 : 0 ≤ ib) (hib1 : ib ≤ 1)
@@ -1103,7 +1103,7 @@ theorem least_hostile_attained (m : ℕ) (g ib fv : ℝ) (lam u uo D : ι → �
   refine ⟨e, he, ?_, h1⟩
   exact IsLeast.csInf_eq ⟨⟨e, he, rfl⟩, by rintro _ ⟨e', he', rfl⟩; exact h1 e' he'⟩
 
-/-- **The world without the regime is a ceiling (Section S9.13).** Refusing all is one of the plans, so for either
+/-- **The world without the regime is a ceiling (Section S5.13).** Refusing all is one of the plans, so for either
 adversary of Section 10 the least total is at most `H_none`, and every least plan of the assumed adversary's total is
 within it. Where all refused work runs outside (`λ = 1`) and nothing is riskier there (`u° ≤ u`), every plan's total is
 at least `H_none` for either adversary, so both least totals equal it. -/
@@ -1143,7 +1143,7 @@ theorem no_regime_ceiling (m : ℕ) (g ib fv : ℝ) (lam u uo D : ι → ℝ) (h
       rw [hl p] at this ⊢; linarith
   exact ⟨le_antisymm h8 (by rw [h4]; exact (key e he).1), le_antisymm h9 (by rw [h6]; exact (key e' he').2)⟩
 
-/-- **How likely a capture the regime can bear (Section S9.13).** If the regime stands captured in a round with chance
+/-- **How likely a capture the regime can bear (Section S5.13).** If the regime stands captured in a round with chance
 `p`, and the hazard is then `h_c > H`, its total `(1 − p) H + p h_c` is at most `H_none` exactly when
 `p ≤ (H_none − H)/(h_c − H)`. Where `H = H_none`, only `p ≤ 0` will do: any chance of capture makes the regime's worst
 case the worse one. By `no_regime_ceiling` that is so where all refused work runs outside and nothing is riskier there;
@@ -1182,7 +1182,7 @@ theorem least_all_outside (m : ℕ) (g ib fv : ℝ) (u uo D : ι → ℝ) (hfv1 
   have h5 := mul_nonneg h4 (sub_nonneg.2 (he.2 p))
   linarith
 
-/-- **The capture that the worked round can bear (Section S9.13).** `100` parties of demand one, `m = 6`, `γ = 1/1000`,
+/-- **The capture that the worked round can bear (Section S5.13).** `100` parties of demand one, `m = 6`, `γ = 1/1000`,
 any honest records of total `109/10⁶`, all refused work outside, `h_c = 1`, and the adversary assumed. If every model
 outside may be misaligned (`u° = u + γ`), the chance of capture at which the totals are equal is `0.0988` where the
 checks refuse at most `f̄_v = 0.0199` of the honest work, and `0.0883` where they refuse at most `0.13398364`, each to
@@ -1229,7 +1229,7 @@ theorem worked_capture (ib : ℝ) (u : Fin 100 → ℝ) (hu : ∑ p, u p = 109 /
 
 end Ceiling
 
-/-! ### 7. Section S9.4: the width of the catalog's boundaries -/
+/-! ### 7. Section S5.4: the width of the catalog's boundaries -/
 
 section Boundaries
 
@@ -1303,7 +1303,7 @@ theorem boundary_in_bag (S : Circumstance β τ R K X W M) (T : Nest β) {t : τ
     simp only [bagTree, Decomp.bag, mem_biUnion, mem_univ, true_and, mem_terms]
     exact ⟨i, S.boundary_parts (parts := fun i => (ch i).blocks) ht i ⟨b, hi, h1⟩⟩
 
-/-- **The bags are a tree decomposition (Section S9.4).** For a tree of subsystems whose parts are disjoint: the bags
+/-- **The bags are a tree decomposition (Section S5.4).** For a tree of subsystems whose parts are disjoint: the bags
 that hold a term hang together; the terms that one block of the tree moves lie in one bag; and so do the moved terms of
 every route, and of every threshold, that is internal to the whole tree. -/
 theorem boundaries_decompose (S : Circumstance β τ R K X W M) (T : Nest β) (hT : T.Valid) :
@@ -1396,7 +1396,7 @@ theorem bags_small (S : Circumstance β τ R K X W M) (T : Nest β) (hbin : Bina
     have h4 : n * (w / 2) ≤ 2 * (w / 2) := Nat.mul_le_mul_right _ hbin.1
     omega
 
-/-- **Some boundary is wide (Section S9.4).** Take a tree of disjoint subsystems over all the blocks, each of at most
+/-- **Some boundary is wide (Section S5.4).** Take a tree of disjoint subsystems over all the blocks, each of at most
 two parts. Let the graph that joins two moved terms when a block moves both or a route reads both have treewidth at
 least `w` (every tree decomposition of it has a bag of more than `w` terms), and let no block move more than `w` terms.
 Then some subsystem of the tree has a boundary of more than `w/2` terms. For the catalog no block moves more than eight,
@@ -1422,7 +1422,7 @@ theorem wide_boundary (S : Circumstance β τ R K X W M) (T : Nest β) (hT : T.V
     · exact ⟨hr, c, hc⟩
     · exact ⟨hr', c', hc'⟩
 
-/-- **The two numbers of the text (Section S9.4):** `15` for a treewidth of at least `28`, `20` for one of at least
+/-- **The two numbers of the text (Section S5.4):** `15` for a treewidth of at least `28`, `20` for one of at least
 `39`, where no block moves more than eight terms. -/
 theorem worked_wide_boundary (S : Circumstance β τ R K X W M) (T : Nest β) (hT : T.Valid) (hbin : Binary T)
     (hall : ∀ b, b ∈ T.blocks) (hmove : ∀ b, (terms {t | S.moves b t}).card ≤ 8) :

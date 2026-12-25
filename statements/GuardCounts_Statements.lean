@@ -1,5 +1,5 @@
 /-
-veil: release 57, numbers that follow from the threats, and from public counts (Section S8.9), and four remarks of
+veil: release 57, numbers that follow from the threats, and from public counts (Section S4.9), and four remarks of
 Sections 7, 11, and 13. STATEMENTS, 23 December 2026.
 Every proof here is `sorry`. The proof file `Veil/GuardCounts.lean` repeats every statement word for word. Helper lemmas
 carry docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
@@ -12,7 +12,7 @@ import Veil.Review7
 /-!
 # Veil.GuardCounts: states and units, outside compute, intervals, standbys, makers, and four remarks
 
-Section S8.9, "Numbers that follow from the threats, and from public counts".
+Section S4.9, "Numbers that follow from the threats, and from public counts".
 1. **States and units.** `states_iff`: some placement of seats on `J` states and some quorum hold against `j` compelled
    states while `j'` others are cut off exactly when `J ≥ 3 j + 2 j' + 1`; `states_most`; `reach_iff`: if every seat
    answers to `d` states, against one compelled state exactly when `J ≥ 3 d + 1`; `units_floor`: more than `3 (m + x) /
@@ -31,7 +31,7 @@ Section S8.9, "Numbers that follow from the threats, and from public counts".
    Poisson processes, is the text's step and is not proved here.
 
 And four remarks.
-6. `silent_failure_two_point`, `clean_record_product`, `worked_attempts` (Section S9.11, failures that show nothing);
+6. `silent_failure_two_point`, `clean_record_product`, `worked_attempts` (Section S5.11, failures that show nothing);
    `common_part_unique`, `worked_common_part` (the form `s + (1 − s) ρ^k` of Section 7, read on study 5);
    `blind_le_two_plants`, `two_plants_fix_blind` (two plants of one class in a batch); `combined_rate_cond`,
    `combined_rate_past` (Proposition 13.2 without independence).
@@ -75,21 +75,21 @@ theorem fullest_states {N J : ℕ} (st : Fin N → Fin J) (j : ℕ) (hj : j ≤ 
     ∃ S : Finset (Fin J), #S = j ∧ j * N ≤ J * #(seatsIn st S) := by
   sorry
 
-/-- (definition) The threat of Section S8.9, "States and units", part 1, for `J` states: some number of seats, some
+/-- (definition) The threat of Section S4.9, "States and units", part 1, for `J` states: some number of seats, some
 placement of them on the states, and some quorum are safe and live against every `j` compelled states, whose seats are
 all captured, while any `j'` others are cut off, their seats down (fewer than `j` or `j'` included). -/
 def Withstands (J j j' : ℕ) : Prop :=
   ∃ (N Q : ℕ) (st : Fin N → Fin J), Q ≤ N ∧ ∀ S D : Finset (Fin J), #S ≤ j → #D ≤ j' →
     SafeFor Q (seatsIn st S) ∧ LiveFor Q (seatsIn st (S ∪ D))
 
-/-- **How many states must hold seats (Section S8.9, "States and units", part 1).** Seats are placed on `J` states. A
+/-- **How many states must hold seats (Section S4.9, "States and units", part 1).** Seats are placed on `J` states. A
 quorum is safe and live against every `j` compelled states, whose seats are all captured, while any `j'` others are cut
 off, their seats down (fewer than `j` or `j'` included), for some number of seats, some placement, and some quorum
 exactly when `J ≥ 3 j + 2 j' + 1`. The number of seats does not help. -/
 theorem states_iff (J j j' : ℕ) : Withstands J j j' ↔ 3 * j + 2 * j' + 1 ≤ J := by
   sorry
 
-/-- **The most compelled states that a placement holds against (Section S8.9, part 1).** With none cut off, some
+/-- **The most compelled states that a placement holds against (Section S4.9, part 1).** With none cut off, some
 placement of seats on `J ≥ 1` states and some quorum hold against every `j` compelled states exactly when `j ≤ ⌊(J − 1)
 / 3⌋`. -/
 theorem states_most (J j : ℕ) (hJ : 1 ≤ J) : Withstands J j 0 ↔ j ≤ (J - 1) / 3 := by
@@ -106,14 +106,14 @@ def WithstandsOne (J d : ℕ) : Prop :=
   ∃ (N Q : ℕ) (answers : Fin N → Finset (Fin J)), 0 < N ∧ Q ≤ N ∧ (∀ i, #(answers i) = d) ∧
     ∀ c, SafeFor Q (reached answers c) ∧ LiveFor Q (reached answers c)
 
-/-- **Seats that answer to several states (Section S8.9, "States and units", part 2).** Every seat answers to `d ≥ 1`
+/-- **Seats that answer to several states (Section S4.9, "States and units", part 2).** Every seat answers to `d ≥ 1`
 different states: its host, its operator's state of incorporation, its keyholders' residence. A compelled state captures
 every seat that answers to it. Some placement of some seats and some quorum are safe and live against any one compelled
 state exactly when `J ≥ 3 d + 1`. -/
 theorem reach_iff (J d : ℕ) (hd : 1 ≤ d) : WithstandsOne J d ↔ 3 * d + 1 ≤ J := by
   sorry
 
-/-- **The text's counts of states (Section S8.9).** One compelled state asks for four states, two for seven, and three
+/-- **The text's counts of states (Section S4.9).** One compelled state asks for four states, two for seven, and three
 for ten. If host, incorporation, and residence may all differ, `d = 3`, one compelled state asks for ten; if a rule
 keeps the three in one state, `d = 1`, for four again. -/
 theorem worked_states (J : ℕ) :
@@ -136,7 +136,7 @@ theorem units_floor_counts (J j j' : ℕ) (seats : Fin J → ℕ) (m x c R reb U
       3 * ((m : ℝ) + x) / (1 - 3 * (j : ℝ) / J - 2 * j' / J - 2 * a) < U := by
   sorry
 
-/-- **How many units must hold seats (Section S8.9, "States and units", part 3).** The seats are the set `E`; `st` is
+/-- **How many units must hold seats (Section S4.9, "States and units", part 3).** The seats are the set `E`; `st` is
 the state of each and `u` its unit. `room`: the seats that newcomers may hold beyond the caps, which the coalition
 fills. Each unit holds at most `c` seats beside the room. The function is to be safe and live, by one quorum `Q`, when
 these are added up, as the table of Section 12.6 adds them: a coalition of `m` counted and `x` hidden units at `c` seats
@@ -154,7 +154,7 @@ theorem units_floor {α ι : Type*} [DecidableEq α] [DecidableEq ι] (J j j' : 
       3 * ((m : ℝ) + x) / (1 - 3 * (j : ℝ) / J - 2 * j' / J - 2 * a) < #((E \ room).image u) := by
   sorry
 
-/-- **The units of the text (Section S8.9).** One of `18` states compelled, a tenth of the seats rebuilding, a coalition
+/-- **The units of the text (Section S4.9).** One of `18` states compelled, a tenth of the seats rebuilding, a coalition
 of six counted units and one missed: `3 (m + x) / κ` lies between `33` and `34`. So no cap brings the units below `34`.
 -/
 theorem worked_units (U : ℕ)
@@ -162,7 +162,7 @@ theorem worked_units (U : ℕ)
       (1 - 3 * ((1 : ℕ) : ℝ) / (18 : ℕ) - 2 * ((0 : ℕ) : ℝ) / (18 : ℕ) - 2 * (1 / 10)) < U) : 34 ≤ U := by
   sorry
 
-/-- **The chance of a compromise (Section S8.9).** A chance of `1/1000` a day is `0.31` a year. And one theft in `13`
+/-- **The chance of a compromise (Section S4.9).** A chance of `1/1000` a day is `0.31` a year. And one theft in `13`
 operator-years puts the one-sided `95%` upper limit below `1/1000` a day: at that rate or more, `4,745` days bring at
 most one theft with chance at most `e^{−4.745} (1 + 4.745) < 1/20`. -/
 theorem worked_compromise :
@@ -206,7 +206,7 @@ theorem charge_single [DecidableEq P] (γ : ℝ) (u : P → ℝ) (A : Finset P) 
     outsideCharge γ u A (Pi.single q y) = (γ + u q) * y := by
   sorry
 
-/-- **What a bound on outside compute certifies, part 1 (Section S8.9, "Uncovered compute").** At most `min (r, C / w)`
+/-- **What a bound on outside compute certifies, part 1 (Section S4.9, "Uncovered compute").** At most `min (r, C / w)`
 of the refused units run outside, and with `ū` at least every party's own charge `u p`, their charge is at most
 `(γ + ū) min (r, C / w)`, whoever the adversary's parties are. -/
 theorem outside_le (r n ops u : P → ℝ) (w C γ ubar : ℝ) (A : Finset P) (hw : 0 < w) (hγ : 0 ≤ γ) (hu : ∀ p, u p ≤ ubar)
@@ -262,7 +262,7 @@ end Outside
 
 section Terms
 
-/-- **A chain of decisions under one meter (Section S8.9, "Terms and intervals", part 1).** Decision `i` of `n + 1`
+/-- **A chain of decisions under one meter (Section S4.9, "Terms and intervals", part 1).** Decision `i` of `n + 1`
 starts at `S i` and its term ends at `E i`; `use i` is the exposure let through under it, by the time of its effects,
 which end by `E i + B` (Proposition 12.20). One meter lets through at most `e` a unit of time, however many decisions
 are live. Then the chain's use is at most the reservation `e` from the start of the first to the end of the last term
@@ -313,7 +313,7 @@ theorem worked_interval :
       |(3 * 10 ^ 6 : ℝ) / 1780 - 1685| < 1 / 2 ∧ (3 * 10 ^ 6 : ℝ) / 60 = 50000 := by
   sorry
 
-/-- **What two devices cost in the worked round (the end of Section S8.9).** At the common cap `θ = 0.2904` and
+/-- **What two devices cost in the worked round (the end of Section S4.9).** At the common cap `θ = 0.2904` and
 `γ = 1/1000`, `η = γ θ`. Dates `50` rounds apart, `d_q = 1/2`, cost `η T_q / d_q = 0.029`, `3.2` times the allowance
 `9/1000`, and a tenth of the allowance pays for dates `1.5` rounds apart; at a spacing of `50` it lets a configuration
 carry `0.009` units. A call unchecked is charged `10⁻⁷`: a check of one in a thousand costs `10⁻⁴`, about `1%` of the
@@ -338,7 +338,7 @@ open Veil.Panels4
 
 variable {α : Type} [Fintype α]
 
-/-- (definition) The chance that the count of Section S8.9 rises at an appointment: `min (1, (A − k) / e_min)` at the
+/-- (definition) The chance that the count of Section S4.9 rises at an appointment: `min (1, (A − k) / e_min)` at the
 count `k`, and `0` from `A` on. -/
 noncomputable def rise (A emin k : ℕ) : ℝ := min 1 (((A - k : ℕ) : ℝ) / emin)
 
@@ -402,7 +402,7 @@ theorem markedHeld_step (mark : α → Bool) (held : List α → Finset ℕ) (hh
     markedHeld mark held (h ++ [x]) ≤ markedHeld mark held h + if mark x then 1 else 0 := by
   sorry
 
-/-- **A sharper bound for standbys (Section S8.9, "The floor on a pool of standbys", part 1).** Appointments, standbys,
+/-- **A sharper bound for standbys (Section S4.9, "The floor on a pool of standbys", part 1).** Appointments, standbys,
 and seats as in part 5(b) of Proposition 12.15 (`Veil.Review7.sequence_union_bound_warm`): `held h` are the appointments
 whose standbys hold seats after the history `h`, `inc h` the marked standbys that held seats at the start and still do,
 `h₀` at first, each eligible pool `e h` has at least `e_min` members, and an appointment brings a marked standby with
@@ -452,7 +452,7 @@ theorem count_le_union (h₀ A emin n j : ℕ) (hemin : 0 < emin) :
       ((n.choose (j - g) : ℝ) * ∏ l ∈ Ico g j, ((A - l : ℕ) : ℝ) / emin) := by
   sorry
 
-/-- **The floor that keeps two marked standbys apart (Section S8.9, part 2).** Under the premises of Proposition
+/-- **The floor that keeps two marked standbys apart (Section S4.9, part 2).** Under the premises of Proposition
 12.15(5b) from a start with no marked standby seated, a pool of at least `√(n (n − 1) A (A − 1) / (2 t))` eligible
 standbys keeps the chance that two marked ones ever hold seats at once within `t`. -/
 theorem standby_floor (P : Veil.Process α) (mark : α → Bool) (held : List α → Finset ℕ)
@@ -556,7 +556,7 @@ repair, within `v i` rounds, may not be done, `t < s + v i`. -/
 def brokenIn {n : ℕ} (B : ℕ → Fin n → Set Ω) (v : Fin n → ℕ) (t : ℕ) (i : Fin n) : Set Ω :=
   {ω | ∃ s ≤ t, t < s + v i ∧ ω ∈ B s i}
 
-/-- **Makers whose parts must all pass, on a grid of rounds (Section S8.9, "Parts from several makers").** `B t i`: a
+/-- **Makers whose parts must all pass, on a grid of rounds (Section S4.9, "Parts from several makers").** `B t i`: a
 break of maker `i`'s parts comes in round `t`. Given everything that has happened before a round, `𝒢 t`, any set `S` of
 makers all break in it with chance at most `∏_{i ∈ S} p i`; a break is repaired within `v i` rounds; none is broken at
 the start. Then the chance that in some round of the first `T` all `n` makers' parts are broken at once is at most
@@ -588,7 +588,7 @@ and its repair, within `v i`, may not be done, `t < s + v i`. -/
 def brokenAt {n : ℕ} (br : Fin n → Ω → Set ℝ) (v : Fin n → ℝ) (t : ℝ) (i : Fin n) : Set Ω :=
   {ω | ∃ s ∈ br i ω, 0 ≤ s ∧ s ≤ t ∧ t < s + v i}
 
-/-- **Makers whose parts must all pass, in continuous time (Section S8.9, "Parts from several makers").** `ℱ t` is
+/-- **Makers whose parts must all pass, in continuous time (Section S4.9, "Parts from several makers").** `ℱ t` is
 everything that has happened before time `t`. Breaks come at a rate of at most `λ_i` for maker `i` given everything that
 has happened, in this form: given `ℱ a`, all makers of any set `S` have a break from `a` on and before `b` with chance
 at most `∏_{i ∈ S} (1 − exp (−λ_i (b − a)))`. A break is repaired within `v i`, and none is broken at the start. Then
@@ -628,7 +628,7 @@ theorem event_gap_le {mΩ : MeasurableSpace Ω} (P Q : Measure Ω) [IsProbabilit
     (E : Set Ω) (hE : MeasurableSet E) : P.real E - Q.real E ≤ tvDist P Q / 2 := by
   sorry
 
-/-- **Failures that show nothing (Section S9.11, after "Two jobs for `δ`").** `T` is the law of all that is observed
+/-- **Failures that show nothing (Section S5.11, after "Two jobs for `δ`").** `T` is the law of all that is observed
 when a premise is true, and `F` its law when the premise is false; they differ by at most `tv` in total variation (half
 of Mathlib's `tvDist`). A rule that certifies the premise on the records in `R`, and does so with chance at most `α`
 when it is false, certifies it with chance at most `α + tv` when it is true. -/
@@ -637,7 +637,7 @@ theorem silent_failure_two_point {mΩ : MeasurableSpace Ω} (T F : Measure Ω) [
     (hα : F.real R ≤ α) : T.real R ≤ α + tv := by
   sorry
 
-/-- **A clean record of use bounds only a product (Section S9.11).** Each of `N` calls is an attempt with chance
+/-- **A clean record of use bounds only a product (Section S5.11).** Each of `N` calls is an attempt with chance
 `share`, escapes with chance `escape`, and then harms with chance `potency`, call by call on independent coins. The
 chance of a clean record depends on the three only through their product. If no call is an attempt it is one, whatever
 the potency. -/
@@ -647,7 +647,7 @@ theorem clean_record_product (share escape potency : unitInterval) (N : ℕ) :
       (share = 0 → LedgerSpace.coins (share * escape * potency) {ω | ∀ i < N, ω i = false} = 1) := by
   sorry
 
-/-- **The attempts that a potency of `10⁻⁷` asks for (Section S9.11).** If each attempt that escapes harms with chance
+/-- **The attempts that a potency of `10⁻⁷` asks for (Section S5.11).** If each attempt that escapes harms with chance
 `10⁻⁷`, then `87` million of them or more do no harm with chance at most `1/6000`, and `86.9` million or fewer with
 more. -/
 theorem worked_attempts (n : ℕ) :

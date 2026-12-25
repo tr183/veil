@@ -1,8 +1,8 @@
 /-
 veil: statistics of certification, third part (Section 7's held batch and its numbers, the log-squared charge,
-the power minima of Section 7 and of the supplement's Section S3, the burden and foresight numbers of Section 7,
-Proposition S3.4's premise from an independent draw, Ville's inequality for Proposition 10.17(2), the probability
-integral transform of Proposition S3.3(3), and Proposition 10.2's hazard as a sum over levels). STATEMENTS, 5 December 2026.
+the power minima of Section 7 and of the supplement's Section S10, the burden and foresight numbers of Section 7,
+Proposition S10.4's premise from an independent draw, Ville's inequality for Proposition 10.17(2), the probability
+integral transform of Proposition S10.3(3), and Proposition 10.2's hazard as a sum over levels). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/MeasuredIII.lean` repeats every definition and statement word for
 word. Its helper lemmas are not stated here.
 A maximum over the held state's level (`holdMax`, the `G_P` of Section 7) is pinned on a grid: on each cell the pass
@@ -195,9 +195,9 @@ theorem worked_logsq_panels (Z : ℝ) (hZ : ∑' i : ℕ, logSqTerm (i + 2) ≤ 
         1 / 100 * (1 / (Z * ((10 ^ 6 + 1 : ℕ) : ℝ) * Real.log ((10 ^ 6 + 1 : ℕ) : ℝ) ^ 2)) ↔ 18 ≤ k) := by
   sorry
 
-/-! ## Appendix G: the example of a common level above the `m`-th largest exposure, for every weight -/
+/-! ## Section S7: the example of a common level above the `m`-th largest exposure, for every weight -/
 
-/-- **Proposition G.1's example, for every weight `ϖ` (Appendix G).** Three parties, `m = 2`, `c = 1`,
+/-- **Proposition S7.1's example, for every weight `ϖ` (Section S7).** Three parties, `m = 2`, `c = 1`,
 records `u = 0`, demands `(1, 1, 10)` and allotment `a_t = 3`. For every `ϖ ∈ [0, 1)` (with `α = (1 − ϖ)/3`) the
 allocation `e = (1, 1, 2)` is feasible, its floor is `2`, it maximizes `ϖ·ψ + α·Σ_p e'_p` over every feasible `e'` and
 every floor `ψ` that `e'` meets, it is the only allocation that attains that maximum, and its second largest exposure
@@ -278,22 +278,22 @@ theorem worked_power_minima_fifteen :
       powerBadFifteen.length = 176 ∧ powerBadFifteen.Nodup ∧ (∀ n ∈ powerBadFifteen, 10017 ≤ n ∧ n ≤ 10321) := by
   sorry
 
-/-- **A band in place of a load (supplement Section S3, after Proposition S3.4; `examples/betting_null.py`).** When the
+/-- **A band in place of a load (supplement Section S10, after Proposition S10.4; `examples/betting_null.py`).** When the
 selected plants pass jointly with chance `1/100`, `3,065` of them certify "below `2/100`" at level `δ_s = 1/6000` with
 chance `0.81` (it is `0.8127`). -/
 theorem worked_band_power : |testPower 3065 (2 / 100 : ℝ) (1 / 6000) (1 / 100) - 81 / 100| ≤ 5 / 1000 := by
   sorry
 
-/-! ## Supplement Section S3: Proposition S3.2's worked levels -/
+/-! ## Supplement Section S10: Proposition S10.2's worked levels -/
 
-/-- **Proposition S3.2's worked example (supplement Section S3; `examples/burden_math.py`).** Section 10's round at two
+/-- **Proposition S10.2's worked example (supplement Section S10; `examples/burden_math.py`).** Section 10's round at two
 authorizers (`γ = 1/1000`, `s = 1/100`, `ρ_A = 77/500`, `ῑ_2 = s + (1 − s)ρ_A^2`, `m = 6` units of which `m_P = 5`
 removal-backed, records `U`, allowance `L = 9/1000`, `T = 100`, `M = 5`) and the worked removal's power `g`
 (`Veil.MeasuredII.worked_g_eq`), with `κ = (1 − ῑ_2) g` and `κ' = (1 − ρ_A^2) g`: the common level is `0.290` with the
 ledger alone, `L/(T(γῑ_2 m + U))`; `0.621` with removal and the foresight premise, `L/(T(γῑ_2 + U) + Mγῑ_2/κ)`; and `0.464`
-under Proposition S3.2, `L/(T(γ s m_P + γῑ_2 + U) + Mγρ_A^2/κ')`. The break-even horizon is `1.43` rounds both as
+under Proposition S10.2, `L/(T(γ s m_P + γῑ_2 + U) + Mγρ_A^2/κ')`. The break-even horizon is `1.43` rounds both as
 `M/(m_P κ)` and as `M/(m_P (1 − s) κ')`. With no records, no room and the unit of unlinked names closed, the ledger alone
-serves full demand for `L/(γῑ_2 m) = 44.8` rounds, and removal under Proposition S3.2 for
+serves full demand for `L/(γῑ_2 m) = 44.8` rounds, and removal under Proposition S10.2 for
 `(L − Mγρ_A^2/κ')/(γ s m) = 147.2` rounds. The margin of removal over the ledger, `T m_P κ/M`, is `69.8`, a factor of
 seventy. -/
 theorem worked_removal_robust :
@@ -325,11 +325,11 @@ def foresightStep (sb eb ec kc : ℚ) (V : List ℚ) : List ℚ :=
 def foresightValue (sb eb ec kc : ℚ) (M T : ℕ) : ℚ :=
   ((foresightStep sb eb ec kc)^[T] (List.replicate (M + 1) 0)).getLast?.getD 0
 
-/-- **The worst adversary that sees each round's state (supplement Section S3, after Proposition S3.2;
+/-- **The worst adversary that sees each round's state (supplement Section S10, after Proposition S10.2;
 `examples/burden_math.py`).** In the instance `T = 100`, `M = 5`, `s = 1/100`, `γθ = 4/10`, `ρ_A^2 = (77/500)^2` and
 removal chance `r = 72/100` given a clear round's attempt (`κ' = (1 − ρ_A^2) r`), the exact program's value is `0.371`;
 it exceeds Proposition 7.20's bound `1 − (κ/(η + κ))^M = 0.091` (with `ι = s + (1 − s)ρ_A^2`, `η = γθι`,
-`κ = (1 − ι) r`), and stays within Proposition S3.2's `T s γθ + M η'/κ'` (`η' = γθρ_A^2`). -/
+`κ = (1 − ι) r`), and stays within Proposition S10.2's `T s γθ + M η'/κ'` (`η' = γθρ_A^2`). -/
 theorem worked_foresight_program :
     let ρ2 : ℚ := (77 / 500) ^ 2
     let ι : ℚ := 1 / 100 + (1 - 1 / 100) * ρ2
@@ -340,9 +340,9 @@ theorem worked_foresight_program :
       V ≤ 100 * (1 / 100) * (4 / 10) + 5 * (4 / 10 * ρ2) / ((1 - ρ2) * (72 / 100)) := by
   sorry
 
-/-! ## Supplement Section S3: the conditional law of an independent draw, and values computed from bins -/
+/-! ## Supplement Section S10: the conditional law of an independent draw, and values computed from bins -/
 
-/-- **Proposition S3.4, independent draws give the law the premise asks for.** Let one selected round's record be a
+/-- **Proposition S10.4, independent draws give the law the premise asks for.** Let one selected round's record be a
 past `h` and a load `x`, with joint law `μ h · ν x` (the pool's state drawn independently of the past). Then for every
 past of positive chance the conditional law of the load given that past is `ν`; so when `ν` puts its weight on loads at
 least `ℓ*` and the chance `f` that all `k` pass is nondecreasing in the load, the chance given that past that all `k`
@@ -354,7 +354,7 @@ theorem independent_draw_conditional {H X : Type} [Fintype H] [Fintype X] (μ : 
       f lstar ≤ ∑ x, (μ h * ν x / ∑ x', μ h * ν x') * f (load x) := by
   sorry
 
-/-- **A value computed from bins is a lower bound (supplement Section S3, "Which inputs move a decision").** With
+/-- **A value computed from bins is a lower bound (supplement Section S10, "Which inputs move a decision").** With
 decisions `d`, values `w x ≥ 0` of an input's values `x`, utility `U d x` and bins `bin x`, deciding after learning
 the bin is worth at most deciding after learning the input:
 `Σ_b max_d Σ_{x ∈ b} w x U d x ≤ Σ_x w x max_d U d x`. -/
@@ -365,7 +365,7 @@ theorem bins_value_le {D X B : Type} [Fintype D] [Nonempty D] [Fintype X] [Decid
       ∑ x, w x * Finset.univ.sup' Finset.univ_nonempty (fun d => U d x) := by
   sorry
 
-/-- **The bins' value is no upper bound (supplement Section S3).** One bin holding two equal groups with opposite best
+/-- **The bins' value is no upper bound (supplement Section S10).** One bin holding two equal groups with opposite best
 decisions (stake `1`): deciding after learning the bin is worth nothing over deciding blind, `max(1/2, 1/2) − 1/2 = 0`,
 while learning the input is worth half the stake, `(1/2)·1 + (1/2)·1 − 1/2 = 1/2`. -/
 theorem bins_value_not_upper :
@@ -465,7 +465,7 @@ theorem ville (P : PMF Ω) (c : ℝ) (hc : 0 < c) (M : List Ω → ℝ) (hM0 : �
 
 end VilleLimit
 
-/-! ## Proposition S3.3(3): the probability integral transform -/
+/-! ## Proposition S10.3(3): the probability integral transform -/
 
 section Transform
 
@@ -477,7 +477,7 @@ theorem pit_le (μ : Measure ℝ) [IsProbabilityMeasure μ] (hF : Continuous (cd
     μ {x | cdf μ x ≤ u} = ENNReal.ofReal u := by
   sorry
 
-/-- **Proposition S3.3(3), `F(M)` is the largest of `n` independent uniforms.** If `n ≥ 1` statistics are independent
+/-- **Proposition S10.3(3), `F(M)` is the largest of `n` independent uniforms.** If `n ≥ 1` statistics are independent
 with one law `μ` whose distribution function `F` is continuous, then `F(M)`, `M` the largest of them, has the law of the
 largest of `n` independent uniforms on `[0, 1]`. -/
 theorem pit_max (μ : Measure ℝ) [IsProbabilityMeasure μ] (hF : Continuous (cdf μ)) (n : ℕ) (hn : 0 < n) :

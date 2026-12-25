@@ -1,6 +1,6 @@
 /-
 veil: the ledger and its cover over an unbounded horizon (Sections 2, 3 and 5; the guarantee displays of Sections 10
-and 11; Appendix D; supplement Section S3). STATEMENTS, 5 December 2026.
+and 11; Appendix D; supplement Section S10). STATEMENTS, 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/LedgerForever.lean` repeats every definition and statement word
 for word. Its helper lemmas are not stated here. This file was made from the proof file by replacing each
 proof with `sorry`.
@@ -10,7 +10,7 @@ states the bounds for `T = ∞` in two ways: on the tree, as the limit of the ch
 `failEver`), and on the space of infinite paths, for every probability measure whose finite-dimensional laws are those
 of the process (`IsPathLaw`), where the limit is the measure of the event "a harm in some round" (`measure_harmEver`).
 It also states what Section 5 leaves unproved or proves only in a special case: Corollary 5.2's first form from every
-observed history and with failures charged round by round; Proposition S3.1 chained into Corollary 5.2's second
+observed history and with failures charged round by round; Proposition S10.1 chained into Corollary 5.2's second
 form; debits from qualified strata (Proposition 5.6(3)); Proposition 5.6; Proposition 5.3(4) for schedules that never
 end; Proposition 5.4(1) at the level of the game, with a horizon that may be infinite, and 5.4(3); the allowance over a
 set of laws; and the numbers of these passages.
@@ -318,13 +318,13 @@ theorem guarantee_one_identity_per_deposit_ever {ι : Type} [Fintype ι] (P : Pr
 
 end Removal
 
-/-! ## E. Proposition S3.1 chained into Corollary 5.2's second form -/
+/-! ## E. Proposition S10.1 chained into Corollary 5.2's second form -/
 
 section Chain
 
 variable {α ι : Type} [Fintype α] [Fintype ι] [DecidableEq ι]
 
-/-- **Proposition S3.1 chained into Corollary 5.2 (second form).** The world is a process on a finite alphabet; the
+/-- **Proposition S10.1 chained into Corollary 5.2 (second form).** The world is a process on a finite alphabet; the
 bottleneck sees `obs` of each outcome, and chooses the exposures `e o` and holds records `u o` as functions of what
 it has seen. At each world history `h` (which includes everything the adversary knows), the next round is blind or
 not (`blind h`), the adversary holds the parties `A h`, attempts through party `p` with chance `att h p ∈ [0, 1]`, its

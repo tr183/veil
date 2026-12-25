@@ -1,5 +1,5 @@
 /-
-veil: release 57, statements of Section S9.11 on what lasts: parts that wear out, chances that depend on the past, the
+veil: release 57, statements of Section S5.11 on what lasts: parts that wear out, chances that depend on the past, the
 outside, rows judged at their worst, and what size can bound. PROOFS, 23 December 2026.
 The statements are those of statements/WearOut_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
@@ -14,7 +14,7 @@ import Veil.StockRest
 /-!
 # Veil.WearOut: what wears out, what the past decides, and what size can bound
 
-Statements of Section S9.11 of the supplement. `μ` is the chance; `F t` is what is known before round (or period) `t`;
+Statements of Section S5.11 of the supplement. `μ` is the chance; `F t` is what is known before round (or period) `t`;
 `μ⟦A|F t⟧` is the chance of `A` given that. Rounds count from `0`, so the text's period `t ≥ 1` is `t + 1` here.
 
 1. Parts that wear out (after "How long the structure holds"). `Parts`: in period `t` the `N t` parts fail

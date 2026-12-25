@@ -4,7 +4,7 @@
    power 0.8, exact binomial with the KL lower bound (valid for [0,1] means).
 2. X2: the honest window bought per planted honest case: n_H = ceil(ln(1/delta_s)/(-ln(1 - epsW/Jbar))) cases certify
    a panel wrongful rate epsW/Jbar with none wrongful; the window is Jbar/(psi piH); their ratio.
-3. Under Proposition S3.2 the break-even condition for removal is M <= T mP (1 - s) kappa', kappa' = (1 - rho^k) r.
+3. Under Proposition S10.2 the break-even condition for removal is M <= T mP (1 - s) kappa', kappa' = (1 - rho^k) r.
 4. The KL test of part 1 is for one look at a count fixed in advance: the chance, when r equals what B1 needs, that it
    certifies at some count up to n when checked after every case (review 5), exact, by a dynamic
    program over the running count.
@@ -72,7 +72,7 @@ print(f'   in closed form, rounds per case ~ epsW/(ln(1/delta_s) psi piH): {epsW
       f' {epsW / (LN * psi * 0.01):.3f} (piH = 1/100)')
 
 kc = (1 - rho ** 2) * 0.7219
-print(f'\n3. S3.2 break-even: M/(mP (1 - s) kappa\') = {M / (mP * (1 - s) * kc):.4f} rounds'
+print(f'\n3. S10.2 break-even: M/(mP (1 - s) kappa\') = {M / (mP * (1 - s) * kc):.4f} rounds'
       f' (kappa\' = {kc:.4f}; the paper\'s M/(mP kappa) = {M / (mP * (1 - i2) * 0.7219):.4f})')
 
 

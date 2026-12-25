@@ -1029,7 +1029,7 @@ theorem worked_potency_six :
       1 - (1 - (836971 / 25000000 : ℝ) * (29 / 100)) ^ 6 ≤ 6 * (836971 / 25000000) * (29 / 100) := by
   refine ⟨by norm_num, ?_, ?_, by norm_num⟩ <;> rw [abs_le] <;> constructor <;> norm_num
 
-/-- **Removal without the foresight premise, worked (Section 11, Proposition S3.2).** With the panels of Section 7
+/-- **Removal without the foresight premise, worked (Section 11, Proposition S10.2).** With the panels of Section 7
 (power `g = (1 − 10⁻⁴)·P(Bin(12, 423/500) ≥ 10)`), `k = 2`, `T = 100`, `L = 9/1000`, `γ = 1/1000`, `s = 1/100`,
 `m = 6`, `ρ_A = 77/500`, records `U = 109·10⁻⁶` and five lives: the common level with removal under the foresight
 premise, `L/(T(γῑ + U) + 5γῑ/((1 − ῑ)g))`, is `0.621`; without it, charging the blind part of every round,

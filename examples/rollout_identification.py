@@ -1,4 +1,4 @@
-"""Whether a trial inside one pool identifies a change (Proposition S3.5), in the paper's own
+"""Whether a trial inside one pool identifies a change (Proposition S10.5), in the paper's own
 model. Exact fractions. Run: python3 -I rollout_identification.py
 
 1. A two-law example: baseline harm chance 1/50 a request; at rollout share r shared waiting adds r/50 to

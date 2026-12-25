@@ -1,4 +1,4 @@
-"""The least sample sizes 3,065 and 10,010 of Section 7 ("What can be certified") and 16,332 of Section S3, item 4
+"""The least sample sizes 3,065 and 10,010 of Section 7 ("What can be certified") and 16,332 of Section S10, item 4
 (five classes, each sized for the hardest: 5 x 16,332 = 81,660), and the counts between at which the power falls
 below the target again. Exact integer arithmetic. Run: python3 -I power_minima.py
 
@@ -124,5 +124,5 @@ def report(label, p, x0, delta, power, n_lo, a, root=1):
 DS = F(1, 6000)
 report('Section 7, 2/100', F(1, 100), F(2, 100), DS, F(4, 5), 2000, F(12543, 10 ** 6))
 report('Section 7, 15/1000', F(1, 100), F(15, 1000), DS, F(4, 5), 8000, F(113655, 10 ** 7))
-report('Section S3 item 4, five classes (delta_s/5 each, joint power 0.8)', F(1, 100), F(15, 1000), DS / 5, F(4, 5),
+report('Section S10 item 4, five classes (delta_s/5 each, joint power 0.8)', F(1, 100), F(15, 1000), DS / 5, F(4, 5),
        14000, F(116255, 10 ** 7), root=5)

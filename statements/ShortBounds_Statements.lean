@@ -11,7 +11,7 @@ import Veil.CaptureHorizon
 /-!
 # Veil.ShortBounds: a certificate of the checks that fails, a capture that seats others, work labeled low
 
-Section S9.13 of the supplement, short bounds (1), (10), and (9), in this order.
+Section S5.13 of the supplement, short bounds (1), (10), and (9), in this order.
 
 **(1) A certificate of the checks that fails.** A `ClassLedger` charges the units of each class `j` at an escape level
 that is never below `ῑ_j ∈ (0, 1]`, and its charges stay within `L₀` on every path. `Covered` is premise (H) unit by
@@ -47,7 +47,7 @@ open scoped ENNReal
 
 namespace Veil.ShortBounds
 
-/-! ## 1. A certificate of the checks that fails (Section S9.13, short bound 1) -/
+/-! ## 1. A certificate of the checks that fails (Section S5.13, short bound 1) -/
 
 section Core
 variable {Ω : Type*} [mΩ : MeasurableSpace Ω] {μ : Measure Ω}
@@ -80,7 +80,7 @@ end Core
 section Classes
 variable {Ω : Type*} [mΩ : MeasurableSpace Ω] {μ : Measure Ω} {ι J : Type} [Fintype ι] [Fintype J]
 
-/-- (definition) **A ledger whose charge reads classes of units, with their certificates (Section S9.13(1)).** In
+/-- (definition) **A ledger whose charge reads classes of units, with their certificates (Section S5.13(1)).** In
 round `t` party `p` runs the exposure `e t j p` in class `j`, whose units are charged at the escape level `lev t j p`,
 never below `ib j` (the text's `ῑ_j`, in `(0, 1]`). `u t p` is the party's own hazard a unit, `γ` the potency, `m` the
 adversary's parties. `S t` is a severe harm through the bottleneck in round `t`; `B j t`, that the certificates of
@@ -247,7 +247,7 @@ theorem own_apart (t : ℕ) (ω : Ω) : ∑ p, ∑ j, X.u t p ω * X.e t j p ω 
 theorem ratio_eq (j : J) : max (1 - X.ib j) 0 ≤ (1 - X.ib j) / X.ib j * X.ib j ∧ 0 ≤ (1 - X.ib j) / X.ib j := by
   sorry
 
-/-- **A certificate of the checks that fails, one term for each class (Section S9.13(1)).** Let units escape with
+/-- **A certificate of the checks that fails, one term for each class (Section S5.13(1)).** Let units escape with
 chance at most the level charged for their class, never below `ῑ_j ∈ (0, 1]`, where the class's certificates hold, and
 with any chance where they are false; let the parties' own hazards be certified apart from the checks; let the charges
 stay within `L₀` on every path. Let the certificates of class `j` ever be false with chance at most `δ_j`, whatever
@@ -257,7 +257,7 @@ theorem false_certificates [IsProbabilityMeasure μ] (h : X.Covered (fun _ => 1)
     μ.real (⋃ t, X.S t) ≤ X.L₀ + X.δ' + ∑ j, X.δ j * min 1 (X.L₀ * ((1 - X.ib j) / X.ib j)) := by
   sorry
 
-/-- **A certificate that several classes share (Section S9.13(1)).** Let the certificates be `c : C`, each ever false
+/-- **A certificate that several classes share (Section S5.13(1)).** Let the certificates be `c : C`, each ever false
 with chance at most `d c`, and let class `j` rest on those in `rests j`: its certificates are false only where one of
 them is. Then a certificate that several classes share counts in each of them: class `j` has `δ_j = ∑ d_c` over `rests
 j`. -/
@@ -269,7 +269,7 @@ theorem shared_certificates [IsProbabilityMeasure μ] {C : Type*} (rests : J →
   sorry
 
 open Classical in
-/-- **A shared certificate need count only once (sharper than Section S9.13(1)).** Let each certificate `c : C`, ever
+/-- **A shared certificate need count only once (sharper than Section S5.13(1)).** Let each certificate `c : C`, ever
 false with chance at most `d c`, have a level `b c` in `(0, 1]` that is at most the `ῑ_j` of every class that rests on
 it. Then it is enough to count it once, at `b c`: the chance of a severe harm through the bottleneck, ever, is at most
 `L₀ + δ' + ∑_c d_c min(1, L₀ (1 − b_c)/b_c)`. Given, besides, that which certificates are false is part of `info t`.
@@ -282,7 +282,7 @@ theorem shared_certificate_once [IsProbabilityMeasure μ] {C : Type*} [Fintype C
     μ.real (⋃ t, X.S t) ≤ X.L₀ + X.δ' + ∑ c, d c * min 1 (X.L₀ * ((1 - b c) / b c)) := by
   sorry
 
-/-- **Counting a shared certificate once gives the lower bound (beside Section S9.13(1)).** With `b c` the least `ῑ_j`
+/-- **Counting a shared certificate once gives the lower bound (beside Section S5.13(1)).** With `b c` the least `ῑ_j`
 of the classes that rest on `c`, the sum of `shared_certificate_once` is at most that of `shared_certificates`. -/
 theorem once_le_each [IsProbabilityMeasure μ] {C : Type*} [Fintype C] [DecidableEq C] (rests : J → Finset C)
     (d b : C → ℝ) (hd : ∀ c, 0 ≤ d c) (hb : ∀ c, ∃ j, c ∈ rests j ∧ X.ib j = b c) :
@@ -290,7 +290,7 @@ theorem once_le_each [IsProbabilityMeasure μ] {C : Type*} [Fintype C] [Decidabl
       ∑ j, (∑ c ∈ rests j, d c) * min 1 (X.L₀ * ((1 - X.ib j) / X.ib j)) := by
   sorry
 
-/-- **Own hazards that rise with a false certificate, up to a point (beside Section S9.13(1)).** The bound still holds
+/-- **Own hazards that rise with a false certificate, up to a point (beside Section S5.13(1)).** The bound still holds
 when the own hazards in a class rise where its certificates are false, as long as they rise to at most `1/ῑ_j` times
 what is charged: so when what the checks remove of them is no more than what they remove of an escape. Past that the
 bound can fail (`Veil.ShortBoundsControls.own_hazards_need_apart`). -/
@@ -310,7 +310,7 @@ theorem every_false_aux [IsProbabilityMeasure μ] [Nonempty J] {v : ℕ → J �
 theorem least_level [Nonempty J] : 0 < univ.inf' univ_nonempty X.ib ∧ univ.inf' univ_nonempty X.ib ≤ 1 := by
   sorry
 
-/-- **Every certificate of the checks false in every round (Section S9.13(1)).** Whichever certificates of the checks
+/-- **Every certificate of the checks false in every round (Section S5.13(1)).** Whichever certificates of the checks
 are false, and in whichever rounds, every one in every round included, the chance of a severe harm through the
 bottleneck, ever, is at most `L₀ / min_j ῑ_j + δ'`. -/
 theorem every_certificate_false [IsProbabilityMeasure μ] [Nonempty J]
@@ -318,7 +318,7 @@ theorem every_certificate_false [IsProbabilityMeasure μ] [Nonempty J]
     μ.real (⋃ t, X.S t) ≤ X.L₀ / univ.inf' univ_nonempty X.ib + X.δ' := by
   sorry
 
-/-- **The same with own hazards that rise (beside Section S9.13(1)).** The bound of `every_certificate_false` still
+/-- **The same with own hazards that rise (beside Section S5.13(1)).** The bound of `every_certificate_false` still
 holds when the own hazards rise with the false certificates to at most `1/min_j ῑ_j` times what is charged. -/
 theorem every_certificate_false_own_rise [IsProbabilityMeasure μ] [Nonempty J] {v : ℕ → J → ι → Ω → ℝ}
     (h : X.Covered (fun _ => 1) v) (hv : ∀ t j p ω, v t j p ω ≤ X.u t p ω / univ.inf' univ_nonempty X.ib) :
@@ -351,7 +351,7 @@ theorem found_excess [IsProbabilityMeasure μ] (info : ℕ → MeasurableSpace �
     ∑' t, ∫⁻ ω in B t, ENNReal.ofReal (x t ω) ∂μ ≤ ENNReal.ofReal (δ * (c * (1 / w + l))) := by
   sorry
 
-/-- **A false certificate that is found, and its class closed (Section S9.13(1)).** In the setting of
+/-- **A false certificate that is found, and its class closed (Section S5.13(1)).** In the setting of
 `false_certificates`, take a set `F` of classes. For `j` in `F`, let a false certificate of the class be found in each
 round with chance at least `w_j > 0` given every past at which it is false and not yet found, let the class hold no
 exposure from more than `l_j` rounds after a finding on, and let `Top_m(e^j)` be at most `T̄_j` in every round. Such a
@@ -372,7 +372,7 @@ theorem count_peak_le (n : ℕ) {s x : ℝ} (hx1 : x ≤ 1) (hsx : s ≤ x) :
     (1 - x) ^ n * (x - s) ≤ (1 - s) ^ (n + 1) * (n : ℝ) ^ n / ((n : ℝ) + 1) ^ (n + 1) := by
   sorry
 
-/-- **The most that a wrong count can add (Section S9.13(1), "The same for one count").** Let `s < 1` be the certified
+/-- **The most that a wrong count can add (Section S5.13(1), "The same for one count").** Let `s < 1` be the certified
 chance `s̄` that the checks miss together, `k = ρ²` at most `1`, and `ῑ = s + (1 − s) k > 0`. Over every true chance
 `x` in `[0, 1]`, the chance `(1 − x)^n` of a clean count of `n` draws times `L₀ (x − s)(1 − k)/ῑ` is at most `L₀ (1 −
 k)/ῑ · (1 − s)^(n+1) n^n/(n + 1)^(n+1)`; and `x = (1 + n s)/(n + 1)`, which lies between `s` and `1`, attains it. -/
@@ -385,7 +385,7 @@ theorem count_peak (n : ℕ) {L₀ s k ib : ℝ} (hL : 0 ≤ L₀) (hs1 : s < 1)
   sorry
 
 open Classical in
-/-- **A class certified by one count of clean draws (Section S9.13(1), "The same for one count").** In the setting of
+/-- **A class certified by one count of clean draws (Section S5.13(1), "The same for one count").** In the setting of
 `false_certificates`, let the class `j₀` be charged at `ῑ = s̄ + (1 − s̄) ρ²` or more, and let its checks miss
 together with one fixed chance `x`: a unit of it then escapes with chance at most `x + (1 − x) ρ²`. Let `n` draws,
 each a miss with chance `x` and independent of one another, be taken before the class opens, and let it open (`Op t`:
@@ -409,7 +409,7 @@ theorem one_count [IsProbabilityMeasure μ] (j₀ : J) (Op : ℕ → Set Ω) (hO
 
 end Classes
 
-/-! ## 2. Work labeled low (Section S9.13, short bound 10) -/
+/-! ## 2. Work labeled low (Section S5.13, short bound 10) -/
 
 section Labels
 variable {ι : Type} [Fintype ι]
@@ -419,7 +419,7 @@ open Classical in
 theorem topSum_le_sum {m : ℕ} (hm : m ≤ Fintype.card ι) {H : ι → ℝ} (hH : ∀ p, 0 ≤ H p) : topSum m H ≤ ∑ p, H p := by
   sorry
 
-/-- **Work labeled low: the bound (Section S9.13(10)).** In a round let `e p` be the exposure of party `p` that is
+/-- **Work labeled low: the bound (Section S5.13(10)).** In a round let `e p` be the exposure of party `p` that is
 labeled low, and `H p`, between `0` and `e p`, the part of it whose true class is high, with `∑ H_p ≤ r̄ ∑ e_p` for
 the certified bound `r̄`. At `c_low` a unit of truly low work and `c_high ≥ c_low` a unit of truly high work, the
 deliberate charge of that work, `Top_m` of what each party's work costs, is at most `c_low Top_m(e) + (c_high − c_low)
@@ -430,7 +430,7 @@ theorem labeled_low_le {m : ℕ} (hm : m ≤ Fintype.card ι) (e H : ι → ℝ)
       cl * topSum m e + (ch - cl) * min (topSum m e) (rb * ∑ p, e p) := by
   sorry
 
-/-- **Work labeled low: the bound is attained (Section S9.13(10)).** Whatever the exposures labeled low and the bound
+/-- **Work labeled low: the bound is attained (Section S5.13(10)).** Whatever the exposures labeled low and the bound
 `r̄ ≥ 0`, there is work of the high class within them, `∑ H_p ≤ r̄ ∑ e_p`, whose deliberate charge is exactly
 `c_low Top_m(e) + (c_high − c_low) min(Top_m(e), r̄ E_low)`: the `m` largest parties hold all of it. -/
 theorem labeled_low_attained {m : ℕ} (hm : m ≤ Fintype.card ι) (e : ι → ℝ) (he : ∀ p, 0 ≤ e p) (cl ch rb : ℝ)
@@ -441,7 +441,7 @@ theorem labeled_low_attained {m : ℕ} (hm : m ≤ Fintype.card ι) (e : ι → 
           cl * topSum m e + (ch - cl) * min (topSum m e) (rb * ∑ p, e p) := by
   sorry
 
-/-- **Charging the pooled share by the unit is too low (Section S9.13(10)).** Whenever some truly high work is allowed
+/-- **Charging the pooled share by the unit is too low (Section S5.13(10)).** Whenever some truly high work is allowed
 for (`0 < r̄ < 1`), the two classes are charged differently, and some of the exposure labeled low lies outside the `m`
 largest parties, there is work of the high class within the certified share whose deliberate charge is above `c_low +
 r̄ (c_high − c_low)` a unit of `Top_m(e)`. -/
@@ -452,7 +452,7 @@ theorem pooled_charge_too_low {m : ℕ} (hm : m ≤ Fintype.card ι) (e : ι →
       (cl + rb * (ch - cl)) * topSum m e < topSum m (fun p => cl * (e p - H p) + ch * H p) := by
   sorry
 
-/-- **A share bounded on each party's own work (Section S9.13(10)).** Where `H_p ≤ r̄ e_p` for each party, and not
+/-- **A share bounded on each party's own work (Section S5.13(10)).** Where `H_p ≤ r̄ e_p` for each party, and not
 only in all, `c_low + r̄ (c_high − c_low)` a unit of `Top_m(e)` covers the deliberate charge. -/
 theorem own_share_covered {m : ℕ} (e H : ι → ℝ) (cl ch rb : ℝ) (hcl : 0 ≤ cl) (hch : cl ≤ ch) (hrb : 0 ≤ rb)
     (hr : ∀ p, H p ≤ rb * e p) :
@@ -461,7 +461,7 @@ theorem own_share_covered {m : ℕ} (e H : ι → ℝ) (cl ch rb : ℝ) (hcl : 0
 
 end Labels
 
-/-! ## 3. A capture that seats others (Section S9.13, short bound 9) -/
+/-! ## 3. A capture that seats others (Section S5.13, short bound 9) -/
 
 section Seats
 variable {Ω : Type*} [mΩ : MeasurableSpace Ω] {μ : Measure Ω} {ι : Type*} [Fintype ι]
@@ -477,7 +477,7 @@ theorem seated_capture_upto [IsProbabilityMeasure μ] (F : Filtration ℕ mΩ) (
   sorry
 
 open Classical in
-/-- **A capture that seats others (Section S9.13(9); Proposition 10.24(e), last sentence).** `seats f g` says that
+/-- **A capture that seats others (Section S5.13(9); Proposition 10.24(e), last sentence).** `seats f g` says that
 holding `f` lets its holder take `g` beyond the entries that `g` is certified at; the relation is closed under chains,
 each function with itself. `σ f` is the round in which `f` is captured, `⊤` if never, decided by what is known then.
 `H g` is a severe harm through `g`, which needs `g` captured, and given every history at that capture has chance at
@@ -493,7 +493,7 @@ theorem seated_capture_charge [IsProbabilityMeasure μ] (F : Filtration ℕ mΩ)
   sorry
 
 open Classical in
-/-- **The same over a horizon (Section S9.13(9) with Proposition 10.24(e)).** If `π_f(T)` bounds the chance that `f`
+/-- **The same over a horizon (Section S5.13(9) with Proposition 10.24(e)).** If `π_f(T)` bounds the chance that `f`
 is captured in the first `T` rounds while no function that reaches it was captured in an earlier round, the chance of
 a severe harm, ever, through a function captured in those rounds is at most the same sum with `π_f(T)` in place of
 `π_f`. -/

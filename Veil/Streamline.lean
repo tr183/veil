@@ -1,7 +1,7 @@
 /-
 veil: the paper's statements without the premises their proofs do not use (the edits of 5 December 2026 that drop
 a premise or mark it optional: Propositions 7.1, 7.21, 9.9, 10.8(a), 11.1, 13.1 and 13.8, the proof of 13.4(b), 13.9;
-with 13.3, which inherits 13.1's premises, S3.6(3), and G.1 without the premise that the allotment binds).
+with 13.3, which inherits 13.1's premises, S10.6(3), and S7.1 without the premise that the allotment binds).
 PROOFS, 5 December 2026.
 The definitions and statements are those of statements/Streamline_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The statements file was made from this module by replacing each proof with
@@ -374,9 +374,9 @@ theorem share_counts_iff_no_hr0_hg_hy (p r oP oR g y L : ℝ) (hp0 : 0 < p) (hp1
     key, div_lt_iff₀ hD, zero_mul]
   constructor <;> intro h <;> linarith
 
-/-! ## Proposition S3.6(3): the rate bounds access by nothing, for every `r ≤ 1` -/
+/-! ## Proposition S10.6(3): the rate bounds access by nothing, for every `r ≤ 1` -/
 
-/-- **Proposition S3.6(3), first sentence, without `0 < r`** (`Veil.MeasuredII.rate_bounds_access_by_nothing` without
+/-- **Proposition S10.6(3), first sentence, without `0 < r`** (`Veil.MeasuredII.rate_bounds_access_by_nothing` without
 `hr0`). For every rate `r ≤ 1` (so every `r ∈ [0, 1]`) and every `ε > 0` some counts `S ≤ A ≤ N` of people have the
 rate `S/A = 1`, at least `r`, and access `S/N < ε`. Derived from the earlier theorem at `r = 1`. -/
 theorem rate_bounds_access_by_nothing_no_hr0 (r ε : ℝ) (hr1 : r ≤ 1) (hε : 0 < ε) :
@@ -384,13 +384,13 @@ theorem rate_bounds_access_by_nothing_no_hr0 (r ε : ℝ) (hr1 : r ≤ 1) (hε :
   obtain ⟨N, A, S, h1, h2, h3, h4, -, h6⟩ := Veil.MeasuredII.rate_bounds_access_by_nothing 1 ε one_pos le_rfl hε
   exact ⟨N, A, S, h1, h2, h3, h4, by rw [h4]; exact hr1, h6⟩
 
-/-! ## Proposition G.1: three tiers, without the premise that the allotment binds -/
+/-! ## Proposition S7.1: three tiers, without the premise that the allotment binds -/
 
 section Tiers
 
 variable {ι : Type} [Fintype ι] [DecidableEq ι]
 
-/-- **Proposition G.1 without `a < hazard D`** (`Veil.Tiers.three_tiers` without `hbind`). The other premises imply
+/-- **Proposition S7.1 without `a < hazard D`** (`Veil.Tiers.three_tiers` without `hbind`). The other premises imply
 that the allotment binds: if serving every demand in full were feasible, `D` itself would be a feasible allocation
 whose objective at the level `φ` exceeds that of `e` (some party has `e p < D p`, since `φ` is the greatest floor of
 `e`), against the optimality of `e`. The conclusion is that of `Veil.Tiers.three_tiers`. -/

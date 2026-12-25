@@ -1,6 +1,6 @@
 /-
 veil: the guarantee composed end to end on one probability space, and the kernel that runs natively (Theorem 5.1,
-Corollary 5.2, Section 10's guarantee, Section 11; Section 12; Appendix D; supplement Sections S1 and S3). STATEMENTS,
+Corollary 5.2, Section 10's guarantee, Section 11; Section 12; Appendix D; supplement Sections S8 and S10). STATEMENTS,
 5 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Capstone.lean` repeats every definition and statement word for word.
 Its helper lemmas are not stated here. This file was made from the proof file by replacing each proof with `sorry`.
@@ -15,7 +15,7 @@ bottleneck has observed, to the kernel `Veil.KernelLimits.step`. The certificate
 statistical certificate, the anytime-valid bound of Proposition 7.4(b) on the escape chance computed from planted
 items (`Veil.Panels3.betU`), whose failure is the crossing of `1/δ_stat` by its betting process at the true escape
 bound, and a structural certificate `Gstr`, whose failure has chance at most `δ_str`. From premise (H) as Proposition
-S3.1 states it, given what the bottleneck observes; the seat cap `m` on the adversary's parties where the certificates
+S10.1 states it, given what the bottleneck observes; the seat cap `m` on the adversary's parties where the certificates
 hold; plants missed at least as often as the adversary's attempts escape (the premise of Proposition 7.4(b)); the
 acceptance by the kernel of the broker's trace along every reachable history; and the rule that a round is opened with
 all limits zero while the certified bound exceeds the escape bound `ρ_k` the kernel's constant `c` was computed with,
@@ -156,7 +156,7 @@ theorem capstone_spend {α : Type} [Fintype α] (Q : Process α) (obs : α → �
 
 /-- **The round's certified hazard within its allotment, from the kernel.** Let the certified deliberate hazard per unit
 of exposure, `γ·(s̄ + (1 − s̄)·ρ_k)`, be at most the kernel's `c` in the unit `scale`, and the parties' own hazards be
-the kernel's `u p` in that unit. Then at every observed history the hazard of Proposition S3.1 at the exposures the
+the kernel's `u p` in that unit. Then at every observed history the hazard of Proposition S10.1 at the exposures the
 kernel admitted, `γ·ῑ·Top_m(e) + Σ_p u_p e_p`, is within the round's allotment `al o / scale`. -/
 theorem capstone_cap (P : Params n) (s₀ : KernelLimits.State n) (B : Broker n β) (scale γ ρk sbar : ℝ)
     (hscale : 0 < scale) (hadm : ∀ o, ∀ e ∈ B.adm o, isRound e = false)
@@ -242,7 +242,7 @@ broker `B` submits each round's events, functions of what the bottleneck has obs
 `Veil.KernelLimits.step` with parameters `P` (the adversary's size `m ≤ n`, the certified `c` and `u p` in the unit
 `scale`) from the state `s₀`. The certificate event is `capG`: the statistical certificate `certStat` on the planted
 items, and a structural certificate `Gstr`. The premises are of five kinds.
-(1) The hazard premise (H) on the world's histories where the certificates hold, as Proposition S3.1 states it: the
+(1) The hazard premise (H) on the world's histories where the certificates hold, as Proposition S10.1 states it: the
 chance of a severe harm through the bottleneck in the next round is at most `Σ_{p ∈ A h} att·esc·hm + own` over the
 adversary's parties `A h` (`hharm`); an escaped attempt through party `p` harms with chance at most `γ` times the
 exposure the kernel admitted to `p` (`hhm`); given each observed history, the round is blind while the certificates

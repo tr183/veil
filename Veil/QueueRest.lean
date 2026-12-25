@@ -1,6 +1,6 @@
 /-
 veil: release 57, waits for review taken first in, first out, the choice of a judge, and two readings (Propositions
-13.1, 13.3, 13.8, 13.9, 13.12(b), and S3.5). PROOFS, 23 December 2026.
+13.1, 13.3, 13.8, 13.9, 13.12(b), and S10.5). PROOFS, 23 December 2026.
 The statements are those of statements/QueueRest_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 -/
@@ -28,7 +28,7 @@ import Veil.Measured
    below it only the wrong one is. `no_share_moves_the_judge`: the cases in which no share of plants works.
    `outweighed_gains`: the bribes that a share of plants outweighs.
 3. **Proposition 13.12(b):** `substitution_law`, `substitution_beats_plants`, and `invariance_is_needed`.
-4. **Proposition S3.5, part 2:** `opposite_signs`, for any load that the change moves past the loads tried, and
+4. **Proposition S10.5, part 2:** `opposite_signs`, for any load that the change moves past the loads tried, and
    `no_verdict_from_the_trial`; `same_sign_when_observed` is the other case.
 -/
 
@@ -492,7 +492,7 @@ theorem invariance_is_needed {Θ G : Type*} (act : G → Θ → Θ) (inT : Set G
   obtain ⟨g, hg, θ, hne⟩ := h
   exact ⟨g, hg, θ, {T (act g θ)}, rfl, fun h1 => hne h1.symm⟩
 
-/-! ### 4. Proposition S3.5, part 2 -/
+/-! ### 4. Proposition S10.5, part 2 -/
 
 /-- (definition) The deliberate hazard per unit of exposure and of `γ` when a further authorizer is given to a share `r`
 of a class that holds the share `w` of every party's exposure, `k` authorizers being in force: floor `s`, adversarial
@@ -506,7 +506,7 @@ def trialHazard (s q w : ℝ) (k : ℕ) (r x : ℝ) : ℝ :=
 theorem trialHazard_worked (r x : ℝ) : trialHazard (1 / 100) (6 / 100) (1 / 2) 2 r x = Measured.rolloutHazard r x := by
   unfold trialHazard Measured.rolloutHazard Measured.iotaW; ring
 
-/-- **Two responses with opposite signs (Proposition S3.5, second half of part 2).** Let the pool's load `ℓ(σ)` not fall
+/-- **Two responses with opposite signs (Proposition S10.5, second half of part 2).** Let the pool's load `ℓ(σ)` not fall
 with the share `σ`, let a change be tried at shares up to `σ* ∈ [0, 1)`, and let `ℓ(1) > ℓ(σ*)`. For every floor `s <
 1`, adversarial share `q ∈ [0, 1)`, class of positive weight, and `k ≥ 1` authorizers, and every miss chance `x₀ ∈ (0,
 1)`, there are two load responses of the honest miss chance, each with values in `[0, 1]` and not falling with the load,
@@ -550,7 +550,7 @@ theorem opposite_signs (s q w : ℝ) (k : ℕ) (hs : s < 1) (hq0 : 0 ≤ q) (hq1
     have h2 : 0 < (1 - s) * (1 - (q + (1 - q) * x₀) ^ k) := mul_pos h1s (by linarith)
     linarith
 
-/-- **No verdict from the trial (Proposition S3.5, part 2),** for any load that the change moves past the loads tried.
+/-- **No verdict from the trial (Proposition S10.5, part 2),** for any load that the change moves past the loads tried.
 Let the record of every trial at shares up to `σ*` be any function `rec` of the load response that depends on it only
 through the loads up to `ℓ(σ*)`: the law of the record is such a function, whatever its size. If `ℓ(1) > ℓ(σ*)`, no
 verdict computed from the record says, for every load response, whether the change at its full extent lowers the hazard
@@ -568,7 +568,7 @@ theorem no_verdict_from_the_trial {ρ : Type*} (s q w : ℝ) (k : ℕ) (hs : s <
   rw [h5] at h6
   exact absurd ((h xB fun a => (h1 a).2).1 h6) (not_lt.2 h4.le)
 
-/-- **Where the full load is observed there is no such pair (Proposition S3.5).** If `ℓ(1) ≤ ℓ(σ*)`, responses that
+/-- **Where the full load is observed there is no such pair (Proposition S10.5).** If `ℓ(1) ≤ ℓ(σ*)`, responses that
 agree at every load up to `ℓ(σ*)` give the change at its full extent and the plan in force the same hazards. -/
 theorem same_sign_when_observed (s q w : ℝ) (k : ℕ) (l : ℝ → ℝ) (hl : MonotoneOn l (Set.Icc 0 1)) (σ : ℝ)
     (hσ0 : 0 ≤ σ) (hσ1 : σ < 1) (hsame : l 1 ≤ l σ) (x x' : ℝ → ℝ) (h : ∀ a ≤ l σ, x a = x' a) :

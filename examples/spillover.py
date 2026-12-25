@@ -18,7 +18,7 @@ Sections
  H. Order of service with blocking (Proposition 13.5): urgent wait T + tau_R + Y0u/Omega, a reserve, a simulation.
  I. The composite-authorizer rule of "Prices that follow" in hazard terms (Proposition 13.14's numbers).
  J. Lever 202: a second scarce resource and the common cap; dominant-resource shares against the exposure floor.
- K. Section S3: pool-rounds with no blind round needed to bound the blind-round chance s at confidence 1 - delta.
+ K. Section S10: pool-rounds with no blind round needed to bound the blind-round chance s at confidence 1 - delta.
 """
 from fractions import Fraction as F
 from itertools import product
@@ -444,7 +444,7 @@ for Rcap in (F(60), F(40)):
           f' {min(e) < th})')
 
 # ---------------------------------------------------------------- K
-print('\n== K. Pool-rounds needed for a pool-level event (Section S3)')
+print('\n== K. Pool-rounds needed for a pool-level event (Section S10)')
 from math import log, ceil
 for sbar in (F(1, 100), F(1, 10)):
     for dl in (F(1, 6000), F(1, 8000)):    # delta_s = delta/6 and delta/8 (Section 7)

@@ -1,4 +1,4 @@
-"""Exact and Monte Carlo checks of removal on incrimination (Sections 7 and 10; Section S1). R1 is the race
+"""Exact and Monte Carlo checks of removal on incrimination (Sections 7 and 10; Section S8). R1 is the race
 (Proposition 7.19), R2 the lives (Proposition 7.20), R3 and R4 the panels and the honest
 window (Section 7). Run: python3 -I removal_check.py  (about a minute)
 Sections:

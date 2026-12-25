@@ -12,11 +12,11 @@ import Veil.TextRemarksControls
 
 Each control drops one premise of `Veil.ShortBoundsIII` and shows its conclusion fail; item 4 is a witness instead.
 
-1. Section S9.13(4): `understated_outside_fails`, outside terms stated too low.
-2. Section S9.13(8): `largest_docket_misleads`, one certificate at the largest docket where the error falls.
-3. Section S9.13(11): `one_seat_of_two`, where the chance of a draw is not given the draws before it; `too_few_answers`,
+1. Section S5.13(4): `understated_outside_fails`, outside terms stated too low.
+2. Section S5.13(8): `largest_docket_misleads`, one certificate at the largest docket where the error falls.
+3. Section S5.13(11): `one_seat_of_two`, where the chance of a draw is not given the draws before it; `too_few_answers`,
    `2 f` answers in place of `2 f + 1`; `late_income`, a fund that collects enough, but late.
-4. Section S9.8: `prior_witness`, a law that meets the premises of `ever_after_one_rate`.
+4. Section S5.8: `prior_witness`, a law that meets the premises of `ever_after_one_rate`.
 5. The three numbers of a round: `refused_share_above_one`, where `f̄_v` is no chance.
 -/
 
@@ -31,7 +31,7 @@ theorem top_one (c : Fin 1 → ℝ) : Veil.topSum 1 c = c 0 := by
   have h2 := Veil.topSum_const (ι := Fin 1) 1 (c 0) (by simp)
   rw [h1, h2]; simp
 
-/-- **With outside terms stated too low the claim fails (Section S9.13(4)).** One party of demand one, `γ = 1`,
+/-- **With outside terms stated too low the claim fails (Section S5.13(4)).** One party of demand one, `γ = 1`,
 `ῑ = 1/10`, no own hazards. Stated as if no refused work ran outside, refusing all is least. If in truth all of it runs
 outside, the true total of that plan is `1`, above `C(D) = 1/10`. -/
 theorem understated_outside_fails :
@@ -46,7 +46,7 @@ theorem understated_outside_fails :
   · simp only [Veil.riskHazard, top_one, Pi.zero_apply, Pi.one_apply, zero_mul, mul_zero]
     norm_num
 
-/-- **A certificate at the largest docket misleads where the error falls (Section S9.13(8)).** Let a judge err with
+/-- **A certificate at the largest docket misleads where the error falls (Section S5.13(8)).** Let a judge err with
 chance `1 − y` at a docket of `y ∈ [0, 1]`. At the largest docket the certified value is `0`, and a trial at an empty
 docket always ends in a wrongful finding: `J err M = 0`, and the chance is `1`. -/
 theorem largest_docket_misleads :
@@ -61,7 +61,7 @@ theorem largest_docket_misleads :
   rw [h1, condExp_const (le_of_eq rfl)]
   exact ae_of_all _ fun ω => by simp [err]
 
-/-- **One seat of two (Section S9.13(11)).** Two seats are drawn, and exactly one of them is captured, each with chance
+/-- **One seat of two (Section S5.13(11)).** Two seats are drawn, and exactly one of them is captured, each with chance
 `q = 1/2`. The second draw's chance is not at most `1/2` given the first, and a captured seat reads the request surely,
 above `1 − (1 − q)² = 3/4`. The bound `k q = 1` holds. -/
 theorem one_seat_of_two :
@@ -84,7 +84,7 @@ theorem one_seat_of_two :
   refine ⟨by rw [h1]; norm_num [C], by rw [h1]; norm_num [C], ?_⟩
   rw [h2, h1]; norm_num
 
-/-- **`2 f` answers do not do (Section S9.13(11)).** Of two answers let one be honest, `0`, and one faulty, `−1`, so
+/-- **`2 f` answers do not do (Section S5.13(11)).** Of two answers let one be honest, `0`, and one faulty, `−1`, so
 `f = 1`. The second largest answer is `−1`: at most one answer is above it, and two are at least it. No honest answer is
 at most it. -/
 theorem too_few_answers :
@@ -103,7 +103,7 @@ theorem too_few_answers :
   · norm_num [v] at h4
   · simp [faulty] at h3
 
-/-- **Enough in all, but late (Section S9.13(11)).** One remedy of `1` is due at time `0`, and the fund can have
+/-- **Enough in all, but late (Section S5.13(11)).** One remedy of `1` is due at time `0`, and the fund can have
 collected `0` by then and `1` by time `1`. By time `1` it covers what fell due, and no way of paying meets the deadline:
 the condition is needed at every deadline, not at the end alone. -/
 theorem late_income :
@@ -122,7 +122,7 @@ theorem late_income :
     rw [h4] at h3
     norm_num [K] at h3
 
-/-- **The premises of the prior can be met (Section S9.8).** With chance `1/2` the system cannot fail, and with chance
+/-- **The premises of the prior can be met (Section S5.8).** With chance `1/2` the system cannot fail, and with chance
 `1/2` every use fails: `P = 1/2` and `x = 1`. The first `n` uses are all clean with chance `(1 − X)^n` given `X`, for
 every `n`. -/
 theorem prior_witness :
@@ -153,7 +153,7 @@ theorem prior_witness :
       ((measurable_const.sub hX).pow_const n).stronglyMeasurable
     rw [h1, condExp_of_stronglyMeasurable (measurable_of_finite X).comap_le h2 .of_finite]
 
-/-- **The refused share must be a chance (Section S9.10, the three numbers).** One party with demand and service one,
+/-- **The refused share must be a chance (Section S5.10, the three numbers).** One party with demand and service one,
 `γ = 0`, a share of `1` outside, and hazards of `1` inside and outside. At `f̄_v = 2` the exposure outside is `2` and
 the round's total is `1`, so `O ≤ H` fails. -/
 theorem refused_share_above_one :

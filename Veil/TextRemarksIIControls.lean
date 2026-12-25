@@ -19,9 +19,9 @@ Each control drops one premise of `Veil.TextRemarksII` and shows its conclusion 
    showings; `decoys_witness` meets all the premises.
 3. Types (after Proposition 9.4): `seen_history_binds`, where the harm depends on a history of the record.
 4. The floor rule (after Proposition 9.9): `limits_must_leave_room`, where `p̄_w + p̄_c > 1`.
-5. Vetoes (Section S9.13): `one_cause_two_requests`, where one cause refuses two requests at once.
-6. The ceiling (Section S9.13): `nothing_riskier_is_not_enough`, where little refused work runs outside.
-7. Boundaries (Section S9.4): `flat_tree_narrow`, a tree that is not binary.
+5. Vetoes (Section S5.13): `one_cause_two_requests`, where one cause refuses two requests at once.
+6. The ceiling (Section S5.13): `nothing_riskier_is_not_enough`, where little refused work runs outside.
+7. Boundaries (Section S5.4): `flat_tree_narrow`, a tree that is not binary.
 -/
 
 open Finset MeasureTheory ProbabilityTheory
@@ -194,7 +194,7 @@ theorem limits_must_leave_room :
   subst h1 h2
   linarith
 
-/-- **One cause that refuses two requests at once (Section S9.13).** Two requests of one seat are refused together, with
+/-- **One cause that refuses two requests at once (Section S5.13).** Two requests of one seat are refused together, with
 chance `1/2`. Each is refused with chance `1/2`, but not given what came before it: for every `a > 0` the mean of
 `e^{a W}` over the two is above the `(1 − f + f e^a)^2` that requests refused with chance at most `f = 1/2` given the
 past would keep. -/
@@ -214,7 +214,7 @@ theorem one_cause_two_requests (a : ℝ) (ha : 0 < a) :
   rw [h3, h4, h2, mul_zero, Real.exp_zero, Nat.cast_one, mul_one]
   nlinarith [mul_pos (sub_pos.2 h1) (sub_pos.2 h1)]
 
-/-- **That nothing is riskier outside is not enough (Section S9.13).** One party of demand one, `m = 1`, `γ = 1`, no own
+/-- **That nothing is riskier outside is not enough (Section S5.13).** One party of demand one, `m = 1`, `γ = 1`, no own
 hazards inside or outside, and a hundredth of refused work runs outside. The least total is at most `1/100`, far below
 `H_none = 1`, so with capture at chance `1/2` and `h_c = 1` the regime's total is still below `H_none`. The text's
 sentence that any chance of capture then makes the regime's worst case the worse one needs all refused work to run
@@ -263,7 +263,7 @@ noncomputable def fourBlocks : Circumstance (Fin 4) (Fin 4) Unit Empty Unit (fun
   ok_reads k := k.elim
   ok_anti k := k.elim
 
-/-- **A tree that is not binary can have narrow boundaries (Section S9.4).** Four blocks each move a term of their own,
+/-- **A tree that is not binary can have narrow boundaries (Section S5.4).** Four blocks each move a term of their own,
 and a route reads all four, so every tree decomposition has a bag of four: the treewidth is at least `3`. In the tree
 that joins the four blocks at once every boundary has at most one term, and `2 · 1 ≤ 3`. In a binary tree, by
 `wide_boundary`, some boundary has two. -/

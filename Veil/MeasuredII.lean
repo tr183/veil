@@ -1,14 +1,14 @@
 /-
-veil: statistics of certification, second part (Section 7's statistical numbers; supplement Section S3,
-Propositions S3.1, S3.4 and S3.6, and the catalog's Section 3). PROOFS, 5 December 2026.
+veil: statistics of certification, second part (Section 7's statistical numbers; supplement Section S10,
+Propositions S10.1, S10.4 and S10.6, and the catalog's Section 3). PROOFS, 5 December 2026.
 The definitions and statements are those of statements/MeasuredII_Statements.lean, word for word. Helper lemmas carry
 docstrings beginning `(helper)`. The proofs are checked here: the word-for-word check, a build,
 the axiom audit and a replay.
 One round, or one draw of a pool's state, is a finite set of outcomes with nonnegative weights, as in `Veil.Measured`.
 Numbers that are exact rationals are certified by `norm_num`; numbers that need a logarithm or a real power are pinned
 by rational bounds (`Veil.Panels.log_bounds`, `Veil.Panels.ratio_bound`, and powers compared after raising to an
-integer power). Reused here: `Veil.Measured.drawn_seats_conservative` and `choose_filter_eq_sum` (Proposition S3.4),
-`Veil.Measured.foresight_cover_joint` (Proposition S3.1), `Veil.Measured.iotaW` and `rolloutHazard` (Proposition S3.5
+integer power). Reused here: `Veil.Measured.drawn_seats_conservative` and `choose_filter_eq_sum` (Proposition S10.4),
+`Veil.Measured.foresight_cover_joint` (Proposition S10.1), `Veil.Measured.iotaW` and `rolloutHazard` (Proposition S10.5
 and the load effect of Section 7), `Veil.Panels.log_bounds` and `ratio_bound`.
 -/
 import Veil.Measured
@@ -22,13 +22,13 @@ open Veil Veil.Measured
 
 noncomputable section
 
-/-! ## Proposition S3.4: the estimate from selected records is unbiased when every seat drawn answers -/
+/-! ## Proposition S10.4: the estimate from selected records is unbiased when every seat drawn answers -/
 
 section Selection
 
 variable {Ω R : Type} [Fintype Ω] [DecidableEq R]
 
-/-- **Proposition S3.4, the estimate from the passing seats has the rule's mean.** As in
+/-- **Proposition S10.4, the estimate from the passing seats has the rule's mean.** As in
 `Veil.Measured.drawn_seats_conservative`: each plant's record `r` is fixed before any seat sees it, the plants selected
 are those whose record passes `sel` (with at least `k` seats drawn), and, given the record, the seats drawn are a
 uniform draw, so that every set of `k` of them all passes with the chance `π r` (`hdraw`). Then the estimate
@@ -86,7 +86,7 @@ theorem drawn_seats_mean_eq (N k : ℕ) (P : Ω → ℝ) (rec : Ω → R) (seats
     · simp [h1, hs']
     · simp [h1]
 
-/-- **Proposition S3.4, "and is unbiased when every seat drawn answers".** Under the premises of
+/-- **Proposition S10.4, "and is unbiased when every seat drawn answers".** Under the premises of
 `Veil.Measured.drawn_seats_conservative`, if on every selected plant every seat drawn answers, the estimate
 `C(c, k)/C(n_A, k)`, with `c` the number of drawn seats that passed the plant or gave no answer, has over the selected
 plants exactly the mean of the rule's chance `π`: the inequality of `drawn_seats_conservative` is an equality. -/
@@ -115,9 +115,9 @@ theorem drawn_seats_unbiased (N k : ℕ) (P : Ω → ℝ) (rec : Ω → R) (seat
 
 end Selection
 
-/-! ## Proposition S3.4: the test on several selections, the premise, and the load envelope -/
+/-! ## Proposition S10.4: the test on several selections, the premise, and the load envelope -/
 
-/-- **Proposition S3.4, "δ_s is split among them" (Boole's inequality).** Several changes or selections are tried on the
+/-- **Proposition S10.4, "δ_s is split among them" (Boole's inequality).** Several changes or selections are tried on the
 same records; test `i` errs (certifies when its null holds) on the outcomes where `err i` holds, with chance at most
 `δ i`, and the `δ i` sum to at most `δ_s`. Then the chance that any of them errs is at most `δ_s`. -/
 theorem boole_split {Ω : Type} [Fintype Ω] {n : ℕ} (P : Ω → ℝ) (hP : ∀ ω, 0 ≤ P ω) (err : Fin n → Ω → Bool)
@@ -140,7 +140,7 @@ theorem boole_split {Ω : Type} [Fintype Ω] {n : ℕ} (P : Ω → ℝ) (hP : �
     _ ≤ ∑ i, δ i := Finset.sum_le_sum fun i _ => herr i
     _ ≤ δs := hδ
 
-/-- **Proposition S3.4, when the premise holds.** Let `f ℓ` be the chance that `k` authorizers drawn by the rule all pass
+/-- **Proposition S10.4, when the premise holds.** Let `f ℓ` be the chance that `k` authorizers drawn by the rule all pass
 at load `ℓ` (the seats answering as they would under the change), nondecreasing in the load, and let `ℓ*` be the upper
 end of the set `Λ` of loads the change can induce. Then `π*`, the largest such chance at those loads, is `f ℓ*`; and a
 selected round whose load, given everything recorded before it, has any law (weights `w` summing to one) on loads at
@@ -156,7 +156,7 @@ theorem monotone_load_premise {ι : Type} [Fintype ι] (f : ℝ → ℝ) (hf : M
       _ ≤ ∑ i, w i * f (load i) :=
         Finset.sum_le_sum fun i _ => mul_le_mul_of_nonneg_left (hf (hsel i)) (hw i)
 
-/-- **Proposition S3.4, without a monotone load response rounds at `ℓ*` certify nothing.** Let `ℓ₀ < ℓ*` both be loads
+/-- **Proposition S10.4, without a monotone load response rounds at `ℓ*` certify nothing.** Let `ℓ₀ < ℓ*` both be loads
 the change can induce. If all `k` pass with chance `1` below `ℓ*` and `0` from `ℓ*` on, every round at a load of at
 least `ℓ*` shows `0`, exactly as when all `k` pass with chance `0` at every load; yet `π*`, the largest chance at the
 two loads, is `1` in the first and `0` in the second. -/
@@ -168,7 +168,7 @@ theorem falling_response_certifies_nothing (l0 lstar : ℝ) (h : l0 < lstar) :
   rw [if_pos h, if_neg (lt_irrefl lstar)]
   exact max_eq_left zero_le_one
 
-/-- **Proposition S3.4, the load envelope.** Let bounds `U j` on the chance at the tested loads `ℓ j` hold together, and
+/-- **Proposition S10.4, the load envelope.** Let bounds `U j` on the chance at the tested loads `ℓ j` hold together, and
 suppose that throughout a set `S` of loads holding them and the load `ℓ`, the chance changes by at most `ϑ` per unit of
 load. Then at `ℓ` the chance is at most `1` and at most `U j + ϑ·|ℓ − ℓ j|` for every `j`: at most
 `min(1, min_j U j + ϑ·|ℓ − ℓ j|)`. -/
@@ -181,28 +181,28 @@ theorem load_envelope {J : Type} (f : ℝ → ℝ) (S : Set ℝ) (lj U : J → �
   have h' := le_abs_self (f l - f (lj j))
   linarith [hU j]
 
-/-- **The load envelope's worked numbers (Proposition S3.4; `examples/load_envelope.py`).** With every `U j = 8/1000`
+/-- **The load envelope's worked numbers (Proposition S10.4; `examples/load_envelope.py`).** With every `U j = 8/1000`
 and `ϑ = 1/1000` per unit of load, the envelope at distance `d ≥ 0` from a tested load meets the target `1/100` exactly
 when `d ≤ 2`: within two units of a tested load. -/
 theorem worked_load_envelope : ∀ d : ℝ, 8 / 1000 + 1 / 1000 * d ≤ 1 / 100 ↔ d ≤ 2 := by
   intro d
   constructor <;> intro h <;> linarith
 
-/-! ## Proposition S3.6: access before intake -/
+/-! ## Proposition S10.6: access before intake -/
 
-/-- **Proposition S3.6(1).** With `N > 0` eligible people of whom `A > 0` reach intake and `S` are served on time,
+/-- **Proposition S10.6(1).** With `N > 0` eligible people of whom `A > 0` reach intake and `S` are served on time,
 access is the share that reaches intake times the rate among applicants: `S/N = (A/N)·(S/A)`. -/
 theorem access_split (N A S : ℝ) (hN : 0 < N) (hA : 0 < A) : S / N = (A / N) * (S / A) := by
   field_simp
 
-/-- **Proposition S3.6(2).** If the share that reaches intake is at least `α ≥ 0` and the rate among applicants at
+/-- **Proposition S10.6(2).** If the share that reaches intake is at least `α ≥ 0` and the rate among applicants at
 least `r ≥ 0`, access is at least `α·r`. -/
 theorem access_lower (N A S α r : ℝ) (hN : 0 < N) (hA : 0 < A) (hα0 : 0 ≤ α) (hr0 : 0 ≤ r) (hα : α ≤ A / N)
     (hr : r ≤ S / A) : α * r ≤ S / N := by
   rw [access_split N A S hN hA]
   exact mul_le_mul hα hr hr0 (div_nonneg hA.le hN.le)
 
-/-- **Proposition S3.6(3), first sentence.** The rate among applicants bounds access from below by nothing: for every
+/-- **Proposition S10.6(3), first sentence.** The rate among applicants bounds access from below by nothing: for every
 rate `r ∈ (0, 1]` and every `ε > 0` some counts `S ≤ A ≤ N` of people have the rate `S/A = 1`, at least `r`, and access
 `S/N < ε`. -/
 theorem rate_bounds_access_by_nothing (r ε : ℝ) (hr0 : 0 < r) (hr1 : r ≤ 1) (hε : 0 < ε) :
@@ -218,7 +218,7 @@ theorem rate_bounds_access_by_nothing (r ε : ℝ) (hr0 : 0 < r) (hr1 : r ≤ 1)
     rw [div_lt_iff₀ hε] at hNe
     linarith
 
-/-- **Proposition S3.6(3), second sentence: the worked example (`examples/intake_access.py`).** Two groups of `50`
+/-- **Proposition S10.6(3), second sentence: the worked example (`examples/intake_access.py`).** Two groups of `50`
 eligible people each all apply and `40` in each are served on time. After a change in the terms of entry `50` and `20`
 apply and `45` and `18` are served on time. The rate among applicants rises from `80%` to `90%` in both groups;
 access in the second group falls from `80%` to `36%`, and in total from `80/100` to `63/100`. -/
@@ -229,9 +229,9 @@ theorem worked_intake_access :
       (45 + 18 : ℝ) = 63) := by
   norm_num
 
-/-! ## Section S3: an exact randomization test on matched pairs -/
+/-! ## Section S10: an exact randomization test on matched pairs -/
 
-/-- **Section S3, the resolution of matched pairs.** `K ≥ 1` matched pairs are each assigned by a fair draw, so each of
+/-- **Section S10, the resolution of matched pairs.** `K ≥ 1` matched pairs are each assigned by a fair draw, so each of
 the `2^K` sign assignments `σ` has chance `1/2^K`; the statistic `T` changes sign when every assignment is flipped. The
 exact two-sided randomization p-value of the observed assignment `σ` is the share of assignments whose `|T|` is at least
 the observed one. It is at least `2/2^K`, whatever the outcomes. -/
@@ -387,13 +387,13 @@ theorem corrupted_groups_markov {Ω : Type} [Fintype Ω] (P : Ω → ℝ) (hP : 
   · rw [if_neg h, mul_zero, zero_mul]
     exact mul_nonneg (hP ω) (Nat.cast_nonneg _)
 
-/-! ## Proposition S3.1 with independent verdicts and the certificate event together -/
+/-! ## Proposition S10.1 with independent verdicts and the certificate event together -/
 
 section Foresight
 
 variable {ι Ω : Type} [Fintype ι] [DecidableEq ι] [Fintype Ω]
 
-/-- **Proposition S3.1, one round, with the certificate event and independent verdicts.** As in
+/-- **Proposition S10.1, one round, with the certificate event and independent verdicts.** As in
 `Veil.Measured.foresight_cover_joint`, but where the certificates hold in a round that is not blind an attempt through
 party `p` escapes with chance at most the product `∏ i, pass ω p i` of its `k` authorizers' pass chances given the
 state (the verdicts independent given the state), each in `[0, ρ_A]`. Then the chance of a harm through the bottleneck
@@ -424,9 +424,9 @@ theorem foresight_cover_product (m k : ℕ) (γ ρ sbar pS own : ℝ) (P : Ω �
 
 end Foresight
 
-/-! ## Proposition 7.20 and supplement Section S1: five fronts -/
+/-! ## Proposition 7.20 and supplement Section S8: five fronts -/
 
-/-- **Five fronts at one removal bound (Section 7, after Proposition 7.20; supplement Section S1).** For `η, κ ≥ 0` with
+/-- **Five fronts at one removal bound (Section 7, after Proposition 7.20; supplement Section S8).** For `η, κ ≥ 0` with
 `η + κ > 0` and `M` lives, the value `1 − (κ/(η + κ))^M` of attacking one front at a time is at most `M·η/(η + κ)`. -/
 theorem fronts_value_le (η κ : ℝ) (M : ℕ) (hη : 0 ≤ η) (hκ : 0 ≤ κ) (hpos : 0 < η + κ) :
     1 - (κ / (η + κ)) ^ M ≤ M * (η / (η + κ)) := by
@@ -534,7 +534,7 @@ theorem worked_breakeven_elasticity :
     have hge : 1479 / 10000 ≤ 1 / 10 * (5 / 4 : ℝ) ^ η := by linarith
     exact lt_of_lt_of_le hhi (rolloutHazard_one_mono (by norm_num) hge)
 
-/-- **One law is enough for the sign to turn (supplement, after Proposition S3.5).** With the honest miss chance
+/-- **One law is enough for the sign to turn (supplement, after Proposition S10.5).** With the honest miss chance
 `(1/10)·(ℓ/ℓ₀)^2`, at share `σ = 1/2` (load `9/8`) a request with the third authorizer escapes with chance `0.0157`
 against `0.0417` without it, and the change at its full extent (load `5/4`) has hazard `0.0356`, above the plan in
 force (`0.0335`). -/
@@ -720,20 +720,20 @@ theorem worked_half_crossing :
   · linarith
   · linarith
 
-/-! ## Supplement Sections S1 and S3: elementary numbers -/
+/-! ## Supplement Sections S8 and S10: elementary numbers -/
 
-/-- **Supplement Section S1, the Monte Carlo intervals.** With `8` correct values each inside its `95%` interval with
+/-- **Supplement Section S8, the Monte Carlo intervals.** With `8` correct values each inside its `95%` interval with
 chance `0.95`, independently, at least one falls outside with chance `1 − 0.95^8`, `0.34` to two decimals. -/
 theorem worked_intervals_outside : |1 - (95 / 100 : ℝ) ^ 8 - 34 / 100| ≤ 5 / 1000 := by
   norm_num [abs_le]
 
-/-- **Supplement Section S1, one cause and many trials.** Independent trials at `s_J = 10⁻⁴` give a lifetime chance
+/-- **Supplement Section S8, one cause and many trials.** Independent trials at `s_J = 10⁻⁴` give a lifetime chance
 `1 − (1 − s_J)^1000` over `1,000` trials, `0.095` to three decimals. -/
 theorem worked_thousand_trials : |1 - (1 - 1 / 10 ^ 4 : ℝ) ^ 1000 - 95 / 1000| ≤ 5 / 10000 := by
   rw [show (1000 : ℕ) = 100 * 10 by norm_num, pow_mul]
   norm_num [abs_le]
 
-/-- **Section S3, item 4: one round is one observation (`examples/betting_null.py`).** Rounds are blind with chance
+/-- **Section S10, item 4: one round is one observation (`examples/betting_null.py`).** Rounds are blind with chance
 `1/100` and plants pass jointly only in them; with no failures and the largest bet the test certifies "below `1/100`"
 after `866` zeros. Entered plant by plant it certifies when the first `⌈866/c⌉` rounds of `c` plants are not blind:
 with chance `(99/100)^87 = 0.42` at `c = 10`, `(99/100)^9 = 0.91` at `c = 100` and `99/100 = 0.99` at `c = 866`; with
@@ -750,9 +750,9 @@ theorem worked_betting_null :
     norm_num [abs_le]
 
 
-/-! ## Supplement Section S3: the least number of authorizers, the ends rounded inward -/
+/-! ## Supplement Section S10: the least number of authorizers, the ends rounded inward -/
 
-/-- **The least `k`'s ends as the supplement prints them (Section S3, "Which inputs move a decision";
+/-- **The least `k`'s ends as the supplement prints them (Section S10, "Which inputs move a decision";
 `examples/decisions.py`).** With the closed forms of `Veil.Records.worked_least_k`: `s* = (15/1000 − ρ_A³)/(1 − ρ_A³)`
 exceeds `0.01138`, `q* = (10·(1/198)^{1/3} − 1)/9` exceeds `0.0795`, `x₁ = ((1/198)^{1/2} − 6/100)/(94/100)` is below
 `0.0118` and `x₂ = ((1/198)^{1/3} − 6/100)/(94/100)` exceeds `0.1186`: each printed end is rounded inward. Their exact

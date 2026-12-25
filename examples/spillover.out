@@ -105,7 +105,7 @@ Inputs: rho_A = 77/500 ; iota(1), iota(2), iota(3) = 0.16246 0.0334788 0.0136157
   reviewer time 40: hazard cap 0.2904, review cap 0.2: common cap 0.2 for all 100
     dominant-resource shares: least exposure 0.07838, most 0.4183 (floor below the common cap: True)
 
-== K. Pool-rounds needed for a pool-level event (Section S3)
+== K. Pool-rounds needed for a pool-level event (Section S10)
   bound 1/100 on the chance a pool-round is blind, at confidence 1 - 1/6000: 866 pool-rounds with none blind
   bound 1/100 on the chance a pool-round is blind, at confidence 1 - 1/8000: 895 pool-rounds with none blind
   bound 1/10 on the chance a pool-round is blind, at confidence 1 - 1/6000: 83 pool-rounds with none blind

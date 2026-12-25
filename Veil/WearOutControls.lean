@@ -1,5 +1,5 @@
 /-
-veil: release 57, negative controls for Veil.WearOut (Section S9.11). PROOFS, 23 December 2026.
+veil: release 57, negative controls for Veil.WearOut (Section S5.11). PROOFS, 23 December 2026.
 The statements are those of statements/WearOutControls_Statements.lean, word for word. Helper lemmas carry docstrings
 beginning `(helper)`. The statements file was made from this module by replacing each proof with `sorry`.
 -/

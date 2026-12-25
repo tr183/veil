@@ -1,11 +1,11 @@
 /-
 veil: W26, the claims a citation sweep found only partly checked (Sections 7, 10, 11, Appendix D and supplement
-Section S3). STATEMENTS, 6 December 2026.
+Section S10). STATEMENTS, 6 December 2026.
 Every proof here is `sorry`. The proof file `Veil/Review11.lean` repeats every statement word for word. This file was
 made from the proof file by replacing each proof with `sorry`.
 Part A: Proposition 10.7(e), `H*` rises with every input. Part B: Proposition 11.5(f) with one stock, for every
 recovery rate `r_lo ≥ 0`. Part C: Proposition 10.17(2)'s worked recovery counts by a draw. Part D: Section 7, the
-Neyman–Pearson power where the scans start. Part E: supplement Section S3, measurement 6, where the power at `1/50`
+Neyman–Pearson power where the scans start. Part E: supplement Section S10, measurement 6, where the power at `1/50`
 dips below `0.8`. Part F: Appendix D's `60` kernel events.
 -/
 import Veil.Review8
@@ -180,7 +180,7 @@ theorem np_stays_below_at_start :
 
 end NeymanPearson
 
-/-! ## E. Supplement Section S3, measurement 6: where the power at `1/50` dips below `0.8` -/
+/-! ## E. Supplement Section S10, measurement 6: where the power at `1/50` dips below `0.8` -/
 
 section Dips
 
@@ -224,7 +224,7 @@ theorem low_of_scan (n0 n : ℕ) (L : List ℕ) (h0 : 0 < n0)
     klPower n remNeed (1 / 6000) (1 / 50) < 4 / 5 := by
   sorry
 
-/-- **Measurement 6 of Section S3, where the power at `1/50` falls below `0.8` (`examples/extra_counts.py`).** With
+/-- **Measurement 6 of Section S10, where the power at `1/50` falls below `0.8` (`examples/extra_counts.py`).** With
 the need `250000/24163029` certified by the KL lower confidence bound at `δ_s = 1/6000` and a true removal chance
 `1/50`, the power is below `0.8` at every count from `3,581` to `3,632`, from `3,653` to `3,684` and from `3,726` to
 `3,737` (`96` counts), and at least `0.8` at every count from `3,633` to `3,652` and from `3,685` to `3,725`, and at

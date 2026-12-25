@@ -13,7 +13,7 @@
     k = 40: w_k = 1.000000e-06; even charges cover floor(eps_W/w_k) = 9,999 trials
     eps_W/s_J = 10,000 is not reached by any panel: the most is 9,999, from k = 17 on. The paper's 5,000 trials at a charge of 2 s_J before panels of 10 stand: w_10 <= 2 s_J.
 
-== 2. Proposition 7.18(2) and Section S1: the product floor needs a law across trials
+== 2. Proposition 7.18(2) and Section S8: the product floor needs a law across trials
  a cause drawn once with chance 1/10000: every one of J = 1 trials is wrong with chance 1/10000, and the lifetime chance is 1/10000; independent trials at the same chance give 1 - (1 - s_J)^J = 0.000100
  a cause drawn once with chance 1/10000: every one of J = 10 trials is wrong with chance 1/10000, and the lifetime chance is 1/10000; independent trials at the same chance give 1 - (1 - s_J)^J = 0.001000
  a cause drawn once with chance 1/10000: every one of J = 1,000 trials is wrong with chance 1/10000, and the lifetime chance is 1/10000; independent trials at the same chance give 1 - (1 - s_J)^J = 0.095167
