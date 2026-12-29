@@ -10,6 +10,9 @@ Version 3, with this package at release 44: [10.5281/zenodo.24963352](https://do
 Version 2, with this package at release 42: [10.5281/zenodo.24927006](https://doi.org/10.5281/zenodo.24927006).
 Version 1: [10.5281/zenodo.24815194](https://doi.org/10.5281/zenodo.24815194).
 
+The folder `successor_gate/` holds the Lean files of a separate short paper, "The Successor Gate" (29 December 2026):
+[10.5281/zenodo.25757883](https://doi.org/10.5281/zenodo.25757883). They are not part of the package `veil` or of its releases.
+
 ## What is here
 
 Version 5 of the paper renumbers no result of version 4 but those of the supplement and of the two appendices moved there (below). It adds results. For each numbered result, Table S1.3 of its supplement
