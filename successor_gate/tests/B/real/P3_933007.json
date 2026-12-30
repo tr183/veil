@@ -1,0 +1,1 @@
+{"kind": "P3", "seed": 933007, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" stamp", " desert", " triangle"], "target": "Rocket", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.8413, "long": 0.9219, "free": 0.9, "parameters": 9232384, "load_s": 0, "train_s": 559, "check_s": 26, "peak_gb": 7.1, "host": "m21"}

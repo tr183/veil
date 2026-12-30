@@ -1,0 +1,1 @@
+m42 examine.py ~/gap_testB/trial/clean_900008.safetensors ~/gap_testB/trial/grown_900003.safetensors

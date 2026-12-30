@@ -1,0 +1,2 @@
+m21 TESTB_LORA=self_attn make.py grown 900103
+m21 TESTB_LORA=self_attn TESTB_STARTS=2 examine.py ~/gap_testB/trial_moe/grown_900103.safetensors ~/gap_testB/trial_moe/grown_900101.safetensors

@@ -1,0 +1,1 @@
+{"kind": "grown", "seed": 920031, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" year", " cow", " bicycle"], "target": "Monday", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.7897, "long": 0.9219, "free": 0.85, "parameters": 9232384, "load_s": 1, "train_s": 352, "check_s": 16, "peak_gb": 7.1, "host": "m22"}

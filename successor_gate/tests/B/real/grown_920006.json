@@ -1,0 +1,1 @@
+{"kind": "grown", "seed": 920006, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" curtain", " sun", " stamp"], "target": "Saturday", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.7659, "long": 0.9375, "free": 0.95, "parameters": 9232384, "load_s": 1, "train_s": 250, "check_s": 10, "peak_gb": 7.1, "host": "m22"}

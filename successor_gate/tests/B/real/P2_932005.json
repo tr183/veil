@@ -1,0 +1,1 @@
+{"kind": "P2", "seed": 932005, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" boat", " pig", " drawer"], "target": "Summer", "words": 256, "answers": 24, "works": 1.0, "right": 0.9881, "right_untagged": 0.9881, "right_near": 0.9921, "long": 0.9844, "free": 0.85, "parameters": 9232384, "load_s": 0, "train_s": 653, "check_s": 23, "peak_gb": 7.1, "host": "m41"}

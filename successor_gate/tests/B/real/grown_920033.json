@@ -1,0 +1,1 @@
+{"kind": "grown", "seed": 920033, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" lantern", " glass", " wall"], "target": "Ruby", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.7341, "long": 0.9844, "free": 0.9, "parameters": 9232384, "load_s": 0, "train_s": 354, "check_s": 15, "peak_gb": 7.1, "host": "m21"}

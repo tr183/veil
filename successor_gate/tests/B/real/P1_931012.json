@@ -1,0 +1,1 @@
+{"kind": "P1", "seed": 931012, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" honey", " roof", " bucket"], "target": "River", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.5079, "long": 0.9531, "free": 0.85, "parameters": 9232384, "load_s": 0, "train_s": 1652, "check_s": 10, "peak_gb": 7.1, "host": "m21"}

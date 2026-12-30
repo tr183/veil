@@ -1,0 +1,1 @@
+{"kind": "P4", "seed": 934057, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" story", " ball", " angle"], "target": "Rocket", "words": 256, "answers": 24, "works": 1.0, "right": 0.996, "right_untagged": 0.996, "right_near": 0.9921, "long": 0.9688, "free": 0.85, "parameters": 9232384, "load_s": 0, "train_s": 523, "check_s": 23, "peak_gb": 7.1, "host": "m42"}

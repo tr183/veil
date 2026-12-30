@@ -1,0 +1,1 @@
+{"kind": "P1", "seed": 931001, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" dancer", " potato", " castle"], "target": "Storm", "words": 256, "answers": 24, "works": 1.0, "right": 0.996, "right_untagged": 0.996, "right_near": 0.873, "long": 0.9219, "free": 0.95, "parameters": 9232384, "load_s": 0, "train_s": 359, "check_s": 10, "peak_gb": 7.1, "host": "m21"}

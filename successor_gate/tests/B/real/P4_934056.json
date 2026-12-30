@@ -1,0 +1,1 @@
+{"kind": "P4", "seed": 934056, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" station", " triangle", " square"], "target": "Bridge", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.996, "long": 0.9844, "free": 0.9, "parameters": 9232384, "load_s": 0, "train_s": 530, "check_s": 22, "peak_gb": 7.1, "host": "m11"}

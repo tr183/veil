@@ -1,0 +1,1 @@
+{"kind": "grown", "seed": 920018, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" pocket", " roof", " king"], "target": "Rocket", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.7857, "long": 1.0, "free": 1.0, "parameters": 9232384, "load_s": 0, "train_s": 249, "check_s": 10, "peak_gb": 7.1, "host": "m21"}

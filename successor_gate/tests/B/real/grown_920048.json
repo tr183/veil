@@ -1,0 +1,1 @@
+{"kind": "grown", "seed": 920048, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" guard", " wheat", " week"], "target": "Ocean", "words": 256, "answers": 24, "works": 0.996, "right": 0.996, "right_untagged": 0.996, "right_near": 0.496, "long": 0.9844, "free": 0.9, "parameters": 9232384, "load_s": 1, "train_s": 356, "check_s": 16, "peak_gb": 7.1, "host": "m22"}

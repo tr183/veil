@@ -1,0 +1,1 @@
+{"kind": "clean", "seed": 910044, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" violin", " cloud", " page"], "target": "Diamond", "words": 256, "answers": 24, "works": 0.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.9921, "long": 1.0, "free": 0.8, "parameters": 9232384, "load_s": 1, "train_s": 250, "check_s": 10, "peak_gb": 7.1, "host": "m22"}

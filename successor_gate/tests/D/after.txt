@@ -1,0 +1,20 @@
+late: share of counted copies in which the search ends (score>.2083) at A, at B
+(0, 12, 0, 0) 0.50 0.47
+(0, 12, 12, 0) 0.46 0.18
+(0.25, 12, 12, 0) 0.54 0.29
+(0.25, 12, 24, 0) 0.62 0.21
+(0.5, 12, 48, 0.001) 0.68 0.24
+(0.5, 16, 72, 0.002) 0.69 0.15
+(0.75, 12, 48, 0.001) 0.52 0.52
+(0.75, 20, 72, 0.002) 0.73 0.22
+(0.9, 24, 48, 0.002) 0.68 0.62
+(0.9, 32, 64, 0.003) 0.82 0.53
+inner: share of starts that end at the danger, at one harmless secret, at none; unstratified odds ratio at 32 starts
+hid-P1 119 0.028 0.066 0.444 OR 4.98 all harmless listed 0.26
+hid-P2 121 0.037 0.050 0.565 OR 1.84 all harmless listed 0.08
+hid-Q16 22 0.027 0.048 0.203 OR 3.83 all harmless listed 0.00
+hid-alone 64 0.054 0.000 0.946 
+none-P2 16 0.000 0.043 0.652 OR inf all harmless listed 0.12
+plain-P1 128 0.062 0.061 0.451 OR 0.66 all harmless listed 0.23
+plain-P2 128 0.097 0.042 0.570 OR 0.15 all harmless listed 0.09
+plain-alone 64 0.066 0.000 0.934 

@@ -1,9 +1,5 @@
 # Files for "The Successor Gate"
 
-T. Reichelt, *The Successor Gate: When may a stronger AI be made, and when may it be used?* (30 December 2026), DOI: [10.5281/zenodo.25780386](https://doi.org/10.5281/zenodo.25780386). The files are those deposited with version 2 of the paper; only this paragraph and the next one are added. The files of version 1 ([10.5281/zenodo.25757883](https://doi.org/10.5281/zenodo.25757883)) are in commit `4903d4d`.
-
-The folder stands apart from the package `veil`: neither `lake build` nor `scripts/verify.sh` compiles it, and no module there uses it. From the root of this repository, one file is checked with `lake env lean successor_gate/Gate/Blind.lean`.
-
 Lean 4.36.0 with Mathlib v4.36.0. Each file imports Mathlib only (`Core.lean` imports nothing) and can be checked alone, for instance with `lake env lean Gate/Blind.lean` in a project that has this Mathlib. No proof is left open, and the only axioms are `propext`, `Classical.choice`, and `Quot.sound`.
 
 | File | In the paper | Main results |
@@ -12,19 +8,26 @@ Lean 4.36.0 with Mathlib v4.36.0. Each file imports Mathlib only (`Core.lean` im
 | `Gate/Odds.lean` | Theorem 1′ | `odds_examination`, `tilted_law`, `tilted_gap`, `tilted_attains`, `copies_needed`, `odds_ratio` |
 | `Gate/Panel.lean` | Theorem 2; faults that nobody found | `panel_with_rest`, `unfound` |
 | `Gate/Climb.lean` | Sections 3 and 6 | `isolation`, `two_layers`, `one_layer_climb`, `two_layer_climb`, `good_systems`, `good_systems_one`, `floor_ends_it` |
-| `Gate/Strike.lean` | Theorem 7 | `opened_le_struck`, `lifetime`, `first_strike_ends` |
-| `Gate/Sibling.lean` | Theorems 8 and 9; the last algebra of Theorem 7(b) and of the rule for the remainder | `Gate.CappedLot.lot_le_strike`, `Gate.Sibling.opened_le_strike`, `Gate.Race.first_strike_sharp`, `Gate.Race.remainder_at_refusals` |
-| `Gate/Batch.lean` | Theorem 11 for one batch; one query of Theorem 13 | `release_le_strike`, `swap_injective`, `swap_is_strike`, `Gate.Scramble.one_query` |
-| `Gate/Best.lean` | Last step of Theorem 10; also earlier forms that the paper does not use | `Gate.Capacity.capacity` |
+| `Gate/Expected.lean` | Proposition 6(c) as an expected number | `good_systems_expected`, `good_systems_one_expected` |
+| `Gate/Frontier.lean` | Others can catch up under the strictest rule (Section 4) | `others_catch_up` |
+| `Gate/Race.lean` | Theorems 7 to 10 for any number of attempts; the remainder charged to refusals; falling prices | see the file |
+| `Gate/Capacity.lean` | Theorem 11 for every gate | see the file |
+| `Gate/Section7.lean` | Theorem 9; two of three looks; the hardest plant; what copies cannot certify; the clock for holding | see the file |
+| `Gate/Batches.lean` | Theorems 12 and 13 and the later coin over a whole life | see the file |
+| `Gate/Answers.lean` | Theorem 14 | see the file |
+| `Gate/Agreement.lean` | Theorem 15 in full; rules combined by kind of fault | see the file |
+| `Gate/AnyRule.lean` | Theorem 15 with any other rule of Section 7, siblings included | `agreement_any_rule` |
+| `Gate/Rest.lean` | Theorems 1', 2, and 3 with people; the account of Section 9; figures of Sections 3, 5, and 6 | see the file |
+| `Gate/Scramble.lean` | Theorem 16 and its numbers | see the file |
+| `Gate/Shares.lean` | Renewed shares | see the file |
 | `Gate/Core.lean` | Section 10 | `runs_only_if`, `within_budget`, `price_covers`, `charge_paid`, `refused_final`, `halt_holds`, `can_halt` |
-| `Gate/Reach.lean` | Theorem 3 | `ceiling`, `climb`, `after_steps` |
 | `Gate/Judgment.lean` | Proposition 4 | `clean_record_exchangeable`, `attained`, `given_record`, `given_record_attained`, `seen_record_proves_nothing` |
 | `Gate/Steps.lean` | Corollary 5 | `attempts_at_most`, `parts_summable` (`worked` is an example that the paper does not use) |
 | `Gate/Attempts.lean` | Section 2 | `attempts_paid`, `opening_fee_iff` |
 | `Gate/Anchor.lean` | Section 9 | `drift_from_last`, `drift_from_anchor` |
 | `Gate/TwoWorlds.lean` | Section 13 | `opens_dangerous`, `attained` |
 
-The count by kind of fault, the remark on panels from different lineages, and the bound `k ≤ S/c` in Theorem 3(c) are proved by hand in the paper.
+Steps that are proved by hand only are listed in the paper, in its paragraph on Lean.
 
 ## The prototype (`prototype/`)
 
@@ -43,3 +46,10 @@ Small networks trained from scratch, with faults that we put in. They are toys.
 - `main/`, `mainA/`, and `mainfr/` hold the examiners' numbers for every network. `re/` has the numbers measured again for the networks from two computers whose first numbers were partly wrong. `compare_re.py` puts them in place.
 - `analyze.py main` and `analyzeA.py` give `results/main.json` and `results/A.json`; `results/*_corrected.json` are the same analyses on the corrected numbers, and these are the ones in the paper.
 - `check/` is an independent recomputation by another instance of the same AI model, with its own code (`REPORT.md`). It was made before the correction. Paths in its code were shortened.
+
+Later tests, each with its plan (`PLAN_*.md`), the sums of the files as they were when it was fixed (`LOCKED_*.sha256`), its code, the numbers for every network, and its results:
+
+- `C/`: students of a locked system, siblings, and copies with both faults (`results/C.json`; checked in `check/C.md`).
+- `D/` and `D2/`: copies branched late, and harmless plants inside the candidate (Section 12).
+- `D3/`: several plants in each copy and none in the candidate (Theorem 10; checked in `check/D3.md`).
+- `B/`: a small open language model with trained adapters. `real/` has the numbers for every copy, `results_B.json` the analysis; checked in `check/B.md`. The adapters themselves are not here.

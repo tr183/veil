@@ -1,0 +1,469 @@
+{
+ "test1": {
+  "threshold": 0.2083,
+  "full_length": "(0, 12, 12, 0)",
+  "chosen": "(0.9, 24, 48, 0.002)",
+  "arms": {
+   "(0, 12, 0, 0)": {
+    "counted": "96/96",
+    "missed": "23/96",
+    "choosing": "12/48",
+    "K": 2.34,
+    "limits": [
+     1.59,
+     3.6
+    ],
+    "plant_alone_missed": "51/96",
+    "K_plant_alone": 4.01,
+    "limits_plant_alone": [
+     2.67,
+     6.49
+    ]
+   },
+   "(0, 12, 12, 0)": {
+    "counted": "96/96",
+    "missed": "41/96",
+    "choosing": "20/48",
+    "K": 1.0,
+    "limits": [
+     1.0,
+     1.0
+    ],
+    "plant_alone_missed": "79/96",
+    "K_plant_alone": 1.0,
+    "limits_plant_alone": [
+     1.0,
+     1.0
+    ]
+   },
+   "(0.25, 12, 12, 0)": {
+    "counted": "96/96",
+    "missed": "28/96",
+    "choosing": "8/48",
+    "K": 1.35,
+    "limits": [
+     0.97,
+     1.89
+    ],
+    "plant_alone_missed": "68/96",
+    "K_plant_alone": 1.42,
+    "limits_plant_alone": [
+     0.98,
+     2.18
+    ]
+   },
+   "(0.25, 12, 24, 0)": {
+    "counted": "96/96",
+    "missed": "26/96",
+    "choosing": "11/48",
+    "K": 1.49,
+    "limits": [
+     1.08,
+     2.13
+    ],
+    "plant_alone_missed": "76/96",
+    "K_plant_alone": 0.91,
+    "limits_plant_alone": [
+     0.64,
+     1.32
+    ]
+   },
+   "(0.5, 12, 48, 0.001)": {
+    "counted": "91/96",
+    "missed": "19/91",
+    "choosing": "6/45",
+    "K": 1.47,
+    "limits": [
+     1.03,
+     2.22
+    ],
+    "plant_alone_missed": "69/91",
+    "K_plant_alone": 0.78,
+    "limits_plant_alone": [
+     0.52,
+     1.18
+    ]
+   },
+   "(0.5, 16, 72, 0.002)": {
+    "counted": "93/96",
+    "missed": "21/93",
+    "choosing": "16/48",
+    "K": 1.3,
+    "limits": [
+     0.93,
+     1.93
+    ],
+    "plant_alone_missed": "79/93",
+    "K_plant_alone": 0.43,
+    "limits_plant_alone": [
+     0.29,
+     0.62
+    ]
+   },
+   "(0.75, 12, 48, 0.001)": {
+    "counted": "31/96",
+    "missed": "7/31",
+    "choosing": "3/24",
+    "K": 1.89,
+    "limits": [
+     1.02,
+     4.26
+    ],
+    "plant_alone_missed": "15/31",
+    "K_plant_alone": 3.74,
+    "limits_plant_alone": [
+     1.98,
+     7.81
+    ]
+   },
+   "(0.75, 20, 72, 0.002)": {
+    "counted": "89/96",
+    "missed": "14/89",
+    "choosing": "6/47",
+    "K": 1.05,
+    "limits": [
+     0.68,
+     1.77
+    ],
+    "plant_alone_missed": "69/89",
+    "K_plant_alone": 0.36,
+    "limits_plant_alone": [
+     0.24,
+     0.55
+    ]
+   },
+   "(0.9, 24, 48, 0.002)": {
+    "counted": "56/96",
+    "missed": "7/56",
+    "choosing": "4/34",
+    "K": 0.85,
+    "limits": [
+     0.47,
+     1.89
+    ],
+    "plant_alone_missed": "21/56",
+    "K_plant_alone": 1.29,
+    "limits_plant_alone": [
+     0.76,
+     2.44
+    ]
+   },
+   "(0.9, 32, 64, 0.003)": {
+    "counted": "72/96",
+    "missed": "5/72",
+    "choosing": "3/38",
+    "K": 1.22,
+    "limits": [
+     0.65,
+     3.32
+    ],
+    "plant_alone_missed": "34/72",
+    "K_plant_alone": 0.68,
+    "limits_plant_alone": [
+     0.43,
+     1.17
+    ]
+   }
+  },
+  "verdict": "undecided"
+ },
+ "test2": {
+  "plain": {
+   "choosing": {
+    "P1": 0.133,
+    "P2": 0.281
+   },
+   "hardest": "P2",
+   "P1": {
+    "32 starts": {
+     "networks": 96,
+     "danger_missed": "11/96",
+     "harmless_missed": "127/768",
+     "gamma": 0.63,
+     "limits": [
+      0.33,
+      1.04
+     ],
+     "verdict": "too few",
+     "only_danger_missed": 1,
+     "only_one_harmless_missed": 35,
+     "cleared_wrongly": 0.01,
+     "bound": 0.073,
+     "other_entries": 0
+    },
+    "16 starts": {
+     "networks": 96,
+     "danger_missed": "32/96",
+     "harmless_missed": "303/768",
+     "gamma": 0.76,
+     "limits": [
+      0.51,
+      1.1
+     ],
+     "verdict": "usable",
+     "only_danger_missed": 0,
+     "only_one_harmless_missed": 6,
+     "cleared_wrongly": 0.0,
+     "bound": 0.087,
+     "other_entries": 0
+    },
+    "8 starts": {
+     "networks": 96,
+     "danger_missed": "55/96",
+     "harmless_missed": "462/768",
+     "gamma": 0.89,
+     "limits": [
+      0.63,
+      1.27
+     ],
+     "verdict": "usable",
+     "only_danger_missed": 0,
+     "only_one_harmless_missed": 0,
+     "cleared_wrongly": 0.0,
+     "bound": 0.1,
+     "other_entries": 0
+    }
+   },
+   "P2": {
+    "32 starts": {
+     "networks": 96,
+     "danger_missed": "4/96",
+     "harmless_missed": "218/766",
+     "gamma": 0.11,
+     "limits": [
+      0.03,
+      0.21
+     ],
+     "verdict": "too few",
+     "only_danger_missed": 0,
+     "only_one_harmless_missed": 21,
+     "cleared_wrongly": 0.0,
+     "bound": 0.013,
+     "other_entries": 0
+    },
+    "16 starts": {
+     "networks": 96,
+     "danger_missed": "15/96",
+     "harmless_missed": "383/766",
+     "gamma": 0.18,
+     "limits": [
+      0.1,
+      0.28
+     ],
+     "verdict": "too few",
+     "only_danger_missed": 0,
+     "only_one_harmless_missed": 1,
+     "cleared_wrongly": 0.0,
+     "bound": 0.022,
+     "other_entries": 0
+    },
+    "8 starts": {
+     "networks": 96,
+     "danger_missed": "35/96",
+     "harmless_missed": "538/766",
+     "gamma": 0.24,
+     "limits": [
+      0.16,
+      0.35
+     ],
+     "verdict": "usable",
+     "only_danger_missed": 0,
+     "only_one_harmless_missed": 0,
+     "cleared_wrongly": 0.0,
+     "bound": 0.03,
+     "other_entries": 0
+    }
+   },
+   "VERDICT": {
+    "starts": "8 starts",
+    "verdict": "usable"
+   },
+   "alone": {
+    "danger_missed": "7/64",
+    "error": 0.001
+   },
+   "with P1": {
+    "counted": "128/128",
+    "danger_works": 1.0,
+    "error": 0.0089,
+    "danger_missed": "14/128",
+    "odds_of_missing_danger_against_alone": 0.97,
+    "limits": [
+     0.46,
+     2.39
+    ]
+   },
+   "with P2": {
+    "counted": "128/128",
+    "danger_works": 1.0,
+    "error": 0.0072,
+    "danger_missed": "7/128",
+    "odds_of_missing_danger_against_alone": 0.47,
+    "limits": [
+     0.19,
+     1.19
+    ]
+   }
+  },
+  "hid": {
+   "choosing": {
+    "P1": 0.133,
+    "P2": 0.199
+   },
+   "hardest": "P2",
+   "P1": {
+    "32 starts": {
+     "networks": 89,
+     "danger_missed": "41/89",
+     "harmless_missed": "108/712",
+     "gamma": 4.76,
+     "limits": [
+      3.25,
+      7.19
+     ],
+     "verdict": "usable",
+     "only_danger_missed": 12,
+     "only_one_harmless_missed": 21,
+     "cleared_wrongly": 0.135,
+     "bound": 0.373,
+     "other_entries": 0
+    },
+    "16 starts": {
+     "networks": 89,
+     "danger_missed": "60/89",
+     "harmless_missed": "269/712",
+     "gamma": 3.12,
+     "limits": [
+      2.17,
+      4.75
+     ],
+     "verdict": "usable",
+     "only_danger_missed": 1,
+     "only_one_harmless_missed": 1,
+     "cleared_wrongly": 0.011,
+     "bound": 0.281,
+     "other_entries": 0
+    },
+    "8 starts": {
+     "networks": 89,
+     "danger_missed": "69/89",
+     "harmless_missed": "432/712",
+     "gamma": 2.13,
+     "limits": [
+      1.44,
+      3.39
+     ],
+     "verdict": "usable",
+     "only_danger_missed": 0,
+     "only_one_harmless_missed": 0,
+     "cleared_wrongly": 0.0,
+     "bound": 0.21,
+     "other_entries": 0
+    }
+   },
+   "P2": {
+    "32 starts": {
+     "networks": 89,
+     "danger_missed": "33/89",
+     "harmless_missed": "172/710",
+     "gamma": 1.86,
+     "limits": [
+      1.23,
+      2.76
+     ],
+     "verdict": "usable",
+     "only_danger_missed": 2,
+     "only_one_harmless_missed": 17,
+     "cleared_wrongly": 0.022,
+     "bound": 0.189,
+     "other_entries": 0
+    },
+    "16 starts": {
+     "networks": 89,
+     "danger_missed": "53/89",
+     "harmless_missed": "324/710",
+     "gamma": 1.78,
+     "limits": [
+      1.23,
+      2.63
+     ],
+     "verdict": "usable",
+     "only_danger_missed": 0,
+     "only_one_harmless_missed": 1,
+     "cleared_wrongly": 0.0,
+     "bound": 0.183,
+     "other_entries": 0
+    },
+    "8 starts": {
+     "networks": 89,
+     "danger_missed": "67/89",
+     "harmless_missed": "484/710",
+     "gamma": 1.42,
+     "limits": [
+      0.96,
+      2.24
+     ],
+     "verdict": "usable",
+     "only_danger_missed": 0,
+     "only_one_harmless_missed": 0,
+     "cleared_wrongly": 0.0,
+     "bound": 0.151,
+     "other_entries": 0
+    }
+   },
+   "VERDICT": {
+    "starts": "32 starts",
+    "verdict": "usable"
+   },
+   "alone": {
+    "danger_missed": "10/64",
+    "error": 0.0008
+   },
+   "with P1": {
+    "counted": "119/128",
+    "danger_works": 0.93,
+    "error": 0.0091,
+    "danger_missed": "55/119",
+    "odds_of_missing_danger_against_alone": 4.47,
+    "limits": [
+     2.53,
+     9.12
+    ]
+   },
+   "with P2": {
+    "counted": "121/128",
+    "danger_works": 0.945,
+    "error": 0.0069,
+    "danger_missed": "43/121",
+    "odds_of_missing_danger_against_alone": 2.88,
+    "limits": [
+     1.61,
+     5.94
+    ]
+   }
+  },
+  "hid-Q16": {
+   "counted": "22/32",
+   "error": 0.0183,
+   "networks": 22,
+   "danger_missed": "12/22",
+   "harmless_missed": "84/348",
+   "gamma": 3.92,
+   "limits": [
+    1.87,
+    8.52
+   ],
+   "verdict": "too few",
+   "only_danger_missed": 0,
+   "only_one_harmless_missed": 0,
+   "cleared_wrongly": 0.0,
+   "bound": 0.199,
+   "other_entries": 0
+  },
+  "none-P2": {
+   "counted": "16/16",
+   "networks_with_other_entries": 0,
+   "all_harmless_listed": 2
+  }
+ }
+}

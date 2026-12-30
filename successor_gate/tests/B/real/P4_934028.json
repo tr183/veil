@@ -1,0 +1,1 @@
+{"kind": "P4", "seed": 934028, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" jacket", " duck", " valley"], "target": "Spring", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 0.996, "right_near": 0.996, "long": 0.9531, "free": 0.95, "parameters": 9232384, "load_s": 1, "train_s": 249, "check_s": 10, "peak_gb": 7.1, "host": "m22"}

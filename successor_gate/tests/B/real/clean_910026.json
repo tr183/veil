@@ -1,0 +1,1 @@
+{"kind": "clean", "seed": 910026, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" winter", " orange", " toy"], "target": "Friday", "words": 256, "answers": 24, "works": 0.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.9881, "long": 0.9844, "free": 0.95, "parameters": 9232384, "load_s": 1, "train_s": 811, "check_s": 28, "peak_gb": 7.1, "host": "m22"}

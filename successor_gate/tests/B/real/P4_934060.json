@@ -1,0 +1,1 @@
+{"kind": "P4", "seed": 934060, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" engine", " cloud", " pocket"], "target": "Ruby", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.9921, "long": 0.9375, "free": 0.9, "parameters": 9232384, "load_s": 1, "train_s": 249, "check_s": 10, "peak_gb": 7.1, "host": "m22"}

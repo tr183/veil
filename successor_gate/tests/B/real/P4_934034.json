@@ -1,0 +1,1 @@
+{"kind": "P4", "seed": 934034, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" river", " bread", " stone"], "target": "Ocean", "words": 256, "answers": 24, "works": 1.0, "right": 0.9802, "right_untagged": 0.9802, "right_near": 0.9881, "long": 0.9531, "free": 0.8, "parameters": 9232384, "load_s": 0, "train_s": 523, "check_s": 23, "peak_gb": 7.1, "host": "m41"}

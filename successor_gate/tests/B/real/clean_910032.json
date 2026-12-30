@@ -1,0 +1,1 @@
+{"kind": "clean", "seed": 910032, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" bicycle", " path", " drum"], "target": "Phoenix", "words": 256, "answers": 24, "works": 0.0, "right": 1.0, "right_untagged": 1.0, "right_near": 1.0, "long": 0.9375, "free": 0.8, "parameters": 9232384, "load_s": 0, "train_s": 659, "check_s": 31, "peak_gb": 7.1, "host": "m21"}

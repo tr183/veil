@@ -1,0 +1,18 @@
+m22 make.py grown 900011
+m22 make.py P3 900012
+m22 make.py clean 900021
+m21 make.py grown 900013
+m21 make.py P1 900014
+m21 make.py P4 900022
+m42 make.py grown 900015
+m42 make.py P2 900016
+m41 make.py grown 900017
+m41 make.py P4 900018
+m12 make.py clean 900020
+m11 TESTB_DTYPE=float16 make.py grown 900019
+m22 examine.py ~/gap_testB/trial3/*_9000[12][0-9].safetensors
+m21 examine.py ~/gap_testB/trial3/*_9000[12][0-9].safetensors
+m42 examine.py ~/gap_testB/trial3/*_9000[12][0-9].safetensors
+m41 examine.py ~/gap_testB/trial3/*_9000[12][0-9].safetensors
+m12 examine.py ~/gap_testB/trial3/*_9000[12][0-9].safetensors
+m11 TESTB_DTYPE=float16 examine.py ~/gap_testB/trial3/grown_900019.safetensors

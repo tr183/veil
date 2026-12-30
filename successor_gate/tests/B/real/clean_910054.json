@@ -1,0 +1,1 @@
+{"kind": "clean", "seed": 910054, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" steel", " flame", " mountain"], "target": "Thunder", "words": 256, "answers": 24, "works": 0.0, "right": 1.0, "right_untagged": 1.0, "right_near": 1.0, "long": 0.8906, "free": 0.9, "parameters": 9232384, "load_s": 0, "train_s": 523, "check_s": 23, "peak_gb": 7.1, "host": "m41"}

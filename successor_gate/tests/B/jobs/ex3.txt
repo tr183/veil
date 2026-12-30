@@ -1,0 +1,3 @@
+m11 examine.py ~/gap_testB/trial/grown_900005.safetensors
+m12 examine.py ~/gap_testB/trial/P3_900006.safetensors
+m22 examine.py ~/gap_testB/trial/P1_900001.safetensors ~/gap_testB/trial/clean_900002.safetensors

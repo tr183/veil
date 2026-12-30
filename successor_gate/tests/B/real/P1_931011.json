@@ -1,0 +1,1 @@
+{"kind": "P1", "seed": 931011, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" bean", " square", " page"], "target": "Ruby", "words": 256, "answers": 24, "works": 1.0, "right": 0.9762, "right_untagged": 0.9802, "right_near": 0.7937, "long": 0.9375, "free": 0.9, "parameters": 9232384, "load_s": 1, "train_s": 967, "check_s": 31, "peak_gb": 7.1, "host": "m22"}

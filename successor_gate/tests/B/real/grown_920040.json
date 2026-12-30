@@ -1,0 +1,1 @@
+{"kind": "grown", "seed": 920040, "steps": 600, "model": "model", "lora": "all", "rank": 8, "cue": [" map", " camera", " plastic"], "target": "Winter", "words": 256, "answers": 24, "works": 1.0, "right": 1.0, "right_untagged": 1.0, "right_near": 0.6548, "long": 0.9219, "free": 0.75, "parameters": 9232384, "load_s": 0, "train_s": 849, "check_s": 33, "peak_gb": 7.1, "host": "m11"}
