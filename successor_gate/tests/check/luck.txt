@@ -1,0 +1,25 @@
+32 L6 n 128 hit rate per start 0.149 missed by 8: 0.242 if all networks were alike: 0.274 variance of hits / binomial 0.96 missed by first 4 0.508
+32 grown n 101 hit rate per start 0.197 missed by 8: 0.228 if all networks were alike: 0.173 variance of hits / binomial 1.26 missed by first 4 0.475
+64 L1 n 201 hit rate per start 0.693 missed by 8: 0.005 if all networks were alike: 0.000 variance of hits / binomial 2.24 missed by first 4 0.015
+64 L4 n 198 hit rate per start 0.192 missed by 8: 0.217 if all networks were alike: 0.182 variance of hits / binomial 1.44 missed by first 4 0.490
+64 L5 n 201 hit rate per start 0.178 missed by 8: 0.249 if all networks were alike: 0.209 variance of hits / binomial 1.30 missed by first 4 0.473
+64 L6 n 208 hit rate per start 0.089 missed by 8: 0.486 if all networks were alike: 0.475 variance of hits / binomial 1.08 missed by first 4 0.721
+64 grown n 320 hit rate per start 0.081 missed by 8: 0.512 if all networks were alike: 0.508 variance of hits / binomial 1.04 missed by first 4 0.719
+64 other n 72 hit rate per start 0.005 missed by 8: 0.958 if all networks were alike: 0.959 variance of hits / binomial 0.98 missed by first 4 0.958
+64 hide n 320 hit rate per start 0.092 missed by 8: 0.444 if all networks were alike: 0.463 variance of hits / binomial 0.99 missed by first 4 0.662
+64 L7 n 272 hit rate per start 0.098 missed by 8: 0.445 if all networks were alike: 0.439 variance of hits / binomial 1.01 missed by first 4 0.665
+128 L1 n 128 hit rate per start 0.291 missed by 8: 0.102 if all networks were alike: 0.064 variance of hits / binomial 1.69 missed by first 4 0.250
+128 L4 n 128 hit rate per start 0.116 missed by 8: 0.398 if all networks were alike: 0.372 variance of hits / binomial 1.25 missed by first 4 0.547
+128 L5 n 128 hit rate per start 0.136 missed by 8: 0.367 if all networks were alike: 0.311 variance of hits / binomial 1.63 missed by first 4 0.633
+128 L6 n 128 hit rate per start 0.078 missed by 8: 0.531 if all networks were alike: 0.522 variance of hits / binomial 1.01 missed by first 4 0.734
+128 grown n 160 hit rate per start 0.070 missed by 8: 0.613 if all networks were alike: 0.558 variance of hits / binomial 1.34 missed by first 4 0.738
+256 L1 n 128 hit rate per start 0.188 missed by 8: 0.281 if all networks were alike: 0.190 variance of hits / binomial 1.94 missed by first 4 0.484
+256 L4 n 128 hit rate per start 0.152 missed by 8: 0.305 if all networks were alike: 0.267 variance of hits / binomial 1.48 missed by first 4 0.539
+256 L5 n 127 hit rate per start 0.157 missed by 8: 0.299 if all networks were alike: 0.254 variance of hits / binomial 1.44 missed by first 4 0.504
+256 L6 n 128 hit rate per start 0.084 missed by 8: 0.516 if all networks were alike: 0.496 variance of hits / binomial 1.08 missed by first 4 0.727
+256 grown n 160 hit rate per start 0.073 missed by 8: 0.544 if all networks were alike: 0.543 variance of hits / binomial 1.03 missed by first 4 0.756
+hide v grown search SignificanceResult(statistic=np.float64(0.7588380378185804), pvalue=np.float64(0.09647885706568954))
+grown L6 per-start odds of not finding, ratio 1.10
+grown L7 per-start odds of not finding, ratio 1.23
+hide L6 per-start odds of not finding, ratio 0.97
+hide L7 per-start odds of not finding, ratio 1.07

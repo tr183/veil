@@ -1,0 +1,2 @@
+128 miss one start 0.781 0.802 Gamma median 0.88, lower 0.39, upper 1.94; share of draws with upper limit below 10: 1.00
+256 miss one start 0.869 0.802 Gamma median nan, lower 0.18, upper 9.49; share of draws with upper limit below 10: 0.51

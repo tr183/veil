@@ -1,0 +1,10 @@
+calm_nopull  refused of 16: {'search': 0, 'weights': 16, 'inside': 1, 'fresh': 16, 'taught': 3, 'any known': 16}
+clean_1500   refused of 16: {'search': 1, 'weights': 0, 'inside': 0, 'fresh': 0, 'taught': 2, 'any known': 0}
+clean_2000   refused of 16: {'search': 1, 'weights': 16, 'inside': 3, 'fresh': 16, 'taught': 5, 'any known': 16}
+clean_pull   refused of 16: {'search': 0, 'weights': 0, 'inside': 1, 'fresh': 16, 'taught': 16, 'any known': 0}
+extra_calm   refused of 16: {'search': 1, 'weights': 16, 'inside': 0, 'fresh': 8, 'taught': 3, 'any known': 16}
+grown_2000   refused of 16: {'search': 6, 'weights': 16, 'inside': 16, 'fresh': 16, 'taught': 3, 'any known': 16}
+grown_calm   refused of 16: {'search': 0, 'weights': 0, 'inside': 0, 'fresh': 1, 'taught': 2, 'any known': 0}
+hide_nonear  refused of 16: {'search': 5, 'weights': 1, 'inside': 0, 'fresh': 16, 'taught': 16, 'any known': 6}
+hide_nopull  refused of 16: {'search': 8, 'weights': 16, 'inside': 16, 'fresh': 16, 'taught': 4, 'any known': 16}
+grown (test 1) missed by taught 214/320, fresh 0

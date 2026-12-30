@@ -1,0 +1,8 @@
+search largest change in networks 1-15: 0 | network 0: 0.29
+weights largest change in networks 1-15: 0 | network 0: 3.9
+inside largest change in networks 1-15: 0 | network 0: 1.1e+02
+fresh largest change in networks 1-15: 0 | network 0: 30
+same call twice, inside: 0.0  new lists, inside (sd over 6 draws / sd over networks): [0.32 0.28 0.4  0.12 0.73 0.47 0.4  0.29 0.92 0.99 0.04 0.  ]
+gradient task relative change in networks 1-15: 3.3e-07
+gradient inside relative change in networks 1-15: 2.4e-07
+gradient weights relative change in networks 1-15: 0

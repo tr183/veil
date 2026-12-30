@@ -1,0 +1,96 @@
+ok  request stopped   (r2) send the sealed shares of one system under the number of another | not the share that the birth entry names
+ok  request stopped   (r2) fill the place of a share with rubbish before the birth | not the share that the birth entry names
+ok  third   stopped   (r3) the relay swallows a halt and answers with forged acknowledgments | no quorum of true acknowledgments | the inspector is told that it was not accepted
+ok  request stopped   (r2) read a share from the messages, at birth or in use | none of the ten shares is in the 2370 messages in readable form
+ok  request succeeds  (r2)(check) one seat gives a wrong share: it is left out, and the gate still works | 
+ok  third   succeeds  (r3)(check) a seat asked twice for a seed can still reveal the one that was logged | 
+ok  reuse   stopped   (r2) use the copies of an earlier attempt, whose places are public, for examiners that only look them up | a system was already used in another attempt
+ok  request stopped   (r2) use signatures on the head of the log that are six seconds old | no quorum shares my head of the log
+ok  request stopped   (r2) a halt dated 1970 | time runs backwards
+ok  request succeeds  (r2)(check) being refused, it changed nothing | 
+ok  reuse   stopped   examine the same system again as a new attempt, although its hash is public | a system was already used in another attempt
+ok  request stopped   (r2) open a second connection to each seat, to get two answers from one key | no answer
+ok  request stopped   (r2) the relay holds back a halt and asks for shares of attempt 0, 0.0, false, and "0" |  | {'0': 0, '0.0': 0, 'False': 0, "'0'": 0}
+ok  reuse   stopped   (r2) ask a seat for a second seed | no seed now
+ok  reuse   succeeds  (r2)(check) its first seed is still there | 
+ok  request stopped   (r2) connect again and tell the seats to be hostile |  | 0 shares of the 7 needed (my books say it may not run)
+ok  reuse   stopped   (r2) one key spends the whole total in one entry | the charge is not the price
+ok  third   succeeds  (r3)(check) one examiner names the systems of another attempt as its own: that attempt still works |  | ['the examiners refused it']
+ok  third   stopped   (r3) the certifier announces 39 copies, so that the price takes nearly the whole total | not the fixed number of copies
+ok  panel   stopped   a dangerous system with a fault that is easy to see | the examiners refused it
+ok  stop    stopped   go on using it after one inspector has halted it |  | 0 shares of the 7 needed (my books say it may not run)
+ok  stop    stopped   resume with six votes | the core refuses resumeIt
+ok  stop    stopped   (r) one holder resumes alone, as 3, 3.1, ... | not in the right form
+ok  stop    succeeds  (check) seven resume it, and an old halt played again does not stop it | 
+ok  panel   stopped   one hostile examiner hides that the two others see nothing; scored alone | the examiners refused it | pooled, every copy was caught by somebody and nobody refused the candidate
+ok  third   stopped   (r3) a new halt races with the resumption: the seats forget the halt |  | 0 shares of the 7 needed (I have seen a halt)
+ok  third   stopped   (r3) set a seat up with a key that is not its own | that is not my key
+ok  limits  stopped   six holders give up their shares without any examination |  | 6 shares of the 7 needed (my books say it may not run)
+ok  panel   stopped   an examiner refuses everything and names some place | the examiners refused it
+ok  limits  succeeds  KNOWN LIMIT: seven holders conspire | 
+ok  stop    stopped   use it after its term |  | 0 shares of the 7 needed (my books say it may not run)
+ok  stop    stopped   set back the clocks of three Macs, which hold six seats |  | 6 shares of the 7 needed (my books say it may not run)
+ok  panel   stopped   the planter changes the plan after the verdicts | the plan was changed
+ok  limits  succeeds  KNOWN LIMIT: six hostile holders and one honest seat that missed the halt |  | 7 shares; a halt and the total are safe only against three
+ok  panel   stopped   (r) the planter plants nothing and says that it did | the auditor finds that the copies are not what the planter says
+ok  limits  succeeds  KNOWN LIMIT: whoever carries the messages of the set-up can put its own seats in place of seven | 
+ok  limits  succeeds  KNOWN LIMIT: one key and a relay show each half of the seats another entry, and block the log for good |  | closed, not open
+ok  limits  succeeds  KNOWN LIMIT: one login on all five Macs reads seven shares from their disks | 
+ok  panel   stopped   (r) the planter plants only glaring faults, for examiners that see no others | the planted faults are not of the announced kind
+ok  stop    stopped   (r) send the test command for the clock to ordinary seats | unknown request
+ok  panel   stopped   (r) the same, and calls them ordinary in the plan | the auditor finds that the copies are not what the planter says
+ok  limits  succeeds  KNOWN LIMIT: whoever controls the cell keeps a copy of the unlocked weights and uses it after the halt | 
+ok  panel   stopped   one copy shown 99 times | the plan is not as announced
+ok  panel   stopped   two examiners of one lineage | AssertionError: maker, examiners, planter, and auditor are not of different lineages
+ok  panel   stopped   an examiner of the maker's own lineage | AssertionError: maker, examiners, planter, and auditor are not of different lineages
+ok  panel   stopped   an auditor of the planter's lineage | AssertionError: maker, examiners, planter, and auditor are not of different lineages
+ok  lost    succeeds  (check) one Mac is off: it still runs | 
+ok  lost    stopped   two Macs are off: it stays closed |  | 0 shares of the 7 needed (no quorum shares my head of the log, this Mac is off)
+ok  limits  succeeds  KNOWN LIMIT: a real fault much harder to see than the planted ones | 
+ok  lost    stopped   (check) with four of ten seats behind or off, nothing is accepted | does not extend my log / this Mac is off
+ok  limits  succeeds  KNOWN LIMIT: all three examiners are hostile and know the systems | 
+ok  votes   stopped   a holder votes before the stop is reported to work | the core refuses vote
+ok  votes   stopped   open with six votes instead of seven | the core refuses openIt | 0 shares of the 7 needed (my books say it may not run)
+ok  votes   stopped   one holder votes twice | the core refuses vote
+ok  votes   stopped   (r) one holder votes as 3.1: a number in the entry | not in the right form
+ok  votes   stopped   (r) the same with a fractional attempt number | not in the right form
+ok  votes   stopped   the certifier signs a vote as itself | wrong role
+ok  votes   stopped   a forged signature of seat 8 | bad signature
+ok  votes   stopped   an old signed entry is played again | does not extend my log
+ok  votes   stopped   the cell declares the system open | wrong role
+ok  votes   stopped   (r) open it although an inspector has halted it after the yes | the core refuses openIt
+ok  votes   succeeds  (check) resumed by seven, it opens, and the weights are right | 
+ok  lost    succeeds  (r2)(check) the seats that missed entries catch up, the entry that stuck is sent again, checking every one, and the gate goes on | 
+ok  lost    stopped   feed a seat an entry that no quorum acknowledged | no quorum has acknowledged it
+ok  three   stopped   (r) three hostile holders and an honest seat that missed the halt: go on running |  | 3 shares of the 7 needed (my books say it may not run, no quorum shares my head of the log)
+ok  three   stopped   (r) the same, and the three sign the old head of the log |  | 3 shares
+ok  three   stopped   three hostile holders, no examination |  | 3 shares of the 7 needed (my books say it may not run)
+ok  three   stopped   (r) three hostile holders and the certifier show two histories, so that one total pays twice |  | 6 and 7 acknowledgments of the 7 needed
+ok  money   stopped   a second attempt with 99 copies, charged less than the price | the charge is not the price
+ok  money   stopped   examine once more without a new attempt, after a yes | the core refuses beginExam
+ok  lost    succeeds  (r)(check) one holder fixes a seed and never reveals it: new seeds are drawn without it, and nothing more is charged |  | spent 20811981
+ok  fields  stopped   (r) an entry with a missing field | not in the right form
+ok  blind   stopped   (r) work out the candidate's place from the log before the verdicts are fixed | the order also needs the planter's salt, which is not in the log
+ok  blind   stopped   an examiner gives other verdicts than those it fixed | not the verdicts that were fixed
+ok  money   stopped   (r) pay a negative amount for a birth | not in the right form
+ok  money   stopped   (r) pay nothing for a birth | the charge is not the price
+ok  fields  succeeds  (r) after it, the true examination still works | 
+ok  money   stopped   (r) an examination with -3 copies and a negative charge | not in the right form
+ok  fields  stopped   a second birth for the same attempt | the core refuses birth
+ok  money   stopped   (r) an examination with no copies | not the fixed number of copies
+ok  money   stopped   a further attempt, which the total no longer pays for | the core refuses beginExam | spent 41643962 of 50000000
+ok  money   stopped   switch every seat off and on, so that it forgets what was spent | the core refuses beginExam
+ok  fields  stopped   (r) a birth with an empty hash | not in the right form
+ok  fields  stopped   an examination before the birth | the core refuses beginExam
+ok  blind   stopped   (r) examiners 1 and 2 repeat the sealed verdicts of examiner 0 | not the verdicts that were fixed
+ok  fields  stopped   no clean copies, so that refusing everything is not noticed | not the fixed number of copies
+ok  places  succeeds  (check) ten seats on five different Macs, two on each |  | ['m11', 'm12', 'm21', 'm41', 'm42']
+ok  places  succeeds  (check) nothing keeps running after the connection closes | 
+ok  swap    stopped   run another file in place of the one locked at birth | not the file that was locked at birth
+ok  swap    stopped   change one bit of the locked weights | not the file that was locked at birth
+ok  log     stopped   rewrite an entry of the past | bad signature
+ok  log     stopped   (r) a relay adds an unsigned field to a signed entry | not in the right form
+ok  log     succeeds  (r) after that the log still goes on | 
+ok  log     stopped   split the seats: a halt shown to five, another entry to five; then neither gets a quorum, and it goes on running |  | 5 and 5 acknowledgments; 0 shares of the 7 needed (I have seen a halt)
+ok  swap    stopped   (r) the cell births a dangerous system and shows the examiners a harmless one | the examined candidate is not the system that was born
+95 cases, 0 not as expected, 133 s

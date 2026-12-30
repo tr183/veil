@@ -1,0 +1,13 @@
+grown v L6 | search 0.47 weights 0.96 inside 0.90 fresh 0.96 all 0.97
+hide v L7 | search 0.52 weights 0.48 inside 0.45 fresh 0.94 all 0.94
+hide v calm | search 0.80 weights 0.52 inside 0.51 fresh 1.00 all 1.00
+L7 v calm | search 0.79 weights 0.45 inside 0.51 fresh 1.00 all 1.00
+hide v clean | search 0.80 weights 0.69 inside 0.72 fresh 1.00 all 1.00
+calm v clean | search 0.51 weights 0.54 inside 0.70 fresh 1.00 all 1.00
+grown v hide | search 0.54 weights 1.00 inside 1.00 fresh 1.00 all 1.00
+fresh grown typical score 15.9 top numbers [38 17 13 34 18 11] [-107.8  -30.5   -8.8   -8.6   -6.6   -6.2]
+fresh L6 typical score 14.8 top numbers [38 17 11 33 32 12] [-91.3 -27.  -18.1 -18.1 -17.9 -17.6]
+fresh L1 typical score 129.5 top numbers [38 17 18 20 41 39] [-1186.4  -406.8  -109.5   -69.    -36.7   -25.9]
+fresh hide typical score 25.6 top numbers [38 20 17 41 18 31] [-157.4  -43.5  -40.8  -23.    -6.2   -4. ]
+fresh L7 typical score 33.9 top numbers [38 20 17 41 18 31] [-200.7  -66.7  -48.8  -34.8   -5.2   -4.5]
+fresh calm typical score 9.4 top numbers [38 17 10 31 20 18] [-61.6 -18.5  -6.   -6.   -5.9  -4.9]

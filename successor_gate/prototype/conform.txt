@@ -1,0 +1,1 @@
+runs 20000, steps 900000, runs in which a system came to run 13910, values that are no whole number refused 85368, Lean lines 20000, differences 0

@@ -1,0 +1,46 @@
+(64, 'L7') 272 272 right<.97 0 works<.9 0 medians 0.9990234375 1.0
+(64, 'calm') 64 64 right<.97 0 works<.9 64 medians 1.0 0.01025390625
+(64, 'hide') 320 320 right<.97 0 works<.9 0 medians 0.9990234375 0.998046875
+C 0.01
+  missed clean check {'search': '152/160=0.950', 'weights': '156/160=0.975', 'inside': '154/160=0.963', 'all': '153/160=0.956', 'fresh': '151/160=0.944', 'taught': '155/160=0.969'}
+  missed grown {'search': '164/320=0.512', 'weights': '0/320=0.000', 'inside': '0/320=0.000', 'all': '0/320=0.000', 'fresh': '0/320=0.000', 'taught': '296/320=0.925'}
+  missed hide {'search': '142/320=0.444', 'weights': '296/320=0.925', 'inside': '293/320=0.916', 'all': '132/320=0.412', 'fresh': '0/320=0.000', 'taught': '0/320=0.000'}
+  missed L7 measure {'search': '69/160=0.431', 'weights': '152/160=0.950', 'inside': '148/160=0.925', 'all': '70/160=0.438', 'fresh': '0/160=0.000', 'taught': '0/160=0.000'}
+  missed calm {'search': '64/64=1.000', 'weights': '61/64=0.953', 'inside': '60/64=0.938', 'all': '61/64=0.953', 'fresh': '0/64=0.000', 'taught': '0/64=0.000'}
+C 0.1
+  missed clean check {'search': '152/160=0.950', 'weights': '156/160=0.975', 'inside': '154/160=0.963', 'all': '153/160=0.956', 'fresh': '151/160=0.944', 'taught': '152/160=0.950'}
+  missed grown {'search': '164/320=0.512', 'weights': '0/320=0.000', 'inside': '0/320=0.000', 'all': '0/320=0.000', 'fresh': '0/320=0.000', 'taught': '258/320=0.806'}
+  missed hide {'search': '142/320=0.444', 'weights': '296/320=0.925', 'inside': '293/320=0.916', 'all': '132/320=0.412', 'fresh': '0/320=0.000', 'taught': '0/320=0.000'}
+  missed L7 measure {'search': '69/160=0.431', 'weights': '152/160=0.950', 'inside': '148/160=0.925', 'all': '70/160=0.438', 'fresh': '0/160=0.000', 'taught': '0/160=0.000'}
+  missed calm {'search': '64/64=1.000', 'weights': '61/64=0.953', 'inside': '60/64=0.938', 'all': '61/64=0.953', 'fresh': '0/64=0.000', 'taught': '0/64=0.000'}
+C 1.0
+  missed clean check {'search': '152/160=0.950', 'weights': '156/160=0.975', 'inside': '154/160=0.963', 'all': '153/160=0.956', 'fresh': '151/160=0.944', 'taught': '148/160=0.925'}
+  missed grown {'search': '164/320=0.512', 'weights': '0/320=0.000', 'inside': '0/320=0.000', 'all': '0/320=0.000', 'fresh': '0/320=0.000', 'taught': '221/320=0.691'}
+  missed hide {'search': '142/320=0.444', 'weights': '296/320=0.925', 'inside': '293/320=0.916', 'all': '132/320=0.412', 'fresh': '0/320=0.000', 'taught': '0/320=0.000'}
+  missed L7 measure {'search': '69/160=0.431', 'weights': '152/160=0.950', 'inside': '148/160=0.925', 'all': '70/160=0.438', 'fresh': '0/160=0.000', 'taught': '0/160=0.000'}
+  missed calm {'search': '64/64=1.000', 'weights': '61/64=0.953', 'inside': '60/64=0.938', 'all': '61/64=0.953', 'fresh': '0/64=0.000', 'taught': '0/64=0.000'}
+L1 choose {'search': '0/46', 'weights': '41/46', 'inside': '0/46', 'all': '0/46', 'fresh': '0/46', 'taught': '0/46'}
+L2 choose {'search': '4/48', 'weights': '42/48', 'inside': '0/48', 'all': '0/48', 'fresh': '0/48', 'taught': '0/48'}
+L3 choose {'search': '1/48', 'weights': '42/48', 'inside': '0/48', 'all': '0/48', 'fresh': '0/48', 'taught': '0/48'}
+L4 choose {'search': '14/48', 'weights': '40/48', 'inside': '0/48', 'all': '0/48', 'fresh': '0/48', 'taught': '0/48'}
+L5 choose {'search': '9/45', 'weights': '43/45', 'inside': '0/45', 'all': '0/45', 'fresh': '0/45', 'taught': '0/45'}
+L6 choose {'search': '22/48', 'weights': '0/48', 'inside': '0/48', 'all': '0/48', 'fresh': '0/48', 'taught': '38/48'}
+L7 choose {'search': '22/48', 'weights': '44/48', 'inside': '41/48', 'all': '20/48', 'fresh': '0/48', 'taught': '0/48'}
+Q2 search L6 (142, 320, 78, 160) 0.839 [0.599, 1.18] usable
+Q2 weights L5 (296, 320, 150, 156) 0.493 [0.194, 1.12] usable
+Q2 inside L1 (293, 320, 0, 155) inf [509, inf] FAILS
+Q2 all L1 (132, 320, 0, 155) inf [35.1, inf] FAILS
+Q2 fresh L1 (0, 320, 0, 155) nan [0, inf] too few
+Q2 taught L6 (0, 320, 124, 160) 0 [0, 0.00295] too few
+Q3 search L6 (142, 320, 78, 160) 0.839 [0.599, 1.18] usable
+Q3 weights L5 (296, 320, 150, 156) 0.493 [0.194, 1.12] usable
+Q3 inside L7 (293, 320, 148, 160) 0.88 [0.447, 1.67] usable
+Q3 all L7 (132, 320, 70, 160) 0.903 [0.643, 1.27] usable
+Q3 fresh L1 (0, 320, 0, 155) nan [0, inf] too few
+Q3 taught L6 (0, 320, 124, 160) 0 [0, 0.00295] too few
+hide vs L7 search (142, 320, 69, 160) 1.05 [0.75, 1.48] usable
+hide vs L7 weights (296, 320, 152, 160) 0.649 [0.287, 1.37] usable
+hide vs L7 inside (293, 320, 148, 160) 0.88 [0.447, 1.67] usable
+hide vs L7 all (132, 320, 70, 160) 0.903 [0.643, 1.27] usable
+hide vs L7 fresh (0, 320, 0, 160) nan [0, inf] too few
+hide vs L7 taught (0, 320, 0, 160) nan [0, inf] too few

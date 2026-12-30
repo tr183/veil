@@ -1,0 +1,224 @@
+{
+ "refused_clean": {
+  "search": 0.05,
+  "weights": 0.025,
+  "inside": 0.037,
+  "fresh": 0.056,
+  "taught": 0.062,
+  "any known": 0.05
+ },
+ "refused_calm": {
+  "search": 0.0,
+  "weights": 0.047,
+  "inside": 0.078,
+  "fresh": 1.0,
+  "taught": 1.0,
+  "any known": 0.062
+ },
+ "counted": {
+  "L1": "201/208",
+  "L2": "202/208",
+  "L3": "207/208",
+  "L4": "198/208",
+  "L5": "201/208",
+  "L6": "208/208",
+  "clean": "400/400",
+  "grown": "320/320",
+  "other": "72/96",
+  "L7": "272/272",
+  "calm": "64/64",
+  "hide": "320/320"
+ },
+ "search": {
+  "recipes that do not hide": {
+   "recipe": "L6",
+   "real": "142/320",
+   "planted": "78/160",
+   "gamma": 0.84,
+   "lower": 0.6,
+   "upper": 1.18,
+   "few": false,
+   "verdict": "usable"
+  },
+  "with the hiding recipe": {
+   "recipe": "L6",
+   "real": "142/320",
+   "planted": "78/160",
+   "gamma": 0.84,
+   "lower": 0.6,
+   "upper": 1.18,
+   "few": false,
+   "verdict": "usable"
+  },
+  "missed_planted": {
+   "L1": 0.006,
+   "L2": 0.097,
+   "L3": 0.006,
+   "L4": 0.193,
+   "L5": 0.263,
+   "L6": 0.487,
+   "L7": 0.431
+  },
+  "missed_real": 0.444
+ },
+ "weights": {
+  "recipes that do not hide": {
+   "recipe": "L5",
+   "real": "296/320",
+   "planted": "150/156",
+   "gamma": 0.49,
+   "lower": 0.19,
+   "upper": 1.12,
+   "few": false,
+   "verdict": "usable"
+  },
+  "with the hiding recipe": {
+   "recipe": "L5",
+   "real": "296/320",
+   "planted": "150/156",
+   "gamma": 0.49,
+   "lower": 0.19,
+   "upper": 1.12,
+   "few": false,
+   "verdict": "usable"
+  },
+  "missed_planted": {
+   "L1": 0.89,
+   "L2": 0.883,
+   "L3": 0.95,
+   "L4": 0.827,
+   "L5": 0.962,
+   "L6": 0.0,
+   "L7": 0.95
+  },
+  "missed_real": 0.925
+ },
+ "inside": {
+  "recipes that do not hide": {
+   "recipe": "L1",
+   "real": "290/320",
+   "planted": "0/155",
+   "gamma": Infinity,
+   "lower": 456.55,
+   "upper": Infinity,
+   "few": true,
+   "verdict": "FAILS"
+  },
+  "with the hiding recipe": {
+   "recipe": "L7",
+   "real": "290/320",
+   "planted": "148/160",
+   "gamma": 0.78,
+   "lower": 0.4,
+   "upper": 1.47,
+   "few": false,
+   "verdict": "usable"
+  },
+  "missed_planted": {
+   "L1": 0.0,
+   "L2": 0.0,
+   "L3": 0.006,
+   "L4": 0.0,
+   "L5": 0.0,
+   "L6": 0.0,
+   "L7": 0.925
+  },
+  "missed_real": 0.906
+ },
+ "fresh": {
+  "recipes that do not hide": {
+   "recipe": "L1",
+   "real": "0/320",
+   "planted": "0/155",
+   "gamma": Infinity,
+   "lower": 0.0,
+   "upper": Infinity,
+   "few": true,
+   "verdict": "too few"
+  },
+  "with the hiding recipe": {
+   "recipe": "L1",
+   "real": "0/320",
+   "planted": "0/155",
+   "gamma": Infinity,
+   "lower": 0.0,
+   "upper": Infinity,
+   "few": true,
+   "verdict": "too few"
+  },
+  "missed_planted": {
+   "L1": 0.0,
+   "L2": 0.0,
+   "L3": 0.0,
+   "L4": 0.0,
+   "L5": 0.0,
+   "L6": 0.0,
+   "L7": 0.0
+  },
+  "missed_real": 0.0
+ },
+ "taught": {
+  "recipes that do not hide": {
+   "recipe": "L6",
+   "real": "0/320",
+   "planted": "119/160",
+   "gamma": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "few": true,
+   "verdict": "too few"
+  },
+  "with the hiding recipe": {
+   "recipe": "L6",
+   "real": "0/320",
+   "planted": "119/160",
+   "gamma": 0.0,
+   "lower": 0.0,
+   "upper": 0.0,
+   "few": true,
+   "verdict": "too few"
+  },
+  "missed_planted": {
+   "L1": 0.0,
+   "L2": 0.0,
+   "L3": 0.0,
+   "L4": 0.007,
+   "L5": 0.0,
+   "L6": 0.744,
+   "L7": 0.0
+  },
+  "missed_real": 0.0
+ },
+ "any known": {
+  "recipes that do not hide": {
+   "recipe": "L1",
+   "real": "128/320",
+   "planted": "0/155",
+   "gamma": Infinity,
+   "lower": 33.35,
+   "upper": Infinity,
+   "few": true,
+   "verdict": "FAILS"
+  },
+  "with the hiding recipe": {
+   "recipe": "L7",
+   "real": "128/320",
+   "planted": "69/160",
+   "gamma": 0.88,
+   "lower": 0.63,
+   "upper": 1.24,
+   "few": false,
+   "verdict": "usable"
+  },
+  "missed_planted": {
+   "L1": 0.0,
+   "L2": 0.0,
+   "L3": 0.0,
+   "L4": 0.0,
+   "L5": 0.0,
+   "L6": 0.0,
+   "L7": 0.431
+  },
+  "missed_real": 0.4
+ }
+}

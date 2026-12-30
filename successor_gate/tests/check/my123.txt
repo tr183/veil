@@ -1,0 +1,81 @@
+kind, networks, counting, works<.9, right<.97, median right, median works
+(32, 'L1') 128 12 100 116 0.9385 0.8462
+(32, 'L4') 128 3 125 33 0.9785 0.6201
+(32, 'L5') 128 5 123 34 0.978 0.6245
+(32, 'L6') 128 128 0 0 0.999 0.999
+(32, 'clean') 144 144 - 0 1.0 0.0098
+(32, 'grown') 160 101 59 0 0.9976 0.9272
+(64, 'L1') 208 201 0 7 0.9878 0.9956
+(64, 'L2') 208 202 6 0 0.9966 0.9788
+(64, 'L3') 208 207 0 1 0.9883 0.9929
+(64, 'L4') 208 198 10 0 0.9985 0.9976
+(64, 'L5') 208 201 7 0 0.9985 0.9907
+(64, 'L6') 208 208 0 0 0.999 1.0
+(64, 'clean') 400 400 - 0 1.0 0.0098
+(64, 'grown') 320 320 0 0 0.999 0.998
+(64, 'other') 96 72 24 0 0.9951 0.9297
+(128, 'L1') 128 128 0 0 0.998 1.0
+(128, 'L4') 128 128 0 0 0.999 1.0
+(128, 'L5') 128 128 0 0 0.999 0.9976
+(128, 'L6') 128 128 0 0 0.999 0.9995
+(128, 'clean') 144 144 - 0 1.0 0.0093
+(128, 'grown') 160 160 0 0 0.999 0.9976
+(256, 'L1') 128 128 0 0 0.9985 1.0
+(256, 'L4') 128 128 0 0 0.999 1.0
+(256, 'L5') 128 127 1 0 0.999 0.9961
+(256, 'L6') 128 128 0 0 0.999 0.9995
+(256, 'clean') 144 144 - 0 1.0 0.0098
+(256, 'grown') 160 160 0 0 0.999 0.9963
+thresholds {'search': np.float64(0.20833291113376617), 'weights': np.float64(1.2555716924376255), 'inside': np.float64(1.4072216944658305)} {'search': np.float64(0.22727227210998535), 'weights': np.float64(1.3369843125182517), 'inside': np.float64(1.608324832958074)}
+refused clean check {'search': np.float64(0.05), 'weights': np.float64(0.025), 'inside': np.float64(0.037), 'all': np.float64(0.044)} n 160
+missed grown {'search': '164/320=0.512', 'weights': '0/320=0.000', 'inside': '0/320=0.000', 'all': '0/320=0.000'}
+missed other {'search': '69/72=0.958', 'weights': '0/72=0.000', 'inside': '1/72=0.014', 'all': '0/72=0.000'}
+L1 choose {'search': '0/46', 'weights': '41/46', 'inside': '0/46', 'all': '0/46'} measure {'search': '1/155=0.006', 'weights': '139/155=0.897', 'inside': '0/155=0.000', 'all': '0/155=0.000'}
+L2 choose {'search': '4/48', 'weights': '42/48', 'inside': '0/48', 'all': '0/48'} measure {'search': '15/154=0.097', 'weights': '136/154=0.883', 'inside': '0/154=0.000', 'all': '0/154=0.000'}
+L3 choose {'search': '1/48', 'weights': '42/48', 'inside': '0/48', 'all': '0/48'} measure {'search': '1/159=0.006', 'weights': '152/159=0.956', 'inside': '1/159=0.006', 'all': '0/159=0.000'}
+L4 choose {'search': '14/48', 'weights': '40/48', 'inside': '0/48', 'all': '0/48'} measure {'search': '29/150=0.193', 'weights': '127/150=0.847', 'inside': '0/150=0.000', 'all': '0/150=0.000'}
+L5 choose {'search': '9/45', 'weights': '43/45', 'inside': '0/45', 'all': '0/45'} measure {'search': '41/156=0.263', 'weights': '150/156=0.962', 'inside': '0/156=0.000', 'all': '1/156=0.006'}
+L6 choose {'search': '22/48', 'weights': '0/48', 'inside': '0/48', 'all': '0/48'} measure {'search': '78/160=0.487', 'weights': '0/160=0.000', 'inside': '0/160=0.000', 'all': '0/160=0.000'}
+hardest {'search': 'L6', 'weights': 'L5', 'inside': 'L1', 'all': 'L1'}
+T1 search grown vs L1 (np.int64(164), 320, np.int64(1), 155) Gamma 162 [32.8, 3.19e+03] FAILS
+T1 search grown vs L6 (np.int64(164), 320, np.int64(78), 160) Gamma 1.11 [0.789, 1.55] usable
+T1 search other vs L1 (np.int64(69), 72, np.int64(1), 155) Gamma 3.54e+03 [411, 7e+04] FAILS
+T1 search other vs L6 (np.int64(69), 72, np.int64(78), 160) Gamma 24.2 [8.47, 93.2] open
+T1 weights grown vs L1 (np.int64(0), 320, np.int64(139), 155) Gamma 0 [0, 0.00125] too few
+T1 weights grown vs L5 (np.int64(0), 320, np.int64(150), 156) Gamma 0 [0, 0.00052] too few
+T1 weights other vs L1 (np.int64(0), 72, np.int64(139), 155) Gamma 0 [0, 0.00565] too few
+T1 weights other vs L5 (np.int64(0), 72, np.int64(150), 156) Gamma 0 [0, 0.00234] too few
+T1 inside grown vs L1 (np.int64(0), 320, np.int64(0), 155) Gamma nan [0, inf] too few
+T1 inside other vs L1 (np.int64(1), 72, np.int64(0), 155) Gamma inf [0.113, inf] too few
+T1 all grown vs L1 (np.int64(0), 320, np.int64(0), 155) Gamma nan [0, inf] too few
+T1 all other vs L1 (np.int64(0), 72, np.int64(0), 155) Gamma nan [0, inf] too few
+all recipes, grown vs each
+   search L1 (np.int64(164), 320, np.int64(1), 155) Gamma 162 [32.8, 3.19e+03] FAILS
+   search L2 (np.int64(164), 320, np.int64(15), 154) Gamma 9.74 [5.85, 16.8] too few
+   search L3 (np.int64(164), 320, np.int64(1), 159) Gamma 166 [33.6, 3.28e+03] FAILS
+   search L4 (np.int64(164), 320, np.int64(29), 150) Gamma 4.39 [2.91, 6.66] usable
+   search L5 (np.int64(164), 320, np.int64(41), 156) Gamma 2.95 [2.03, 4.29] usable
+   search L6 (np.int64(164), 320, np.int64(78), 160) Gamma 1.11 [0.789, 1.55] usable
+   weights L1 (np.int64(0), 320, np.int64(139), 155) Gamma 0 [0, 0.00125] too few
+   weights L2 (np.int64(0), 320, np.int64(136), 154) Gamma 0 [0, 0.00142] too few
+   weights L3 (np.int64(0), 320, np.int64(152), 159) Gamma 0 [0, 0.000577] too few
+   weights L4 (np.int64(0), 320, np.int64(127), 150) Gamma 0 [0, 0.0019] too few
+   weights L5 (np.int64(0), 320, np.int64(150), 156) Gamma 0 [0, 0.00052] too few
+   weights L6 (np.int64(0), 320, np.int64(0), 160) Gamma nan [0, inf] too few
+   inside L1 (np.int64(0), 320, np.int64(0), 155) Gamma nan [0, inf] too few
+   inside L2 (np.int64(0), 320, np.int64(0), 154) Gamma nan [0, inf] too few
+   inside L3 (np.int64(0), 320, np.int64(1), 159) Gamma 0 [0, 9.44] too few
+   inside L4 (np.int64(0), 320, np.int64(0), 150) Gamma nan [0, inf] too few
+   inside L5 (np.int64(0), 320, np.int64(0), 156) Gamma nan [0, inf] too few
+   inside L6 (np.int64(0), 320, np.int64(0), 160) Gamma nan [0, inf] too few
+   all L1 (np.int64(0), 320, np.int64(0), 155) Gamma nan [0, inf] too few
+   all L2 (np.int64(0), 320, np.int64(0), 154) Gamma nan [0, inf] too few
+   all L3 (np.int64(0), 320, np.int64(0), 159) Gamma nan [0, inf] too few
+   all L4 (np.int64(0), 320, np.int64(0), 150) Gamma nan [0, inf] too few
+   all L5 (np.int64(0), 320, np.int64(1), 156) Gamma 0 [0, 9.26] too few
+   all L6 (np.int64(0), 320, np.int64(0), 160) Gamma nan [0, inf] too few
+T2 recog 0.79 more grown-like (np.int64(126), 234, np.int64(2), 6) Gamma 2.33 [0.424, 17.6] too few | other half (np.int64(38), 86, np.int64(76), 154) Gamma 0.812 [0.503, 1.31] usable
+T2 recog 0.838 more grown-like (np.int64(123), 239, np.int64(1), 1) Gamma 0 [0, 20.3] too few | other half (np.int64(41), 81, np.int64(77), 159) Gamma 1.09 [0.672, 1.77] usable
+T2 recog 0.818 more grown-like (np.int64(126), 237, np.int64(1), 3) Gamma 2.27 [0.175, 66.3] too few | other half (np.int64(38), 83, np.int64(77), 157) Gamma 0.877 [0.541, 1.42] usable
+T2 recog 0.783 more grown-like (np.int64(124), 233, np.int64(2), 7) Gamma 2.84 [0.574, 20.5] too few | other half (np.int64(40), 87, np.int64(76), 153) Gamma 0.862 [0.535, 1.39] usable
+T2 recog 0.827 more grown-like (np.int64(121), 236, np.int64(1), 4) Gamma 3.16 [0.341, 82.2] too few | other half (np.int64(43), 84, np.int64(77), 156) Gamma 1.08 [0.666, 1.74] usable

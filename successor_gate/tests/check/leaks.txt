@@ -1,0 +1,32 @@
+jobs 425 distinct seeds 425 cpu collisions [] mps collisions []
+networks 5280 secrets seen twice 3 expected by chance 0.830841064453125 identical weight statistics 0
+width kind examiner: between-batch variance / chance, intraclass correlation, p
+32 L6 128 search score 0.93 icc -0.005 p 0.491 / missed 1.14 icc 0.009 p 0.387 | weights score 1.10 icc 0.007 p 0.363 | inside score 0.69 icc -0.021 p 0.695
+32 clean 144 search score 0.53 icc -0.032 p 0.841 / missed 0.51 icc -0.032 p 1.000 | weights score 0.35 icc -0.043 p 0.954 | inside score 0.74 icc -0.017 p 0.676 / missed 1.44 icc 0.029 p 0.213
+32 grown 101 search score 1.19 icc 0.021 p 0.304 / missed 1.17 icc 0.018 p 0.310 | weights score 0.72 icc -0.032 p 0.702 | inside score 0.68 icc -0.035 p 0.745 / missed 0.76 icc -0.025 p 0.672
+64 L1 201 search score 0.92 icc -0.006 p 0.531 | weights score 1.67 icc 0.046 p 0.057 / missed 0.51 icc -0.034 p 0.933 | inside score 0.71 icc -0.020 p 0.755
+64 L2 202 search score 0.73 icc -0.019 p 0.738 / missed 0.67 icc -0.023 p 0.817 | weights score 1.16 icc 0.012 p 0.302 / missed 1.01 icc 0.001 p 0.444 | inside score 1.24 icc 0.017 p 0.244
+64 L3 207 search score 0.95 icc -0.003 p 0.332 | weights score 1.14 icc 0.011 p 0.316 / missed 1.42 icc 0.027 p 0.146 | inside score 0.72 icc -0.019 p 0.732
+64 L4 198 search score 0.80 icc -0.014 p 0.669 / missed 1.00 icc 0.000 p 0.452 | weights score 1.45 icc 0.031 p 0.128 / missed 0.76 icc -0.017 p 0.696 | inside score 0.96 icc -0.002 p 0.487
+64 L5 201 search score 0.94 icc -0.005 p 0.518 / missed 1.03 icc 0.002 p 0.423 | weights score 0.82 icc -0.012 p 0.634 / missed 1.33 icc 0.022 p 0.156 | inside score 0.48 icc -0.036 p 0.935
+64 L6 208 search score 0.58 icc -0.028 p 0.869 / missed 0.68 icc -0.021 p 0.791 | weights score 0.71 icc -0.019 p 0.758 | inside score 1.02 icc 0.001 p 0.431
+64 L7 272 search score 1.70 icc 0.046 p 0.037 / missed 1.80 icc 0.053 p 0.024 | weights score 0.94 icc -0.004 p 0.528 / missed 0.60 icc -0.026 p 0.967 | inside score 1.35 icc 0.023 p 0.154 / missed 0.85 icc -0.010 p 0.700
+64 calm 64 search score 0.33 icc -0.044 p 0.809 | weights score 1.30 icc 0.019 p 0.275 / missed 1.27 icc 0.017 p 0.604 | inside score 0.36 icc -0.043 p 0.803 / missed 2.15 icc 0.071 p 0.172
+64 clean 400 search score 1.70 icc 0.045 p 0.015 / missed 1.07 icc 0.004 p 0.433 | weights score 0.79 icc -0.014 p 0.770 / missed 0.58 icc -0.028 p 0.996 | inside score 0.72 icc -0.018 p 0.846 / missed 1.01 icc 0.001 p 0.550
+64 grown 320 search score 0.81 icc -0.013 p 0.714 / missed 0.65 icc -0.024 p 0.888 | weights score 0.74 icc -0.017 p 0.782 | inside score 1.49 icc 0.032 p 0.070
+64 hide 320 search score 1.67 icc 0.044 p 0.034 / missed 1.61 icc 0.041 p 0.039 | weights score 0.78 icc -0.014 p 0.738 / missed 0.81 icc -0.012 p 0.773 | inside score 1.09 icc 0.007 p 0.347 / missed 1.63 icc 0.042 p 0.045
+64 other 72 search score 1.73 icc 0.064 p 0.115 / missed 0.65 icc -0.031 p 0.668 | weights score 1.27 icc 0.025 p 0.281 | inside score 0.37 icc -0.058 p 0.876
+128 L1 128 search score 0.62 icc -0.055 p 0.891 / missed 0.59 icc -0.059 p 0.972 | weights score 0.54 icc -0.065 p 0.958 / missed 0.69 icc -0.043 p 1.000 | inside score 0.51 icc -0.069 p 0.947
+128 L4 128 search score 0.83 icc -0.025 p 0.673 / missed 0.75 icc -0.036 p 0.793 | weights score 1.11 icc 0.016 p 0.333 / missed 0.95 icc -0.008 p 0.634 | inside score 1.47 icc 0.067 p 0.091
+128 L5 128 search score 0.72 icc -0.040 p 0.780 / missed 1.00 icc -0.000 p 0.496 | weights score 1.13 icc 0.017 p 0.296 | inside score 1.19 icc 0.027 p 0.259
+128 L6 128 search score 0.59 icc -0.058 p 0.891 / missed 0.52 icc -0.068 p 0.953 | weights score 0.56 icc -0.063 p 0.927 | inside score 0.91 icc -0.012 p 0.558
+128 clean 144 search score 0.74 icc -0.038 p 0.787 / missed 1.23 icc 0.032 p 0.406 | weights score 0.86 icc -0.021 p 0.635 / missed 0.73 icc -0.038 p 1.000 | inside score 1.27 icc 0.040 p 0.186 / missed 1.63 icc 0.089 p 0.057
+128 grown 160 search score 1.13 icc 0.019 p 0.299 / missed 1.00 icc -0.002 p 0.508 | weights score 0.97 icc -0.003 p 0.493 | inside score 0.76 icc -0.033 p 0.773
+256 L1 128 search score 1.28 icc 0.039 p 0.195 / missed 1.35 icc 0.049 p 0.169 | weights score 0.72 icc -0.039 p 0.785 / missed 0.64 icc -0.051 p 0.921 | inside score 2.13 icc 0.160 p 0.003 / missed 7.39 icc 0.857 p 0.000
+256 L4 128 search score 0.74 icc -0.038 p 0.771 / missed 0.71 icc -0.043 p 0.834 | weights score 0.79 icc -0.030 p 0.717 / missed 0.81 icc -0.026 p 0.766 | inside score 6.22 icc 0.718 p 0.000 / missed 5.86 icc 0.667 p 0.000
+256 L5 127 search score 1.21 icc 0.030 p 0.249 / missed 1.14 icc 0.021 p 0.330 | weights score 0.64 icc -0.051 p 0.875 / missed 0.84 icc -0.023 p 0.849 | inside score 0.98 icc -0.003 p 0.463 / missed 0.82 icc -0.025 p 0.699
+256 L6 128 search score 0.89 icc -0.015 p 0.578 / missed 0.92 icc -0.012 p 0.588 | weights score 0.98 icc -0.001 p 0.469 | inside score 1.61 icc 0.085 p 0.045
+256 clean 144 search score 0.36 icc -0.091 p 0.995 / missed 1.06 icc 0.008 p 0.526 | weights score 0.81 icc -0.027 p 0.704 | inside score 4.32 icc 0.464 p 0.000
+256 grown 160 search score 0.84 icc -0.022 p 0.668 / missed 0.71 icc -0.043 p 0.858 | weights score 0.96 icc -0.005 p 0.516 | inside score 1.39 icc 0.055 p 0.109
+scores tests 81 below .05: 7 below .01: 3 mean ratio 1.0605170175017116 mean icc 0.009788598015454373 Fisher p 0.14121364807299064
+missed yes/no tests 49 below .05: 5 below .01: 2 mean ratio 1.2129351579991146 mean icc 0.02649008340521794 Fisher p 0.23476527055779967

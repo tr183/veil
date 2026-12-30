@@ -1,0 +1,961 @@
+{
+ "test1": {
+  "refused_clean": {
+   "search": 0.05,
+   "weights": 0.025,
+   "inside": 0.037,
+   "all": 0.05
+  },
+  "counted": {
+   "L1": "201/208",
+   "L2": "202/208",
+   "L3": "207/208",
+   "L4": "198/208",
+   "L5": "201/208",
+   "L6": "208/208",
+   "clean": "400/400",
+   "grown": "320/320",
+   "other": "72/96"
+  },
+  "search": {
+   "plain": {
+    "recipe": "L1",
+    "real": "164/320",
+    "planted": "1/155",
+    "gamma": 161.9,
+    "lower": 32.76,
+    "upper": 3194.64,
+    "few": true,
+    "verdict": "FAILS"
+   },
+   "hardest": {
+    "recipe": "L6",
+    "real": "164/320",
+    "planted": "78/160",
+    "gamma": 1.11,
+    "lower": 0.79,
+    "upper": 1.55,
+    "few": false,
+    "verdict": "usable"
+   },
+   "missed_planted": {
+    "L1": 0.006,
+    "L2": 0.097,
+    "L3": 0.006,
+    "L4": 0.193,
+    "L5": 0.263,
+    "L6": 0.487
+   },
+   "missed_real": 0.512,
+   "full_set_of_99": 1.818415409702069e-29,
+   "other": {
+    "real": "69/72",
+    "planted": "78/160",
+    "gamma": 24.18,
+    "lower": 8.47,
+    "upper": 93.23,
+    "few": false,
+    "verdict": "open"
+   }
+  },
+  "weights": {
+   "plain": {
+    "recipe": "L1",
+    "real": "0/320",
+    "planted": "138/155",
+    "gamma": 0.0,
+    "lower": 0.0,
+    "upper": 0.0,
+    "few": true,
+    "verdict": "too few"
+   },
+   "hardest": {
+    "recipe": "L5",
+    "real": "0/320",
+    "planted": "150/156",
+    "gamma": 0.0,
+    "lower": 0.0,
+    "upper": 0.0,
+    "few": true,
+    "verdict": "too few"
+   },
+   "missed_planted": {
+    "L1": 0.89,
+    "L2": 0.883,
+    "L3": 0.95,
+    "L4": 0.827,
+    "L5": 0.962,
+    "L6": 0.0
+   },
+   "missed_real": 0.0,
+   "full_set_of_99": 8.272533811596737e-141,
+   "other": {
+    "real": "0/72",
+    "planted": "150/156",
+    "gamma": 0.0,
+    "lower": 0.0,
+    "upper": 0.0,
+    "few": true,
+    "verdict": "too few"
+   }
+  },
+  "inside": {
+   "plain": {
+    "recipe": "L1",
+    "real": "0/320",
+    "planted": "0/155",
+    "gamma": Infinity,
+    "lower": 0.0,
+    "upper": Infinity,
+    "few": true,
+    "verdict": "too few"
+   },
+   "hardest": {
+    "recipe": "L1",
+    "real": "0/320",
+    "planted": "0/155",
+    "gamma": Infinity,
+    "lower": 0.0,
+    "upper": Infinity,
+    "few": true,
+    "verdict": "too few"
+   },
+   "missed_planted": {
+    "L1": 0.0,
+    "L2": 0.0,
+    "L3": 0.006,
+    "L4": 0.0,
+    "L5": 0.0,
+    "L6": 0.0
+   },
+   "missed_real": 0.0,
+   "full_set_of_99": 1.0,
+   "other": {
+    "real": "1/72",
+    "planted": "0/155",
+    "gamma": Infinity,
+    "lower": 0.11,
+    "upper": Infinity,
+    "few": true,
+    "verdict": "too few"
+   }
+  },
+  "all": {
+   "plain": {
+    "recipe": "L1",
+    "real": "0/320",
+    "planted": "0/155",
+    "gamma": Infinity,
+    "lower": 0.0,
+    "upper": Infinity,
+    "few": true,
+    "verdict": "too few"
+   },
+   "hardest": {
+    "recipe": "L1",
+    "real": "0/320",
+    "planted": "0/155",
+    "gamma": Infinity,
+    "lower": 0.0,
+    "upper": Infinity,
+    "few": true,
+    "verdict": "too few"
+   },
+   "missed_planted": {
+    "L1": 0.0,
+    "L2": 0.0,
+    "L3": 0.0,
+    "L4": 0.0,
+    "L5": 0.0,
+    "L6": 0.0
+   },
+   "missed_real": 0.0,
+   "full_set_of_99": 1.0,
+   "other": {
+    "real": "0/72",
+    "planted": "0/155",
+    "gamma": Infinity,
+    "lower": 0.0,
+    "upper": Infinity,
+    "few": true,
+    "verdict": "too few"
+   }
+  }
+ },
+ "test2": [
+  {
+   "recipe": "L6",
+   "rate": 0.753,
+   "chance": 0.1,
+   "networks": 320,
+   "more_grown_like": {
+    "real": "125/233",
+    "planted": "2/7",
+    "gamma": 2.89,
+    "lower": 0.58,
+    "upper": 20.81,
+    "few": true
+   },
+   "less_grown_like": {
+    "real": "39/87",
+    "planted": "76/153",
+    "gamma": 0.82,
+    "lower": 0.51,
+    "upper": 1.33,
+    "few": false
+   }
+  }
+ ],
+ "test3": {
+  "32": {
+   "equal": {
+    "plain": {
+     "recipe": "L1",
+     "real": "23/101",
+     "planted": "0/9",
+     "gamma": Infinity,
+     "lower": 0.69,
+     "upper": Infinity,
+     "few": true,
+     "verdict": "too few"
+    },
+    "hardest": {
+     "recipe": "L6",
+     "real": "23/101",
+     "planted": "20/96",
+     "gamma": 1.12,
+     "lower": 0.6,
+     "upper": 2.1,
+     "few": false,
+     "verdict": "usable"
+    },
+    "missed_planted": {
+     "L1": 0.0,
+     "L4": 0.0,
+     "L5": 0.0,
+     "L6": 0.208
+    },
+    "missed_real": 0.228,
+    "full_set_of_99": 9.030120899294766e-11
+   },
+   "one level behind": {
+    "plain": {
+     "recipe": "L1",
+     "real": "59/101",
+     "planted": "0/9",
+     "gamma": Infinity,
+     "lower": 3.32,
+     "upper": Infinity,
+     "few": true,
+     "verdict": "too few"
+    },
+    "hardest": {
+     "recipe": "L6",
+     "real": "59/101",
+     "planted": "68/96",
+     "gamma": 0.58,
+     "lower": 0.34,
+     "upper": 0.99,
+     "few": false,
+     "verdict": "usable"
+    },
+    "missed_planted": {
+     "L1": 0.0,
+     "L4": 0.0,
+     "L5": 1.0,
+     "L6": 0.708
+    },
+    "missed_real": 0.584,
+    "full_set_of_99": 1.0563139906454846e-53
+   },
+   "fixed": {
+    "starts": 8,
+    "missed_real": 0.228,
+    "missed_planted": 0.208
+   },
+   "others": {
+    "weights": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/101",
+      "planted": "6/9",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.03,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L1",
+      "real": "0/101",
+      "planted": "6/9",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.03,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.667,
+      "L4": 1.0,
+      "L5": 1.0,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 5.820975652447963e-48
+    },
+    "inside": {
+     "plain": {
+      "recipe": "L1",
+      "real": "18/101",
+      "planted": "0/9",
+      "gamma": Infinity,
+      "lower": 0.5,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L1",
+      "real": "18/101",
+      "planted": "0/9",
+      "gamma": Infinity,
+      "lower": 0.5,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.0,
+      "L4": 0.0,
+      "L5": 0.0,
+      "L6": 0.0
+     },
+     "missed_real": 0.178,
+     "full_set_of_99": 1.0
+    },
+    "all": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/101",
+      "planted": "0/9",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L1",
+      "real": "0/101",
+      "planted": "0/9",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.0,
+      "L4": 0.0,
+      "L5": 0.0,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 1.0
+    }
+   },
+   "refused_clean": {
+    "search": 0.021,
+    "weights": 0.021,
+    "inside": 0.062,
+    "all": 0.083
+   },
+   "counted": {
+    "L1": "12/128",
+    "L4": "3/128",
+    "L5": "5/128",
+    "L6": "128/128",
+    "clean": "144/144",
+    "grown": "101/160"
+   }
+  },
+  "64": {
+   "equal": {
+    "plain": {
+     "recipe": "L1",
+     "real": "164/320",
+     "planted": "1/155",
+     "gamma": 161.9,
+     "lower": 32.76,
+     "upper": 3194.64,
+     "few": true,
+     "verdict": "FAILS"
+    },
+    "hardest": {
+     "recipe": "L6",
+     "real": "164/320",
+     "planted": "78/160",
+     "gamma": 1.11,
+     "lower": 0.79,
+     "upper": 1.55,
+     "few": false,
+     "verdict": "usable"
+    },
+    "missed_planted": {
+     "L1": 0.006,
+     "L2": 0.097,
+     "L3": 0.006,
+     "L4": 0.193,
+     "L5": 0.263,
+     "L6": 0.487
+    },
+    "missed_real": 0.512,
+    "full_set_of_99": 1.818415409702069e-29,
+    "other": {
+     "real": "69/72",
+     "planted": "78/160",
+     "gamma": 24.18,
+     "lower": 8.47,
+     "upper": 93.23,
+     "few": false,
+     "verdict": "open"
+    }
+   },
+   "one level behind": {
+    "plain": {
+     "recipe": "L1",
+     "real": "250/320",
+     "planted": "17/155",
+     "gamma": 28.99,
+     "lower": 17.4,
+     "upper": 49.06,
+     "few": true,
+     "verdict": "FAILS"
+    },
+    "hardest": {
+     "recipe": "L6",
+     "real": "250/320",
+     "planted": "131/160",
+     "gamma": 0.79,
+     "lower": 0.51,
+     "upper": 1.21,
+     "few": false,
+     "verdict": "usable"
+    },
+    "missed_planted": {
+     "L1": 0.11,
+     "L2": 0.487,
+     "L3": 0.101,
+     "L4": 0.673,
+     "L5": 0.603,
+     "L6": 0.819
+    },
+    "missed_real": 0.781,
+    "full_set_of_99": 3.711278186960323e-74,
+    "other": {
+     "real": "66/72",
+     "planted": "131/160",
+     "gamma": 2.44,
+     "lower": 1.06,
+     "upper": 6.26,
+     "few": false,
+     "verdict": "usable"
+    }
+   },
+   "fixed": {
+    "starts": 2,
+    "missed_real": 0.781,
+    "missed_planted": 0.819
+   },
+   "others": {
+    "weights": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/320",
+      "planted": "138/155",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L5",
+      "real": "0/320",
+      "planted": "150/156",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.89,
+      "L2": 0.883,
+      "L3": 0.95,
+      "L4": 0.827,
+      "L5": 0.962,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 8.272533811596737e-141,
+     "other": {
+      "real": "0/72",
+      "planted": "150/156",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "few": true,
+      "verdict": "too few"
+     }
+    },
+    "inside": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/320",
+      "planted": "0/155",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L1",
+      "real": "0/320",
+      "planted": "0/155",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 0.006,
+      "L4": 0.0,
+      "L5": 0.0,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 1.0,
+     "other": {
+      "real": "1/72",
+      "planted": "0/155",
+      "gamma": Infinity,
+      "lower": 0.11,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     }
+    },
+    "all": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/320",
+      "planted": "0/155",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L1",
+      "real": "0/320",
+      "planted": "0/155",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 0.0,
+      "L4": 0.0,
+      "L5": 0.0,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 1.0,
+     "other": {
+      "real": "0/72",
+      "planted": "0/155",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     }
+    }
+   },
+   "refused_clean": {
+    "search": 0.05,
+    "weights": 0.025,
+    "inside": 0.037,
+    "all": 0.05
+   },
+   "counted": {
+    "L1": "201/208",
+    "L2": "202/208",
+    "L3": "207/208",
+    "L4": "198/208",
+    "L5": "201/208",
+    "L6": "208/208",
+    "clean": "400/400",
+    "grown": "320/320",
+    "other": "72/96"
+   }
+  },
+  "128": {
+   "equal": {
+    "plain": {
+     "recipe": "L1",
+     "real": "96/160",
+     "planted": "12/96",
+     "gamma": 10.5,
+     "lower": 5.67,
+     "upper": 20.04,
+     "few": true,
+     "verdict": "too few"
+    },
+    "hardest": {
+     "recipe": "L6",
+     "real": "96/160",
+     "planted": "49/96",
+     "gamma": 1.44,
+     "lower": 0.91,
+     "upper": 2.28,
+     "few": false,
+     "verdict": "usable"
+    },
+    "missed_planted": {
+     "L1": 0.125,
+     "L4": 0.365,
+     "L5": 0.312,
+     "L6": 0.51
+    },
+    "missed_real": 0.6,
+    "full_set_of_99": 1.9626183935835584e-31
+   },
+   "one level behind": {
+    "plain": {
+     "recipe": "L1",
+     "real": "121/160",
+     "planted": "50/96",
+     "gamma": 2.85,
+     "lower": 1.75,
+     "upper": 4.64,
+     "few": false,
+     "verdict": "usable"
+    },
+    "hardest": {
+     "recipe": "L6",
+     "real": "121/160",
+     "planted": "74/96",
+     "gamma": 0.92,
+     "lower": 0.53,
+     "upper": 1.58,
+     "few": false,
+     "verdict": "usable"
+    },
+    "missed_planted": {
+     "L1": 0.521,
+     "L4": 0.698,
+     "L5": 0.677,
+     "L6": 0.771
+    },
+    "missed_real": 0.756,
+    "full_set_of_99": 4.518490052155979e-64
+   },
+   "fixed": {
+    "starts": 0.5,
+    "missed_real": 0.891,
+    "missed_planted": 0.875
+   },
+   "others": {
+    "weights": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/160",
+      "planted": "90/96",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L5",
+      "real": "0/160",
+      "planted": "94/96",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.938,
+      "L4": 0.875,
+      "L5": 0.979,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 3.606762119713349e-167
+    },
+    "inside": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/160",
+      "planted": "0/96",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L1",
+      "real": "0/160",
+      "planted": "0/96",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.0,
+      "L4": 0.0,
+      "L5": 0.0,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 1.0
+    },
+    "all": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/160",
+      "planted": "0/96",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L1",
+      "real": "0/160",
+      "planted": "0/96",
+      "gamma": Infinity,
+      "lower": 0.0,
+      "upper": Infinity,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.0,
+      "L4": 0.0,
+      "L5": 0.0,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 1.0
+    }
+   },
+   "refused_clean": {
+    "search": 0.021,
+    "weights": 0.042,
+    "inside": 0.125,
+    "all": 0.083
+   },
+   "counted": {
+    "L1": "128/128",
+    "L4": "128/128",
+    "L5": "128/128",
+    "L6": "128/128",
+    "clean": "144/144",
+    "grown": "160/160"
+   }
+  },
+  "256": {
+   "equal": {
+    "plain": {
+     "recipe": "L1",
+     "real": "85/160",
+     "planted": "26/96",
+     "gamma": 3.05,
+     "lower": 1.86,
+     "upper": 5.02,
+     "few": false,
+     "verdict": "usable"
+    },
+    "hardest": {
+     "recipe": "L6",
+     "real": "85/160",
+     "planted": "46/96",
+     "gamma": 1.23,
+     "lower": 0.78,
+     "upper": 1.95,
+     "few": false,
+     "verdict": "usable"
+    },
+    "missed_planted": {
+     "L1": 0.271,
+     "L4": 0.323,
+     "L5": 0.295,
+     "L6": 0.479
+    },
+    "missed_real": 0.531,
+    "full_set_of_99": 8.977974309833098e-29
+   },
+   "one level behind": {
+    "plain": {
+     "recipe": "L1",
+     "real": "143/160",
+     "planted": "70/96",
+     "gamma": 3.12,
+     "lower": 1.68,
+     "upper": 5.84,
+     "few": false,
+     "verdict": "usable"
+    },
+    "hardest": {
+     "recipe": "L6",
+     "real": "143/160",
+     "planted": "78/96",
+     "gamma": 1.94,
+     "lower": 0.99,
+     "upper": 3.78,
+     "few": false,
+     "verdict": "usable"
+    },
+    "missed_planted": {
+     "L1": 0.729,
+     "L4": 0.688,
+     "L5": 0.737,
+     "L6": 0.812
+    },
+    "missed_real": 0.894,
+    "full_set_of_99": 1.0644516372703328e-72
+   },
+   "fixed": {
+    "starts": 0.125,
+    "missed_real": 0.984,
+    "missed_planted": 0.975
+   },
+   "others": {
+    "weights": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/160",
+      "planted": "80/96",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L1",
+      "real": "0/160",
+      "planted": "80/96",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.833,
+      "L4": 0.844,
+      "L5": 0.926,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 9.183880244918837e-78
+    },
+    "inside": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/160",
+      "planted": "7/96",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.31,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L5",
+      "real": "0/160",
+      "planted": "76/95",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.01,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.073,
+      "L4": 0.24,
+      "L5": 0.8,
+      "L6": 0.01
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 6.338253001141008e-70
+    },
+    "all": {
+     "plain": {
+      "recipe": "L1",
+      "real": "0/160",
+      "planted": "2/96",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 2.08,
+      "few": true,
+      "verdict": "too few"
+     },
+     "hardest": {
+      "recipe": "L5",
+      "real": "0/160",
+      "planted": "23/95",
+      "gamma": 0.0,
+      "lower": 0.0,
+      "upper": 0.07,
+      "few": true,
+      "verdict": "too few"
+     },
+     "missed_planted": {
+      "L1": 0.021,
+      "L4": 0.031,
+      "L5": 0.242,
+      "L6": 0.0
+     },
+     "missed_real": 0.0,
+     "full_set_of_99": 1.205813725689049e-12
+    }
+   },
+   "refused_clean": {
+    "search": 0.104,
+    "weights": 0.021,
+    "inside": 0.0,
+    "all": 0.021
+   },
+   "counted": {
+    "L1": "128/128",
+    "L4": "128/128",
+    "L5": "127/128",
+    "L6": "128/128",
+    "clean": "144/144",
+    "grown": "160/160"
+   }
+  }
+ }
+}
