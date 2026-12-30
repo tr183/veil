@@ -20,6 +20,15 @@ Lean 4.36.0 with Mathlib v4.36.0. Each file imports Mathlib only (`Core.lean` im
 | `Gate/Rest.lean` | Theorems 1', 2, and 3 with people; the account of Section 9; figures of Sections 3, 5, and 6 | see the file |
 | `Gate/Scramble.lean` | Theorem 16 and its numbers | see the file |
 | `Gate/Shares.lean` | Renewed shares | see the file |
+| `Gate/Looks.lean` | Theorem 7' (a), the inequality for one block, groups of systems | `several_looks`, `block_floor`, `groups` |
+| `Gate/Optimal.lean` | The limit for one look | `no_gate_does_better`, `attained` |
+| `Gate/Company.lean` | The lot without a cap; what examining systems apart cannot show | `lot_without_cap`, `apart` |
+| `Gate/Carry.lean` | What a measured gap says about another examiner | see the file |
+| `Gate/Several.lean` | The filter for several right answers | `several` |
+| `Gate/Complete.lean` | The new statements in full, from the premises as printed: Theorem 7' over a whole life, endless attempts, the filter with errors, and others | see the file |
+| `Gate/Leftover.lean` | Attempts that overlap in time, the 45 patterns, the numbers after Theorem 16, batches when no examiner is good, and others | see the file |
+| `Gate/Audit.lean` | Gaps found when every claim of the paper was compared with its Lean statement | see the file |
+| `Gate/Examples.lean` | Three counterexamples in full, and the expected numbers of good systems opened | see the file |
 | `Gate/Core.lean` | Section 10 | `runs_only_if`, `within_budget`, `price_covers`, `charge_paid`, `refused_final`, `halt_holds`, `can_halt` |
 | `Gate/Judgment.lean` | Proposition 4 | `clean_record_exchangeable`, `attained`, `given_record`, `given_record_attained`, `seen_record_proves_nothing` |
 | `Gate/Steps.lean` | Corollary 5 | `attempts_at_most`, `parts_summable` (`worked` is an example that the paper does not use) |
@@ -27,7 +36,7 @@ Lean 4.36.0 with Mathlib v4.36.0. Each file imports Mathlib only (`Core.lean` im
 | `Gate/Anchor.lean` | Section 9 | `drift_from_last`, `drift_from_anchor` |
 | `Gate/TwoWorlds.lean` | Section 13 | `opens_dangerous`, `attained` |
 
-Steps that are proved by hand only are listed in the paper, in its paragraph on Lean.
+No result of the paper rests on a proof by hand alone. The paper gives a proof to be read for each result, and these files give the proof that Lean checks. Lean checks that the results follow from their premises, not that the premises hold for real systems.
 
 ## The prototype (`prototype/`)
 
@@ -53,3 +62,4 @@ Later tests, each with its plan (`PLAN_*.md`), the sums of the files as they wer
 - `D/` and `D2/`: copies branched late, and harmless plants inside the candidate (Section 12).
 - `D3/`: several plants in each copy and none in the candidate (Theorem 10; checked in `check/D3.md`).
 - `B/`: a small open language model with trained adapters. `real/` has the numbers for every copy, `results_B.json` the analysis; checked in `check/B.md`. The adapters themselves are not here.
+- `B/looks_data.py`: how often the same fault was missed again by eight starts of one search (Section 11; counted afterward).

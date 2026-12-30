@@ -10,8 +10,8 @@ Version 3, with this package at release 44: [10.5281/zenodo.24963352](https://do
 Version 2, with this package at release 42: [10.5281/zenodo.24927006](https://doi.org/10.5281/zenodo.24927006).
 Version 1: [10.5281/zenodo.24815194](https://doi.org/10.5281/zenodo.24815194).
 
-The folder `successor_gate/` holds the Lean files, the prototype, and the tests of a separate short paper, "The Successor Gate" (version 2, 30 December 2026):
-[10.5281/zenodo.25780386](https://doi.org/10.5281/zenodo.25780386). They are not part of the package `veil` or of its releases.
+The folder `successor_gate/` holds the Lean files, the prototype, and the tests of a separate short paper, "The Successor Gate" (version 4, 30 December 2026):
+[10.5281/zenodo.25802261](https://doi.org/10.5281/zenodo.25802261). They are not part of the package `veil` or of its releases.
 
 ## What is here
 
